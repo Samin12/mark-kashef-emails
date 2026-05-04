@@ -1,0 +1,114 @@
+---
+subject: This isn't OpenClaw. It's better.
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-02-24T20:46:00.000Z
+message_id: C_1GCTDCSIKDbSbDT2pu-Q@geopod-ismtpd-38
+gmail_id: 19c9166d5b1f0dad
+thread_id: 19c9166d5b1f0dad
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# This isn't OpenClaw. It's better.
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-02-24T20:46:00.000Z
+
+---
+
+Hey there,
+
+I spent weeks trying to make OpenClaw work.
+Customizing someone else's code. Maintaining two separate
+systems. Dual entry for everything.
+
+Then I realized something:
+
+Why am I patching together a clone of Claude Code when I already
+have Claude Code?
+
+So I built something different. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxOTY1MjE3LCJuYmYiOjE3NzE5NjUyMTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIzM3g0MmNxaG9zNnJocjkzbDNzeSIsInRva2VuIjoiMzN4NDJjcWhvczZyaHI5M2wzc3kiLCJzZW5kX2F0IjoxNzcxOTY1OTYwLCJlbWFpbF9pZCI6MTE1NTA3OTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjMzODE5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlTdnYtbjExWXNrJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.s2c23JzeG3xo19gyo5bRAzCi_MZLzCcTUJ6FfL5WXOw )
+
+It's Claude Code. On my phone. In Telegram.
+
+Multimodal. Full access to my 30+ skills, MCPs, and entire file
+system.
+
+No third-party bridge. Just Anthropic's native SDK.
+
+One unified system. Not two brains to maintain.
+
+I can send it a video from my phone. It processes on my desktop.
+Responds in 5 seconds.
+
+Built it in 2 hours with a mega prompt.
+
+OpenClaw was the 4-minute mile. It proved it's possible.
+
+But you don't need to fork someone else's framework anymore.
+
+Watch how I did it here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxOTY1MjE3LCJuYmYiOjE3NzE5NjUyMTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIzM3g0MmNxaG9zNnJocjkzbDNzeSIsInRva2VuIjoiMzN4NDJjcWhvczZyaHI5M2wzc3kiLCJzZW5kX2F0IjoxNzcxOTY1OTYwLCJlbWFpbF9pZCI6MTE1NTA3OTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjMzODE5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlTdnYtbjExWXNrJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.s2c23JzeG3xo19gyo5bRAzCi_MZLzCcTUJ6FfL5WXOw )
+
+Best,
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxOTY1MjE3LCJuYmYiOjE3NzE5NjUyMTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIzM3g0MmNxaG9zNnJocjkzbDNzeSIsInRva2VuIjoiMzN4NDJjcWhvczZyaHI5M2wzc3kiLCJzZW5kX2F0IjoxNzcxOTY1OTYwLCJlbWFpbF9pZCI6MTE1NTA3OTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjMzODE5LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD0zM3g0MmNxaG9zNnJocjkzbDNzeSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.YrvSEUoYLB7Ujqfxf3yp46-_HOHUM6BvfriXsn00PKE">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+I spent weeks trying to make OpenClaw work.
+
+Customizing someone else's code. Maintaining two separate systems. Dual entry
+for everything.
+
+Then I realized something:
+
+Why am I patching together a clone of Claude Code when I already have Claude
+Code?
+
+So I built something different.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxOTY1MjE3LCJuYmYiOjE3NzE5NjUyMTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIzM3g0MmNxaG9zNnJocjkzbDNzeSIsInRva2VuIjoiMzN4NDJjcWhvczZyaHI5M2wzc3kiLCJzZW5kX2F0IjoxNzcxOTY1OTYwLCJlbWFpbF9pZCI6MTE1NTA3OTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjMzODE5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlTdnYtbjExWXNrJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249VGhpcytpc24lMjd0K09wZW5DbGF3LitJdCUyN3MrYmV0dGVyLiJ9.kR5apSDZEOqM-S6UcVfdtNRaTQr6P3MT1jiA5skRG3Y]
+
+It's Claude Code. On my phone. In Telegram.
+
+Multimodal. Full access to my 30+ skills, MCPs, and entire file system.
+
+No third-party bridge. Just Anthropic's native SDK.
+
+One unified system. Not two brains to maintain.
+
+I can send it a video from my phone. It processes on my desktop. Responds in 5
+seconds.
+
+Built it in 2 hours with a mega prompt.
+
+OpenClaw was the 4-minute mile. It proved it's possible.
+
+But you don't need to fork someone else's framework anymore.
+
+Watch how I did it here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxOTY1MjE3LCJuYmYiOjE3NzE5NjUyMTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIzM3g0MmNxaG9zNnJocjkzbDNzeSIsInRva2VuIjoiMzN4NDJjcWhvczZyaHI5M2wzc3kiLCJzZW5kX2F0IjoxNzcxOTY1OTYwLCJlbWFpbF9pZCI6MTE1NTA3OTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjMzODE5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlTdnYtbjExWXNrJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249VGhpcytpc24lMjd0K09wZW5DbGF3LitJdCUyN3MrYmV0dGVyLiJ9.kR5apSDZEOqM-S6UcVfdtNRaTQr6P3MT1jiA5skRG3Y]
+
+Best,
+Mark
+
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxOTY1MjE3LCJuYmYiOjE3NzE5NjUyMTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIzM3g0MmNxaG9zNnJocjkzbDNzeSIsInRva2VuIjoiMzN4NDJjcWhvczZyaHI5M2wzc3kiLCJzZW5kX2F0IjoxNzcxOTY1OTYwLCJlbWFpbF9pZCI6MTE1NTA3OTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjMzODE5LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD0zM3g0MmNxaG9zNnJocjkzbDNzeSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGlzK2lzbiUyN3QrT3BlbkNsYXcuK0l0JTI3cytiZXR0ZXIuIn0.IBRlG-QXYYAVLCe0sazFqVHZAL5mz36JbOlOHqD9tH0].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxOTY1MjE3LCJuYmYiOjE3NzE5NjUyMTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIzM3g0MmNxaG9zNnJocjkzbDNzeSIsInRva2VuIjoiMzN4NDJjcWhvczZyaHI5M2wzc3kiLCJzZW5kX2F0IjoxNzcxOTY1OTYwLCJlbWFpbF9pZCI6MTE1NTA3OTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjMzODE5LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.iOsGYlRgUXug_ZvAs2xigfw0VBh1GoO5Yrl9_w1Hfl0][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6z2-2B-2BbLXttvVmZC1eogOSP26tCJgqp-2FnatHWhFkVaiOP2Pya3F9nxzFqFihgkryOZ-2BHTIB-2B3VaGdYZ3jaMvSOH0Pw3CWLgz7XR7jQyoir-2BXZr6GImoQ6CvuAIgvsQKEgzhV4OPQypkzzbBPJK5S1LNEssvkMlrmZb2uMLVaHlMAfWqmuHnptWteY0j6BKmtP8Ch0E6bjg51vghEC4Ftq-2FTbeK7cN1h6uRaGkdjmru1iUVysgoGCdvdvm3JALqg4j850qOm59QRxLMBufhFY0UyRl96JlZ1YxabQIhcEqN36uBagZ0nd4-2F9bFXIqSv-2BVLDpH7px7fzhpuJU26E1ZbzOO-2FcJLb6ya4KWxGj3eLyyuOfeLTWqrS4PHibJuCW3zm1pQ2eR5K3Iq2qDWOUDVgCQ0KBHeSO-2FLxV8qbZMFTUxs06gvs7fx-2FE8VxfCx3X9Rze8CKus5Kk0AKqKWkcJBR1rmWmwiydWBskJqCIGvP-2FU-2FyPprBbRVJf8KmxpiYG8-2Bh-2B9jcaoaWHFjFyCmWfXh5to9oFKDbQ1bnVJht9iDzJVkarhHTqdP18RB8tBn2MwKw1EUI9DNvZZaF-2BTnPhZgNPVONRtZ3f-2BbCxTZaOaZ-2BI7bp6fB8oKkJHxyWRcugJkB-2BmXbiz6Gj6-2FHfGfrOenGGQ83w-3D-3D]

@@ -1,0 +1,99 @@
+---
+subject: I was drowning in Claude Code updates (so I built this)
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-01-10T14:49:21.000Z
+message_id: CMHddYslS9OOQaKH9QIzIw@geopod-ismtpd-39
+gmail_id: 19ba86756cf4d4ac
+thread_id: 19ba86756cf4d4ac
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# I was drowning in Claude Code updates (so I built this)
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-01-10T14:49:21.000Z
+
+---
+
+Hey there,
+
+Claude Code changes by the day.
+New features. Bug fixes. Commands. Enhancements.
+
+I'm literally trying to stay on top of this space to teach it.
+
+And even I get overwhelmed.
+
+So I built something to fix it 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MDU2OTAxLCJuYmYiOjE3NjgwNTY5MDEsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJhYjA4bWxsaWN4eGgzaGJibG95NyIsInRva2VuIjoiYWIwOG1sbGljeHhoM2hiYmxveTciLCJzZW5kX2F0IjoxNzY4MDU2NTYxLCJlbWFpbF9pZCI6MTE0MTQ3NDMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTc4NzIxLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWpnTlBYOUs5Mk9zJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.fnTIE0bOPGn_Wz6BRCzbgr74PL15eL7GFOmOKDUBmQQ ).
+
+A system that:
+
+* Fetches the latest Claude Code changelog automatically
+* Analyzes what actually matters (not just another bullet list)
+* Sends me a voice note I can listen to while walking my dog
+No more sifting through GitHub repos wondering what's important.
+
+Built the whole thing in 6 hours. Uses free tools. Runs locally.
+
+See how it works here. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MDU2OTAxLCJuYmYiOjE3NjgwNTY5MDEsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJhYjA4bWxsaWN4eGgzaGJibG95NyIsInRva2VuIjoiYWIwOG1sbGljeHhoM2hiYmxveTciLCJzZW5kX2F0IjoxNzY4MDU2NTYxLCJlbWFpbF9pZCI6MTE0MTQ3NDMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTc4NzIxLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWpnTlBYOUs5Mk9zJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.fnTIE0bOPGn_Wz6BRCzbgr74PL15eL7GFOmOKDUBmQQ )
+
+If even Andrej Karpathy says he feels behind on AI updates, we
+all need systems like this.
+
+Mark
+
+​
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MDU2OTAxLCJuYmYiOjE3NjgwNTY5MDEsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJhYjA4bWxsaWN4eGgzaGJibG95NyIsInRva2VuIjoiYWIwOG1sbGljeHhoM2hiYmxveTciLCJzZW5kX2F0IjoxNzY4MDU2NTYxLCJlbWFpbF9pZCI6MTE0MTQ3NDMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTc4NzIxLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1hYjA4bWxsaWN4eGgzaGJibG95NyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.ZNBIAXlOJ5MRJRkYUDUBQIwrZsi2EnPHZm9KJUWfHsI">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Claude Code changes by the day.
+
+New features. Bug fixes. Commands. Enhancements.
+
+I'm literally trying to stay on top of this space to teach it.
+
+And even I get overwhelmed.
+
+So I built something to fix it
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MDU2OTAxLCJuYmYiOjE3NjgwNTY5MDEsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJhYjA4bWxsaWN4eGgzaGJibG95NyIsInRva2VuIjoiYWIwOG1sbGljeHhoM2hiYmxveTciLCJzZW5kX2F0IjoxNzY4MDU2NTYxLCJlbWFpbF9pZCI6MTE0MTQ3NDMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTc4NzIxLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWpnTlBYOUs5Mk9zJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249SSt3YXMrZHJvd25pbmcraW4rQ2xhdWRlK0NvZGUrdXBkYXRlcyslMjhzbytJK2J1aWx0K3RoaXMlMjkifQ.guaV3tBxGS6Z0xM0HUDilZmB7XOkPhRjP6526nP6EmA].
+
+A system that:
+
+ * Fetches the latest Claude Code changelog automatically
+ * Analyzes what actually matters (not just another bullet list)
+ * Sends me a voice note I can listen to while walking my dog
+
+No more sifting through GitHub repos wondering what's important.
+
+Built the whole thing in 6 hours. Uses free tools. Runs locally.
+
+See how it works here.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MDU2OTAxLCJuYmYiOjE3NjgwNTY5MDEsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJhYjA4bWxsaWN4eGgzaGJibG95NyIsInRva2VuIjoiYWIwOG1sbGljeHhoM2hiYmxveTciLCJzZW5kX2F0IjoxNzY4MDU2NTYxLCJlbWFpbF9pZCI6MTE0MTQ3NDMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTc4NzIxLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWpnTlBYOUs5Mk9zJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249SSt3YXMrZHJvd25pbmcraW4rQ2xhdWRlK0NvZGUrdXBkYXRlcyslMjhzbytJK2J1aWx0K3RoaXMlMjkifQ.guaV3tBxGS6Z0xM0HUDilZmB7XOkPhRjP6526nP6EmA]
+
+If even Andrej Karpathy says he feels behind on AI updates, we all need systems
+like this.
+
+Mark
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MDU2OTAxLCJuYmYiOjE3NjgwNTY5MDEsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJhYjA4bWxsaWN4eGgzaGJibG95NyIsInRva2VuIjoiYWIwOG1sbGljeHhoM2hiYmxveTciLCJzZW5kX2F0IjoxNzY4MDU2NTYxLCJlbWFpbF9pZCI6MTE0MTQ3NDMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTc4NzIxLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1hYjA4bWxsaWN4eGgzaGJibG95NyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1JK3dhcytkcm93bmluZytpbitDbGF1ZGUrQ29kZSt1cGRhdGVzKyUyOHNvK0krYnVpbHQrdGhpcyUyOSJ9.bpS1Hff2is8Jps0mzYrRs1iFSCdd8jpg_X6xQpsm9A4].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MDU2OTAxLCJuYmYiOjE3NjgwNTY5MDEsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJhYjA4bWxsaWN4eGgzaGJibG95NyIsInRva2VuIjoiYWIwOG1sbGljeHhoM2hiYmxveTciLCJzZW5kX2F0IjoxNzY4MDU2NTYxLCJlbWFpbF9pZCI6MTE0MTQ3NDMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTc4NzIxLCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.8J7v9C7-rl8RcJa00aTpZIg_1lu1vyo2vFOCdnGQzCQ][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zrUdAZNsgpean1ZXjkb-2Fk5p-2BZyxrntaFBidO7iF-2FN1-2BIFofkd6T6uaG-2B0jjxe9zCgYm5Xa4syPIq2YHSdufBFYsdVwJ-2F5VGOanqFDEWiUnXQ9FOAUGCAS45EbjYvZr5OCFg0d6Xv2Rez1M9VNnk95vuVVne-2BqBgukNiTUd2AKpW5wSbbpiMucgWIZ5SSaEOLSwodGP5-2BQQYxIN5ZbEqx7o4cm2R5kjIcWN7st5Y5R7I6vViPzolOwtBOMwcz6C4h6V86s-2BfMXTt47xrDdoXybWqM1G5-2Fx06ZHDkPUsvm03jmotrbVDC07n0Sddz0bnEYETcG9lIMl-2BCxbT79-2FclXjnDFqk7r3fl7Pdw-2FXapIKZzGz3qK-2Bvoex5S7Fc65DuX5cJVNPWaZF9Xb0yk1hcKPBXQgHdjf2-2BjAjRl-2FLjlok-2FkMMs73eAYmn6AbCIIRJIQ2vH4wrda-2FijedxA0IKG33gtW2Scf5OgChca58Y8FNKOpjKjSRAIkMHhKU9RNuLoRTCehP8WaPzdfphbebfBBMviiAfP5ZYJlPf-2BLXGsv86QsLzpOon-2BwttOCod8g-2BJZwqP-2F1KobrexpyP6R6j1wg-2FVRTQoGyJVygCgTXeavaF6RFUadszTDMvE0lfAJPxLQjz6M98SYO-2FMcZM0Uy-2B2JBNYmSop3nCXt9WbD-2BY7bTMqjUcpPfybeh9Fx9ipyxvczu6x]

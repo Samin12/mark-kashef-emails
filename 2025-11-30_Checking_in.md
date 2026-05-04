@@ -1,0 +1,110 @@
+---
+subject: Checking in
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-11-30T19:05:55.000Z
+message_id: y1wUCiqnRFOq4EH_PX_Npg@geopod-ismtpd-86
+gmail_id: 19ad628acd066275
+thread_id: 19ad628acd066275
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# Checking in
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-11-30T19:05:55.000Z
+
+---
+
+Hey there,
+
+Quick update:
+The Black Friday rate to join Early AI-Dopters is still
+available. ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0NTI5NTgwLCJuYmYiOjE3NjQ1Mjk1ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnbjR1czRzMDR4NDhuOGx4M2cxYyIsInRva2VuIjoiZ240dXM0czA0eDQ4bjhseDNnMWMiLCJzZW5kX2F0IjoxNzY0NTI5NTU1LCJlbWFpbF9pZCI6MTEyNTI4MjAsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTgwLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.075c7JaQsTt8UWjHIZHrjj7mMscY4bvDBMtCSkWAtqE )
+
+$350 annual.
+
+One thing I want to mention - the AI Expert Network launched
+mid-November and annual members get priority access to client
+leads.
+
+This means when quality opportunities come in, you're first in
+line.
+
+Combined with the ready-to-sell solutions, automation templates,
+and daily coaching sessions, you have everything you need to land
+clients and deliver results.
+
+Marcus used one community workflow to fix his client's inventory
+automation. Client was so impressed they introduced him to two
+other businesses. $8K project signed.
+
+Sarah went from frustrated and stuck to running a $15K/month
+consultancy in six months using community templates and pricing
+strategies.
+
+This is what happens in a real community (not a lurker forum).
+
+$350 gets you in.
+
+Regular price: $708/year.
+
+Go here and lock in your rate.
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0NTI5NTgwLCJuYmYiOjE3NjQ1Mjk1ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnbjR1czRzMDR4NDhuOGx4M2cxYyIsInRva2VuIjoiZ240dXM0czA0eDQ4bjhseDNnMWMiLCJzZW5kX2F0IjoxNzY0NTI5NTU1LCJlbWFpbF9pZCI6MTEyNTI4MjAsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTgwLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.075c7JaQsTt8UWjHIZHrjj7mMscY4bvDBMtCSkWAtqE )
+Talk soon,
+Mark
+​
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of the
+loop? https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0NTI5NTgwLCJuYmYiOjE3NjQ1Mjk1ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnbjR1czRzMDR4NDhuOGx4M2cxYyIsInRva2VuIjoiZ240dXM0czA0eDQ4bjhseDNnMWMiLCJzZW5kX2F0IjoxNzY0NTI5NTU1LCJlbWFpbF9pZCI6MTEyNTI4MjAsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTgwLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1nbjR1czRzMDR4NDhuOGx4M2cxYyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.McmAi5XsNEDLZhrkJQ4wDPmiwjrDxmdGjXCpJFZyLDg.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+Hey there,
+
+Quick update:
+
+The Black Friday rate to join Early AI-Dopters is still available.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0NTI5NTgwLCJuYmYiOjE3NjQ1Mjk1ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnbjR1czRzMDR4NDhuOGx4M2cxYyIsInRva2VuIjoiZ240dXM0czA0eDQ4bjhseDNnMWMiLCJzZW5kX2F0IjoxNzY0NTI5NTU1LCJlbWFpbF9pZCI6MTEyNTI4MjAsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTgwLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1DaGVja2luZytpbiJ9.uBijZNhsw83mL4OIGXBAg36eTj-JeGML9fF2WfAOHOA]
+
+$350 annual.
+
+One thing I want to mention - the AI Expert Network launched mid-November and
+annual members get priority access to client leads.
+
+This means when quality opportunities come in, you're first in line.
+
+Combined with the ready-to-sell solutions, automation templates, and daily
+coaching sessions, you have everything you need to land clients and deliver
+results.
+
+Marcus used one community workflow to fix his client's inventory automation.
+Client was so impressed they introduced him to two other businesses. $8K project
+signed.
+
+Sarah went from frustrated and stuck to running a $15K/month consultancy in six
+months using community templates and pricing strategies.
+
+This is what happens in a real community (not a lurker forum).
+
+$350 gets you in.
+
+Regular price: $708/year.
+
+Go here and lock in your rate.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0NTI5NTgwLCJuYmYiOjE3NjQ1Mjk1ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnbjR1czRzMDR4NDhuOGx4M2cxYyIsInRva2VuIjoiZ240dXM0czA0eDQ4bjhseDNnMWMiLCJzZW5kX2F0IjoxNzY0NTI5NTU1LCJlbWFpbF9pZCI6MTEyNTI4MjAsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTgwLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1DaGVja2luZytpbiJ9.uBijZNhsw83mL4OIGXBAg36eTj-JeGML9fF2WfAOHOA]
+Talk soon,
+Mark
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0NTI5NTgwLCJuYmYiOjE3NjQ1Mjk1ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnbjR1czRzMDR4NDhuOGx4M2cxYyIsInRva2VuIjoiZ240dXM0czA0eDQ4bjhseDNnMWMiLCJzZW5kX2F0IjoxNzY0NTI5NTU1LCJlbWFpbF9pZCI6MTEyNTI4MjAsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTgwLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1nbjR1czRzMDR4NDhuOGx4M2cxYyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1DaGVja2luZytpbiJ9.Jsm3lHuvXPTNENc4LF9t12yDfUVKFh7IqkMd54tGMuA].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0NTI5NTgwLCJuYmYiOjE3NjQ1Mjk1ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnbjR1czRzMDR4NDhuOGx4M2cxYyIsInRva2VuIjoiZ240dXM0czA0eDQ4bjhseDNnMWMiLCJzZW5kX2F0IjoxNzY0NTI5NTU1LCJlbWFpbF9pZCI6MTEyNTI4MjAsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTgwLCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.2upi5ZJ0vzjEXKdr5hyywCaRMKr03JjK_ZYC7mQZMsI][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKDYWEzKtv9IQUDHeiJgsMMAke7EsrMm2L-2FHBtFcWX-2BiIs5SW5HKp6WP7aW7qMuAedThqXSm2k853CqyTwBQOAoln5x-2BFfcYUnZdTLz4nnQEEQ2cbi2JiLJTD4FHqekjveaRuEdTDb3HTvK94C0BSP40g4v0RUdFdv0jUzGlufux1Wy92xq5U31XenIg1skOX-2FpUeFpD2A0F0tiP9o8S-2Bv8zNPEQlYwiYKxatZkwuHIFygrV47PmQPVnP-2BpAPGTZOIViBDNA5WvI3APywH430YcuKD3U6uHXLVvcdRSPGOIeDALOIofz771fZ3Zk7y6ASu070n4sQgUROk7IPv126xiKbuopdGBidYQaG5lRUHc225A8wgnABgyHAKoboDFus7FExL6mlVJlVtVqmhGdZgoIuko2JK-2F1mPLaAddVInXPUGUCiQhKkSRNuBVAAHnHhh-2F-2Bk-2BnSnvZr0uHFx-2BfTUWPb41d-2F840a4axoMyysosxQo49r1ebac3nd8-2Bo19iwvnPBhGdBoO0bcAIFImINOwbD9fL-2F552AeP9onW8SqHBgvoqyjl1wnjIgB9uAaXRIUWIYlCEEqFrAdsw3S8DHsQRQOKcwoWP5f0d6ss-2F3l4xvhjyGibmKdSdZGjRlPA3KE8C17Sc-2BnImVBy6CH2cIm7XhL7N8fP95KmtCY6QMy9TXZBN4MJSilPuy0pJnyyyVtXr6iZ-2BKrKJRxv6ZDnZoN5NFA7ZaGRvmW3lyrhv1GFu7qA-3D]

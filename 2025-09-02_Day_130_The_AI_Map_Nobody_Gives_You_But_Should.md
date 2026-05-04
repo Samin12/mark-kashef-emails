@@ -1,0 +1,120 @@
+---
+subject: [Day 1/30] The AI Map Nobody Gives You (But Should)
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-09-02T19:38:27.000Z
+message_id: qXrHI5pWRqqUg8YLZwfpNA@geopod-ismtpd-30
+gmail_id: 1990bf196f792b26
+thread_id: 1990bf196f792b26
+labels: CATEGORY_PROMOTIONS, IMPORTANT, INBOX
+---
+
+# [Day 1/30] The AI Map Nobody Gives You (But Should)
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-09-02T19:38:27.000Z
+
+---
+
+Hey there,
+
+How many AI tools did you hear about this week?
+
+Five? Ten? Twenty?
+
+And how many times did you think, "Okay, but WHEN do I actually
+use this thing?"
+
+Look, I get it. The AI world moves fast, and everyone's throwing
+tools at you left and right.
+
+But here's what's really happening: You're getting tool fatigue
+because nobody's giving you the MAP.
+
+That's exactly what today's video fixes. It is video 1 of a 30
+day series.
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW8zUXJnUE9rcmc4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.72iJCdqpuR2eUM2JBHEOLDJF3a-gc2xX6Csmla7rhQw )
+I break down the entire AI landscape into four categories that
+actually make sense. No fluff, no theory - just the system I use
+with 550+ builders in my community every single day.
+
+This video will save you hours of confusion.
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW8zUXJnUE9rcmc4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.72iJCdqpuR2eUM2JBHEOLDJF3a-gc2xX6Csmla7rhQw )
+You'll see exactly which tools solve which problems, when to use
+what, and how to stop second-guessing every AI decision you make.
+
+Seriously, watch this thing. It's 15 minutes that'll change how
+you think about AI forever.
+
+The framework I show you? My Early AI-Dopters members use it to
+cut through the noise and build stuff that actually works.
+
+Stop wandering around lost. Watch the video.
+
+Talk soon,
+Mark
+
+P.S. The 20-page "AI Landscape Navigator" guide goes perfectly
+with the video. Grab both while you're there. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW8zUXJnUE9rcmc4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.72iJCdqpuR2eUM2JBHEOLDJF3a-gc2xX6Csmla7rhQw )
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD0xczNzbHZuZWxjcDJrdHA1bndvMSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.qEVUHjObWwQyBoqAmsG0vPvKJSd-WgpSQsztF1H25Es">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+How many AI tools did you hear about this week?
+
+Five? Ten? Twenty?
+
+And how many times did you think, "Okay, but WHEN do I actually use this thing?"
+
+Look, I get it. The AI world moves fast, and everyone's throwing tools at you
+left and right.
+
+But here's what's really happening: You're getting tool fatigue because nobody's
+giving you the MAP.
+
+That's exactly what today's video fixes. It is video 1 of a 30 day series.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW8zUXJnUE9rcmc4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249JTVCRGF5KzElMkYzMCU1RCtUaGUrQUkrTWFwK05vYm9keStHaXZlcytZb3UrJTI4QnV0K1Nob3VsZCUyOSJ9.jD34yDJi-BqYSCBVN3XXoZI_Fl8bu7jib0yPfoPAxY8]
+I break down the entire AI landscape into four categories that actually make
+sense. No fluff, no theory - just the system I use with 550+ builders in my
+community every single day.
+
+This video will save you hours of confusion.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW8zUXJnUE9rcmc4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249JTVCRGF5KzElMkYzMCU1RCtUaGUrQUkrTWFwK05vYm9keStHaXZlcytZb3UrJTI4QnV0K1Nob3VsZCUyOSJ9.jD34yDJi-BqYSCBVN3XXoZI_Fl8bu7jib0yPfoPAxY8]
+You'll see exactly which tools solve which problems, when to use what, and how
+to stop second-guessing every AI decision you make.
+
+Seriously, watch this thing. It's 15 minutes that'll change how you think about
+AI forever.
+
+The framework I show you? My Early AI-Dopters members use it to cut through the
+noise and build stuff that actually works.
+
+Stop wandering around lost. Watch the video.
+
+Talk soon,
+Mark
+
+P.S. The 20-page "AI Landscape Navigator" guide goes perfectly with the
+video. Grab both while you're there.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW8zUXJnUE9rcmc4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249JTVCRGF5KzElMkYzMCU1RCtUaGUrQUkrTWFwK05vYm9keStHaXZlcytZb3UrJTI4QnV0K1Nob3VsZCUyOSJ9.jD34yDJi-BqYSCBVN3XXoZI_Fl8bu7jib0yPfoPAxY8]
+
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD0xczNzbHZuZWxjcDJrdHA1bndvMSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj0lNUJEYXkrMSUyRjMwJTVEK1RoZStBSStNYXArTm9ib2R5K0dpdmVzK1lvdSslMjhCdXQrU2hvdWxkJTI5In0.qPPUwdS8DllcfTeh0z7VDW-kTI2WmhgQWUd9fSPJYHc].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU2ODQyMDA1LCJuYmYiOjE3NTY4NDIwMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIxczNzbHZuZWxjcDJrdHA1bndvMSIsInRva2VuIjoiMXMzc2x2bmVsY3Aya3RwNW53bzEiLCJzZW5kX2F0IjoxNzU2ODQxOTA3LCJlbWFpbF9pZCI6MTEwMjA2ODMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDExMjYyLCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.iBLyqK3ppRd84m_kyadQad_KCacZbm2CG18q5u2PwMo][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zHL-2ByOd7qcxvrc5tCqnYYmdVZc1VdpVkUPra1XOuv97LHtmbVKGTuENgQsCcev2rNbr3xAVvf9me2lcLriXslycgrTKtZOEp4UUM-2FltmKkohm4W3TTra6eVxBI117MUFGPfjQcBU52pUgiuECdliYjAPsYJ-2BO9khNMVDnbxxpMVpUhzHVDwyUoVhTRplFjXZZiZ7Wweepb9hqUTSES0PIy77HuyueP8iuZ-2BHkqC9EVhIK2lelNaPk8G4-2FOyRE7CXDahacGcANzP736Y0r-2FbAPFvvUqadq2yJqYpAn4v2sYtVJ9RfEwtsoDTOelWGnSwdQzpIaAqcGHM1Mw9Dt3RrsIHMEqPshsi-2FRpmnpMDbLqrloMSzlLbhrDQ6VcjoIvPfMAsT5-2FGVDJlVuuXecX-2FHjTRBlvdQjy1-2Fg9DDY1g9YZy59eE3Ut1t4Cl51GaNXTBrO0if88QdZN8yhbBZSqDVoAHyt3D-2FqFqygPOlly0zGbijmaSVOM6jLCRQg52ioHUJW2lPhKp8OgwcCuO07p74lGnsQyc0mhkt-2FIF9iyRim9oiAMWWBKBmZEhaxCQsRN2-2Fk9ln0dM1nNnr5GHaw-2BsPOdBh-2BWVjMJt-2FrDtdXnSkPXvezSscIDc-2BRpRpsMNhNY06qv4RaFWhYAwfUW-2B7SP6yGMVo5LEXaG4jD5plE34JW1W4-3D]

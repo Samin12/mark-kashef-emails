@@ -1,0 +1,108 @@
+---
+subject: Team Claude vs Team Gemini
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-03-06T19:15:00.000Z
+message_id: AFtkv4IATbWdqIqeN_7ZGg@geopod-ismtpd-37
+gmail_id: 19cc4931cde954ba
+thread_id: 19cc4931cde954ba
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# Team Claude vs Team Gemini
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-03-06T19:15:00.000Z
+
+---
+
+Hey there,
+Everyone's picking sides.
+Team Claude. Team Gemini. Team Codex.
+
+Arguing about which model is best for what.
+
+Here's what I did instead: I stopped picking.
+
+I built a skill that lets me tap into all of them from Claude
+Code. ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyODI0MjQ4LCJuYmYiOjE3NzI4MjQyNDgsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1N25hZGczY3prY3A1YWhmYjd4YSIsInRva2VuIjoiNTduYWRnM2N6a2NwNWFoZmI3eGEiLCJzZW5kX2F0IjoxNzcyODI0NTAwLCJlbWFpbF9pZCI6MTE1ODE2NDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ2OTE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUVlWDdvdkFyeWxVJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.ePa5sHheN_tA-iIVG9XA4k9PM2m1yN3y9iC3VXEEUOE )
+
+Need a front-end audit? Ask Gemini.
+
+Stuck on a bug? Bring in Codex.
+
+Want multiple perspectives? Get all three.
+
+One command. Every model available.
+
+No switching tools. No copying prompts between platforms. No
+tribal debates.
+
+Just the best model for the job, whenever you need it.
+
+I tested it on two projects. Single prompt each time.
+
+The difference between using just Claude vs bringing in the
+council? Night and day.
+
+Watch how it works here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyODI0MjQ4LCJuYmYiOjE3NzI4MjQyNDgsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1N25hZGczY3prY3A1YWhmYjd4YSIsInRva2VuIjoiNTduYWRnM2N6a2NwNWFoZmI3eGEiLCJzZW5kX2F0IjoxNzcyODI0NTAwLCJlbWFpbF9pZCI6MTE1ODE2NDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ2OTE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUVlWDdvdkFyeWxVJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.ePa5sHheN_tA-iIVG9XA4k9PM2m1yN3y9iC3VXEEUOE )
+
+Best,
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyODI0MjQ4LCJuYmYiOjE3NzI4MjQyNDgsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1N25hZGczY3prY3A1YWhmYjd4YSIsInRva2VuIjoiNTduYWRnM2N6a2NwNWFoZmI3eGEiLCJzZW5kX2F0IjoxNzcyODI0NTAwLCJlbWFpbF9pZCI6MTE1ODE2NDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ2OTE0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD01N25hZGczY3prY3A1YWhmYjd4YSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.2UJxsuIgbfUeDZ1UqTqTO2BbhUyix26Pg8PX0pWGZn8">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Everyone's picking sides.
+
+Team Claude. Team Gemini. Team Codex.
+
+Arguing about which model is best for what.
+
+Here's what I did instead: I stopped picking.
+
+I built a skill that lets me tap into all of them from Claude Code.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyODI0MjQ4LCJuYmYiOjE3NzI4MjQyNDgsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1N25hZGczY3prY3A1YWhmYjd4YSIsInRva2VuIjoiNTduYWRnM2N6a2NwNWFoZmI3eGEiLCJzZW5kX2F0IjoxNzcyODI0NTAwLCJlbWFpbF9pZCI6MTE1ODE2NDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ2OTE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUVlWDdvdkFyeWxVJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249VGVhbStDbGF1ZGUrdnMrVGVhbStHZW1pbmkifQ.-sZq8Ln8GYiaaTbIoEnwp4JvNuN0_P0U3CqdYLJvGWM]
+
+Need a front-end audit? Ask Gemini.
+
+Stuck on a bug? Bring in Codex.
+
+Want multiple perspectives? Get all three.
+
+One command. Every model available.
+
+No switching tools. No copying prompts between platforms. No tribal debates.
+
+Just the best model for the job, whenever you need it.
+
+I tested it on two projects. Single prompt each time.
+
+The difference between using just Claude vs bringing in the council? Night and
+day.
+
+Watch how it works here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyODI0MjQ4LCJuYmYiOjE3NzI4MjQyNDgsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1N25hZGczY3prY3A1YWhmYjd4YSIsInRva2VuIjoiNTduYWRnM2N6a2NwNWFoZmI3eGEiLCJzZW5kX2F0IjoxNzcyODI0NTAwLCJlbWFpbF9pZCI6MTE1ODE2NDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ2OTE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUVlWDdvdkFyeWxVJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249VGVhbStDbGF1ZGUrdnMrVGVhbStHZW1pbmkifQ.-sZq8Ln8GYiaaTbIoEnwp4JvNuN0_P0U3CqdYLJvGWM]
+
+Best,
+Mark
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyODI0MjQ4LCJuYmYiOjE3NzI4MjQyNDgsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1N25hZGczY3prY3A1YWhmYjd4YSIsInRva2VuIjoiNTduYWRnM2N6a2NwNWFoZmI3eGEiLCJzZW5kX2F0IjoxNzcyODI0NTAwLCJlbWFpbF9pZCI6MTE1ODE2NDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ2OTE0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD01N25hZGczY3prY3A1YWhmYjd4YSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UZWFtK0NsYXVkZSt2cytUZWFtK0dlbWluaSJ9.wfvL4qMdKZRbxenBh525M4fqArdojijTTgkpXC5Aw7I].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyODI0MjQ4LCJuYmYiOjE3NzI4MjQyNDgsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1N25hZGczY3prY3A1YWhmYjd4YSIsInRva2VuIjoiNTduYWRnM2N6a2NwNWFoZmI3eGEiLCJzZW5kX2F0IjoxNzcyODI0NTAwLCJlbWFpbF9pZCI6MTE1ODE2NDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ2OTE0LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.bVzla6SnFH8IOTU4Fq3-FjSxrHItAUwGl-I1HuyIuNU][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zi2CdWmYty3pr9sfgfhjks7J1ruBAe0IN8gsXzSZg0iJtKOg2tFqWNxPqIH-2BMgPZ9mMoP7TwH5-2BdhXk5o432aydGPcL3gTRoovoRw4jekLgWUiJGs9RCnTEvSox4yTr7FZPTmimNvndRq4C-2B73aLHCtTZLQyWVVvFEVkpj-2FpX3tpX8xxOcQ4ehL7N4QZrwxlXwX5GxvWJnZvlBeqxpmvSEXrV85FolUuF0A2uO-2B6l3q-2Ff-2FFMuz-2FK7-2FNs7abl7ytUyVctPsAwa4tQZ6TZ4JNpWzt7xX0iUBfATyN6HmcEFhDM2bjIZkbJ4GBTYfhxhhveALhaIFbyycqaYfCCwUNTbo66e3yTFqo-2Ft4P2QYJoda1lygRXZqcFx8baQUVKqIRMHLISnQBay1agmrV4ixEZtRPJL9fmergp8SgYzw5iSJVilxKOhwdCe5ARMIpCsoiS8dbr9Rr2EzxNklTfU3RH1qWz-2FSSImK8KGOXBM1X7KcArcctm56AnBfBhSdx3Kk0ykinHcjqF1zllCEF2gnPXwHtPjjqna1ugEt38y6aaDW77z9dHJ-2BSb5uEa01H5nvIazmh-2FpDjb-2B9b4iN6jdwP4njjrgINtCIZa9O2Qy5GDpEs-2Bh82w99lM8okPMUIRVmyeqYYHe-2FFmdm5dyjhcHmmF6Tw-3D-3D]

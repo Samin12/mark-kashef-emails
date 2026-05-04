@@ -1,0 +1,105 @@
+---
+subject: Claude invaded Excel and PowerPoint
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-03-12T13:42:04.000Z
+message_id: tDSjkSGoRbOXi7ydWRwisw@geopod-ismtpd-36
+gmail_id: 19ce24a57391fa94
+thread_id: 19ce24a57391fa94
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# Claude invaded Excel and PowerPoint
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-03-12T13:42:04.000Z
+
+---
+
+Hey there,
+
+Anthropic dropped three updates today.
+All for Excel and PowerPoint.
+
+Your Claude skills now work inside both apps.
+
+Real-time editing. Slash commands. Custom workflows you've
+already built.
+
+Import them directly into PowerPoint. Import them into Excel.
+
+No switching between tools. No copy-pasting between Claude and
+Office.
+
+Just your skills, executing inside the apps you already use.
+
+In this video, I'm showing you: 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMzIzMDQ3LCJuYmYiOjE3NzMzMjMwNDcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzbTBleGUxM3JqZ2Vybm12bWM3eSIsInRva2VuIjoic20wZXhlMTNyamdlcm5tdm1jN3kiLCJzZW5kX2F0IjoxNzczMzIyOTI0LCJlbWFpbF9pZCI6MTE1OTg4MTYsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjUzNzM4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWRNWHVLZElHelZvJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.MfV298Ndi773aTbDxI-HZisP1XiCRt_U3M7qlOGk3bE )
+
+* How to import your skills into PowerPoint/Excel
+* The new slash commands that come built-in
+* Live demos of skills running inside both apps
+* Cross-file sync (Claude sees everything in real-time)
+Setup takes 2 minutes.
+
+Watch the full breakdown here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMzIzMDQ3LCJuYmYiOjE3NzMzMjMwNDcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzbTBleGUxM3JqZ2Vybm12bWM3eSIsInRva2VuIjoic20wZXhlMTNyamdlcm5tdm1jN3kiLCJzZW5kX2F0IjoxNzczMzIyOTI0LCJlbWFpbF9pZCI6MTE1OTg4MTYsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjUzNzM4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWRNWHVLZElHelZvJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.MfV298Ndi773aTbDxI-HZisP1XiCRt_U3M7qlOGk3bE )
+
+Best,
+Mark
+
+P.S. If you manage a team, you can now share skills across your
+entire organization. Game changer for standardizing workflows.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMzIzMDQ3LCJuYmYiOjE3NzMzMjMwNDcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzbTBleGUxM3JqZ2Vybm12bWM3eSIsInRva2VuIjoic20wZXhlMTNyamdlcm5tdm1jN3kiLCJzZW5kX2F0IjoxNzczMzIyOTI0LCJlbWFpbF9pZCI6MTE1OTg4MTYsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjUzNzM4LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1zbTBleGUxM3JqZ2Vybm12bWM3eSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.o2Jtt1zz1xwxhmvGYWXbFEF0734e-ObntMZy17hsQaw">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Anthropic dropped three updates today.
+
+All for Excel and PowerPoint.
+
+Your Claude skills now work inside both apps.
+
+Real-time editing. Slash commands. Custom workflows you've already built.
+
+Import them directly into PowerPoint. Import them into Excel.
+
+No switching between tools. No copy-pasting between Claude and Office.
+
+Just your skills, executing inside the apps you already use.
+
+In this video, I'm showing you:
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMzIzMDQ3LCJuYmYiOjE3NzMzMjMwNDcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzbTBleGUxM3JqZ2Vybm12bWM3eSIsInRva2VuIjoic20wZXhlMTNyamdlcm5tdm1jN3kiLCJzZW5kX2F0IjoxNzczMzIyOTI0LCJlbWFpbF9pZCI6MTE1OTg4MTYsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjUzNzM4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWRNWHVLZElHelZvJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249Q2xhdWRlK2ludmFkZWQrRXhjZWwrYW5kK1Bvd2VyUG9pbnQrIn0.YGsVNZKTO_NEx-A4TuiyqtAhIdfcdB0zc6GmOrqE5Tw]
+
+ * How to import your skills into PowerPoint/Excel
+ * The new slash commands that come built-in
+ * Live demos of skills running inside both apps
+ * Cross-file sync (Claude sees everything in real-time)
+
+Setup takes 2 minutes.
+
+Watch the full breakdown here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMzIzMDQ3LCJuYmYiOjE3NzMzMjMwNDcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzbTBleGUxM3JqZ2Vybm12bWM3eSIsInRva2VuIjoic20wZXhlMTNyamdlcm5tdm1jN3kiLCJzZW5kX2F0IjoxNzczMzIyOTI0LCJlbWFpbF9pZCI6MTE1OTg4MTYsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjUzNzM4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWRNWHVLZElHelZvJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249Q2xhdWRlK2ludmFkZWQrRXhjZWwrYW5kK1Bvd2VyUG9pbnQrIn0.YGsVNZKTO_NEx-A4TuiyqtAhIdfcdB0zc6GmOrqE5Tw]
+
+Best,
+Mark
+
+P.S. If you manage a team, you can now share skills across your entire
+organization. Game changer for standardizing workflows.
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMzIzMDQ3LCJuYmYiOjE3NzMzMjMwNDcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzbTBleGUxM3JqZ2Vybm12bWM3eSIsInRva2VuIjoic20wZXhlMTNyamdlcm5tdm1jN3kiLCJzZW5kX2F0IjoxNzczMzIyOTI0LCJlbWFpbF9pZCI6MTE1OTg4MTYsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjUzNzM4LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1zbTBleGUxM3JqZ2Vybm12bWM3eSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1DbGF1ZGUraW52YWRlZCtFeGNlbCthbmQrUG93ZXJQb2ludCsifQ.gCnU8_FcdcPmAtYSivzr8A9lti72MUDbvxJezNwupAo].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMzIzMDQ3LCJuYmYiOjE3NzMzMjMwNDcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzbTBleGUxM3JqZ2Vybm12bWM3eSIsInRva2VuIjoic20wZXhlMTNyamdlcm5tdm1jN3kiLCJzZW5kX2F0IjoxNzczMzIyOTI0LCJlbWFpbF9pZCI6MTE1OTg4MTYsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjUzNzM4LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.KpUrVq2woSxUTrTk-wt-8u2Xz5ZkGvqKE-9cUkyn8Z8][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zLMRShYTfMuu9Mx89S1ucjChsqKh2bqTEcdG0rqsHGD9c5LMxtDadGigbsApRGm2Al0u9lzJGvqwnUvLZ2SSL8EFA-2FznciglahGwIVSnhpEOcvm65g4yKvtZ2ORMy3HR5cRYi-2BA9IEyufV95I1T-2FdeK9-2F9KChuupL1tN85R-2BXt55-2FrWm4LFwdOIGe2DVyF6tJYGYBMHwo6RokmG5MQRZfWLcFHfDW7EgAvCA3VX2M8evkAqXsQEupS05Y-2FwePbvX6vPmRuY705XA5hX3sWdSGf7TyOdHdd7zZbIe5kSk-2BIwL9weGyS1kiv-2FYUUqCe2EbB3OUUApEk5808u-2FuZo8vRG2wlBgPSvEBNAcUkQGnkHI6W0xgtLv-2BnOGuP7aQO8uOCDYDSFwHkt1tporINX1nEBmPhLCm-2FEKfzP8NGahcDBcWMGcsdJli-2BIe-2BvrglU-2FtmVeUb49Wd3Xh1uLWATaxovrjr1o7wIRSAkMQshDv-2F3Dq5kan171HzfglqGhMekVvKkb0-2FepDpLv7pTWaYwEu5VK-2BNMyrPvP-2BgBX7vQHJnjFQhAzMC8cIQUShO3gUcYrLnu7068XZY5bNyEpPZU3WfFd03COWv-2BDA-2FWDVAExI5pZ3KBbGb4cFi0F42uLsEQUlyyZvGekEj5HO-2FdJXuFTWAz7A-3D-3D]

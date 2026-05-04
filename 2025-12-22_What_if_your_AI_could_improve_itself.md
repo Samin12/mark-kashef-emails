@@ -1,0 +1,111 @@
+---
+subject: What if your AI could improve itself?
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-12-22T15:06:20.000Z
+message_id: lUfwcx9USY2VhJxBeTx9rg@geopod-ismtpd-46
+gmail_id: 19b469dab54ab564
+thread_id: 19b469dab54ab564
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# What if your AI could improve itself?
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-12-22T15:06:20.000Z
+
+---
+
+Hey there,
+
+What if you built a chatbot that could detect its own bad
+responses?
+
+Read through conversations. Grade itself. Fix its own prompts.
+
+Or an automation that breaks... then repairs itself.
+
+This used to be science fiction.
+
+I just built one in Claude Code. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY2NDE2Mjk1LCJuYmYiOjE3NjY0MTYyOTUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ1Z3JzYnBieGdtYXZubDJvbWV6cCIsInRva2VuIjoidWdyc2JwYnhnbWF2bmwyb21lenAiLCJzZW5kX2F0IjoxNzY2NDE1OTgwLCJlbWFpbF9pZCI6MTEzNjMwNTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTU4OTc5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFnRFp0dC1pS0ZFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.bFs-toyCNIjDJTEkdKIPFVoeXbzvoCjcKRsdHaxVi9k )
+
+It's run 60 conversations so far. Updated its own system prompt
+four times. I haven't touched it once.
+
+It gives itself performance reviews. Scores completeness, tone,
+depth. Decides when it needs to improve.
+
+And when it does? It rewrites its own instructions.
+
+Here's what makes this wild.
+
+Once you see this pattern, you'll never build AI the same way
+again.
+
+Not just chatbots. Any AI system.
+
+Watch how it works here. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY2NDE2Mjk1LCJuYmYiOjE3NjY0MTYyOTUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ1Z3JzYnBieGdtYXZubDJvbWV6cCIsInRva2VuIjoidWdyc2JwYnhnbWF2bmwyb21lenAiLCJzZW5kX2F0IjoxNzY2NDE1OTgwLCJlbWFpbF9pZCI6MTEzNjMwNTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTU4OTc5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFnRFp0dC1pS0ZFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.bFs-toyCNIjDJTEkdKIPFVoeXbzvoCjcKRsdHaxVi9k )
+
+The future isn't AI that does what you tell it.
+
+It's AI that gets better on its own.
+
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY2NDE2Mjk1LCJuYmYiOjE3NjY0MTYyOTUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ1Z3JzYnBieGdtYXZubDJvbWV6cCIsInRva2VuIjoidWdyc2JwYnhnbWF2bmwyb21lenAiLCJzZW5kX2F0IjoxNzY2NDE1OTgwLCJlbWFpbF9pZCI6MTEzNjMwNTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTU4OTc5LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD11Z3JzYnBieGdtYXZubDJvbWV6cCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.kC-aEcQL1MBVtHYiBcgVU2LKPIFq9sq2VCvprRZHnAM">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+What if you built a chatbot that could detect its own bad responses?
+
+Read through conversations. Grade itself. Fix its own prompts.
+
+Or an automation that breaks... then repairs itself.
+
+This used to be science fiction.
+
+I just built one in Claude Code.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY2NDE2Mjk1LCJuYmYiOjE3NjY0MTYyOTUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ1Z3JzYnBieGdtYXZubDJvbWV6cCIsInRva2VuIjoidWdyc2JwYnhnbWF2bmwyb21lenAiLCJzZW5kX2F0IjoxNzY2NDE1OTgwLCJlbWFpbF9pZCI6MTEzNjMwNTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTU4OTc5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFnRFp0dC1pS0ZFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249V2hhdCtpZit5b3VyK0FJK2NvdWxkK2ltcHJvdmUraXRzZWxmJTNGIn0.iqhfkrU4QEkb8fbkZ6ljFY63gxzpcX4pNAzrMwxm1cc]
+
+It's run 60 conversations so far. Updated its own system prompt four times. I
+haven't touched it once.
+
+It gives itself performance reviews. Scores completeness, tone, depth. Decides
+when it needs to improve.
+
+And when it does? It rewrites its own instructions.
+
+Here's what makes this wild.
+
+Once you see this pattern, you'll never build AI the same way again.
+
+Not just chatbots. Any AI system.
+
+Watch how it works here.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY2NDE2Mjk1LCJuYmYiOjE3NjY0MTYyOTUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ1Z3JzYnBieGdtYXZubDJvbWV6cCIsInRva2VuIjoidWdyc2JwYnhnbWF2bmwyb21lenAiLCJzZW5kX2F0IjoxNzY2NDE1OTgwLCJlbWFpbF9pZCI6MTEzNjMwNTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTU4OTc5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFnRFp0dC1pS0ZFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249V2hhdCtpZit5b3VyK0FJK2NvdWxkK2ltcHJvdmUraXRzZWxmJTNGIn0.iqhfkrU4QEkb8fbkZ6ljFY63gxzpcX4pNAzrMwxm1cc]
+
+The future isn't AI that does what you tell it.
+
+It's AI that gets better on its own.
+
+Mark
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY2NDE2Mjk1LCJuYmYiOjE3NjY0MTYyOTUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ1Z3JzYnBieGdtYXZubDJvbWV6cCIsInRva2VuIjoidWdyc2JwYnhnbWF2bmwyb21lenAiLCJzZW5kX2F0IjoxNzY2NDE1OTgwLCJlbWFpbF9pZCI6MTEzNjMwNTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTU4OTc5LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD11Z3JzYnBieGdtYXZubDJvbWV6cCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1XaGF0K2lmK3lvdXIrQUkrY291bGQraW1wcm92ZStpdHNlbGYlM0YifQ.GVfGyLfzp7gDiube7nI20MLN6SQ8FawvzFc1xuQ-TLc].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY2NDE2Mjk1LCJuYmYiOjE3NjY0MTYyOTUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ1Z3JzYnBieGdtYXZubDJvbWV6cCIsInRva2VuIjoidWdyc2JwYnhnbWF2bmwyb21lenAiLCJzZW5kX2F0IjoxNzY2NDE1OTgwLCJlbWFpbF9pZCI6MTEzNjMwNTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTU4OTc5LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.bP-ENt_S35-g2lWtUfaVlpfauu72YX8fqlHpyW-sAHs][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zz0KMSKdmssxeURP72-2F2SasLkkKxL2SJTQA5lbM0VhK0A-2FrBdecBy0PY5If8bARHw7qvZ-2FGKjoujnr-2BlZL1TbHKZaCaG2jV1dUnYQDw-2BJz2vkXjYxRy2zHM-2F679xESvkqxGE33CJj5RoIrqfCXaNcJZAmu4iDPbVrnP0jaKivOJ2WJ9jGmfw96N0y1F83vEycvvdLszHS0CgnjfGVzRvot6zCoc0mZc6T10WaudRhQr1w2FwJvrdhzNmhGqc2KrgzU7gfN-2F3nE3KOLCkEfoDhCayC8-2FSiJXciNhWznn6TAB0DhGgNf0f-2Fjnk2sOdgI4W8vlonGFF9xRjb5S8yhkDCrg99u-2BbRy-2FHEZ7790gAY6-2Bv3Wb1D1FL69yU-2BPqe7uMu6MDQ7t2EkKuPrGqJYn8qcF2581ciWvGYTIGRvVNS-2Bc09vZlf35eJTce6NPXzZzd8b4-2B5KKmwqyFBP39geEGPXbzLNf9vnSBVJoWXLs56NrwNcgey3ILUj5z7ruB4pvHRYOYyJQB4bHK3yTVDMmY-2BVf69PWA9F6CA6uySs-2FPf4OqXo4Xa-2FM8doPpFEleHlNb1tNpuwcECOkbgYZ17AqjzCLI-2BH4e-2BW2NOic3dU64UddoJYNA357dfP0yP1ttDnzs-2FPDSSotv8aLzDRXbO8Z96pgA-3D-3D]

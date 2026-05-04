@@ -1,0 +1,100 @@
+---
+subject: [Day 21/30] My n8n workflows are suddenly 100x faster
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-09-22T23:31:40.000Z
+message_id: igTE1K2fRIyvtnqIK8lN8Q@geopod-ismtpd-29
+gmail_id: 19973c7b2f7e134e
+thread_id: 19973c7b2f7e134e
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# [Day 21/30] My n8n workflows are suddenly 100x faster
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-09-22T23:31:40.000Z
+
+---
+
+Hey there,
+
+You know that feeling when your n8n workflow hits Google Sheets
+and just... crawls?
+
+I was there last week. Watching my automation take 3-5 seconds
+per operation while I questioned my life choices.
+
+Then I discovered something n8n quietly released that nobody's
+talking about.
+
+Now I'm processing 10,000 rows in under 2 seconds. Same
+workflows, completely different performance.
+
+No more API timeouts.
+
+No more rate limit headaches.
+
+No more sitting there wondering why automation feels slower than
+doing it manually.
+
+The crazy part? Most people building automations right now have
+no idea this even exists.
+
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU4NTg0MDkwLCJuYmYiOjE3NTg1ODQwOTAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIyZHV5cjVnc3l5NTFmazd4ZjFycSIsInRva2VuIjoiMmR1eXI1Z3N5eTUxZms3eGYxcnEiLCJzZW5kX2F0IjoxNzU4NTgzOTAwLCJlbWFpbF9pZCI6MTEwNjI3ODEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDI5NDE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWVtbWxxblAxV0w0Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.ghZiwYQ4Y-mzRYhwkEs09gj3G2v4NRh9Krcvx_UVf8E )Here's exactly
+what I switched to ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU4NTg0MDkwLCJuYmYiOjE3NTg1ODQwOTAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIyZHV5cjVnc3l5NTFmazd4ZjFycSIsInRva2VuIjoiMmR1eXI1Z3N5eTUxZms3eGYxcnEiLCJzZW5kX2F0IjoxNzU4NTgzOTAwLCJlbWFpbF9pZCI6MTEwNjI3ODEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDI5NDE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWVtbWxxblAxV0w0Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.ghZiwYQ4Y-mzRYhwkEs09gj3G2v4NRh9Krcvx_UVf8E ) 
+
+Mark
+
+P.S. Works with AI agents too - suddenly they can understand
+"find customers who spent over $500 last month" and actually do
+it fast.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU4NTg0MDkwLCJuYmYiOjE3NTg1ODQwOTAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIyZHV5cjVnc3l5NTFmazd4ZjFycSIsInRva2VuIjoiMmR1eXI1Z3N5eTUxZms3eGYxcnEiLCJzZW5kX2F0IjoxNzU4NTgzOTAwLCJlbWFpbF9pZCI6MTEwNjI3ODEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDI5NDE0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD0yZHV5cjVnc3l5NTFmazd4ZjFycSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.U0CWcNLI0vduzLwUl3twBqnqDzm_nsYhUTvbLv4mgMQ">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+You know that feeling when your n8n workflow hits Google Sheets and just...
+crawls?
+
+I was there last week. Watching my automation take 3-5 seconds per operation
+while I questioned my life choices.
+
+Then I discovered something n8n quietly released that nobody's talking about.
+
+Now I'm processing 10,000 rows in under 2 seconds. Same workflows, completely
+different performance.
+
+No more API timeouts. 
+
+No more rate limit headaches. 
+
+No more sitting there wondering why automation feels slower than doing it
+manually.
+
+The crazy part? Most people building automations right now have no idea this
+even exists.
+
+https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU4NTg0MDkwLCJuYmYiOjE3NTg1ODQwOTAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIyZHV5cjVnc3l5NTFmazd4ZjFycSIsInRva2VuIjoiMmR1eXI1Z3N5eTUxZms3eGYxcnEiLCJzZW5kX2F0IjoxNzU4NTgzOTAwLCJlbWFpbF9pZCI6MTEwNjI3ODEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDI5NDE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWVtbWxxblAxV0w0Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249JTVCRGF5KzIxJTJGMzAlNUQrTXkrbjhuK3dvcmtmbG93cythcmUrc3VkZGVubHkrMTAweCtmYXN0ZXIifQ.MbSiKGkrJnKAOw2I3LuIysCT32BdlCMw7Sltd7eQK74Here's
+exactly what I switched to
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU4NTg0MDkwLCJuYmYiOjE3NTg1ODQwOTAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIyZHV5cjVnc3l5NTFmazd4ZjFycSIsInRva2VuIjoiMmR1eXI1Z3N5eTUxZms3eGYxcnEiLCJzZW5kX2F0IjoxNzU4NTgzOTAwLCJlbWFpbF9pZCI6MTEwNjI3ODEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDI5NDE0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWVtbWxxblAxV0w0Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249JTVCRGF5KzIxJTJGMzAlNUQrTXkrbjhuK3dvcmtmbG93cythcmUrc3VkZGVubHkrMTAweCtmYXN0ZXIifQ.MbSiKGkrJnKAOw2I3LuIysCT32BdlCMw7Sltd7eQK74]
+
+Mark
+
+P.S. Works with AI agents too - suddenly they can understand "find customers who
+spent over $500 last month" and actually do it fast.
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU4NTg0MDkwLCJuYmYiOjE3NTg1ODQwOTAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIyZHV5cjVnc3l5NTFmazd4ZjFycSIsInRva2VuIjoiMmR1eXI1Z3N5eTUxZms3eGYxcnEiLCJzZW5kX2F0IjoxNzU4NTgzOTAwLCJlbWFpbF9pZCI6MTEwNjI3ODEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDI5NDE0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD0yZHV5cjVnc3l5NTFmazd4ZjFycSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj0lNUJEYXkrMjElMkYzMCU1RCtNeStuOG4rd29ya2Zsb3dzK2FyZStzdWRkZW5seSsxMDB4K2Zhc3RlciJ9.1fzkosp-fOrZIwBLre1HOlpN7V5lE-Msge46wKi054M].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU4NTg0MDkwLCJuYmYiOjE3NTg1ODQwOTAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiIyZHV5cjVnc3l5NTFmazd4ZjFycSIsInRva2VuIjoiMmR1eXI1Z3N5eTUxZms3eGYxcnEiLCJzZW5kX2F0IjoxNzU4NTgzOTAwLCJlbWFpbF9pZCI6MTEwNjI3ODEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDI5NDE0LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.JD0CPXaHcgzwI5a28Jj9kgaVIlhxZ9F41t1comkhlYo][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zHxkl5CxOmZEQsHdngWz2UUGR7mOCnaRZ23Oy3UfM8IyvuYYmPR1gN-2BgdmIqWeWI-2FqTm3N2WmLQAT3FQ5D2NVOneLcH2ukEQ5aZ4pp4DCGlVSasvoFGxVxLPzSQ1zRR96KK9-2BzyO1CEdiPb3hHx8p6uqGWKvxF4TVIPVZkXzOwO9QPMKODy4TvLt-2BjiCmPhY6Nql8c-2BIMuI37I8Iv-2FdWtqXRDUMBH0vds-2BQ9z0Gtpvm2cMBC-2F7l4nCEMwQRcUCWUa8JFQN3rGzOZIP-2Bi1GEp-2B3qIgZFx8k9-2BKwJZZDLyUf-2B7tnHvQ1hKzA8kfwdZxYOxcza-2B3ZCIZZWXn1X-2Fklt5SUODY4-2BWOQBT2CfFSgB23pPMVY7r6c0og-2BpAuK8tzuJwQMw1DycctaDrucY2xk-2BYiQ8rJZlh7VtsciwLZAc2vHlhemvFvkikMBvB9s5hM1zBZ4uQJSta9HIx3NGvfB7NY7iv81h8BAHaFiACKgGJ63EbMkOjVFqWp2Fd5or4tOX5qvYwFxaUrUttgdZYwzUXlhJJn5uvUYyZX3t7TFJlKIARRFupqETwwwv3PdvSbkpD7VKE5fMJLlamhWM6hYgg9tu8D6Xf5zvkrwfqjrd6u0ORQSY2NL2chGzZ61WWOlty8lCi1JuZQR-2F90nYu-2BCbuQFpwRDWf0mKTwN9Wu9DV-2FI6w-3D]

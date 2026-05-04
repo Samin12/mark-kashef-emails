@@ -1,0 +1,118 @@
+---
+subject: The "Banana Squad"
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-02-12T17:25:00.000Z
+message_id: 9X-fYhamTKeU1F6EKppWUQ@geopod-ismtpd-9
+gmail_id: 19c52e289bdf279b
+thread_id: 19c52e289bdf279b
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# The "Banana Squad"
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-02-12T17:25:00.000Z
+
+---
+
+Hey there,
+
+I just built a 5-agent design team  
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwOTE2MjA1LCJuYmYiOjE3NzA5MTYyMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJjaTBrZzFpODV2cXk3MTFqNnNpbSIsInRva2VuIjoiY2kwa2cxaTg1dnF5NzExajZzaW0iLCJzZW5kX2F0IjoxNzcwOTE3MTAwLCJlbWFpbF9pZCI6MTE1MTQ5NTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjE5NTc0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW1HZlFWNHMxTWdFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.Zrv6EzUxPAIH4s4lpMFHTL01bhVIopCd2X1d99GBGJg )that creates
+professional graphics with a single prompt.
+Zero Photoshop. Zero design skills. Just one prompt.
+
+Here's what happened:
+
+I combined Claude Code agent teams with Nano Banana and built the
+"Banana Squad":
+
+Lead → Asks clarifying questions, orchestrates everything
+Researcher → Analyzes reference images, outputs style brief
+Prompt Architect → Creates 5 narrative prompts
+Generator → Calls Nano Banana API, saves images
+Critic → Ranks results on 4 dimensions, forces iteration
+
+The secret? The critic agent.
+
+Without critique: 45% accuracy recreating styles.
+
+With 3 rounds of critique: 55% accuracy.
+
+The agents argue with each other until the output is perfect.
+
+I showed it Visual Capitalist graphics and said "recreate this
+style for AI investment data."
+
+It researched. Generated. Critiqued. Iterated. Done.
+
+I break down the entire architecture, show you the mega prompt,
+and walk through live examples.
+
+Watch the breakdown here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwOTE2MjA1LCJuYmYiOjE3NzA5MTYyMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJjaTBrZzFpODV2cXk3MTFqNnNpbSIsInRva2VuIjoiY2kwa2cxaTg1dnF5NzExajZzaW0iLCJzZW5kX2F0IjoxNzcwOTE3MTAwLCJlbWFpbF9pZCI6MTE1MTQ5NTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjE5NTc0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW1HZlFWNHMxTWdFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.Zrv6EzUxPAIH4s4lpMFHTL01bhVIopCd2X1d99GBGJg )
+
+Best,
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwOTE2MjA1LCJuYmYiOjE3NzA5MTYyMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJjaTBrZzFpODV2cXk3MTFqNnNpbSIsInRva2VuIjoiY2kwa2cxaTg1dnF5NzExajZzaW0iLCJzZW5kX2F0IjoxNzcwOTE3MTAwLCJlbWFpbF9pZCI6MTE1MTQ5NTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjE5NTc0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1jaTBrZzFpODV2cXk3MTFqNnNpbSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.UixnRaLg-Nd2PzZAhX2EBF-qpzHTuMUJ8B5sUbPe6VA">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+I just built a 5-agent design team
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwOTE2MjA1LCJuYmYiOjE3NzA5MTYyMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJjaTBrZzFpODV2cXk3MTFqNnNpbSIsInRva2VuIjoiY2kwa2cxaTg1dnF5NzExajZzaW0iLCJzZW5kX2F0IjoxNzcwOTE3MTAwLCJlbWFpbF9pZCI6MTE1MTQ5NTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjE5NTc0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW1HZlFWNHMxTWdFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249VGhlKyUyMkJhbmFuYStTcXVhZCUyMiJ9.6Mkc934_PgJqWJHxU4aMJ7dvbEa8zINaDzd2PgRGIdM]that
+creates professional graphics with a single prompt.
+
+Zero Photoshop. Zero design skills. Just one prompt.
+
+Here's what happened:
+
+I combined Claude Code agent teams with Nano Banana and built the "Banana
+Squad":
+
+Lead → Asks clarifying questions, orchestrates everything
+Researcher → Analyzes reference images, outputs style brief
+Prompt Architect → Creates 5 narrative prompts
+Generator → Calls Nano Banana API, saves images
+Critic → Ranks results on 4 dimensions, forces iteration
+
+The secret? The critic agent.
+
+Without critique: 45% accuracy recreating styles.
+
+With 3 rounds of critique: 55% accuracy.
+
+The agents argue with each other until the output is perfect.
+
+I showed it Visual Capitalist graphics and said "recreate this style for AI
+investment data."
+
+It researched. Generated. Critiqued. Iterated. Done.
+
+I break down the entire architecture, show you the mega prompt, and walk through
+live examples.
+
+Watch the breakdown here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwOTE2MjA1LCJuYmYiOjE3NzA5MTYyMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJjaTBrZzFpODV2cXk3MTFqNnNpbSIsInRva2VuIjoiY2kwa2cxaTg1dnF5NzExajZzaW0iLCJzZW5kX2F0IjoxNzcwOTE3MTAwLCJlbWFpbF9pZCI6MTE1MTQ5NTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjE5NTc0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW1HZlFWNHMxTWdFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249VGhlKyUyMkJhbmFuYStTcXVhZCUyMiJ9.6Mkc934_PgJqWJHxU4aMJ7dvbEa8zINaDzd2PgRGIdM]
+
+Best,
+Mark
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwOTE2MjA1LCJuYmYiOjE3NzA5MTYyMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJjaTBrZzFpODV2cXk3MTFqNnNpbSIsInRva2VuIjoiY2kwa2cxaTg1dnF5NzExajZzaW0iLCJzZW5kX2F0IjoxNzcwOTE3MTAwLCJlbWFpbF9pZCI6MTE1MTQ5NTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjE5NTc0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1jaTBrZzFpODV2cXk3MTFqNnNpbSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGUrJTIyQmFuYW5hK1NxdWFkJTIyIn0.mTTKfAy1-OIpQcgTA3nthzNtZsa9RwNM3OpoAfyrd6Q].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwOTE2MjA1LCJuYmYiOjE3NzA5MTYyMDUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJjaTBrZzFpODV2cXk3MTFqNnNpbSIsInRva2VuIjoiY2kwa2cxaTg1dnF5NzExajZzaW0iLCJzZW5kX2F0IjoxNzcwOTE3MTAwLCJlbWFpbF9pZCI6MTE1MTQ5NTksImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjE5NTc0LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.cJ1_NBqrMM0SO10XuY7F3Vg-RZhX7M9u9Mdu5E4AkmI][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zd7LlsJ8jm4GPVpZGOu-2F6ajWf1ssp3BQmOoUQRYDVWlmTKZtI70p4jHIzAd5ACxgqXjn7Np5bbMB1h-2BisUNlzhUYWtkEJNcI9uZZ7wIJeCqeZrQkdDa7LhBbX1sz9r7UQhMOMZujqHhhifpkKly1Cb-2B5pXYXrThzHykhhkBI6UOKvub-2BVEDmVWTRU0SN4rY3rxPH2snmIvesYbw-2FtrCSGb7G7-2FzGOrR0KoHi4nrDZjdDhqjzSXofUf9Kq2KVSjNVSraUAt83y3vnDoJko-2FlW8eI5tVYRcUhlLGxsaY88eTeh85RW3UygGdy9-2BNh6SpEztXxu3u-2F9uE1CFYKE2j3WrHqmj1WTT80iIKUxntBljvDf98nObTVfzbLMW2AQw3y5-2FvRi2A47AICCLyImVydJuML6gMIq-2F6HOJVWjKNbNbcW6C6dCB7ILaVkTItXyrqlBA9ZqlR7-2BjrCC-2FReuQMIJGIosK8CD51ZyNeZKIpPMX04J0XOT84A7WHkSSa-2FBC2g4KTvIhW85FytKTRRjUEIFmjcQBwV9mZFemYSHmHocG8MAsy658T-2FBs8hB4oLD0fsOexjvHQeYGxAc9bDJZjcV8IUY217mq9-2Fmz-2F0nkOjLW86pd2-2FOX5c7OlgE0Crj96ORu]

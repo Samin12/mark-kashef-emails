@@ -1,0 +1,132 @@
+---
+subject: DEADLINE IS TOMORROW
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-09-30T20:02:00.000Z
+message_id: k5KslTZ5R9q8M1wN_fSVqQ@geopod-ismtpd-10
+gmail_id: 1999c3814af94c4e
+thread_id: 1999c3814af94c4e
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# DEADLINE IS TOMORROW
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-09-30T20:02:00.000Z
+
+---
+
+
+
+The Early AI-Dopters annual membership 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.EhCVSI86QshvMbuZmHHB1Y_cE5bE1jwR8nC052l49bU )goes from $294 to $708
+tomorrow at 11:59 PM EST.
+
+And if the $414 savings alone aren't worth taking action now,
+consider what the AI Expert Network access could mean for your
+business.
+
+1- We're limiting initial spots and it's first-come-first-served
+for annual members.
+
+Once certified, you get direct access to clients with real
+budgets - no bidding wars, no 20% platform fees like Upwork.
+
+2- You're also getting my complete 30-Day Claude Code Intensive.
+
+Just finished - 30 days of daily deep-dives into real Claude Code
+implementation worth $497.
+
+Perfect timing since our next hackathon starts October 2nd.
+
+Think about it: One $5K project through Expert Network pays for
+your entire annual membership AND saves you $1,000 in platform
+fees you'd pay elsewhere.
+
+If you want to save $414 on annual, get Expert Network
+certification priority, and compete in our $1,500+ hackathon,
+join now. ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.EhCVSI86QshvMbuZmHHB1Y_cE5bE1jwR8nC052l49bU )
+
+Talk soon,
+Mark
+
+P.S. Again - price increases at 11:59 PM EST tomorrow.
+
+Expert Network certification is first-come-first-served, so join
+annual now to secure your spot.
+
+You can join here ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.EhCVSI86QshvMbuZmHHB1Y_cE5bE1jwR8nC052l49bU )
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of the
+loop? https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1qMWU2NnMydmZkc2dsMDI1MnByaCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.7Ah1f04kYYjHYHlmwvUM8UJEFLPJPz_fkcoJ2NLiCf4.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+
+
+The Early AI-Dopters annual membership 
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1ERUFETElORStJUytUT01PUlJPVyJ9.6b45PZQGtqe1fKN2DcA4NvcA2GrQiS-j_3JQg0W6Pdg]goes
+from $294 to $708 tomorrow at 11:59 PM EST.  
+  
+And if the $414 savings alone aren't worth taking action now, consider what the
+AI Expert Network access could mean for your business.  
+  
+1- We're limiting initial spots and it's first-come-first-served for annual
+members. 
+
+
+
+
+Once certified, you get direct access to clients with real budgets - no bidding
+wars, no 20% platform fees like Upwork.
+
+2- You're also getting my complete 30-Day Claude Code Intensive.
+
+
+
+
+
+Just finished - 30 days of daily deep-dives into real Claude Code implementation
+worth $497. 
+
+
+
+
+
+Perfect timing since our next hackathon starts October 2nd.
+
+Think about it: One $5K project through Expert Network pays for your entire
+annual membership AND saves you $1,000 in platform fees you'd pay elsewhere.
+
+If you want to save $414 on annual, get Expert Network certification priority,
+and compete in our $1,500+ hackathon, join now.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1ERUFETElORStJUytUT01PUlJPVyJ9.6b45PZQGtqe1fKN2DcA4NvcA2GrQiS-j_3JQg0W6Pdg]
+ 
+  
+Talk soon,  
+Mark  
+  
+P.S. Again - price increases at 11:59 PM EST tomorrow.  
+  
+Expert Network certification is first-come-first-served, so join annual now to
+secure your spot.  
+  
+You can join here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1ERUFETElORStJUytUT01PUlJPVyJ9.6b45PZQGtqe1fKN2DcA4NvcA2GrQiS-j_3JQg0W6Pdg]
+ 
+  
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1qMWU2NnMydmZkc2dsMDI1MnByaCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1ERUFETElORStJUytUT01PUlJPVyJ9.0LSm5KUANBc9BTqaQsntn9Is86jD3wCj2JyWcZuY8Js].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MjYyNTQyLCJuYmYiOjE3NTkyNjI1NDIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqMWU2NnMydmZkc2dsMDI1MnByaCIsInRva2VuIjoiajFlNjZzMnZmZHNnbDAyNTJwcmgiLCJzZW5kX2F0IjoxNzU5MjYyNTIwLCJlbWFpbF9pZCI6MTEwODQ3MDUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0Mjc0MzQyLCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.q_bJLLn2tbyPiXrMjNIGgN6d7yAjQBsr-bZxiPRylZY][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKh-2FU2n-2B8dteXOiH4HyAyuQJxt-2F1RbmAQGSmmVrMa8E0xz1IdZAK4gn1M8i-2BlnjgFF0CiGXsHtQAeuBoS7yOOOV2vwEggMXT1zW6BatNyeht1NMVLoZIV-2FImSZY-2Bp6-2BGTvlpN8XHIhZsK-2Bblu8GjOMm7NUFQDQJh5FYoG4sOUeNNlz-2BW8zi77ayrjsc8kGQycPWiUb9ATZfQfoD6OOz5s67l-2BwFQJYRbuUcJ3NlV-2FvUWnYnlVyDRQBC1B-2FHsAxifRY8-2Fapz0ChMtbgL3otwafs6DppOSOsVctfQ1n5pP04sLfp0tjuOirPWQrx42B04gG41DG1mcPxVwsJ3G2Gzsp0qEC-2B9wm7zUKKvBtcde1gONAD-2FB7eSnU-2Bx5DSKJRx347W6aCKK8SFCGHW6cErsm7jjGtMtD-2BrS-2B6oGKymsIFNrQzeFvYMbe73NbMjbIIpuLkgVG-2FjOMhnHD8Q5ZbhBOztSEe28OD4UVDedRuplLagLWVpB0yW6LJ-2BAm5-2BvGstszxC0gGk0Iuzn5fp4WL0UTIdp1yuAYvL-2B7B7MV5j69DPYoB0YcG2e864ZzR4arn5mISftECVRRjjghB0WnXv2NYuGTdhKA-2BAU369bwbKmpOFh4yUvxRguoY3c3Cpom7mmbl-2FdyljynGUJnxKI8WA9ZQ5UCAZ-2Bk-2FqjX77D9t1YhbK-2F6JZ4ObqB-2B-2FvCVuHxDsFPdCHH9deLSGzlUrpozMBcGzsjmmVCELqNyf4wC4Q7MiHUQ9vzrJoV4TyNva6daADZHlB]

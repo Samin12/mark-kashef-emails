@@ -1,0 +1,100 @@
+---
+subject: Make them jealous (new Claude Code skills)
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-11-24T18:52:52.000Z
+message_id: Cs5mylmfSMSPhW6lAurJlg@geopod-ismtpd-20
+gmail_id: 19ab7390f8badd92
+thread_id: 19ab7390f8badd92
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# Make them jealous (new Claude Code skills)
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-11-24T18:52:52.000Z
+
+---
+
+Hey there,
+
+What would change if you got so good at Claude Code that people
+around you started getting jealous?
+I just dropped a new course. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MDEwNTU5LCJuYmYiOjE3NjQwMTA1NTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzY25rbGRuczljeHZycXk1c3VrbyIsInRva2VuIjoic2Nua2xkbnM5Y3h2cnF5NXN1a28iLCJzZW5kX2F0IjoxNzY0MDEwMzcyLCJlbWFpbF9pZCI6MTEyNzU0NzUsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTE5OTU2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTZxSnN3MG4wR0d3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.sq2lhckSJYImu841PhjMYQw9vU465frZaSKJSZj1h1c )
+
+It's not about building one app.
+
+It's about turning Claude Code into your personal AI factory.
+
+Nine multiplier hacks most people don't know about.
+
+How to run multiple agents in parallel.
+
+The framework to replicate anything you see online.
+
+Plus a real story. Four strangers (mix of technical and
+non-technical) built a healthcare app in two weeks using these
+exact methods.
+
+Watch it here ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MDEwNTU5LCJuYmYiOjE3NjQwMTA1NTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzY25rbGRuczljeHZycXk1c3VrbyIsInRva2VuIjoic2Nua2xkbnM5Y3h2cnF5NXN1a28iLCJzZW5kX2F0IjoxNzY0MDEwMzcyLCJlbWFpbF9pZCI6MTEyNzU0NzUsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTE5OTU2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTZxSnN3MG4wR0d3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.sq2lhckSJYImu841PhjMYQw9vU465frZaSKJSZj1h1c )
+
+This isn't beginner stuff. This is how you go from dabbling to
+dominating.
+
+Mark
+
+P.S. One hack alone saves you from "hallucination nation" when
+your context window fills up. Worth the watch just for that.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MDEwNTU5LCJuYmYiOjE3NjQwMTA1NTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzY25rbGRuczljeHZycXk1c3VrbyIsInRva2VuIjoic2Nua2xkbnM5Y3h2cnF5NXN1a28iLCJzZW5kX2F0IjoxNzY0MDEwMzcyLCJlbWFpbF9pZCI6MTEyNzU0NzUsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTE5OTU2LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1zY25rbGRuczljeHZycXk1c3VrbyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.BxbWo3ednAAM-xl_rr9WtfNUh1Nvns-1ddhoLVGbKeg">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+What would change if you got so good at Claude Code that people around you
+started getting jealous?
+
+I just dropped a new course.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MDEwNTU5LCJuYmYiOjE3NjQwMTA1NTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzY25rbGRuczljeHZycXk1c3VrbyIsInRva2VuIjoic2Nua2xkbnM5Y3h2cnF5NXN1a28iLCJzZW5kX2F0IjoxNzY0MDEwMzcyLCJlbWFpbF9pZCI6MTEyNzU0NzUsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTE5OTU2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTZxSnN3MG4wR0d3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249TWFrZSt0aGVtK2plYWxvdXMrJTI4bmV3K0NsYXVkZStDb2RlK3NraWxscyUyOSJ9.weOcWXp7YhgAe8DP00g2Ev1dYnLCAxkrLjxVog3yygQ]
+
+It's not about building one app.
+
+It's about turning Claude Code into your personal AI factory.
+
+Nine multiplier hacks most people don't know about.
+
+How to run multiple agents in parallel.
+
+The framework to replicate anything you see online.
+
+Plus a real story. Four strangers (mix of technical and non-technical) built a
+healthcare app in two weeks using these exact methods.
+
+Watch it here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MDEwNTU5LCJuYmYiOjE3NjQwMTA1NTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzY25rbGRuczljeHZycXk1c3VrbyIsInRva2VuIjoic2Nua2xkbnM5Y3h2cnF5NXN1a28iLCJzZW5kX2F0IjoxNzY0MDEwMzcyLCJlbWFpbF9pZCI6MTEyNzU0NzUsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTE5OTU2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTZxSnN3MG4wR0d3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249TWFrZSt0aGVtK2plYWxvdXMrJTI4bmV3K0NsYXVkZStDb2RlK3NraWxscyUyOSJ9.weOcWXp7YhgAe8DP00g2Ev1dYnLCAxkrLjxVog3yygQ]
+
+This isn't beginner stuff. This is how you go from dabbling to dominating.
+
+Mark
+
+P.S. One hack alone saves you from "hallucination nation" when your context
+window fills up. Worth the watch just for that.
+
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MDEwNTU5LCJuYmYiOjE3NjQwMTA1NTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzY25rbGRuczljeHZycXk1c3VrbyIsInRva2VuIjoic2Nua2xkbnM5Y3h2cnF5NXN1a28iLCJzZW5kX2F0IjoxNzY0MDEwMzcyLCJlbWFpbF9pZCI6MTEyNzU0NzUsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTE5OTU2LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1zY25rbGRuczljeHZycXk1c3VrbyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1NYWtlK3RoZW0ramVhbG91cyslMjhuZXcrQ2xhdWRlK0NvZGUrc2tpbGxzJTI5In0.H4WNwa14ebi4EVHDAjtDkGCo-bWGTE9kFYIq3ay8aIQ].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MDEwNTU5LCJuYmYiOjE3NjQwMTA1NTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJzY25rbGRuczljeHZycXk1c3VrbyIsInRva2VuIjoic2Nua2xkbnM5Y3h2cnF5NXN1a28iLCJzZW5kX2F0IjoxNzY0MDEwMzcyLCJlbWFpbF9pZCI6MTEyNzU0NzUsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTE5OTU2LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.kUExQFVpNxCcB8mdU1eTrDPLNkH9Ze1N7eGuNkG43MI][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zyfRq5CeZtQUzhUtk-2BVndF3rn5F6FdpahUZ-2BK5QaxaKdp02m-2FaDBW0lcHW4mcnp-2FUaefQXHH2DTOzGvHrPrJkj8yemQWk7R2-2BQOtQz2UEVs60qEoHodGeKfSFwFIvAh88Log7QQraVpimSfA-2Bvpe396F5bX0aGDgZtnvOqEuNYfmObQXdehns8lv9GXlwrXEheTesBWgdf7c-2FBipXnXv-2BgxrB5dnVb3xiALnbbyKvUe656iFr603XpAA-2BAn1vk6fVuihuiEQUnxpexG-2FvR8rP7WK1TmC4Xuj25Qp85TZv3uxgrvFNwK1UYBi6-2BankdhvMXiptx82E6t8NaRdG2Npl5NCFboH1q4WakbORncjMQ8w9mwvWN-2BoTw073ml2nReuns2runQu-2Fe1tmONGKx50BJrMuXG6cUGYRf0uupgYiXH6pxPjyfaZQ7e5ye2bXMJEm4wNu-2Bq9VwHwAW6v9DFfy0joXBZgEpJaYxzn4qtjW45boDvYPX6yjDjPJ-2FIbND4HXP19A31CB-2BoNSzcWGLARqDtxQHNPFAvOhcUJE4bDwjHJEaObfjiYHVwCu0fL2OfRfAtSlaY82301asNvppfX3XCPnZtL2UlXHIAISMOHcXYteZctVuGlnvuZJwxRfNwK1MX-2FClD9Czxr2hhipaQBhDJ1GnpSftoqRa2nLFQWaKTc-3D]

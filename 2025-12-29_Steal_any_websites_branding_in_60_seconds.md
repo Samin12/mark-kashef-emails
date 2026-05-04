@@ -1,0 +1,115 @@
+---
+subject: Steal any website's branding in 60 seconds
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-12-29T18:36:45.000Z
+message_id: GU0tdEC9RGKcSM0MHwtJqg@geopod-ismtpd-46
+gmail_id: 19b6b6a677d81239
+thread_id: 19b6b6a677d81239
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# Steal any website's branding in 60 seconds
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-12-29T18:36:45.000Z
+
+---
+
+Hey there,
+
+Ever see a website and think "I want my stuff to look like that"?
+Here's how to do it.
+
+One MCP server. One command in Claude Code.
+
+Extract everything.
+
+Fonts. Colors. Logo. Spacing. Layout. Typography.
+
+The entire brand guide. In seconds.
+
+I just did it with my own agency website to show you. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY3MDMzNjkzLCJuYmYiOjE3NjcwMzM2OTMsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJwaWcydWR2N3ZodDNuZmIyeGh1dCIsInRva2VuIjoicGlnMnVkdjd2aHQzbmZiMnhodXQiLCJzZW5kX2F0IjoxNzY3MDMzNDA1LCJlbWFpbF9pZCI6MTEzODA4MjEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTY1NDQ1LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW5BVllWUm56MDV3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.x1ipckNN-T1GDxHgLkCasIuWP-vH5tAuL8iEdhxulEk )
+
+Sent one natural language prompt: "Extract all the branding from
+this site."
+
+Claude Code scraped it. Organized it. Created a complete brand
+guide.
+
+Now here's why this matters.
+
+Building proposals? Apply their branding automatically.
+
+Client audits? Compare their website against their brand
+standards.
+
+Portfolio? Screenshot entire pages top to bottom in one image.
+
+Watch me do it live ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY3MDMzNjkzLCJuYmYiOjE3NjcwMzM2OTMsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJwaWcydWR2N3ZodDNuZmIyeGh1dCIsInRva2VuIjoicGlnMnVkdjd2aHQzbmZiMnhodXQiLCJzZW5kX2F0IjoxNzY3MDMzNDA1LCJlbWFpbF9pZCI6MTEzODA4MjEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTY1NDQ1LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW5BVllWUm56MDV3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.x1ipckNN-T1GDxHgLkCasIuWP-vH5tAuL8iEdhxulEk ) 
+
+You don't need design skills. You don't need to inspect element
+and copy CSS.
+
+Just one MCP server and natural language.
+
+Mark
+​
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY3MDMzNjkzLCJuYmYiOjE3NjcwMzM2OTMsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJwaWcydWR2N3ZodDNuZmIyeGh1dCIsInRva2VuIjoicGlnMnVkdjd2aHQzbmZiMnhodXQiLCJzZW5kX2F0IjoxNzY3MDMzNDA1LCJlbWFpbF9pZCI6MTEzODA4MjEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTY1NDQ1LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1waWcydWR2N3ZodDNuZmIyeGh1dCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.CTBCMwHoig47fr1twbspcLUKEx6OzMuWGih66FCqM3M">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Ever see a website and think "I want my stuff to look like that"?
+
+Here's how to do it.
+
+One MCP server. One command in Claude Code.
+
+Extract everything.
+
+Fonts. Colors. Logo. Spacing. Layout. Typography.
+
+The entire brand guide. In seconds.
+
+I just did it with my own agency website to show you.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY3MDMzNjkzLCJuYmYiOjE3NjcwMzM2OTMsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJwaWcydWR2N3ZodDNuZmIyeGh1dCIsInRva2VuIjoicGlnMnVkdjd2aHQzbmZiMnhodXQiLCJzZW5kX2F0IjoxNzY3MDMzNDA1LCJlbWFpbF9pZCI6MTEzODA4MjEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTY1NDQ1LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW5BVllWUm56MDV3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249U3RlYWwrYW55K3dlYnNpdGUlMjdzK2JyYW5kaW5nK2luKzYwK3NlY29uZHMifQ.Ic8o_PMJtw0iIgDOYFKaT5vbkJpIORVe6dyP8BHxgtw]
+
+Sent one natural language prompt: "Extract all the branding from this site."
+
+Claude Code scraped it. Organized it. Created a complete brand guide.
+
+Now here's why this matters.
+
+Building proposals? Apply their branding automatically.
+
+Client audits? Compare their website against their brand standards.
+
+Portfolio? Screenshot entire pages top to bottom in one image.
+
+Watch me do it live
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY3MDMzNjkzLCJuYmYiOjE3NjcwMzM2OTMsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJwaWcydWR2N3ZodDNuZmIyeGh1dCIsInRva2VuIjoicGlnMnVkdjd2aHQzbmZiMnhodXQiLCJzZW5kX2F0IjoxNzY3MDMzNDA1LCJlbWFpbF9pZCI6MTEzODA4MjEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTY1NDQ1LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW5BVllWUm56MDV3Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249U3RlYWwrYW55K3dlYnNpdGUlMjdzK2JyYW5kaW5nK2luKzYwK3NlY29uZHMifQ.Ic8o_PMJtw0iIgDOYFKaT5vbkJpIORVe6dyP8BHxgtw]
+
+You don't need design skills. You don't need to inspect element and copy CSS.
+
+Just one MCP server and natural language.
+
+Mark
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY3MDMzNjkzLCJuYmYiOjE3NjcwMzM2OTMsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJwaWcydWR2N3ZodDNuZmIyeGh1dCIsInRva2VuIjoicGlnMnVkdjd2aHQzbmZiMnhodXQiLCJzZW5kX2F0IjoxNzY3MDMzNDA1LCJlbWFpbF9pZCI6MTEzODA4MjEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTY1NDQ1LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1waWcydWR2N3ZodDNuZmIyeGh1dCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1TdGVhbCthbnkrd2Vic2l0ZSUyN3MrYnJhbmRpbmcraW4rNjArc2Vjb25kcyJ9.TDFme3oTvce8DSKEJt1VWBlev4CoCh3Q_v7642DDbbk].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY3MDMzNjkzLCJuYmYiOjE3NjcwMzM2OTMsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJwaWcydWR2N3ZodDNuZmIyeGh1dCIsInRva2VuIjoicGlnMnVkdjd2aHQzbmZiMnhodXQiLCJzZW5kX2F0IjoxNzY3MDMzNDA1LCJlbWFpbF9pZCI6MTEzODA4MjEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTY1NDQ1LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ._VJLhHVfOIglPHPsr0pzptksqmofOlRLfk7PV8uM9Y8][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zbjeebAQS3Ky03leTs3AsoaEnEyicFX0IBjetS4FZ66Zv4pcDNCnhbljMYHiR34jvZzfhe3MP4foMtlWv0KAPflBAVS9mC9eFzHUgsioPovOHCnJ3GQHaehidJutk1sxtTR-2B7SqbCvNanU4RSrgA9rgx-2BjrM0jxavedFSLHFOnKcsSvHLmYtGGH3FqDVF5-2Fzn815yEXwt-2BMjDM8L2FyA-2Bzf66a4QriXUZdGfr0Uyru-2Fpcbng3Q8-2F9rLAhVeSlTHuKrfwar-2Bl2NW-2FiQu5PDqb6KbgbRo9hIJv-2BEokEovwWxa5idTxrkUi00QDEuN6cOim1rcvkHEhPds7C6jSl-2FgKyyK3dIXbY2TFS8Y12yHmbWrrPKTV0-2FKRzn0h3WSi8zmTbUUqWqlh33V5PZV1ZCWxdGiM3s0p-2BLOLiUj8WgWWO9isL70mrzuXKg08-2FPA-2FlRrTQ-2FHs7LdLO2lHcVwdadRNc4VLbgpSfkdW-2FPGbneyxuCh33o2nrarmdRb9ML-2FOY34FVGSpQPfyr9CZ8kpncXy-2FWyMrZk3ZbXEM6CVJNeBT-2B4SnDAuCS-2F0XzPWVrAEMN-2Fs2T1OVxl-2FrHMlsLeX5OxgRAItTDchstfRLsOztyKRrVudMbu-2B7RbeGVRXdAeoyVgMSrMULH2vY-2FytpjJi5nI5EhcdYfpsuEb-2BWYV6jc9jaL1pc-3D]

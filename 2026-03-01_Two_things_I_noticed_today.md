@@ -1,0 +1,122 @@
+---
+subject: Two things I noticed today
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-03-01T16:02:48.000Z
+message_id: bnGMl-MJSuSMq7LqFw1D7g@geopod-ismtpd-46
+gmail_id: 19caa23a1b6b0bd4
+thread_id: 19caa23a1b6b0bd4
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# Two things I noticed today
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-03-01T16:02:48.000Z
+
+---
+
+Hey there,
+
+First, I just checked the backend and we've had more people join
+Early AI-Dopters  ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.-OfIlGfAf11aDSmH4nPmG46GkGdpRsDLRNZQf-YKoJw )in the
+last 24 hours than any previous day in the community's history.
+Which is cool, but also makes me wonder if we're going to hit
+capacity.
+
+Second, I'm reading through the "why are you joining?" responses
+people are leaving, and there's a pattern:
+
+They're not joining for the courses.
+
+They're not joining for the Claude Code systems.
+
+They're joining because they're tired of being the only person in
+their world who's trying to figure this stuff out.
+
+It's 800+ people who are building real things and helping each
+other figure it out.
+
+The courses and systems and coaching are just the structure. The
+community is the thing.
+
+The same community that helped a member land a €70k
+implementation deal:
+
+Anyway.
+
+If you've been thinking about joining, now's probably the time. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.-OfIlGfAf11aDSmH4nPmG46GkGdpRsDLRNZQf-YKoJw )
+
+Not because I'm running out of spots (maybe I am, maybe I'm not).
+
+Because tomorrow at midnight this price goes away and you'll kick
+yourself for waiting.
+
+Join here. ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.-OfIlGfAf11aDSmH4nPmG46GkGdpRsDLRNZQf-YKoJw )
+
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of the
+loop? https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD15ZnVhdmpkc3Z6eXc5bTh4cDRrbCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.9gdRebvYu_0CrPykhwKMGypeQd7wyqKGmqdlZyR0K-k.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+Hey there,
+
+First, I just checked the backend and we've had more people join Early
+AI-Dopters
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Ud28rdGhpbmdzK0krbm90aWNlZCt0b2RheSJ9.5qj1_GtmKAa3T3WX6UnvTTBBpXhuPZjyPhd9pifQmps]in
+the last 24 hours than any previous day in the community's history.
+
+Which is cool, but also makes me wonder if we're going to hit capacity.
+
+Second, I'm reading through the "why are you joining?" responses people are
+leaving, and there's a pattern:
+
+They're not joining for the courses.
+
+They're not joining for the Claude Code systems.
+
+They're joining because they're tired of being the only person in their world
+who's trying to figure this stuff out.
+
+It's 800+ people who are building real things and helping each other figure it
+out.
+
+The courses and systems and coaching are just the structure. The community is
+the thing.
+
+The same community that helped a member land a €70k implementation deal:
+
+[https://www.dripuploads.com/uploads/image_upload/image/4735788/3ba96614-67af-4aa9-8505-a6a01676a2a3.png]
+
+Anyway.
+
+If you've been thinking about joining, now's probably the time.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Ud28rdGhpbmdzK0krbm90aWNlZCt0b2RheSJ9.5qj1_GtmKAa3T3WX6UnvTTBBpXhuPZjyPhd9pifQmps]
+
+Not because I'm running out of spots (maybe I am, maybe I'm not).
+
+Because tomorrow at midnight this price goes away and you'll kick yourself for
+waiting.
+
+Join here.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Ud28rdGhpbmdzK0krbm90aWNlZCt0b2RheSJ9.5qj1_GtmKAa3T3WX6UnvTTBBpXhuPZjyPhd9pifQmps]
+
+Mark
+
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD15ZnVhdmpkc3Z6eXc5bTh4cDRrbCZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Ud28rdGhpbmdzK0krbm90aWNlZCt0b2RheSJ9.y1ET2taj_c7CFFOjbHst3-hEM5XAomK9jF4UAS8FNfk].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcyMzgwOTg3LCJuYmYiOjE3NzIzODA5ODcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ5ZnVhdmpkc3Z6eXc5bTh4cDRrbCIsInRva2VuIjoieWZ1YXZqZHN2enl3OW04eHA0a2wiLCJzZW5kX2F0IjoxNzcyMzgwOTY4LCJlbWFpbF9pZCI6MTE0OTQyMzEsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NDkwNjQ0LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.5ayKOdpfSnU3mtv43fKVZ0SptiJ3QpOrdOdaKOWQBYg][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKo8MZT7dvDq6Q2Juol-2FCBxMFNwMOaYAlNxiKkaSZkoWQzqBZ8IfDKbxW8G4JW8BqG7khIcLTZZC4ukAFOCxowh617pRxSbI-2BuAL-2FEdU9fJDfTvp5GXDwswkGCSk8kFHhgZBogTjle7amz6fFKncqEc3VF67fgMTXFfAguSGTDcJZvmA139V0tkmrOY5iSnRhfCyCqWsB4HhiKu6JqdQc-2FlgOONAKLLy-2FImfZcy70T1-2Bt-2Fk6NYsIAES4ZhVlgP6kaFEi5-2F-2Fc7AWwW3ruvQP75cu-2FuCnmREz0wePZyPzzRTtx6yNN6DejhutHwsm-2FoT-2B8bIWPTMUB9JYlYQD0dWsXV9s5N2cLnLIEf4-2BGiXlCZGWuY-2FCD7mzuufFamOzpPiUCjqyD6iOMS-2FVGJINDJ5YZJooc1f-2FBncyNsz08Y0QXgWazenGMnAA-2FRyHVMCsw4K9sIb6hInJveVg6ew1Yy-2FZSD3q2bFicYPi6RpdacKv26IePldhj47MxGz0225xtpAYvUKhrJLZOSQ6wI0rZg98MFgfTPm-2BV3vvT6fpTiYF3Jm2sp0JgFlDx9lQewRMgfEB3klmRvLHMt-2FKiW6ws-2B7HGUGXP2NEskLWqmfEtMum7SVNU6EQCGRH56sugP-2FK7vd29-2FvyzLNDpwDWedAjsuBuJfoFV2CjmVabKAeqjT-2BGsE0uWNG-2FtUHCXK1GOHFD-2FZi-2BlyvugNxQeusZ4BMISUAMh3smNp7gdAnReDyBZ-2F-2FZH6qU8d5WTABiDEpckly-2BbwMCKhj8hRxgxPXjHQx9fEGUNnOzA-3D-3D]

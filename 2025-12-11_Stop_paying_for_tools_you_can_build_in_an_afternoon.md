@@ -1,0 +1,95 @@
+---
+subject: Stop paying for tools you can build in an afternoon
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-12-11T15:02:44.000Z
+message_id: wX3Pubz8SUiA5HWzfwzkbg@geopod-ismtpd-0
+gmail_id: 19b0df0fe54370df
+thread_id: 19b0df0fe54370df
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# Stop paying for tools you can build in an afternoon
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-12-11T15:02:44.000Z
+
+---
+
+Hey there,
+
+How many subscriptions are you paying for that you barely use?
+All those "free trial then $49/month" tools?
+
+You can build them yourself.
+
+Not flimsy prototypes. Real tools you'd actually use daily.
+
+I just built six of them in 75 minutes using Claude Code. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY1NDY1NDU0LCJuYmYiOjE3NjU0NjU0NTQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqZm1jMWlwdjY3d2dnamthZ2EydyIsInRva2VuIjoiamZtYzFpcHY2N3dnZ2prYWdhMnciLCJzZW5kX2F0IjoxNzY1NDY1MzY0LCJlbWFpbF9pZCI6MTEzMjk1NjMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTQ1MTA4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUhacVdHRTNYUWIwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.gIsWeU312zOSnXLiP4lXU-R9sJsTrQ1gQEOSlOSAr2I )
+
+* Video splitter (handles 4GB files)
+* Image converter (including iPhone HEIC files)
+* PDF merger and splitter
+* Audio extractor (MP4 to MP3)
+* AI image editor
+* Video compressor (4GB → 100MB)
+
+Total cost I avoided: $100/month in subscriptions.
+
+Watch how I built them
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY1NDY1NDU0LCJuYmYiOjE3NjU0NjU0NTQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqZm1jMWlwdjY3d2dnamthZ2EydyIsInRva2VuIjoiamZtYzFpcHY2N3dnZ2prYWdhMnciLCJzZW5kX2F0IjoxNzY1NDY1MzY0LCJlbWFpbF9pZCI6MTEzMjk1NjMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTQ1MTA4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUhacVdHRTNYUWIwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.gIsWeU312zOSnXLiP4lXU-R9sJsTrQ1gQEOSlOSAr2I )
+If a tool has an input and an output, Claude Code can build the
+code in between.
+
+Mark
+P.S. I'm sharing every prompt I used. No technical knowledge
+needed.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY1NDY1NDU0LCJuYmYiOjE3NjU0NjU0NTQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqZm1jMWlwdjY3d2dnamthZ2EydyIsInRva2VuIjoiamZtYzFpcHY2N3dnZ2prYWdhMnciLCJzZW5kX2F0IjoxNzY1NDY1MzY0LCJlbWFpbF9pZCI6MTEzMjk1NjMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTQ1MTA4LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1qZm1jMWlwdjY3d2dnamthZ2EydyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.j5xBWzYHG4OUgJle_mbYf_QcB332zOuyCZyi-AL6fVc">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+How many subscriptions are you paying for that you barely use?
+
+All those "free trial then $49/month" tools?
+
+You can build them yourself.
+
+Not flimsy prototypes. Real tools you'd actually use daily.
+
+I just built six of them in 75 minutes using Claude Code.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY1NDY1NDU0LCJuYmYiOjE3NjU0NjU0NTQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqZm1jMWlwdjY3d2dnamthZ2EydyIsInRva2VuIjoiamZtYzFpcHY2N3dnZ2prYWdhMnciLCJzZW5kX2F0IjoxNzY1NDY1MzY0LCJlbWFpbF9pZCI6MTEzMjk1NjMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTQ1MTA4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUhacVdHRTNYUWIwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249U3RvcCtwYXlpbmcrZm9yK3Rvb2xzK3lvdStjYW4rYnVpbGQraW4rYW4rYWZ0ZXJub29uIn0.xfiWLDLur_Kqp4mvLm3qePyvBAz33c4z7ZLdTZxw9Wg]
+
+ * Video splitter (handles 4GB files)
+ * Image converter (including iPhone HEIC files)
+ * PDF merger and splitter
+ * Audio extractor (MP4 to MP3)
+ * AI image editor
+ * Video compressor (4GB → 100MB)
+
+
+Total cost I avoided: $100/month in subscriptions.
+
+Watch how I built them
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY1NDY1NDU0LCJuYmYiOjE3NjU0NjU0NTQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqZm1jMWlwdjY3d2dnamthZ2EydyIsInRva2VuIjoiamZtYzFpcHY2N3dnZ2prYWdhMnciLCJzZW5kX2F0IjoxNzY1NDY1MzY0LCJlbWFpbF9pZCI6MTEzMjk1NjMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTQ1MTA4LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUhacVdHRTNYUWIwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249U3RvcCtwYXlpbmcrZm9yK3Rvb2xzK3lvdStjYW4rYnVpbGQraW4rYW4rYWZ0ZXJub29uIn0.xfiWLDLur_Kqp4mvLm3qePyvBAz33c4z7ZLdTZxw9Wg]
+If a tool has an input and an output, Claude Code can build the code in between.
+
+Mark
+P.S. I'm sharing every prompt I used. No technical knowledge needed.
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY1NDY1NDU0LCJuYmYiOjE3NjU0NjU0NTQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqZm1jMWlwdjY3d2dnamthZ2EydyIsInRva2VuIjoiamZtYzFpcHY2N3dnZ2prYWdhMnciLCJzZW5kX2F0IjoxNzY1NDY1MzY0LCJlbWFpbF9pZCI6MTEzMjk1NjMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTQ1MTA4LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1qZm1jMWlwdjY3d2dnamthZ2EydyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1TdG9wK3BheWluZytmb3IrdG9vbHMreW91K2NhbitidWlsZCtpbithbithZnRlcm5vb24ifQ.XANmi8wOu1DNQ9lZ0MMP-atKIdypsfXTj23AMIEnyGc].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY1NDY1NDU0LCJuYmYiOjE3NjU0NjU0NTQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJqZm1jMWlwdjY3d2dnamthZ2EydyIsInRva2VuIjoiamZtYzFpcHY2N3dnZ2prYWdhMnciLCJzZW5kX2F0IjoxNzY1NDY1MzY0LCJlbWFpbF9pZCI6MTEzMjk1NjMsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTQ1MTA4LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.3qw7mX-o9rhrHot1wRCGPUndwOLSk4MPBnlYLojWPVI][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zsuLvJ20U5xeLe2iMfbNHCskIUal6GKdiOiWV8NPfJAxYjEMRyj59n5ie6XGPgaA41RRW95PqqJznh6prheSyJtd5tYKz9k4x-2BqOFl-2BT9NXslM6i4KoI2kzQB4GY-2BEzt2qC36UCCwNiF6HOQkeP0IhjwV5pvqffck9tOCajqTB3WG3N3TEuU1p9iMfTg-2FOY17DF9TzRCakjvxlY3y-2FW1TWyRvgi4qwZFGiYxopX9PX8L155qR4YkguHPixJZkmAfsaPD2XNrtLF3mShlo2YqxKQmevGDGYRNyGehoT6VVVCf75N8DuAA8Pdb-2BrkuVVB5KJon-2Faeqkwl04vuEX8J5bzAxF8HeDpmzACaygKHRwd-2FVnr3G1KI1HJX01WBVgzw3QpUD6U4pWgreVBirw5KC-2F3mpnnEX8GRvS0C0dNrp9EKeIGNoCrBX-2FpL5Fpf4A2nGSoyNfjXwtwiQa1C7leaxcg7PLC6cT81nCOtrACuhf6-2F3M-2BygRPFF6k-2BacUhCkwWQWjVHbRu3lLsDgR0G1DNsnuKp3S6-2BFHsg7HRaYkCyha46bFPmmGUX3aJLGYfvuPFEZ2JyxS7jGozOF7hCC5g3VxTuMZJLU-2F-2B3qUWZX3BiKl8Oz6nbsxj-2F51W4p7O0-2BlDXG-2Fwwnfr2htOKx06I1WTaoglep8B3GZa5f85In7NNWTyo-3D]

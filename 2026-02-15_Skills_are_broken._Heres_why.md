@@ -1,0 +1,103 @@
+---
+subject: Skills are broken. Here's why
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-02-15T18:43:43.000Z
+message_id: CWp1zziqQFSjzBLXDOjsOQ@geopod-ismtpd-10
+gmail_id: 19c62a3aaf21f2f7
+thread_id: 19c62a3aaf21f2f7
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# Skills are broken. Here's why
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-02-15T18:43:43.000Z
+
+---
+
+Hey there,
+
+You know how Claude Code sometimes does exactly what you want...
+and other times completely misses the mark?
+That's because of skills.
+
+Skills are how you teach Claude your specific workflows. Your way
+of doing things.
+
+Most people either don't use them at all, or they set them up
+wrong.
+
+Anthropic just released a 33-page guide explaining how they
+actually work.
+
+I read it, diagrammed it, and broke down what you need to know: 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMTgxNDE3LCJuYmYiOjE3NzExODE0MTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1dzVxM3VnbWcyMmpoMzU2YXVweSIsInRva2VuIjoiNXc1cTN1Z21nMjJqaDM1NmF1cHkiLCJzZW5kX2F0IjoxNzcxMTgxMDIzLCJlbWFpbF9pZCI6MTE1MjMzNzQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjIyNzAyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVR6SmVjV0NiZXgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.4Zm1h1eBPu6wKDhAGMdnVm1eBZqucSIo7A9kT2Ophc4 )
+
+* Why Claude ignores the skills you've created
+* How to write descriptions that actually work
+* When to use skills vs when to skip them entirely
+* The common mistakes that break everything
+
+This is the difference between Claude being helpful sometimes vs
+being helpful every time.
+
+Watch the breakdown here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMTgxNDE3LCJuYmYiOjE3NzExODE0MTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1dzVxM3VnbWcyMmpoMzU2YXVweSIsInRva2VuIjoiNXc1cTN1Z21nMjJqaDM1NmF1cHkiLCJzZW5kX2F0IjoxNzcxMTgxMDIzLCJlbWFpbF9pZCI6MTE1MjMzNzQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjIyNzAyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVR6SmVjV0NiZXgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.4Zm1h1eBPu6wKDhAGMdnVm1eBZqucSIo7A9kT2Ophc4 )
+
+Best,
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMTgxNDE3LCJuYmYiOjE3NzExODE0MTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1dzVxM3VnbWcyMmpoMzU2YXVweSIsInRva2VuIjoiNXc1cTN1Z21nMjJqaDM1NmF1cHkiLCJzZW5kX2F0IjoxNzcxMTgxMDIzLCJlbWFpbF9pZCI6MTE1MjMzNzQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjIyNzAyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD01dzVxM3VnbWcyMmpoMzU2YXVweSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.A0ui0OnvoC5bwTud9OQDfnyGc-rvO9r_zXbw_Y8MrIA">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+You know how Claude Code sometimes does exactly what you want... and other times
+completely misses the mark?
+
+That's because of skills.
+
+Skills are how you teach Claude your specific workflows. Your way of doing
+things.
+
+Most people either don't use them at all, or they set them up wrong.
+
+Anthropic just released a 33-page guide explaining how they actually work.
+
+I read it, diagrammed it, and broke down what you need to know:
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMTgxNDE3LCJuYmYiOjE3NzExODE0MTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1dzVxM3VnbWcyMmpoMzU2YXVweSIsInRva2VuIjoiNXc1cTN1Z21nMjJqaDM1NmF1cHkiLCJzZW5kX2F0IjoxNzcxMTgxMDIzLCJlbWFpbF9pZCI6MTE1MjMzNzQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjIyNzAyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVR6SmVjV0NiZXgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249U2tpbGxzK2FyZSticm9rZW4uK0hlcmUlMjdzK3doeSJ9.L7u5pR5KzMFsfkqsyBDNYmyrDBSdCqLwhq6CwxYSQJg]
+
+
+ * Why Claude ignores the skills you've created
+ * How to write descriptions that actually work
+ * When to use skills vs when to skip them entirely
+ * The common mistakes that break everything
+
+
+This is the difference between Claude being helpful sometimes vs being helpful
+every time.
+
+Watch the breakdown here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMTgxNDE3LCJuYmYiOjE3NzExODE0MTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1dzVxM3VnbWcyMmpoMzU2YXVweSIsInRva2VuIjoiNXc1cTN1Z21nMjJqaDM1NmF1cHkiLCJzZW5kX2F0IjoxNzcxMTgxMDIzLCJlbWFpbF9pZCI6MTE1MjMzNzQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjIyNzAyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVR6SmVjV0NiZXgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249U2tpbGxzK2FyZSticm9rZW4uK0hlcmUlMjdzK3doeSJ9.L7u5pR5KzMFsfkqsyBDNYmyrDBSdCqLwhq6CwxYSQJg]
+
+Best,
+Mark
+
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMTgxNDE3LCJuYmYiOjE3NzExODE0MTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1dzVxM3VnbWcyMmpoMzU2YXVweSIsInRva2VuIjoiNXc1cTN1Z21nMjJqaDM1NmF1cHkiLCJzZW5kX2F0IjoxNzcxMTgxMDIzLCJlbWFpbF9pZCI6MTE1MjMzNzQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjIyNzAyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD01dzVxM3VnbWcyMmpoMzU2YXVweSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Ta2lsbHMrYXJlK2Jyb2tlbi4rSGVyZSUyN3Mrd2h5In0.-2ScPq0NHQLxiYH0mippDIS72xBZnEJwRsaP9g15nE4].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMTgxNDE3LCJuYmYiOjE3NzExODE0MTcsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI1dzVxM3VnbWcyMmpoMzU2YXVweSIsInRva2VuIjoiNXc1cTN1Z21nMjJqaDM1NmF1cHkiLCJzZW5kX2F0IjoxNzcxMTgxMDIzLCJlbWFpbF9pZCI6MTE1MjMzNzQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjIyNzAyLCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.NKCuqemC0j4-GkOJMVEhkWLNSpxnT0YnppsJ6f0tvKI][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zPVojLqAER75VlNRMXR7Nm8GYPH0OoMw738nAqnsRTKQjc9-2BR7ks7-2BzLmRH3Dlpt3O-2BEsDXTHc1fNdixputZzniNvRqsDcXlZXpQKyRuOu1xfegHJtLKTb11tBIWYEN6GKpmXue3rfvRkPDicQmvFhnf-2B2PZ3eHpnQQv4LOcPjk-2FCcKdpECBk55mxm9Joz86eVqmH5Xho2HTC5enxia20xifviOe7k75V9I32x0sUndXJ4tXIxd95C8pRP6-2Fh7-2F3uxBz-2B2SRZETzF72dlkownWkKQpviHKzS910qsv2LRC86a8iFDZ0ap2II0lWi-2FpkGNam-2FZWS-2BcKZT8v0EXlWki-2FEvbB5Do079H5e4MmA6oNNOB5wrm3fG-2BSXHuiaKaqmU7sh34KgPaoWdNg2tjDvj-2FFJe-2BSHUxCxPmqjM3wbVdvymNgwe13nsAtTRhxj9JoDulQDuMtxqxz-2FbmyECpIzoBHQ8NQ-2FKpquuzLXlqoH0npqUjtb9bTj2L3A3-2BKkp9xG9r43WMEc2L6rPlgIVPkEBFczWcwOqAl3nW55I7XhXYkFEAeJk19TgblfKHf3-2Bs914a68RzZ-2B-2FSEscF8xU9qme0yBn8m4S-2BeuT6bmLE2W2Gdwt-2Br9cG2IUfYbrXKkheqRgvKT310SEbcsqSx0J2sozJLg-3D-3D]

@@ -1,0 +1,93 @@
+---
+subject: I just saved 3 hours on one PowerPoint
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2025-10-31T15:01:00.000Z
+message_id: vJnMtAfHQbGReOcSeiurBQ@geopod-ismtpd-21
+gmail_id: 19a3ac95b0e886d0
+thread_id: 19a3ac95b0e886d0
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# I just saved 3 hours on one PowerPoint
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2025-10-31T15:01:00.000Z
+
+---
+
+Hey there,
+
+Ever spend your whole afternoon making one presentation look
+good?
+I used to waste 3 hours every time. Moving text around. Fixing
+colors. Making slides look nice.
+
+Not anymore.
+
+I found a way to get AI to make perfect PowerPoints in 30
+seconds. Also PDFs and Word docs. They look amazing. No work
+needed.
+
+This actually works. I'm not just talking about it. You'll see me
+do it.
+
+Watch me do it here ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzYxOTIyMDQ0LCJuYmYiOjE3NjE5MjIwNDQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJndjdzYmViOHF3ZHFyY2ViOGdldSIsInRva2VuIjoiZ3Y3c2JlYjhxd2RxcmNlYjhnZXUiLCJzZW5kX2F0IjoxNzYxOTIyODYwLCJlbWFpbF9pZCI6MTExOTgwNTIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDg2OTI2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXpnY1VJVDR2ZVlZJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.xyc8z1TiI8tGWly3lx-KxjKwJZJZsuNf3n4i14gNbTg ) 
+
+If you're sick of wasting time on documents, you need to watch
+this.
+
+I'm also giving you free stuff so you can start today.
+
+Talk soon,
+Mark
+
+P.S. - Wait until you see the trick at the end. Most people don't
+know you can do this. Watch now. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzYxOTIyMDQ0LCJuYmYiOjE3NjE5MjIwNDQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJndjdzYmViOHF3ZHFyY2ViOGdldSIsInRva2VuIjoiZ3Y3c2JlYjhxd2RxcmNlYjhnZXUiLCJzZW5kX2F0IjoxNzYxOTIyODYwLCJlbWFpbF9pZCI6MTExOTgwNTIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDg2OTI2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXpnY1VJVDR2ZVlZJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.xyc8z1TiI8tGWly3lx-KxjKwJZJZsuNf3n4i14gNbTg )
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzYxOTIyMDQ0LCJuYmYiOjE3NjE5MjIwNDQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJndjdzYmViOHF3ZHFyY2ViOGdldSIsInRva2VuIjoiZ3Y3c2JlYjhxd2RxcmNlYjhnZXUiLCJzZW5kX2F0IjoxNzYxOTIyODYwLCJlbWFpbF9pZCI6MTExOTgwNTIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDg2OTI2LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1ndjdzYmViOHF3ZHFyY2ViOGdldSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.hmObqVBhFF3Wv6eTHNmkQwpe80pac4ZZAnBuLLvzvzc">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Ever spend your whole afternoon making one presentation look good?
+
+I used to waste 3 hours every time. Moving text around. Fixing colors. Making
+slides look nice.
+
+Not anymore.
+
+I found a way to get AI to make perfect PowerPoints in 30 seconds. Also PDFs and
+Word docs. They look amazing. No work needed.
+
+This actually works. I'm not just talking about it. You'll see me do it.
+
+Watch me do it here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzYxOTIyMDQ0LCJuYmYiOjE3NjE5MjIwNDQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJndjdzYmViOHF3ZHFyY2ViOGdldSIsInRva2VuIjoiZ3Y3c2JlYjhxd2RxcmNlYjhnZXUiLCJzZW5kX2F0IjoxNzYxOTIyODYwLCJlbWFpbF9pZCI6MTExOTgwNTIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDg2OTI2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXpnY1VJVDR2ZVlZJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249SStqdXN0K3NhdmVkKzMraG91cnMrb24rb25lK1Bvd2VyUG9pbnQifQ.l3hPY_KfXBSg9IW92EAPowthcpXx4p-KRNtdHxMqG4g]
+
+If you're sick of wasting time on documents, you need to watch this.
+
+I'm also giving you free stuff so you can start today.
+
+Talk soon,
+Mark
+
+P.S. - Wait until you see the trick at the end. Most people don't know you can
+do this. Watch now.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzYxOTIyMDQ0LCJuYmYiOjE3NjE5MjIwNDQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJndjdzYmViOHF3ZHFyY2ViOGdldSIsInRva2VuIjoiZ3Y3c2JlYjhxd2RxcmNlYjhnZXUiLCJzZW5kX2F0IjoxNzYxOTIyODYwLCJlbWFpbF9pZCI6MTExOTgwNTIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDg2OTI2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXpnY1VJVDR2ZVlZJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249SStqdXN0K3NhdmVkKzMraG91cnMrb24rb25lK1Bvd2VyUG9pbnQifQ.l3hPY_KfXBSg9IW92EAPowthcpXx4p-KRNtdHxMqG4g]
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzYxOTIyMDQ0LCJuYmYiOjE3NjE5MjIwNDQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJndjdzYmViOHF3ZHFyY2ViOGdldSIsInRva2VuIjoiZ3Y3c2JlYjhxd2RxcmNlYjhnZXUiLCJzZW5kX2F0IjoxNzYxOTIyODYwLCJlbWFpbF9pZCI6MTExOTgwNTIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDg2OTI2LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1ndjdzYmViOHF3ZHFyY2ViOGdldSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1JK2p1c3Qrc2F2ZWQrMytob3VycytvbitvbmUrUG93ZXJQb2ludCJ9.RwPntiVyuH9f2HahIvgf1g9fxBlbkudeFtL9C1TaWxw].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzYxOTIyMDQ0LCJuYmYiOjE3NjE5MjIwNDQsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJndjdzYmViOHF3ZHFyY2ViOGdldSIsInRva2VuIjoiZ3Y3c2JlYjhxd2RxcmNlYjhnZXUiLCJzZW5kX2F0IjoxNzYxOTIyODYwLCJlbWFpbF9pZCI6MTExOTgwNTIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDg2OTI2LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.3WOJahAlsxWvXUWwye0mqSAyUOERMP4plKJvIiG5o6M][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6z9vvlSWn4CrKNcIXvmHFR-2F7JUHRt8WdVnL27kVcWP-2FoijCDvBuhv3hx7XI2CGYzQ1ufZGTTCOJz-2Bek-2FMecXqo1ZP1HIym7Lh8GDbbJJU8tqqbILXzjcajVH3H1Ht-2Fmvu6og8lEqSY4Ck4SEf6F-2Bg6HQvjn-2B4v8IWYjQKpTI0cTQGoKgsg8NooBO79xKxzJjkjqPhCAOalKcyhh-2FTT4D7L6IWlZe0toRZXKnDm-2F5grnfYxovxFQeFsikPqLRkZAIdRRe38D5QUy68Z-2B7DKfcKnxW1ClwIFfZgfM6rI2pLTR4Ytp-2BMtH7-2Bu3viBCZDwPvmrZ5k4N-2FsZaZua6Lwabbj-2FlZK0nLWExdCRS66iNjNroSz-2BX8o9m6aFQU77NL1Bwl-2FMFO5qvgcRpY3agILqx-2BXvl-2FnsTv91AtC9-2FSK4TA4RJsvQ2ZjPrk0K4oesK23WiNjv33SQR7CPl-2FTAuSbLANXDSTYceRwvhQOf87AkyJTJ97vpDxTy0kdLb-2BhYrfYVb0L3n3kB3Cf7DcP-2FYQyL0JVMDEwDGtoKTjWDzs7wwL6LLett5hRXvztNZeAUlUpXXmL4q9ALxNAGUesjK9AxYCDxW88jnuRv1-2BFbG3fjCRpCdo7nDJLSeDfqq-2FV40r80s3pUsvdTmMoAEqGUQbk4EeAQow-3D-3D]

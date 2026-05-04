@@ -1,0 +1,108 @@
+---
+subject: OpenClaw is a mind virus
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-02-17T14:55:25.000Z
+message_id: o04ps3A5R7adF7hElV8_Kw@geopod-ismtpd-41
+gmail_id: 19c6c1e90fe0648d
+thread_id: 19c6c1e90fe0648d
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# OpenClaw is a mind virus
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-02-17T14:55:25.000Z
+
+---
+
+Hey there,
+
+People spent hours debugging someone else's code.
+Trying to make OpenClaw (or ZeroClaw, NanoClaw, PickleClaw) work
+for their specific workflow.
+
+Hundreds of dollars. Hundreds of hours. All to wrangle a
+framework built for the masses.
+
+You don't need to fork someone else's repo.
+
+You can build your own in 2 hours. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMzQwNDY2LCJuYmYiOjE3NzEzNDA0NjYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJoZWYxem5rcDZubnNxaWl6b2dpMyIsInRva2VuIjoiaGVmMXpua3A2bm5zcWlpem9naTMiLCJzZW5kX2F0IjoxNzcxMzQwMTI1LCJlbWFpbF9pZCI6MTE1Mjg3OTgsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjI0OTkzLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXMtQkhtUmV3eU5JJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.6jSB7HaScLaQNoe8YIRj7GBdOcJyXUkDsCPezPI5R_4 )
+
+I created a feature grocery store. It catalogs every "claw" repo
+out there.
+
+You pick what you want. Export a wish list. Feed it to Claude
+Code.
+
+Done.
+
+Your own framework. Fully explainable. Zero debugging someone
+else's spaghetti code.
+
+I deleted OpenClaw off my laptop and built my own. Took less time
+than fixing one bug in the original.
+
+Watch how I did it here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMzQwNDY2LCJuYmYiOjE3NzEzNDA0NjYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJoZWYxem5rcDZubnNxaWl6b2dpMyIsInRva2VuIjoiaGVmMXpua3A2bm5zcWlpem9naTMiLCJzZW5kX2F0IjoxNzcxMzQwMTI1LCJlbWFpbF9pZCI6MTE1Mjg3OTgsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjI0OTkzLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXMtQkhtUmV3eU5JJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.6jSB7HaScLaQNoe8YIRj7GBdOcJyXUkDsCPezPI5R_4 )
+
+Best,
+Mark
+
+P.S. The feature grocery store and my exact process are in the
+video. Stop forking. Start building.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMzQwNDY2LCJuYmYiOjE3NzEzNDA0NjYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJoZWYxem5rcDZubnNxaWl6b2dpMyIsInRva2VuIjoiaGVmMXpua3A2bm5zcWlpem9naTMiLCJzZW5kX2F0IjoxNzcxMzQwMTI1LCJlbWFpbF9pZCI6MTE1Mjg3OTgsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjI0OTkzLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1oZWYxem5rcDZubnNxaWl6b2dpMyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.CC2nqVyOZBmd9f9eLufFwAt2U3GxIdgsEEWtaD3uOSY">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+People  spent hours debugging someone else's code.
+
+Trying to make OpenClaw (or ZeroClaw, NanoClaw, PickleClaw) work for their
+specific workflow.
+
+Hundreds of dollars. Hundreds of hours. All to wrangle a framework built for the
+masses.
+
+You don't need to fork someone else's repo.
+
+You can build your own in 2 hours.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMzQwNDY2LCJuYmYiOjE3NzEzNDA0NjYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJoZWYxem5rcDZubnNxaWl6b2dpMyIsInRva2VuIjoiaGVmMXpua3A2bm5zcWlpem9naTMiLCJzZW5kX2F0IjoxNzcxMzQwMTI1LCJlbWFpbF9pZCI6MTE1Mjg3OTgsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjI0OTkzLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXMtQkhtUmV3eU5JJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249T3BlbkNsYXcraXMrYSttaW5kK3ZpcnVzIn0.IQnDpH8BYhrdT9rBqWtRmk8SbQQSPI5qHQuNGklscpE]
+
+I created a feature grocery store. It catalogs every "claw" repo out there.
+
+You pick what you want. Export a wish list. Feed it to Claude Code.
+
+Done.
+
+Your own framework. Fully explainable. Zero debugging someone else's spaghetti
+code.
+
+I deleted OpenClaw off my laptop and built my own. Took less time than fixing
+one bug in the original.
+
+Watch how I did it here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMzQwNDY2LCJuYmYiOjE3NzEzNDA0NjYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJoZWYxem5rcDZubnNxaWl6b2dpMyIsInRva2VuIjoiaGVmMXpua3A2bm5zcWlpem9naTMiLCJzZW5kX2F0IjoxNzcxMzQwMTI1LCJlbWFpbF9pZCI6MTE1Mjg3OTgsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjI0OTkzLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXMtQkhtUmV3eU5JJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249T3BlbkNsYXcraXMrYSttaW5kK3ZpcnVzIn0.IQnDpH8BYhrdT9rBqWtRmk8SbQQSPI5qHQuNGklscpE]
+
+Best,
+Mark
+
+P.S. The feature grocery store and my exact process are in the video. Stop
+forking. Start building.
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMzQwNDY2LCJuYmYiOjE3NzEzNDA0NjYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJoZWYxem5rcDZubnNxaWl6b2dpMyIsInRva2VuIjoiaGVmMXpua3A2bm5zcWlpem9naTMiLCJzZW5kX2F0IjoxNzcxMzQwMTI1LCJlbWFpbF9pZCI6MTE1Mjg3OTgsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjI0OTkzLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1oZWYxem5rcDZubnNxaWl6b2dpMyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1PcGVuQ2xhdytpcythK21pbmQrdmlydXMifQ.krJ15XyyeGMY89hb2reI3HGjSybWKT4GpyCSRIxB59Y].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcxMzQwNDY2LCJuYmYiOjE3NzEzNDA0NjYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJoZWYxem5rcDZubnNxaWl6b2dpMyIsInRva2VuIjoiaGVmMXpua3A2bm5zcWlpem9naTMiLCJzZW5kX2F0IjoxNzcxMzQwMTI1LCJlbWFpbF9pZCI6MTE1Mjg3OTgsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjI0OTkzLCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.pouIm_xC8qztMpQUK58qeAHDBN0a7MZ4_i_iLSzHCD4][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zb3R-2Bi4AvYAfFAIuxcXOnKLyZ2C1EysO4thQmADioUlKLQXE9uXxAGTol1J44-2B8-2FW-2FgQNDl2o-2B-2Buy7Q4IGmlhNM8mOe-2FYk54t2zP1W9NRsYnrohyy1ue88vSNNp4gxGqKjwspDIkDQsTD-2FEyPO1Ctj-2B2A-2FU3rhK-2BfvOyy-2BvAzzMT3RDdNXdnWrq1UR8zJFkMvL1m2qMaLe80xwSV5anfH88-2FIrsacbU2hoaUtSkWRb7ypwYvvLPpQ-2BW0ucW0JbgIL6k6krezWa369eaWYwmTYgjPUXude6Vc4SbyYwktV2-2B1bRkrCelOtR3e2R9sdOgaf-2BIQyEW69-2B-2F0n1QBCgABMalr6OE9hexqazy-2BYtojo9rx7LS9mnZLlhahYsVsSJ2nIOivDmh5v5DCvwNPzf8ncZy9I5ALSAacMGVVsR8BfxRHyVUMa-2FmwYMZbI6TiuDD6GaYzEbpkyQqUPsN3D-2BVihDoB6KI3Wj1ZaQVLqhGtGVckuy3x0cZyT9DgF3KFYsS3plZBXJRI1-2F8TE57Pc-2BnjpB5rUS7BdcKu-2FSY-2FllHrdqMC5YS94iGyVonVcYi8eAcaaEZL0BN4ksiIXiNQIh83iL4xKb2cuCkAaD3GIDN2cSAnV39YR56dAbCb85-2BSiydDgI32duwW0NsdOJ9Is0em8EA-3D-3D]

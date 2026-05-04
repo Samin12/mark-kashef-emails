@@ -1,0 +1,112 @@
+---
+subject: Google just killed Zapier
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-03-09T17:08:49.000Z
+message_id: roXPZqsARuK3NXKlJUd9hQ@geopod-ismtpd-20
+gmail_id: 19cd399f3895007a
+thread_id: 19cd399f3895007a
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# Google just killed Zapier
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-03-09T17:08:49.000Z
+
+---
+
+Hey there,
+Google just released something.
+It's called the Google Workspace CLI. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMDc2NjA2LCJuYmYiOjE3NzMwNzY2MDYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJybXB5YnVhcTNzZG8ydWZkd2dzMSIsInRva2VuIjoicm1weWJ1YXEzc2RvMnVmZHdnczEiLCJzZW5kX2F0IjoxNzczMDc2MTI5LCJlbWFpbF9pZCI6MTE1ODkyMTcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ5NTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFaMWFFQ0d3SmgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.T-8hxFcy74LPa61k-jyCieNKigxg0arj0lcGnYa1VlQ )
+
+And it does what you've been paying Zapier and Make to do.
+
+For free.
+
+Direct access to Gmail, Calendar, Drive, Sheets, Slides—all of
+it.
+
+No middleman. No per-execution costs. No monthly subscription.
+
+Just one prompt in Claude Code.
+
+Chain everything together:
+
+Gmail → Sheets → Slides. One command.
+
+Calendar + Gmail → auto-generated meeting brief. One command.
+
+Drive audit across 1000+ files. One command.
+
+Setup takes 2 minutes.
+
+I'm showing you exactly how to install it and 5 ready-to-use
+examples you can copy today.
+
+Watch the setup here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMDc2NjA2LCJuYmYiOjE3NzMwNzY2MDYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJybXB5YnVhcTNzZG8ydWZkd2dzMSIsInRva2VuIjoicm1weWJ1YXEzc2RvMnVmZHdnczEiLCJzZW5kX2F0IjoxNzczMDc2MTI5LCJlbWFpbF9pZCI6MTE1ODkyMTcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ5NTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFaMWFFQ0d3SmgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.T-8hxFcy74LPa61k-jyCieNKigxg0arj0lcGnYa1VlQ )
+
+Best,
+Mark
+
+P.S. The mega setup prompt is in the description. Claude Code
+does all the installation work for you.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMDc2NjA2LCJuYmYiOjE3NzMwNzY2MDYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJybXB5YnVhcTNzZG8ydWZkd2dzMSIsInRva2VuIjoicm1weWJ1YXEzc2RvMnVmZHdnczEiLCJzZW5kX2F0IjoxNzczMDc2MTI5LCJlbWFpbF9pZCI6MTE1ODkyMTcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ5NTM0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1ybXB5YnVhcTNzZG8ydWZkd2dzMSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.BHMIT9UrnYUIf3CsgOdZg2t5IZajPGNTjl2SwdJgGDA">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Google just released something.
+
+It's called the Google Workspace CLI.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMDc2NjA2LCJuYmYiOjE3NzMwNzY2MDYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJybXB5YnVhcTNzZG8ydWZkd2dzMSIsInRva2VuIjoicm1weWJ1YXEzc2RvMnVmZHdnczEiLCJzZW5kX2F0IjoxNzczMDc2MTI5LCJlbWFpbF9pZCI6MTE1ODkyMTcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ5NTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFaMWFFQ0d3SmgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249R29vZ2xlK2p1c3Qra2lsbGVkK1phcGllciJ9.zv5g9LH2TH7eWLi-vEDiRt7iima687GVOnqlufexdlE]
+
+And it does what you've been paying Zapier and Make to do.
+
+For free.
+
+Direct access to Gmail, Calendar, Drive, Sheets, Slides—all of it.
+
+No middleman. No per-execution costs. No monthly subscription.
+
+Just one prompt in Claude Code.
+
+Chain everything together:
+
+Gmail → Sheets → Slides. One command.
+
+Calendar + Gmail → auto-generated meeting brief. One command.
+
+Drive audit across 1000+ files. One command.
+
+Setup takes 2 minutes.
+
+I'm showing you exactly how to install it and 5 ready-to-use examples you can
+copy today.
+
+Watch the setup here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMDc2NjA2LCJuYmYiOjE3NzMwNzY2MDYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJybXB5YnVhcTNzZG8ydWZkd2dzMSIsInRva2VuIjoicm1weWJ1YXEzc2RvMnVmZHdnczEiLCJzZW5kX2F0IjoxNzczMDc2MTI5LCJlbWFpbF9pZCI6MTE1ODkyMTcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ5NTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFaMWFFQ0d3SmgwJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249R29vZ2xlK2p1c3Qra2lsbGVkK1phcGllciJ9.zv5g9LH2TH7eWLi-vEDiRt7iima687GVOnqlufexdlE]
+
+Best,
+Mark
+
+P.S. The mega setup prompt is in the description. Claude Code does all the
+installation work for you.
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMDc2NjA2LCJuYmYiOjE3NzMwNzY2MDYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJybXB5YnVhcTNzZG8ydWZkd2dzMSIsInRva2VuIjoicm1weWJ1YXEzc2RvMnVmZHdnczEiLCJzZW5kX2F0IjoxNzczMDc2MTI5LCJlbWFpbF9pZCI6MTE1ODkyMTcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ5NTM0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1ybXB5YnVhcTNzZG8ydWZkd2dzMSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Hb29nbGUranVzdCtraWxsZWQrWmFwaWVyIn0.AjB92gMh0Zv3bM1eWRNFQHzNt9HdqStt4c59Ph26cHU].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczMDc2NjA2LCJuYmYiOjE3NzMwNzY2MDYsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJybXB5YnVhcTNzZG8ydWZkd2dzMSIsInRva2VuIjoicm1weWJ1YXEzc2RvMnVmZHdnczEiLCJzZW5kX2F0IjoxNzczMDc2MTI5LCJlbWFpbF9pZCI6MTE1ODkyMTcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjQ5NTM0LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.WN3r_ugHE_j025Jqpx-MERlzavnqPcwff9Ny4asPZW8][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zV3aaxq8SQDdDHBD7Vrt7-2FUW56-2BX6kgDzymLKwLRAgmsxnmL8QetFneSVJc57V-2BG6AOJVWH4SzxvSp6pc0yBmOS5-2Fdvp9d1xbuGalE-2BlUrdJTl46txERRq3XOhZ68LNeHQaY50INaNeS4rgyA9fkV1lFXzKADSdyQlVwgnzURqKdzPAW97WWO2NnkODKlN5hDbSIu4MqhKGkAosEkV5Vx-2B-2BQwXO7p163N1uMujIWF3p3qhsC1A6cWScJKRx2oLVcILwmdG5ARjDZYZSlmIJ-2FuDnMUG7YF1dHCOiAM7d0G3cQDGK3efoXxwjXnlfJe43uBLRTHG-2Fl0BhHiCSMFFJy9mor4qu1j-2BVTscfptebZRDJRaUgXfdWwLoObhGNeqAoCzre1Byuwbph3ptvnwCiMFu7lgtK0sSNQKguv2SlJUEoJTQLgcKqg9Bu8CPRprv-2BL17vH8fq4yII8F-2B5TbX7lntSkZlLDms-2BMWao-2BTr5gIMPznK01GL-2FPV72VWbAcBF3tFZ1RV1ZapMHTS0fatXfMMXm6rO0DAoFMD-2FGelBO4f1RdKf-2FUl-2Bn3YforzC0BiqNVYeqRV2ueqC7xtHmh7Zjiz4dhLV-2Fqmmdff538dzOOesu6xo9rU5Ib4rPIWgBQynUi3E-2FW-2FzE4g8Cd3PE08Nz03BA-3D-3D]

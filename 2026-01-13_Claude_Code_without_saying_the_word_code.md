@@ -1,0 +1,107 @@
+---
+subject: Claude Code without saying the word 'code'
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-01-13T15:30:46.000Z
+message_id: 0CmQDQRQTcGtdMB6rcaFMg@geopod-ismtpd-9
+gmail_id: 19bb804cd00ece03
+thread_id: 19bb804cd00ece03
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# Claude Code without saying the word 'code'
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-01-13T15:30:46.000Z
+
+---
+
+Hey there,
+
+Anthropic just dropped something called Cowork.
+If you're already a Claude Code user, this changes nothing for
+you.
+
+But if you hate terminals with every fiber of your being?
+
+This is your on-ramp. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MzE4ODgwLCJuYmYiOjE3NjgzMTg4ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJxNjFlNHZzeTZ3YW45ZW52bXcxNSIsInRva2VuIjoicTYxZTR2c3k2d2FuOWVudm13MTUiLCJzZW5kX2F0IjoxNzY4MzE4MjQ2LCJlbWFpbF9pZCI6MTE0MjMxMDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTgxOTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PU5abVpsUy10bF8wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.2vOVvaoVkhWX-KbyzowsKYd4GMSnlMLNkHQqKqK2Bhw )
+
+They took the greatest hits from Claude Code. The most common
+non-technical activities. Packaged them into a clean interface.
+
+No terminal. No localhost. No typing commands.
+
+Just: Crunch data. Organize files. Make prototypes. Send
+messages.
+
+It's the ladder.
+
+Chat → Cowork → Claude Code.
+
+Start where you're comfortable. Move up when you're ready.
+
+See Cowork in action 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MzE4ODgwLCJuYmYiOjE3NjgzMTg4ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJxNjFlNHZzeTZ3YW45ZW52bXcxNSIsInRva2VuIjoicTYxZTR2c3k2d2FuOWVudm13MTUiLCJzZW5kX2F0IjoxNzY4MzE4MjQ2LCJlbWFpbF9pZCI6MTE0MjMxMDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTgxOTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PU5abVpsUy10bF8wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.2vOVvaoVkhWX-KbyzowsKYd4GMSnlMLNkHQqKqK2Bhw )
+
+This is how Anthropic gets Claude Code into everyone's workflow.
+
+One step at a time.
+
+Mark
+P.S. Is it worth upgrading to Max just for this? No. But when it
+rolls out to everyone, it'll be one more reason you can't ignore
+Claude Code anymore.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MzE4ODgwLCJuYmYiOjE3NjgzMTg4ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJxNjFlNHZzeTZ3YW45ZW52bXcxNSIsInRva2VuIjoicTYxZTR2c3k2d2FuOWVudm13MTUiLCJzZW5kX2F0IjoxNzY4MzE4MjQ2LCJlbWFpbF9pZCI6MTE0MjMxMDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTgxOTM0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1xNjFlNHZzeTZ3YW45ZW52bXcxNSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.uwa7To7d5ubfTufXPfVM0mnf4tVzfTynAJCy96JMkMw">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Anthropic just dropped something called Cowork.
+
+If you're already a Claude Code user, this changes nothing for you.
+
+But if you hate terminals with every fiber of your being?
+
+This is your on-ramp.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MzE4ODgwLCJuYmYiOjE3NjgzMTg4ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJxNjFlNHZzeTZ3YW45ZW52bXcxNSIsInRva2VuIjoicTYxZTR2c3k2d2FuOWVudm13MTUiLCJzZW5kX2F0IjoxNzY4MzE4MjQ2LCJlbWFpbF9pZCI6MTE0MjMxMDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTgxOTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PU5abVpsUy10bF8wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249Q2xhdWRlK0NvZGUrd2l0aG91dCtzYXlpbmcrdGhlK3dvcmQrJTI3Y29kZSUyNyJ9.ZVGRsviCGH8Z2rsbpq3cYKYLmxwCBywE8-QGoTZIlX8]
+
+They took the greatest hits from Claude Code. The most common non-technical
+activities. Packaged them into a clean interface.
+
+No terminal. No localhost. No typing commands.
+
+Just: Crunch data. Organize files. Make prototypes. Send messages.
+
+It's the ladder.
+
+Chat → Cowork → Claude Code.
+
+Start where you're comfortable. Move up when you're ready.
+
+See Cowork in action
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MzE4ODgwLCJuYmYiOjE3NjgzMTg4ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJxNjFlNHZzeTZ3YW45ZW52bXcxNSIsInRva2VuIjoicTYxZTR2c3k2d2FuOWVudm13MTUiLCJzZW5kX2F0IjoxNzY4MzE4MjQ2LCJlbWFpbF9pZCI6MTE0MjMxMDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTgxOTM0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PU5abVpsUy10bF8wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249Q2xhdWRlK0NvZGUrd2l0aG91dCtzYXlpbmcrdGhlK3dvcmQrJTI3Y29kZSUyNyJ9.ZVGRsviCGH8Z2rsbpq3cYKYLmxwCBywE8-QGoTZIlX8]
+
+This is how Anthropic gets Claude Code into everyone's workflow.
+
+One step at a time.
+
+Mark
+P.S. Is it worth upgrading to Max just for this? No. But when it rolls out to
+everyone, it'll be one more reason you can't ignore Claude Code anymore.
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MzE4ODgwLCJuYmYiOjE3NjgzMTg4ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJxNjFlNHZzeTZ3YW45ZW52bXcxNSIsInRva2VuIjoicTYxZTR2c3k2d2FuOWVudm13MTUiLCJzZW5kX2F0IjoxNzY4MzE4MjQ2LCJlbWFpbF9pZCI6MTE0MjMxMDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTgxOTM0LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1xNjFlNHZzeTZ3YW45ZW52bXcxNSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1DbGF1ZGUrQ29kZSt3aXRob3V0K3NheWluZyt0aGUrd29yZCslMjdjb2RlJTI3In0.ilaQGQseOuWflMd-2ISugV3Pz15nXfYwmrYnoRgUDEY].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4MzE4ODgwLCJuYmYiOjE3NjgzMTg4ODAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJxNjFlNHZzeTZ3YW45ZW52bXcxNSIsInRva2VuIjoicTYxZTR2c3k2d2FuOWVudm13MTUiLCJzZW5kX2F0IjoxNzY4MzE4MjQ2LCJlbWFpbF9pZCI6MTE0MjMxMDcsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTgxOTM0LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.EAEJCcSUITgjmBbsh39Yies_ssMKuG-15-2BCwv6u8s][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6z-2Bf38SWHJ5gf-2FSUAHPhDb0qo43ddMx5OtSA2U7DLdbWFVo59-2BnbF5dqpTaQqDqKruGn9YkIWvVWhIL249XcGc5n317WXuVO2dMuHHcG7eGxELWFcbhxi1epWgy7VChqD17LSjDqFBziDFSHzEo9u6gSNlNRTBqqiWV4WjXE64mCJhykI5s6B39K6qoQnbBTKU4kbUzx-2BKaMSuwOqTXbCHOgXy5f-2F5mlShBjICfS-2BUNZk3FvS-2BM96LrjuKccl4IYhVW2OpejE5raAKgcB5-2BiLEjEiAIQx0UY4ZG7uHrBb40KIKfHOExScSDUJCscXab8MHjTrkJUh04ElNc1Wzd-2FxWmSpZ4Tzj-2BskpvN1Cb-2FMYZiXFHcXr8V7S5mu8actdtqtV7Z2Mmucha8X7mEk3Zw-2FefLWah9vKVCKnGUFIr1SuCTt9EdaIIvWL0btHkTwXbRnm5RjFSNElD64CNmGeQC3NlIe7eIw8C7qZfb3P6n5FJbRWDxOgrR3fSbV9QavTQwwtVuDNicmsQq-2FLLahLe5OjnkZBzFO-2FvP9O45kcWpiNlB1xbaubWVQpdKIHyWZcUCq1hPRuL5OOMXW33WzqqL-2F0d2lcgRrVlIiRibj-2Fe04eqQ3YBCMp3CB-2BzJPNIcVid7Q2ZIjWzKlKmuLnZ7Z6asZ5FAoAeO8z54MUJBZSxcPvFMo-3D]

@@ -1,0 +1,103 @@
+---
+subject: NotebookLM...Rebuilt
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-01-16T14:16:12.000Z
+message_id: 27G6I_x3TQWQguXlJK3O1A@geopod-ismtpd-20
+gmail_id: 19bc731658ac064f
+thread_id: 19bc731658ac064f
+labels: CATEGORY_PROMOTIONS, INBOX
+---
+
+# NotebookLM...Rebuilt
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-01-16T14:16:12.000Z
+
+---
+
+Hey there,
+
+You know what's infuriating about NotebookLM?
+You can't download your work. No API. No control. No way to use
+it in n8n or Make.
+
+You're stuck in Google's sandbox.
+
+So I rebuilt the entire thing from scratch.
+
+50 API endpoints. Full export control. Multi-person podcasts.
+Video generation. Deep research. Study materials.
+
+Everything NotebookLM does. Plus everything it won't let you do.
+
+And I'm giving you the entire build. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4NTczNDYwLCJuYmYiOjE3Njg1NzM0NjAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJrY3Qza3lvdml2ZjB3bWFoNnU3YyIsInRva2VuIjoia2N0M2t5b3ZpdmYwd21haDZ1N2MiLCJzZW5kX2F0IjoxNzY4NTcyOTcyLCJlbWFpbF9pZCI6MTE0MzI3NjIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTg2MDUyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTNiR2RnOWhUdndzJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.zshTOAaY7HTH65lPtv-kEPawealTktf_RAPOwIVM3cY )
+
+The PRDs. The architecture diagrams. The prompt playbook. The
+implementation guide.
+
+Everything I learned spending $100 on mistakes so you don't have
+to.
+
+Watch me build it from zero 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4NTczNDYwLCJuYmYiOjE3Njg1NzM0NjAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJrY3Qza3lvdml2ZjB3bWFoNnU3YyIsInRva2VuIjoia2N0M2t5b3ZpdmYwd21haDZ1N2MiLCJzZW5kX2F0IjoxNzY4NTcyOTcyLCJlbWFpbF9pZCI6MTE0MzI3NjIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTg2MDUyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTNiR2RnOWhUdndzJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.zshTOAaY7HTH65lPtv-kEPawealTktf_RAPOwIVM3cY )
+
+Took me 50 hours. Takes you 10 minutes to clone.
+
+Mark
+
+P.S. This isn't a toy. This is production-grade. Host it
+yourself. Own your data. Use it however you want. Forever.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4NTczNDYwLCJuYmYiOjE3Njg1NzM0NjAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJrY3Qza3lvdml2ZjB3bWFoNnU3YyIsInRva2VuIjoia2N0M2t5b3ZpdmYwd21haDZ1N2MiLCJzZW5kX2F0IjoxNzY4NTcyOTcyLCJlbWFpbF9pZCI6MTE0MzI3NjIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTg2MDUyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1rY3Qza3lvdml2ZjB3bWFoNnU3YyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.ITH_8CtCTffRFYoQkFRi6UyTzTWTPyYU18MVz1XJLKE">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+You know what's infuriating about NotebookLM?
+
+You can't download your work. No API. No control. No way to use it in n8n or
+Make.
+
+You're stuck in Google's sandbox.
+
+So I rebuilt the entire thing from scratch.
+
+50 API endpoints. Full export control. Multi-person podcasts. Video generation.
+Deep research. Study materials.
+
+Everything NotebookLM does. Plus everything it won't let you do.
+
+And I'm giving you the entire build.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4NTczNDYwLCJuYmYiOjE3Njg1NzM0NjAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJrY3Qza3lvdml2ZjB3bWFoNnU3YyIsInRva2VuIjoia2N0M2t5b3ZpdmYwd21haDZ1N2MiLCJzZW5kX2F0IjoxNzY4NTcyOTcyLCJlbWFpbF9pZCI6MTE0MzI3NjIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTg2MDUyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTNiR2RnOWhUdndzJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249Tm90ZWJvb2tMTS4uLlJlYnVpbHQrIn0.OuHPWayjWS1okvFwxS8tsrbJcgVnoyfdEEBVCu52lM8]
+
+The PRDs. The architecture diagrams. The prompt playbook. The implementation
+guide.
+
+Everything I learned spending $100 on mistakes so you don't have to.
+
+Watch me build it from zero
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4NTczNDYwLCJuYmYiOjE3Njg1NzM0NjAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJrY3Qza3lvdml2ZjB3bWFoNnU3YyIsInRva2VuIjoia2N0M2t5b3ZpdmYwd21haDZ1N2MiLCJzZW5kX2F0IjoxNzY4NTcyOTcyLCJlbWFpbF9pZCI6MTE0MzI3NjIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTg2MDUyLCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTNiR2RnOWhUdndzJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249Tm90ZWJvb2tMTS4uLlJlYnVpbHQrIn0.OuHPWayjWS1okvFwxS8tsrbJcgVnoyfdEEBVCu52lM8]
+
+Took me 50 hours. Takes you 10 minutes to clone.
+
+Mark
+
+P.S. This isn't a toy. This is production-grade. Host it yourself. Own your
+data. Use it however you want. Forever.
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4NTczNDYwLCJuYmYiOjE3Njg1NzM0NjAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJrY3Qza3lvdml2ZjB3bWFoNnU3YyIsInRva2VuIjoia2N0M2t5b3ZpdmYwd21haDZ1N2MiLCJzZW5kX2F0IjoxNzY4NTcyOTcyLCJlbWFpbF9pZCI6MTE0MzI3NjIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTg2MDUyLCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1rY3Qza3lvdml2ZjB3bWFoNnU3YyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Ob3RlYm9va0xNLi4uUmVidWlsdCsifQ.ILzMgEyZdnPZec_Y6QA8PYyuERGdi3qbpfs3BtZ4tbE].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY4NTczNDYwLCJuYmYiOjE3Njg1NzM0NjAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJrY3Qza3lvdml2ZjB3bWFoNnU3YyIsInRva2VuIjoia2N0M2t5b3ZpdmYwd21haDZ1N2MiLCJzZW5kX2F0IjoxNzY4NTcyOTcyLCJlbWFpbF9pZCI6MTE0MzI3NjIsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NTg2MDUyLCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.bG8MHBz9ZCLBCpa2kui7NogFzqUrpPLQDf2g7o5o-Hg][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zVxtNnKk-2BezTNjWhg9CWYxCkOw7NhC5bGopw2jef9pnq3IT2i6Ii1YDOXf-2FtImt0owik24kqtETXPplr0bp6tISrz8rv9bhWL-2FJout7gcMVOR78rZMTFKRs5f1rvsWLelEj7BM16AFo7K0x3cdPcgGVI2XkOvoqokyVJoNf2hLdVhi4apLAuYweDnq9C3NonD-2B8lL9-2BpiAXQPwDu6NnWV1Jf37BYtHtwI3tIZA0iZHWH3E3J3mgfNMdeeun8FvCSAqDs6x5aRSt3HGJwpDJwRVyiS96z-2BxRM0HsaWa5ak42gpQgtdCaxpPD4so9Um54qfL-2Bq-2FaOZLxGSyxLeU93bT82ir80F5crKVMY6splALnkxrs4obuvM83ewwTuX1Y9lvWrtSo2QWvHWO-2FQFxSb-2BitJ1PHAfR6VPxYzkUXtoh6N1mRubtGZ31STTCnK9KPONlArWL1UTasb8xvEvKvm-2B7qDe0WJkxu5zEjp8kgTGRq-2BNIiz6rCRjm7D1LbcOu9ejgkK-2FEXnve-2FX8zp7Rxe2zS4vc3g7JMWMDq2pUZ-2FXIlI-2BfxVRvOhaMDly8LM0ioKrANC4qiWrB8R3LWI1-2BiF0013v9HUDpmkpuK79uagqTePmoqHak8R8IKQj8wCcO1xqAH]

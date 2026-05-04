@@ -1,0 +1,119 @@
+---
+subject: Every productivity tool ends up in my graveyard
+from: Mark Kashef <Mark@earlyaidopterscommunity.com>
+to: samin@aianswer.us
+date: 2026-03-15T19:37:15.000Z
+message_id: bVIJ9ZGaSm2GN75jv5dq_g@geopod-ismtpd-47
+gmail_id: 19cf3050bc7d4f1a
+thread_id: 19cf3050bc7d4f1a
+labels: CATEGORY_PROMOTIONS, UNREAD, INBOX
+---
+
+# Every productivity tool ends up in my graveyard
+
+**From:** Mark Kashef <Mark@earlyaidopterscommunity.com>
+**To:** samin@aianswer.us
+**Date:** 2026-03-15T19:37:15.000Z
+
+---
+
+Hey there,
+
+Notion. Evernote. Todoist. Apple Notes. Bare markdown folders.
+All dead.
+
+I set them up. Use them religiously for a week. Then forget they
+exist.
+
+I tried Obsidian five times. Same result every time.
+
+The sixth time? Different.
+
+Because I stopped doing it manually.
+
+I combined Obsidian with Claude Code. 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczNjAzNzE5LCJuYmYiOjE3NzM2MDM3MTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnN2VubjgxZndscHRsYzFjcGdxYiIsInRva2VuIjoiZzdlbm44MWZ3bHB0bGMxY3BncWIiLCJzZW5kX2F0IjoxNzczNjAzNDM1LCJlbWFpbF9pZCI6MTE2MDc3ODQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjU3MTk5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTJrYklOcXBsdU0wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.XsLdzoma3wVC09quc8vp680hhcnnVrQI8bAYHUFcVjo )
+
+Now Claude does the organizing. The categorizing. The
+maintenance.
+
+I just dump thoughts. It handles the rest.
+
+Vault setup? Automated. Takes 30 seconds.
+
+File processing? Automated. PDFs → clean notes.
+
+Daily summaries? /daily command. Done.
+
+No manual filing. No folder management. No "I'll organize it
+later."
+
+Just a second brain that actually works.
+
+Free desktop app. Skills included.
+
+Watch the setup here 
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczNjAzNzE5LCJuYmYiOjE3NzM2MDM3MTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnN2VubjgxZndscHRsYzFjcGdxYiIsInRva2VuIjoiZzdlbm44MWZ3bHB0bGMxY3BncWIiLCJzZW5kX2F0IjoxNzczNjAzNDM1LCJlbWFpbF9pZCI6MTE2MDc3ODQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjU3MTk5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTJrYklOcXBsdU0wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.XsLdzoma3wVC09quc8vp680hhcnnVrQI8bAYHUFcVjo )
+
+Best,
+Mark
+
+​
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? <a href="https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczNjAzNzE5LCJuYmYiOjE3NzM2MDM3MTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnN2VubjgxZndscHRsYzFjcGdxYiIsInRva2VuIjoiZzdlbm44MWZ3bHB0bGMxY3BncWIiLCJzZW5kX2F0IjoxNzczNjAzNDM1LCJlbWFpbF9pZCI6MTE2MDc3ODQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjU3MTk5LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1nN2VubjgxZndscHRsYzFjcGdxYiZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.oYNa5AI_hI20D6LC_SXrAnYdQsuiENjcea2W8yjZWRI">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Hey there,
+
+Notion. Evernote. Todoist. Apple Notes. Bare markdown folders.
+
+All dead.
+
+I set them up. Use them religiously for a week. Then forget they exist.
+
+I tried Obsidian five times. Same result every time.
+
+The sixth time? Different.
+
+Because I stopped doing it manually.
+
+I combined Obsidian with Claude Code.
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczNjAzNzE5LCJuYmYiOjE3NzM2MDM3MTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnN2VubjgxZndscHRsYzFjcGdxYiIsInRva2VuIjoiZzdlbm44MWZ3bHB0bGMxY3BncWIiLCJzZW5kX2F0IjoxNzczNjAzNDM1LCJlbWFpbF9pZCI6MTE2MDc3ODQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjU3MTk5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTJrYklOcXBsdU0wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249RXZlcnkrcHJvZHVjdGl2aXR5K3Rvb2wrZW5kcyt1cCtpbitteStncmF2ZXlhcmQifQ.nV89R7U3m1D9l-7SNO6CQUBS0cJbsv28pJELkYkpSfI]
+
+Now Claude does the organizing. The categorizing. The maintenance.
+
+I just dump thoughts. It handles the rest.
+
+Vault setup? Automated. Takes 30 seconds.
+
+File processing? Automated. PDFs → clean notes.
+
+Daily summaries? /daily command. Done.
+
+No manual filing. No folder management. No "I'll organize it later."
+
+Just a second brain that actually works.
+
+Free desktop app. Skills included.
+
+Watch the setup here
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczNjAzNzE5LCJuYmYiOjE3NzM2MDM3MTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnN2VubjgxZndscHRsYzFjcGdxYiIsInRva2VuIjoiZzdlbm44MWZ3bHB0bGMxY3BncWIiLCJzZW5kX2F0IjoxNzczNjAzNDM1LCJlbWFpbF9pZCI6MTE2MDc3ODQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjU3MTk5LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTJrYklOcXBsdU0wJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249RXZlcnkrcHJvZHVjdGl2aXR5K3Rvb2wrZW5kcyt1cCtpbitteStncmF2ZXlhcmQifQ.nV89R7U3m1D9l-7SNO6CQUBS0cJbsv28pJELkYkpSfI]
+
+Best,
+Mark
+
+
+
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want out of
+the loop? Unsubscribe
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczNjAzNzE5LCJuYmYiOjE3NzM2MDM3MTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnN2VubjgxZndscHRsYzFjcGdxYiIsInRva2VuIjoiZzdlbm44MWZ3bHB0bGMxY3BncWIiLCJzZW5kX2F0IjoxNzczNjAzNDM1LCJlbWFpbF9pZCI6MTE2MDc3ODQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjU3MTk5LCJ1cmwiOiJodHRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD1nN2VubjgxZndscHRsYzFjcGdxYiZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1FdmVyeStwcm9kdWN0aXZpdHkrdG9vbCtlbmRzK3VwK2luK215K2dyYXZleWFyZCJ9.3vIc5DXoQ7lMqIeCUsqck5PUpKqGO3Zyw0HJ1aNGMY8].
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+Click Me
+[https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzczNjAzNzE5LCJuYmYiOjE3NzM2MDM3MTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnN2VubjgxZndscHRsYzFjcGdxYiIsInRva2VuIjoiZzdlbm44MWZ3bHB0bGMxY3BncWIiLCJzZW5kX2F0IjoxNzczNjAzNDM1LCJlbWFpbF9pZCI6MTE2MDc3ODQsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjU3MTk5LCJ1cmwiOiJodHRwczovL2dldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.wTR3OlBIKb5bXIskPHV31jsUW4F6-6pYsuVOuZOBIhI][https://u54493632.ct.sendgrid.net/wf/open?upn=u001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0BrNKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zrN8fBkKtaLa6n-2FIZC5eFivvkpCApwf6XQ4TiXtxX2JP1kakId28NnAAmDmnbd6GtZiWDQraFhLQR4DaldpsQr3YV5QjlZ-2B0tQCSwAp-2FHEn6DYvZmYGxTU4gHG-2BFEFMCWv4M2CPs8EmA1N6w4Sc1UUSm-2BLolnuaV84SGCbOhMQTNWTUWtN9pzKaIYaS4umtRskkR2FtPtN7zDrn5XA2mh6aE91F6ZHZ1-2BUx-2FHFmDvLqjE-2BPQWgDFpJfemd-2FtEBcwaqnZzvxgbIkeYKEpUxQyjXNuKLlEw5rwh5jXY6XEkOuCc03N80BmzN-2FAkVlVdtEzZ1M-2BkY5I-2FYs3UJy9wuFjphick13t6S653FNBVlb5i-2BF86qPTr8aA1ls4gL0sHRn47c-2FbbwEo3iawbUnmDaDoBiMlQTgvZeN35MnrxtontK-2FS9t9mAeuKn2PMPEpDsGEKUa65fmA0OMPuAxeA9HZa-2FnG-2B1zBFri8Q0ePg3s9fSFI-2BSouBmjovu73aBdAwzbxP1m2jpP9kFethgPWyXDSli4T5ZsvpB90KMmikCqSowUayHVSUU-2FzHbPGkXlzc0ydn-2FpgH7xwx7UMGNaDc3AMW4Q6Mp5aQPOakgHPyE51MQuCoIyUbwtVLqBq-2FRtJu-2F2rqKl2N7SWD4ylF8WMjQLs5OPf0tSOxZ4iyAs0Xzj4d-2FOR8-3D]
