@@ -1,0 +1,399 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:bc3:b0:300:f046:23cc with SMTP id da3csp2586307geb;
+        Tue, 5 May 2026 12:01:09 -0700 (PDT)
+X-Received: by 2002:a05:6214:3212:b0:8ac:aaac:4034 with SMTP id 6a1803df08f44-8b667e6dea2mr263403926d6.29.1778007669335;
+        Tue, 05 May 2026 12:01:09 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1778007669; cv=none;
+        d=google.com; s=arc-20240605;
+        b=PloqtqulLfn2xpsT0P/wh5/YhklXlaCppUHCEdt7pUIgPrt/mniaHnlLWN4HmY6ek5
+         NaXz4Be1afEdEn2IfpN1e/XLDr3MaE238N7r1tyl32cIcr4t2ZfiuYfz0sAlLXhAUjTE
+         xOehRsmlFa3gqf0AEUWnU0T0IO1aDAH7zLuGI8iQcx9TvchiIo0cPG3o/0L4L0ND+DNT
+         Irr2cGY4HGLrqUPdDKDuZwhCet82s1KWVf5dI/BJHqb8VN4LrxAlVoxOQbr7uy2IrC0S
+         QwgS9zux15llEx/a+C/8w4O2Q5zS5HVHOCbCBI0ftgVSZu5r9I0hB0dn3WW7ki8eB1LJ
+         tlow==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=44U7wRNSOOdc4DBlom22WWuywmP1ZgY1Lj5aYZfgWQg=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=TyLsT6AdO+KcyrpfpvZHp04GgaU8po/lG9a3FbSErZWTPmEVz//8itk8aVlQbLJfpB
+         1XQCke4Leu2LI1ngbIRoFfn9CcWirGIeOiYSQ6+pYwRJkZ3OtN40njQa83haQL7QExgE
+         ee8a8ZSPhZGVvMI5E+Te1CzcfyklqdpJGzjocROflh0RWVCD2fVQfIUpuRx91DbgDChZ
+         4NDk84et6BWnXU0bJP73p4xXbW6VcT2opfspefloZleJ6tjvbPLOR7EIe2Yv814Q8Phk
+         pFSZNWozCVuPIJDlPYCYY1OrvQnuFArFHsplyJ2N5PYH/I+wnrPiQmP3xTSF7ElZHtV/
+         zPTg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=ZeVSvLpx;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.60.6 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o47.ck.n.convertkit.com (o47.ck.n.convertkit.com. [149.72.60.6])
+        by mx.google.com with ESMTPS id 6a1803df08f44-8b53bcfed40si180471746d6.277.2026.05.05.12.01.09
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 05 May 2026 12:01:09 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.60.6 as permitted sender) client-ip=149.72.60.6;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=ZeVSvLpx;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.60.6 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; t=1778007668;
+	bh=44U7wRNSOOdc4DBlom22WWuywmP1ZgY1Lj5aYZfgWQg=;
+	b=ZeVSvLpx+HJlWmF6eQpU1uR19nIXwy469dgZcqOvCnN7O0KCiNmPPIhpzr4suS7XEyLA
+	QbHE7YP7gxjp2rPznA3BOjlV35yVNvvb4HXsAYkiAxgXBh5jP84Ozjmh0s/etw/Rzh9wE2
+	+1GxE+bYbEfdeIYM+TjKmvNq7K5YezO6w=
+Received: by recvd-66f8c77d66-mpp26 with SMTP id recvd-66f8c77d66-mpp26-1-69FA3E73-2AB
+	2026-05-05 19:01:07.884158072 +0000 UTC m=+595667.967441134
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-9 (SG) with HTTP
+	id J8Ind2epTxyQ65i8PsGsxA
+	Tue, 05 May 2026 19:01:07.867 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=ab439caf3d013b23f2ad0012a0439af8a247a7719a6f26c1c030ab889411
+Date: Tue, 05 May 2026 19:01:08 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <d0uw62ewk4t0hogm2zzhmhz99wk03ilho5np0@kit-mail3.com>
+Subject: one question
+Feedback-ID: 21646656:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+d0uw62ewk4t0hogm2zzhmhz99wk03ilho5np0@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Ekit-mail3=2Ecom=2Fd0uw62ewk4t0hogm2z?=
+ =?us-ascii?Q?zhmhz99wk03ilho5np0=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCY8rf1JylxC8?=
+ =?us-ascii?Q?OkTBtQR7GXoYeXlyU9LHdPPQTDKoYQD=2Fb+gERDe?=
+ =?us-ascii?Q?QqNoNY4FtVoe7TmnELr3u3zjwx0jSE9m9HK4kcF?=
+ =?us-ascii?Q?bVtEVKlrokbYaUu26SlZLITK1dUC20gV=2FXDRBR9?=
+ =?us-ascii?Q?deC3nz9eWzH5gB0AI1vZb48zpE1GkLyCIrzJvdK?= =?us-ascii?Q?TgP7?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZeAgpdwh9ZHTXJkFpiZMkp3K=2FFRlh7UaT?=
+ =?us-ascii?Q?Vzd1TPdi3wAjuWps0900taoeOWTdhl6z1tI5KtP?=
+ =?us-ascii?Q?iynEcqxbM8VY5e9TtsqQl8brtSCZ8aNrKbufy6F?=
+ =?us-ascii?Q?=2F39j23cU=2FObAbUQ2e9MbQHul9aJWqSNpRr4onm2?=
+ =?us-ascii?Q?NXt3HPkXXRvagSGUozFRGeiwa9KF=2F1HQcbMZOCE?=
+ =?us-ascii?Q?T3s1J=2F+8r43N+ufxdbKuOHNfi=2F67z20kochCbDA?=
+ =?us-ascii?Q?a1dJlmjGmZAHuuJJqK4Q83y0wBiSD6huYOvMKbB?=
+ =?us-ascii?Q?8yrLirsFXKQLzwvp6hGSRp6DgSr=2FCZ5aA=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--ab439caf3d013b23f2ad0012a0439af8a247a7719a6f26c1c030ab889411
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Writing my AI success story.
+Helping others write theirs.
+Hey Samin,
+=E2=80=8B
+Liam here.
+=E2=80=8B
+Every week I get thousands of questions. YouTube comments,
+LinkedIn DMs, emails, replies to these newsletters. There's no
+way to answer all of them properly, and I refuse to send
+half-answers.=E2=80=8B
+=E2=80=8B
+So this month I'm doing something different.
+=E2=80=8B
+=E2=80=8BFor the whole of May, I'm dedicating these emails to answering
+these questions you have. The ones holding you back from building
+a profitable AI business.=E2=80=8B
+=E2=80=8B
+But I need your help. So I'm not scattered across YouTube,
+LinkedIn, and my inbox trying to piece them together, click the
+link below and tell me your single biggest question right now.=E2=80=8B
+=E2=80=8B
+Whatever it is. Pricing, positioning, the first client, what to
+sell, how to start, how to scale.
+=E2=80=8B
+=E2=80=8BOne question.=E2=80=8B
+=E2=80=8B
+The one that, if I answered it, would unlock the next move for
+you.
+=E2=80=8B
+I'll pick the sharpest ones and answer them here across the next
+few weeks.
+=E2=80=8B
+=E2=80=8B=E2=86=92 Send me your question HERE (
+https://70f9e634.click.kit-mail3.com/d0uw62ewk4t0hogm2zzhmhz99wk03ilho5np0/=
+dpheh0hengzwe8tm/aHR0cHM6Ly9saWFtLW90dGxleS5raXQuY29tLzNkOGNmMmJlMWE=3D
+)=E2=80=8B
+=E2=80=8B
+Talk soon.
+Liam.
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.kit-mail3.com/d0uw62ewk4t0hogm2zzhmhz99wk03ilh=
+o5np0
+) | Update your profile (
+https://preferences.kit-mail3.com/d0uw62ewk4t0hogm2zzhmhz99wk03ilho5np0
+) | 1 Albert Street, Auckland, CBD 1010
+--ab439caf3d013b23f2ad0012a0439af8a247a7719a6f26c1c030ab889411
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div id=3D"preview-text">
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            i'll answer the sharpest ones across May.
+          </span>
+
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            =E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD
+          </span>
+        </div>
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#F3F2EB;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/6BYWU=
+DMifToxNtRuXiY14D/email" width=3D"197" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Writing </em><strong><em>my</em></strong><em> AI success st=
+ory. <br>Helping </em><strong><em>others</em></strong><em> write theirs.</e=
+m></figcaption></figure></td></tr></tbody></table></td></tr></tbody></table=
+></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#F3F2EB;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top"><p class=3D"" styl=
+e=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-family:-apple-syste=
+m,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvet=
+ica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-height:1.5">Hey Sami=
+n,<br>=E2=80=8B<br>Liam here.<br>=E2=80=8B<br>Every week I get thousands of=
+ questions. YouTube comments, LinkedIn DMs, emails, replies to these newsle=
+tters. There's no way to answer all of them properly, and<strong> I refuse =
+to send half-answers.</strong>=E2=80=8B<br>=E2=80=8B<br>So this month I'm d=
+oing something different.<br>=E2=80=8B<br>=E2=80=8B<strong>For the whole of=
+ May</strong>, I'm dedicating these emails to answering these questions you=
+ have. The ones<strong> holding you back from building a profitable AI busi=
+ness.</strong>=E2=80=8B<br>=E2=80=8B<br>But I need your help. So I'm not sc=
+attered across YouTube, LinkedIn, and my inbox trying to piece them togethe=
+r, click the link below and<strong> tell me your single biggest question ri=
+ght now.</strong>=E2=80=8B<br>=E2=80=8B<br>Whatever it is. Pricing, positio=
+ning, the first client, what to sell, how to start, how to scale.<br>=E2=80=
+=8B<br>=E2=80=8B<strong>One question.</strong>=E2=80=8B<br>=E2=80=8B<br>The=
+ one that, if I answered it, would unlock the next move for you.<br>=E2=80=
+=8B<br>I'll pick the sharpest ones and answer them here across the next few=
+ weeks.<br>=E2=80=8B<br>=E2=80=8B<a href=3D"https://70f9e634.click.kit-mail=
+3.com/d0uw62ewk4t0hogm2zzhmhz99wk03ilho5np0/dpheh0hengzwe8tm/aHR0cHM6Ly9saW=
+FtLW90dGxleS5raXQuY29tLzNkOGNmMmJlMWE=3D" target=3D"_blank" class=3D"ck-lin=
+k" rel=3D"noopener noreferrer" style=3D"color:#E4781C" url-id=3D"1852971490=
+"><strong>=E2=86=92 Send me your question HERE</strong></a>=E2=80=8B<br>=E2=
+=80=8B<br>Talk soon.<br>Liam.</p></td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.kit-mail3.com/d0uw62ewk4t0hogm2zzhmhz99wk0=
+3ilho5np0" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" =
+style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">Unsubscr=
+ibe</a> | <a href=3D"https://preferences.kit-mail3.com/d0uw62ewk4t0hogm2zzh=
+mhz99wk03ilho5np0" target=3D"_blank" class=3D"ck-link" rel=3D"noopener nore=
+ferrer" style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">=
+Update your profile</a>  | 1 Albert Street, Auckland, CBD 1010</p></td></tr=
+></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.kit-mail3.com/d0uw62ewk4t0hogm2zzhmhz99wk=
+03ilho5np0" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-=
+height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;=
+max-width:100%">
+</body>
+</html>
+
+--ab439caf3d013b23f2ad0012a0439af8a247a7719a6f26c1c030ab889411--

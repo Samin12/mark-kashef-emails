@@ -1,0 +1,916 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:5801:b0:25f:6916:f4a5 with SMTP id by1csp1905509geb;
+        Tue, 11 Mar 2025 10:27:58 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEhSK5BYqVf/QoqH5L5dZpjkhcX5OnHJpLhdFB3w0sgzoyKr5WyL4KOqUwIFlgi4h0GtR9d
+X-Received: by 2002:a05:6402:42d4:b0:5e0:8ab6:65fa with SMTP id 4fb4d7f45d1cf-5e5e22cec1amr25665420a12.19.1741714078627;
+        Tue, 11 Mar 2025 10:27:58 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1741714078; cv=none;
+        d=google.com; s=arc-20240605;
+        b=GCctDwaSogCtQftNMr1mpWavwYMXjPopMXXjuEO5cT8xOIc2xXFAzFNPpr5EMWVVKE
+         O2NGAav8NtL34MztzxQItjMUGPHsv5EznPL3KENNveIFQLmBWKL2orjFIDsn9Y98QMSG
+         OYh1GRs226lduhKELCdTYsVwEXuZonK8auv88zM1/Q6euhLSR4JJwbDC41FLHVPpKaA5
+         KouaTh7pwLa/5AeGkLzveSWKRd5lXNhEPQf5Q8XgF6v5t9J67XixyaqBAOetAruJUvab
+         pdcFFc4GV8gB7qcYpv4kZcs/6buEKysB2Aykow+oGROrLZekZKjLW5Kw+GwuPTGe2Pp2
+         429A==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=EMnV2/f9UCvZ8HC4fnZRSV48To6mppYnHTW0SZq0UO8=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=QJf8aPABWPN1lpO/0WtjGS1ERYwZD/KjHHk4ojPMQRE0aD3WquA0rg5/lfgAPyhOEw
+         G3+yI7ENTu21Mbg/XOcoJlRXb7g/nQOeLrxG308YxUx2MBGPvdJX35FobryheVUKjhqL
+         q2v4SIu7GF1LkHsQ3rWK/be/eKhxEKGz3MZ5MvMyqX5XCiBH/bqIBqu82tO4vO80CdY5
+         Q0qK/HRUC8C0Etl1a6byOhdf3OyREmi4Mc9n5K5Jr3TjxOh/oNOsLJiStyw8eMFcGL/p
+         eOfcOjY+8JAZv6Bxg+8AGeC8elcLGp0qY6qkqGvvWejhvENDMogvh/TEO/p+YeHLjctx
+         aP9g==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=jyw2MyC5;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 168.245.5.113 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com>
+Received: from o20.ck.n.convertkit.com (o20.ck.n.convertkit.com. [168.245.5.113])
+        by mx.google.com with ESMTPS id 4fb4d7f45d1cf-5e5c7684fadsi11315979a12.416.2025.03.11.10.27.57
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 11 Mar 2025 10:27:58 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 168.245.5.113 as permitted sender) client-ip=168.245.5.113;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=jyw2MyC5;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 168.245.5.113 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=n.convertkit.com;
+	h=content-type:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:from:subject:to;
+	s=s1; bh=EMnV2/f9UCvZ8HC4fnZRSV48To6mppYnHTW0SZq0UO8=;
+	b=jyw2MyC5QRfBZdm2Vxpz+ukrTDCcgV0h8/vhdGL93loqKnYqaYlhXOlOi7M4s34IYVms
+	ULUUxcgJqtVyspJzwKHuPHaLchoRW0mIacQ4Vq0lE5Bdjr8BoEvYgIOedfI6neWec3YvKW
+	EvfvttMnra65vZLvCeHEIPy2lNmkCE0vPBMygqaMdG0yRq+1urmV/NmDb9NMCMyFJK9uKu
+	82o5XVX8WT5O3MZ5TR7mzxC6RqomiUjc8Lv7a19XgibRSN3t9XezfHzFnCMNAjCRajUoGR
+	MLpXJ5wTPPGxTNvOimpkvA2/T0hxmb2VsacETug8tRpJeaKct9TuV/yoCk0Jtcrw==
+Received: by recvd-85d57d7ddb-2hbqk with SMTP id recvd-85d57d7ddb-2hbqk-1-67D0729C-15
+	2025-03-11 17:27:56.26466052 +0000 UTC m=+10094566.071588993
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-12 (SG) with HTTP
+	id RDuZXhhvTAeEvPsl8WrkZQ
+	Tue, 11 Mar 2025 17:27:56.177 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=445d3418ee698398904ea9d2fda797e49f5dc972b2eb90fa3545be7ae9d4
+Date: Tue, 11 Mar 2025 17:27:56 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <p9up60ep9mtqu3ko2qouqhpn5o333hr@convertkit-mail2.com>
+Subject: why do 95% AI founders fail
+Feedback-ID: 8185456:2088243:emailtemplate:CK
+List-Unsubscribe: 
+ <mailto:unsub+p9up60ep9mtqu3ko2qouqhpn5o333hr@convertkit-mail.com>,
+ <https://unsubscribe.kit.com/p9up60ep9mtqu3ko2qouqhpn5o333hr>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@convertkit.com>
+X-Report-Spam: <abuse@convertkit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCZsITmr9bdFw?=
+ =?us-ascii?Q?Thh0dE3ztzOz4Q74f=2FhpJrqpqs8=2F+wgce6K8GJe?=
+ =?us-ascii?Q?Vjg4Ef8EJEgvlNTIiGQfy59o7pA7X4GQN9axbZF?=
+ =?us-ascii?Q?x4RQmp1a0qhOVPlyMn2HlNPsqsCSjnx7MIOPbV5?=
+ =?us-ascii?Q?kY85sBJz9IRpx6bZJRDObE=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZr7Cb2sEmVJUVH0a04ZraVp1AzekSm7AX?=
+ =?us-ascii?Q?lzQJ0ITc6xcuxqMq8sBk9Qk=2FFd0aJdlxAp2cxoF?=
+ =?us-ascii?Q?3uuisWde6kHrXe1wRaiAMsAYPPZ0oQzkjv8KZZ3?=
+ =?us-ascii?Q?W5wObLOrzvQc6eLsM6Hrd1rPbK4bmRs7NtrKjDV?=
+ =?us-ascii?Q?bgplEFuMWmKDLuehiYIEqf7KojDRT=2Fx3nNYAtcr?=
+ =?us-ascii?Q?dBGxhXm6JoXl7usELFCwU+CGlWnwHzcm29eRMt8?=
+ =?us-ascii?Q?w3RGSJwkm8pIqflEbXMz4eyVZN13mpvUSP5=2FjsU?=
+ =?us-ascii?Q?NTS6KNtpOK=2F1lfF1Q=2Fq9o+wBMQl2vWCRC+8cYZC?=
+ =?us-ascii?Q?+fYML7FP9QddOK+?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--445d3418ee698398904ea9d2fda797e49f5dc972b2eb90fa3545be7ae9d4
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=9CThe only thing worse than starting something and failing is not
+starting something.=E2=80=9D
+
+This quote hits home after surveying 2,008 members in our
+community.
+
+The big finding? 95% of people never actually start their AI
+business.
+
+=E2=80=8B
+Here are the 2 biggest reasons why:
+
+* 60% are stuck in "Endless Research Mode."
+* 40% are paralysed by "Fear of Failure"
+
+Let me break down both of these roadblocks so you can identify
+which one might be holding you back.
+
+The "Endless Research" type (60%)
+---------------------------------
+
+This is the person who believes they just need to learn a little
+bit more before they can start taking action.
+
+Sound familiar? You might think:
+
+* "I still think I'm in the learning phase"
+* "I watch YouTube but haven=E2=80=99t built anything"
+* =E2=80=9CI need to finish my course before selling=E2=80=9D
+* "I need to be confident before charging clients"
+* "I believe I need to be an expert to start"
+
+The truth? This type isn't actually lacking knowledge or skills.
+
+And if this is you, you're using "I need to learn more" as a
+shield to protect yourself from potential failure.
+
+Because if you=E2=80=99re always preparing, you never have to face the
+possibility of trying and failing.
+
+It's your fear of failure disguised as preparation.
+
+The "Fear of Failure" Type (40%)
+--------------------------------
+
+Unlike the research type, these people generally know what they
+need to do.
+
+But something stops them from taking that final step toward
+action.
+
+Do these thoughts sound familiar?
+
+* "I feel terrified of starting a business"
+* "I overthink every little decision"
+* "I fear being judged as inexperienced"
+* "I feel anxious about sharing work publicly"
+* "I worry about looking like a fraud"
+
+Now if you fall in this type, you understand that perfect
+knowledge is impossible.
+
+But you=E2=80=99re held back by the emotional weight of potential
+rejection or criticism.
+
+For you, the fear isn't about lacking information.
+
+It's about what failure might say about you as a person.
+
+Both types stem from the same root: It's easier to keep perfect
+ideas and dreams in your head than face the messy reality of
+actually creating something.
+
+And both can keep talented people stuck for years, watching
+opportunities pass by while they prepare for "one day" that never
+arrives.
+
+But this doesn=E2=80=99t have to be your life story.
+
+I've seen hundreds of people overcome these exact same fears with
+the right guidance.
+
+Don=E2=80=99t believe me? Meet Bianca, she=E2=80=99s proof that change is
+possible.
+
+=E2=80=8B
+Last year, she was raising two kids and dealing with angry
+tenants from her rental properties.
+
+Picture this:
+
+* 6AM emergency tenant calls waking you up
+* Urgent plumbing and heating repairs to manage
+* Kids interrupting important business meetings
+* No time left to pursue your artistic passions
+* Playing therapist to tenants who want to vent
+
+With all this, how did Bianca become a funded founder of an AI
+startup in just 12 months?
+
+Bianca didn't just watch YouTube videos.
+
+She didn't wait until she "knew enough."
+
+She didn=E2=80=99t let her fear of failure hold her back.
+
+She took action.
+
+While others were debating if they=E2=80=99re too late for the AI
+revolution, Bianca started building.
+
+Even though she had zero technical skills and no business
+experience.
+
+She turned her struggle of managing properties into a full blown
+AI business =E2=80=9CVizismart (
+https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/g3hnh5hm=
+78xwkkfr/aHR0cHM6Ly93d3cudml6aXNtYXJ0LmNvbS8=3D
+)=E2=80=9D.
+
+An all-in-one platform that automatically handles tenant
+complaints, schedules maintenance, and tracks payments.
+
+Fast-forward to today:
+
+* She secured startup funding
+* Partnered with a top IP attorney who became her co-founder
+* Created a solution that's changing the property management
+industry
+
+Want to know why Bianca succeeded when others didn't?
+
+It's simple:
+
+She took action and started before she felt ready.
+
+------------------------
+So it's your turn now =E2=9C=8A=F0=9F=8F=BB
+------------------------
+
+Right now, you're standing at the same crossroads Bianca faced.
+
+Will you:
+
+* Keep thinking about starting an AI business while watching more
+YouTube videos and "doing research"
+* Take real action today and start building something that could
+change your life in 6 months?
+
+If you chose 2, I'm ready to give you the exact support system
+that helped Bianca go from struggling artist to funded AI Start
+up founder.
+
+=E2=80=8B>> I want 1-on-1 help to start and scale my AI business (
+https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/25h7zkqg=
+hoh3rpnweoh3/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2VsZXJhdG9yL2Rpc2NvdmVyeS=
+1jYWxsLWVtYWlsP21vbnRoPTIwMjUtMDM=3D
+)=E2=80=8B
+
+Keep going,
+
+Liam =F0=9F=92=AA
+
+PS: Still on the fence?
+
+=E2=80=8BHear from Bianca herself: (
+https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/3ohphkh3=
+65vgnqur/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1YZk9hZnVSdXBiZw=3D=3D
+)=E2=80=8B
+
+=E2=80=8B
+
+=E2=80=8B (
+https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/n2hohvhv=
+w9e0k3f6/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/48hvhehm=
+zdk8nmax/aHR0cHM6Ly94LmNvbS9saWFtb3R0bGV5Xw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/wnh2hghq=
+92863xh7/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/reh8hohm=
+9lnzexh2/aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv
+)
+=E2=80=8B
+
+=E2=80=8BUpdate your email preferences (
+https://preferences.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr
+) or unsubscribe here (
+https://unsubscribe.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr
+)=E2=80=8B
+
+=C2=A9 2025 Morningside Ventures LLC
+
+1 Albert Street, Auckland, CBD 1010
+--445d3418ee698398904ea9d2fda797e49f5dc972b2eb90fa3545be7ae9d4
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html style=3D"line-height:1.5">
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen{body,table,td,a{-webkit-text-size-adjust:100%;-ms-text-s=
+ize-adjust:100%;}}
+@media only screen{*{-webkit-font-smoothing:antialiased;-moz-osx-font-smoot=
+hing:grayscale;}}
+@media only screen and (max-width:600px){.email-container{padding:0 !import=
+ant;}}
+@media only screen and (max-width:600px) { .ck-padding-left-none { padding-=
+left:0px !important; } .ck-padding-right-none { padding-right:0px !importan=
+t; } .ck-padding-left-mobile-friendly { padding-left:18px !important; } .ck=
+-padding-right-mobile-friendly { padding-right:18px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%;line-height:1.5">
+<div id=3D"preview-text">
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            how to not be one of them
+          </span>
+
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            =E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD
+          </span>
+        </div>
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;background:#=
+fff !important;width:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+<div class=3D"email-container normal" style=3D"padding-top:0;padding-left:0=
+;padding-bottom:30px;padding-right:0;margin:0 auto;max-width:100%"><table c=
+ellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#fff" style=3D"border-collaps=
+e:separate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:=
+100%;margin:0 auto;background-color:#fff"><tbody><tr><td style=3D"mso-table=
+-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">
+<div class=3D"ck-section" style=3D"margin:0px auto 36px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">=E2=80=9CThe only thing worse than starting something and failing is not=
+ starting something.=E2=80=9D</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">This quote hits home after surveying 2,008 members in our community.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>The big finding? 95% of people never actually start their AI bus=
+iness.</strong></p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;line-height:1.5;mso-table-lspace:0pt;mso-tabl=
+e-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=3D"emai=
+l-image"><tbody><tr><td align=3D"center" style=3D"mso-table-lspace:0pt;mso-=
+table-rspace:0pt;vertical-align:top"><figure style=3D"margin:1em 0;margin-t=
+op:12px;margin-bottom:12px;margin-left:0;margin-right:0;max-width:519px;wid=
+th:100%"><div style=3D"display:block"><img src=3D"https://lh7-rt.googleuser=
+content.com/docsz/AD_4nXdJJFzYsTKjUjeaAci5ngjIiXBN6l6ZK6FLptOShOE3mjSuc7a_5=
+TJHEMPL1EdmuYZypP-9Y0wTFaEy-Y3Q4ALrW9P6zlpuEhJP-3EIr3tgmPpeCM9kKqIwIzyyDWR6=
+7uMIcJvOSw?key=3D1JIvzbdGGGCM3rC2S8Ut_T53" alt=3D"Forms response chart. Que=
+stion title: What's your current comfort level with AI tools?. Number of re=
+sponses: 2,008 responses." width=3D"519" height=3D"auto" style=3D"border:0 =
+none;display:block;border:0;height:auto;line-height:100%;outline:none;-webk=
+it-text-decoration:none;text-decoration:none;-ms-interpolation-mode:bicubic=
+;max-width:100%;border-radius:4px 4px 4px 4px;width:519px;height:auto;objec=
+t-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Here are the 2 biggest reasons why:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>60% are stuck in "Endless Research Mode."</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>40% are paralysed by "Fear of Failure"</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Let me break down both of these roadblocks so you can identify which one=
+ might be holding you back.</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:28px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>The "Endless Research" type (60%)</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">This is the person who believes they just need to learn a little bit mor=
+e before they can start taking action. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Sound familiar? You might think:</strong></p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I still think I'm in the learning phase"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I watch YouTube but haven=E2=80=99t built anything"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>=E2=80=9CI need to finish my course before selling=E2=80=9D</span><=
+/li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I need to be confident before charging clients"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I believe I need to be an expert to start"</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The truth? This type isn't actually lacking knowledge or skills.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">And if this is you, you're using "I need to learn more" as a shield to p=
+rotect yourself from potential failure.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Because if you=E2=80=99re always preparing, you never have to face the p=
+ossibility of trying and failing.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">It's your fear of failure disguised as preparation.</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:28px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>The "Fear of Failure" Type (40%)</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Unlike the research type, these people generally know what they need to =
+do. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But something stops them from taking that final step toward action.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Do these thoughts sound familiar?</strong></p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I feel terrified of starting a business"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I overthink every little decision"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I fear being judged as inexperienced"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I feel anxious about sharing work publicly"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I worry about looking like a fraud"</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Now if you fall in this type, you understand that perfect knowledge is i=
+mpossible. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But you=E2=80=99re held back by the emotional weight of potential reject=
+ion or criticism.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">For you, the fear isn't about lacking information. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">It's about what failure might say about you as a person.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Both types stem from the same root: It's easier to keep perfect =
+ideas and dreams in your head than face the messy reality of actually creat=
+ing something. </strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">And both can keep talented people stuck for years, watching opportunitie=
+s pass by while they prepare for "one day" that never arrives.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But this doesn=E2=80=99t have to be your life story.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">I've seen hundreds of people overcome these exact same fears with the ri=
+ght guidance.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Don=E2=80=99t believe me? Meet Bianca, she=E2=80=99s proof that =
+change is possible.</strong></p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;line-height:1.5;mso-table-lspace:0pt;mso-tabl=
+e-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=3D"emai=
+l-image"><tbody><tr><td align=3D"center" style=3D"mso-table-lspace:0pt;mso-=
+table-rspace:0pt;vertical-align:top"><figure style=3D"margin:1em 0;margin-t=
+op:12px;margin-bottom:12px;margin-left:0;margin-right:0;max-width:421px;wid=
+th:100%"><div style=3D"display:block"><img src=3D"https://lh7-rt.googleuser=
+content.com/docsz/AD_4nXe_oJ7FNvNkZi5VF8lX4GNJAHXP2vmT8b7LENFnKZDRLL16ITETi=
+MfMxEl7hORQx4cRqHmK7Eudyx5UzGPzGVeca7bDtLCu4SRdODexTpL-KJARN4PvEHMkn6Q7sD-S=
+-lPWuyPa8A?key=3D1JIvzbdGGGCM3rC2S8Ut_T53" alt=3D"" width=3D"421" height=3D=
+"auto" style=3D"border:0 none;display:block;border:0;height:auto;line-heigh=
+t:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;-ms-i=
+nterpolation-mode:bicubic;max-width:100%;border-radius:4px 4px 4px 4px;widt=
+h:421px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Last year, she was raising two kids and dealing with angry tenants from =
+her rental properties.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Picture this:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>6AM emergency tenant calls waking you up</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Urgent plumbing and heating repairs to manage</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Kids interrupting important business meetings</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>No time left to pursue your artistic passions</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Playing therapist to tenants who want to vent</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>With all this, how did Bianca become a funded founder of an AI s=
+tartup in just 12 months?</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Bianca didn't just watch YouTube videos.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">She didn't wait until she "knew enough."</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">She didn=E2=80=99t let her fear of failure hold her back.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">She took action.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">While others were debating if they=E2=80=99re too late for the AI revolu=
+tion, Bianca started building.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Even though she had zero technical skills and no business experience.</p=
+>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">She turned her struggle of managing properties into a full blown AI busi=
+ness =E2=80=9C<a href=3D"https://click.convertkit-mail2.com/p9up60ep9mtqu3k=
+o2qouqhpn5o333hr/g3hnh5hm78xwkkfr/aHR0cHM6Ly93d3cudml6aXNtYXJ0LmNvbS8=3D" t=
+arget=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"col=
+or:#0000ff" url-id=3D"1726073981">Vizismart</a>=E2=80=9D.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">An all-in-one platform that automatically handles tenant complaints, sch=
+edules maintenance, and tracks payments.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Fast-forward to today:</strong></p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>She secured startup funding </span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Partnered with a top IP attorney who became her co-founder</span></=
+li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Created a solution that's changing the property management industry=
+</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Want to know why Bianca succeeded when others didn't?</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">It's simple:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">She took action and started before she felt ready. </p>
+<h2 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.5em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:24px;color:#1e1e1e;font-weight:600;line-height:1.5" class=
+=3D""><strong>So it's your turn now =E2=9C=8A=F0=9F=8F=BB</strong></h2>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Right now, you're standing at the same crossroads Bianca faced.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Will you:</p>
+<ol class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Keep thinking about starting an AI business while watching more You=
+Tube videos and "doing research"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Take real action today and start building something that could chan=
+ge your life in 6 months?</span></li>
+</ol>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you chose 2, I'm ready to give you the exact support system that help=
+ed Bianca go from struggling artist to funded AI Start up founder.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2=
+qouqhpn5o333hr/25h7zkqghoh3rpnweoh3/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2V=
+sZXJhdG9yL2Rpc2NvdmVyeS1jYWxsLWVtYWlsP21vbnRoPTIwMjUtMDM=3D" trigger-id=3D"=
+4997270" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" st=
+yle=3D"color:#0000ff" url-id=3D"1726073982"><strong>&gt;&gt; I want 1-on-1 =
+help to start and scale my AI business</strong></a>=E2=80=8B</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Keep going, </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Liam =F0=9F=92=AA</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>PS: Still on the fence? </strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2=
+qouqhpn5o333hr/3ohphkh365vgnqur/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1=
+YZk9hZnVSdXBiZw=3D=3D" target=3D"_blank" class=3D"ck-link" rel=3D"noopener =
+noreferrer" style=3D"color:#0000ff" url-id=3D"1726073983">Hear from Bianca =
+herself:</a>=E2=80=8B</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;line-height:1.5;mso-table-lspace:0pt;mso-tabl=
+e-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=3D"emai=
+l-image"><tbody><tr><td align=3D"center" style=3D"mso-table-lspace:0pt;mso-=
+table-rspace:0pt;vertical-align:top"><figure style=3D"margin:1em 0;margin-t=
+op:12px;margin-bottom:12px;margin-left:0;margin-right:0;max-width:475px;wid=
+th:100%"><div style=3D"display:block"><img src=3D"https://lh7-rt.googleuser=
+content.com/docsz/AD_4nXfxg3pcpUWz7e5D6j7y3-iKhYqQ9Om5DSwYemZDCCY-qAc786vfl=
+8_2ktdw3Gdgvc78272YrRp8knpPAG2cH70f3PERq462fp8-i4fViYvyfhHxXAMBpz1puV6hzePz=
+on8ky90tSw?key=3D1JIvzbdGGGCM3rC2S8Ut_T53" alt=3D"" width=3D"475" height=3D=
+"auto" style=3D"border:0 none;display:block;border:0;height:auto;line-heigh=
+t:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;-ms-i=
+nterpolation-mode:bicubic;max-width:100%;border-radius:4px 4px 4px 4px;widt=
+h:475px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+<div class=3D"ck-section" style=3D"margin:0px auto 0px auto"><center><table=
+ cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;line=
+-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 a=
+uto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px"><div>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto"><tbody><tr><td style=3D"mso-table-lspace:0pt;mso-table-rspace:0p=
+t;vertical-align:top"><div style=3D"text-align:center;margin-top:16px;margi=
+n-bottom:16px">
+<a href=3D"https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333=
+hr/n2hohvhvw9e0k3f6/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D" sty=
+le=3D"display:inline-block;padding-right:8px;border:none;text-decoration:no=
+ne" url-id=3D"1726073984"><img src=3D"https://functions-js.convertkit.com/i=
+cons?icon=3Dyoutube&amp;foreground=3D000&amp;background=3D44b1ff&amp;shape=
+=3Dicon-only&amp;v=3D3" alt=3D"youtube" width=3D"32" height=3D"32" style=3D=
+"display:block;border:0;height:auto;line-height:100%;outline:none;-webkit-t=
+ext-decoration:none;text-decoration:none;-ms-interpolation-mode:bicubic;max=
+-width:100%;border:0 none;width:32px;height:32px;display:inline-block"><!--=
+[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.convertkit=
+-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/48hvhehmzdk8nmax/aHR0cHM6Ly94LmN=
+vbS9saWFtb3R0bGV5Xw=3D=3D" style=3D"display:inline-block;padding-right:8px;=
+border:none;text-decoration:none" url-id=3D"1726073985"><img src=3D"https:/=
+/functions-js.convertkit.com/icons?icon=3Dx-twitter&amp;foreground=3D000&am=
+p;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" alt=3D"x-twitter" wi=
+dth=3D"32" height=3D"32" style=3D"display:block;border:0;height:auto;line-h=
+eight:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;-=
+ms-interpolation-mode:bicubic;max-width:100%;border:0 none;width:32px;heigh=
+t:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a=
+ href=3D"https://click.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr=
+/wnh2hghq92863xh7/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D"=
+ style=3D"display:inline-block;padding-right:8px;border:none;text-decoratio=
+n:none" url-id=3D"1726073986"><img src=3D"https://functions-js.convertkit.c=
+om/icons?icon=3Dinstagram&amp;foreground=3D000&amp;background=3D44b1ff&amp;=
+shape=3Dicon-only&amp;v=3D3" alt=3D"instagram" width=3D"32" height=3D"32" s=
+tyle=3D"display:block;border:0;height:auto;line-height:100%;outline:none;-w=
+ebkit-text-decoration:none;text-decoration:none;-ms-interpolation-mode:bicu=
+bic;max-width:100%;border:0 none;width:32px;height:32px;display:inline-bloc=
+k"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.con=
+vertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr/reh8hohm9lnzexh2/aHR0cHM6=
+Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv" style=3D"display:inline-block=
+;padding-right:8px;border:none;text-decoration:none" url-id=3D"1726073987">=
+<img src=3D"https://functions-js.convertkit.com/icons?icon=3Dlinkedin&amp;f=
+oreground=3D000&amp;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" al=
+t=3D"linkedin" width=3D"32" height=3D"32" style=3D"display:block;border:0;h=
+eight:auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-=
+decoration:none;-ms-interpolation-mode:bicubic;max-width:100%;border:0 none=
+;width:32px;height:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-=
+->=E2=80=8B</a>
+</div></td></tr></tbody></table>=E2=80=8B</div></div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table></center></div>
+<div class=3D"ck-section ck-hide-in-public-posts" style=3D"margin:0px auto =
+24px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;border-radius:0px;box-sizing:border-box;mso-padding-alt:0px 0p=
+x 0px 0px"><div class=3D"ck-inner-section ck-padding-left-none ck-padding-r=
+ight-none" style=3D"padding:0px 0px 0px 0px"><div style=3D"margin-left:auto=
+;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=E2=80=8B<a href=3D"https://preferences.convertkit-mai=
+l2.com/p9up60ep9mtqu3ko2qouqhpn5o333hr" target=3D"_blank" class=3D"ck-link"=
+ rel=3D"noopener noreferrer" style=3D"color:#000">Update your email prefere=
+nces</a> or unsubscribe <a href=3D"https://unsubscribe.convertkit-mail2.com=
+/p9up60ep9mtqu3ko2qouqhpn5o333hr" target=3D"_blank" class=3D"ck-link" rel=
+=3D"noopener noreferrer" style=3D"color:#000">here</a>=E2=80=8B</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=C2=A9 2025 Morningside Ventures LLC</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">1 Albert Street, Auckland, CBD 1010</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+</td></tr></tbody></table></div></td>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+</td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://open.convertkit-mail2.com/p9up60ep9mtqu3ko2qouqhpn5o333=
+hr" alt=3D"" style=3D"border:0 none;display:block;border:0;height:auto;line=
+-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none=
+;-ms-interpolation-mode:bicubic;max-width:100%">
+</body>
+</html>
+
+--445d3418ee698398904ea9d2fda797e49f5dc972b2eb90fa3545be7ae9d4--

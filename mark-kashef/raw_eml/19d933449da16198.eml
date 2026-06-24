@@ -1,0 +1,559 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:3396:b0:300:f046:23cc with SMTP id d22csp848899gef;
+        Wed, 15 Apr 2026 15:12:50 -0700 (PDT)
+X-Received: by 2002:a05:6214:54c4:b0:89f:123c:4d9c with SMTP id 6a1803df08f44-8ac861ad302mr392551746d6.18.1776291170770;
+        Wed, 15 Apr 2026 15:12:50 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1776291170; cv=none;
+        d=google.com; s=arc-20240605;
+        b=CmK71eieghf+EGFWU16eBQVp7DxH1+r1g7igaP3csHfdIJlYI8UE7+jWUo1diJ6Q5g
+         p14+hz33n+FQdTXtTiSkOKH16mHA8OjoU3Ma4mQ6dp8/JFUWFvljGlEsKzSiw2wR4AAJ
+         1nL30QxkrOxloS3i4T/Y2f7zzJ48j3bJhjEVwQZLtFRlyla0JNzOEuu3zJM1vekZW5XE
+         0sx7d0I9HVUB2kZ9mkAlbG7ha/3nUno0Km0IYftK7kN6OOCTup7dyQ24IxqL0waP4q1C
+         XIw9AHdni4leN4RLhUB3vQw2Jb/Ogt3ttzzCLQo/rLXuHCnO8HPHorW50KfIww0182Db
+         6iKw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:list-unsubscribe-post:list-unsubscribe:subject:message-id
+         :mime-version:from:date:dkim-signature;
+        bh=W0MiagFP0mEXzpfMGaWeKMDO3d5HH6kf8R+y2PEsnOs=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=KAiJ3WuDFc35cw60pKuvjTF1TJ7bP4Utrp0HBE67mSzCjPazdzyilIcgNqHhC2bIub
+         iN9Jgg+uFVq+6JHp60ckHbeusly3xk+Vv+h+cCFIE1BvNHbLKtceLhehwl7hxvKqquRl
+         fgxZPWAkdvNjZa5l1RW3i0CeFHQ+2dlaPtJbw5X6DdpIaC7WdLqbXkVlGx0w+4oEWWlF
+         Ihsjw2tNWTq81YPV97gDBjqXZnq2oRWj9wUfQnRKSr6GRYv/CqC4knpgP0xXY1jB1eze
+         gmuvtYR6u9tLeX84qdUCpcMzO5NbbJZnM4RxIT7MEYucdRdQ6GB1O1O3bQ4UWiUKpORL
+         xDbQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=NWKtLj40;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.28.80 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+Return-Path: <bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com>
+Received: from o15.sg.m.dripemail2.com (o15.sg.m.dripemail2.com. [168.245.28.80])
+        by mx.google.com with ESMTPS id 6a1803df08f44-8ae6cf02092si48450866d6.561.2026.04.15.15.12.50
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 15 Apr 2026 15:12:50 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.28.80 as permitted sender) client-ip=168.245.28.80;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=NWKtLj40;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.28.80 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=earlyaidopterscommunity.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=s1; t=1776291170; bh=W0MiagFP0mEXzpfMGaWeKMDO3d5HH6kf8R+y2PEsnOs=;
+	b=NWKtLj40H6/T71TQVLmYMugHArZtRvdRLgjHjfFpC1q40RClLc9mecW4psnU0VlQ2a97
+	fFdKb9HeTLwMw4j0OsJAEa4sinm+WCdkbRMnqQNrkNvcmmyBiAJqyujKHA1Y55mCAmnI61
+	Zz2FUGeZoXiChRxKU10FJEYpvX23JgSw8hnaLlOYkcs0niTT5m18/nEc1E5Su08PR0HUBn
+	jJ2ivq2Eyvzk3bUWyJJxOAsZvE5d6cZdOu+g8wQ40PWq3Sir2Tsz2YqXK7WR54TrxIBIDn
+	F17aeNJB8xMZD/kS1POy+dzGVvU7RuJ0bU8wTxeXImD+wd8tALrrsIoPL6DutW1A==
+Received: by recvd-6c4656b556-vj5gw with SMTP id recvd-6c4656b556-vj5gw-1-69E00D62-2E
+	2026-04-15 22:12:50.440127096 +0000 UTC m=+450592.048458164
+Received: from NTQ0OTM2MzI (unknown)
+	by geopod-ismtpd-63 (SG) with HTTP
+	id jg9shIcKQMKc8kdPi3g3WQ
+	Wed, 15 Apr 2026 22:12:50.433 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=e9b8efbd9c8594e3618d6fc1cdbd9d8741c285f5d4a458c8327d2373e9be
+Date: Wed, 15 Apr 2026 22:07:48 +0000 (UTC)
+From: Mark Kashef <Mark@earlyaidopterscommunity.com>
+Mime-Version: 1.0
+Message-ID: <jg9shIcKQMKc8kdPi3g3WQ@geopod-ismtpd-63>
+Subject: They said what?
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3Aunsubscribe=40unsubscribe=2Edripemail3=2Ecom=3Fsubject=3DeyJhbGc?=
+ =?us-ascii?Q?iOiJIUzI1NiJ9=2EeyJhdWQiOiJtYWlsdG9fdW5zd?=
+ =?us-ascii?Q?WJzY3JpYmVfbGFtYmRhIiwiaXNzIjoibW9ub2xp?=
+ =?us-ascii?Q?dGgiLCJzdWIiOiJsaXN0X3Vuc3Vic2NyaWJlIiw?=
+ =?us-ascii?Q?iaWF0IjoxNzc2MjkwODY4LCJuYmYiOjE3NzYyOT?=
+ =?us-ascii?Q?A4NjgsImFjY291bnRfcHVibGljX2lkIjoyNTkwO?=
+ =?us-ascii?Q?Dg0LCJzdWJzY3JpYmVyX3Rva2VuIjoiaW4yeHQx?=
+ =?us-ascii?Q?MXY2OWZ6ZnhwZjZodzciLCJkZWxpdmVyeV90b2t?=
+ =?us-ascii?Q?lbiI6IjQ5cGwzeDl5aW1pYmIxOTVoa3VnIn0=2EFn?=
+ =?us-ascii?Q?avNdJi4lF3N5klt5Wv8b85Jw8sFuZCr6Y2I5HSD?=
+ =?us-ascii?Q?uQ=3E=2C=3Chttps=3A=2F=2Funsubscribe=2Edripemail3=2Ecom?=
+ =?us-ascii?Q?=3Fsubject=3DeyJhbGciOiJIUzI1NiJ9=2EeyJhdWQiO?=
+ =?us-ascii?Q?iJtYWlsdG9fdW5zdWJzY3JpYmVfbGFtYmRhIiwi?=
+ =?us-ascii?Q?aXNzIjoibW9ub2xpdGgiLCJzdWIiOiJsaXN0X3V?=
+ =?us-ascii?Q?uc3Vic2NyaWJlIiwiaWF0IjoxNzc2MjkwODY4LC?=
+ =?us-ascii?Q?JuYmYiOjE3NzYyOTA4NjgsImFjY291bnRfcHVib?=
+ =?us-ascii?Q?GljX2lkIjoyNTkwODg0LCJzdWJzY3JpYmVyX3Rv?=
+ =?us-ascii?Q?a2VuIjoiaW4yeHQxMXY2OWZ6ZnhwZjZodzciLCJ?=
+ =?us-ascii?Q?kZWxpdmVyeV90b2tlbiI6IjQ5cGwzeDl5aW1pYm?=
+ =?us-ascii?Q?IxOTVoa3VnIn0=2EFnavNdJi4lF3N5klt5Wv8b85J?=
+ =?us-ascii?Q?w8sFuZCr6Y2I5HSDuQ=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Drip-SendingAccount: 2590884
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E6eBaPdxcfApVZPcAjiWHCtYY32+8GNb65B8Fs8nHquErO6NVFDA5xwBFC?=
+ =?us-ascii?Q?7s80Exk26gGvOHWkqW0TokIdneEAoyGTS=2Fa70fT?=
+ =?us-ascii?Q?eSbh=2Fr22T3QM49u2c96AspV2akInSJ6efHyc=2Fge?=
+ =?us-ascii?Q?72xG5Pgc+xmNrN3r6gPBBPQOQubya9Xgm6bTNW+?=
+ =?us-ascii?Q?YBv1Ac8quEXZBAKtz9GrRtgiDiXGIdriy8MSicG?=
+ =?us-ascii?Q?u0bXn1uc=2F6x=2FUPfLr+EOTb7zL6BjgyO2Ewdxlh3?=
+ =?us-ascii?Q?jrFH?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCAf2TSkkcsbWsXt?=
+ =?us-ascii?Q?+6pnbIhLKjo01NLcsC9mAsu49gp18pvticXUWU6?=
+ =?us-ascii?Q?VndfluKXUHhOZz4+eQTyYCtXrO2xPwmc1y3Bj9I?=
+ =?us-ascii?Q?QboNMk5GcaEsob85jz9Q+OvQjJ4Mefu2tNp70l+?=
+ =?us-ascii?Q?uMGSRHCKNpnsDZrRBlavCXXTf5U4YnI=2FAcDqAQP?=
+ =?us-ascii?Q?h0CaaTomw8EjylHuDhTfmSioWCypJB+yaxMSFJ=2F?=
+ =?us-ascii?Q?qvg5AnWtsQmE5O31v6ngICc9SJ46NmIiwjNnUrD?=
+ =?us-ascii?Q?Wj94KDTJ2dAB1sIoEAX1fPjrDEtJAMfL6vY9eIf?=
+ =?us-ascii?Q?EggXfi1QNAapyHj3RZ0UNVIhX5CBJkl5OBmj3aF?=
+ =?us-ascii?Q?gpS7NtnW2Uk16XGcF5sdutAvZsqQJmQ2nR17ttd?=
+ =?us-ascii?Q?d85MuOFV7=2FTpM3tREBNqHagjKNsAK4nKg0Iu3VW?=
+ =?us-ascii?Q?eOuXNycmm+07WxX3xyC86LbctRFBwsxseD+wb5H?=
+ =?us-ascii?Q?RMzZxBvIhqG8GGgfXYcSwmXb5vBeBkNgxUo384T?=
+ =?us-ascii?Q?BZ3hsPtx8NUtcilCG+bjR+Z1QkopR3RTOfaSVp=2F?=
+ =?us-ascii?Q?1aRpYhIxv2lXgEk15ISWZLRN9SxpibPrpWyn7V8?=
+ =?us-ascii?Q?ZdCLjM94vZXtVXPa1kd7d7GHCtjCYa9IvsJtPM0?=
+ =?us-ascii?Q?j0l5c1s0TGB7bGa42WgejWEAlTdN5+RQSPPcS=2F1?=
+ =?us-ascii?Q?v8fc0GeW0yt2beWLmur1eDytD5koSzWYVK3P9A=2F?=
+ =?us-ascii?Q?rj=2FZaA=3D=3D?=
+To: samin@aianswer.us
+X-Entity-ID: u001.1+i5zutebWrt+J7XS/YReg==
+
+--e9b8efbd9c8594e3618d6fc1cdbd9d8741c285f5d4a458c8327d2373e9be
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Hey there,
+
+The Claude Code Magic Course =20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYi=
+OjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g=
+5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0Ij=
+oxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.xP2=
+Yes0LUlrJR366MjKfFRaxiO146OLaZzreVMx1y-o )went live inside
+Early AI-Dopters a few days ago.
+Here's what members said.
+
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYi=
+OjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g=
+5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0Ij=
+oxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.xP2=
+Yes0LUlrJR366MjKfFRaxiO146OLaZzreVMx1y-o )=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYi=
+OjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g=
+5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0Ij=
+oxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.xP2=
+Yes0LUlrJR366MjKfFRaxiO146OLaZzreVMx1y-o )
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYi=
+OjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g=
+5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0Ij=
+oxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.xP2=
+Yes0LUlrJR366MjKfFRaxiO146OLaZzreVMx1y-o )=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYi=
+OjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g=
+5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0Ij=
+oxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.xP2=
+Yes0LUlrJR366MjKfFRaxiO146OLaZzreVMx1y-o )
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYi=
+OjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g=
+5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0Ij=
+oxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.xP2=
+Yes0LUlrJR366MjKfFRaxiO146OLaZzreVMx1y-o )
+
+This is a community that has been building with agentic tools
+since February 2025. They know what good looks like.
+
+Annual membership is $497 until Friday, April 17 at 11:59 PM.
+After that, annual goes back to $708 and monthly moves to $77. =E2=80=8B
+
+Join here. ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZX=
+RvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxM=
+TcwLCJuYmYiOjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQi=
+OiI0OXBsM3g5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJ=
+zZW5kX2F0IjoxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIj=
+oiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL=
+3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2=
+aHc3In0.xP2Yes0LUlrJR366MjKfFRaxiO146OLaZzreVMx1y-o )
+
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want o=
+ut of the
+loop? https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiL=
+CJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJu=
+YmYiOjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXB=
+sM3g5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2=
+F0IjoxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b=
+21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5n=
+ZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD00OXB=
+sM3g5eWltaWJiMTk1aGt1ZyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aH=
+c3In0.zmUU2OAVjunEmPik0CZYfefGN2mCoMYqVqXUDUtw0hY.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+--e9b8efbd9c8594e3618d6fc1cdbd9d8741c285f5d4a458c8327d2373e9be
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+
+<style>img {
+max-width: 100%; margin-bottom: 14px;
+}
+body {
+background-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-ad=
+just: none; width: 100% !important; height: 100%; line-height: 1.6;
+}
+.ExternalClass {
+width: 100%;
+}
+.ExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+a:visited {
+color: purple !important;
+}
+a:hover {
+color: #e2911a !important;
+}
+a:active {
+color: #0d3d62 !important;
+}
+.cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+</style></head>
+<body style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.6; ba=
+ckground-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: none; width: 100% !important; height: 100%;' bgcolor=3D"#ffffff">
+<!--[if mso 16]>
+    <style type=3D"text/css">
+        a{
+            text-decoration:none !important;
+        }
+    </style>
+<![endif]-->
+
+<table class=3D"body-wrap" style=3D'font-family: "Helvetica Neue", "Helveti=
+ca", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px;=
+ line-height: 1.5; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background=
+-color: #ffffff; width: 100%;' bgcolor=3D"#ffffff">
+  <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+    <td class=3D"container" style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; vertical-align: top; display: block !important; max-wid=
+th: 600px !important; overflow: visible; clear: both !important; margin: 0;=
+' valign=3D"top">
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table class=3D"main" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"main-content" style=3D"font-family: 'Helvetica Neu=
+e', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5; vertical-align: top; color: #222222; padding: 25px;" =
+valign=3D"top">
+              Hey there,<br style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica=
+", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; l=
+ine-height: 1.5;'>The <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI=
+1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rI=
+iwiaWF0IjoxNzc2MjkxMTcwLCJuYmYiOjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0=
+IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXl=
+pbWliYjE5NWhrdWciLCJzZW5kX2F0IjoxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsIm=
+VtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1L=
+CJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWlu=
+Mnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9=
+jYW1wYWlnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9.5dhm8YnndPUmWLLRYVxWVnre25eKhb3A-n8A0=
+daPFKM" target=3D"_blank" style=3D'font-family: "Helvetica Neue", "Helvetic=
+a", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; =
+line-height: 1.5; color: #4477bd; text-decoration: underline;'><strong styl=
+e=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-ser=
+if; box-sizing: border-box; font-size: 14px; line-height: 1.5; font-weight:=
+ bold;'>Claude Code Magic Course </strong></a>went live inside Early AI-Dop=
+ters a few days ago.<br data-pasted=3D"true" style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>=C2=A0<br style=3D'font-family: "Helv=
+etica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-=
+box; font-size: 14px; line-height: 1.5;'>Here's what members said.<br style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br style=3D=
+'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; =
+box-sizing: border-box; font-size: 14px; line-height: 1.5;'><a href=3D"http=
+s://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJ=
+tb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYiOjE3Nz=
+YyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g5eWlta=
+WJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0IjoxNzc2=
+MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkV=
+tYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb2=
+0vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY=
+2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9=
+.5dhm8YnndPUmWLLRYVxWVnre25eKhb3A-n8A0daPFKM" target=3D"_blank" style=3D'fo=
+nt-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box=
+-sizing: border-box; font-size: 14px; line-height: 1.5; color: #4477bd; tex=
+t-decoration: underline;'><img src=3D"https://www.dripuploads.com/uploads/i=
+mage_upload/image/4813719/a17ae87d-a705-491d-bddd-f9b3da6d60bb.png" class=
+=3D"fr-fic fr-dii" style=3D'float: none; font-family: "Helvetica Neue", "He=
+lvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; max-width: 100%; margin-bottom: 14px; -ms-interpola=
+tion-mode: bicubic; margin-top: 14px;' align=3D"none"></a><a href=3D"https:=
+//t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb=
+25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYiOjE3NzYy=
+OTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g5eWltaWJ=
+iMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0IjoxNzc2Mj=
+kwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtY=
+WlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20v=
+ZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U=
+9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9.5=
+dhm8YnndPUmWLLRYVxWVnre25eKhb3A-n8A0daPFKM" target=3D"_blank" style=3D'font=
+-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-s=
+izing: border-box; font-size: 14px; line-height: 1.5; color: #4477bd; text-=
+decoration: underline;'><img src=3D"https://www.dripuploads.com/uploads/ima=
+ge_upload/image/4813716/6123267c-ea93-4358-99d2-013fef1193d9.png" class=3D"=
+fr-fic fr-dii" style=3D'float: none; font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; max-width: 100%; margin-bottom: 14px; -ms-interpolation=
+-mode: bicubic; margin-top: 14px;' align=3D"none"></a><br style=3D'font-fam=
+ily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizin=
+g: border-box; font-size: 14px; line-height: 1.5;'><a href=3D"https://t.dri=
+pemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0=
+aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYiOjE3NzYyOTExNzA=
+sImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g5eWltaWJiMTk1aG=
+t1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0IjoxNzc2MjkwODY4L=
+CJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwi=
+ZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHl=
+haWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcC=
+Z1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9.5dhm8Ynn=
+dPUmWLLRYVxWVnre25eKhb3A-n8A0daPFKM" target=3D"_blank" style=3D'font-family=
+: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: =
+border-box; font-size: 14px; line-height: 1.5; color: #4477bd; text-decorat=
+ion: underline;'><img src=3D"https://www.dripuploads.com/uploads/image_uplo=
+ad/image/4813714/a21412ce-d519-482a-b406-489735d16c73.png" class=3D"fr-fic =
+fr-dii" style=3D'float: none; font-family: "Helvetica Neue", "Helvetica", H=
+elvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-=
+height: 1.5; max-width: 100%; margin-bottom: 14px; -ms-interpolation-mode: =
+bicubic; margin-top: 14px;' align=3D"none"></a><a href=3D"https://t.dripema=
+il2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIs=
+InN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYiOjE3NzYyOTExNzAsImF=
+jY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g5eWltaWJiMTk1aGt1Zy=
+IsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0IjoxNzc2MjkwODY4LCJlb=
+WFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1h=
+aWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWR=
+vcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG=
+1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9.5dhm8YnndPUm=
+WLLRYVxWVnre25eKhb3A-n8A0daPFKM" target=3D"_blank" style=3D'font-family: "H=
+elvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bord=
+er-box; font-size: 14px; line-height: 1.5; color: #4477bd; text-decoration:=
+ underline;'><img src=3D"https://www.dripuploads.com/uploads/image_upload/i=
+mage/4813712/f46b6938-00a0-4b9e-962c-32e8bbd1628f.png" class=3D"fr-fic fr-d=
+ii" style=3D'float: none; font-family: "Helvetica Neue", "Helvetica", Helve=
+tica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-heig=
+ht: 1.5; max-width: 100%; margin-bottom: 14px; -ms-interpolation-mode: bicu=
+bic; margin-top: 14px;' align=3D"none"></a>=C2=A0<br style=3D'font-family: =
+"Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bo=
+rder-box; font-size: 14px; line-height: 1.5;'><a href=3D"https://t.dripemai=
+l2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsI=
+nN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYiOjE3NzYyOTExNzAsImFj=
+Y291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g5eWltaWJiMTk1aGt1ZyI=
+sInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0IjoxNzc2MjkwODY4LCJlbW=
+FpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1ha=
+WxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRv=
+cHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1=
+fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9.5dhm8YnndPUmW=
+LLRYVxWVnre25eKhb3A-n8A0daPFKM" target=3D"_blank" style=3D'font-family: "He=
+lvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: borde=
+r-box; font-size: 14px; line-height: 1.5; color: #4477bd; text-decoration: =
+underline;'><img src=3D"https://www.dripuploads.com/uploads/image_upload/im=
+age/4813711/3e1aa058-3d9f-483a-b515-8c1859790503.png" class=3D"fr-fic fr-di=
+i" style=3D'float: none; font-family: "Helvetica Neue", "Helvetica", Helvet=
+ica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-heigh=
+t: 1.5; max-width: 100%; margin-bottom: 14px; -ms-interpolation-mode: bicub=
+ic; margin-top: 14px;' align=3D"none"></a>=C2=A0<br style=3D'font-family: "=
+Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bor=
+der-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Hel=
+vetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border=
+-box; font-size: 14px; line-height: 1.5;'>This is a community that has been=
+ building with agentic tools since February 2025. They know what good looks=
+ like.=C2=A0<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvet=
+ica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-heigh=
+t: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica=
+, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: =
+1.5;'>Annual membership is $497 until Friday, April 17 at 11:59 PM. After t=
+hat, annual goes back to $708 and monthly moves to $77. =E2=80=8B<br style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br style=3D=
+'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; =
+box-sizing: border-box; font-size: 14px; line-height: 1.5;'><a href=3D"http=
+s://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJ=
+tb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTcwLCJuYmYiOjE3Nz=
+YyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiI0OXBsM3g5eWlta=
+WJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZW5kX2F0IjoxNzc2=
+MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkV=
+tYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb2=
+0vZWFybHlhaWRvcHRlcnMvYWJvdXQ_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY=
+2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9=
+.5dhm8YnndPUmWLLRYVxWVnre25eKhb3A-n8A0daPFKM" target=3D"_blank" style=3D'fo=
+nt-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box=
+-sizing: border-box; font-size: 14px; line-height: 1.5; color: #4477bd; tex=
+t-decoration: underline;'><strong style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5; font-weight: bold;'>Join here.</strong></a><br st=
+yle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-s=
+erif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>=C2=A0<br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Mark<b=
+r style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sa=
+ns-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br s=
+tyle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-=
+serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D'=
+font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; b=
+ox-sizing: border-box; font-size: 14px; line-height: 1.5; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"footer-content" style=3D"font-family: 'Helvetica N=
+eue', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; vertical-align: top; width: 100%; clear: both; colo=
+r: #777; border-top-width: 1px; border-top-color: #d0d0d0; border-top-style=
+: solid; padding: 25px;" valign=3D"top">
+              To make sure you keep getting these emails, please add Mark@e=
+arlyaidopterscommunity.com to your address book or allow list. Want out of =
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zc2MjkxMTcwLCJuYmYiOjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiI0OXBsM3g5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWh=
+rdWciLCJzZW5kX2F0IjoxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV=
+90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJod=
+HRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90=
+b3BpY3M_ZD00OXBsM3g5eWltaWJiMTk1aGt1ZyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF=
+2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYW=
+lnbj1UaGV5K3NhaWQrd2hhdCUzRiJ9.bgBFpyGXNAsTDkZ_My3vm_2rtpgLtKcCIiKAaTULqqs"=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; color: =
+#4477bd; text-decoration: underline;'>Unsubscribe</a>.
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+    </td>
+  </tr>
+</table>
+<a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRv=
+dXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc2MjkxMTc=
+wLCJuYmYiOjE3NzYyOTExNzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOi=
+I0OXBsM3g5eWltaWJiMTk1aGt1ZyIsInRva2VuIjoiNDlwbDN4OXlpbWliYjE5NWhrdWciLCJzZ=
+W5kX2F0IjoxNzc2MjkwODY4LCJlbWFpbF9pZCI6MTE2OTM1ODUsImVtYWlsYWJsZV90eXBlIjoi=
+QXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0NjAwMDE1LCJ1cmwiOiJodHRwczovL2d=
+ldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.H_JI4stZ4VM1wDkeaoBcrr4=
+84zeO-OTKh5TLIvg3b1Y" style=3D'display: none; font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5; color: #4477bd; text-decoration: underline;' a=
+ria-hidden=3D"true">Click Me</a><img src=3D"https://u54493632.ct.sendgrid.n=
+et/wf/open?upn=3Du001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa=
+5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaW=
+atveh0BrNK8eOLqGW31pZcnkXoUlHwiDBmsUy452cQtGBpXcEOrKHsiE-2F93HPwT4L2sDhiR6r=
+ogHQD7H5L0BQR-2FagOugSXgucHOF6Sdtc6qNYCuhEcunfL1mzzMroCK0H8zegmst5TQIu8w-2B=
+vGo0phHcUUplkU2OOxFbOcI23QWFhS6kNkmH0Mgb6pjr4ZNXlGYs9f5fI6NvN7gWI7hRtr6jBzj=
+TuncruM1jAxyXc08jjbFWhgKTX-2FuSVDaWdb0Edig7mJMBfmUXY6EVjTJgVdvOlnon-2BVNhhH=
+jSSto29e9-2F3ioZuyDdgAgm1IW6uE2DB4RtbM8JzfnRbzg0xOPcYh-2FnfdJed8AA0-2FUC6Bo=
+O2u8faukXRGAsjI0m56ePQl56Dno7Pmhx9pajwg-2F1K4fz6ADYYPCnGtyrm6DAH5qPOubXFytv=
+5p2htFv-2B26AdA1ncO7vUEO1GXOgmXaFjrZYpC6oeQeA5wmgV9W2-2FN2XUl68PemDkhuPBbNw=
+Ik0GWFnrtf4qMfwtvw3CIeXUrqdauZSHbL638edu6pM4KqD2V3q8Mu9-2BtyR9jmNl5K6M0gWpQ=
+-2BMzRYZzafQ7kffLX9m-2FrY8Upj-2FAt7T4L3knxUrFBIaRE1edBaeH-2B6T6-2Bku54D7bug=
+ziAYpimKt6kjGsz42Hv02ICgJBgMMB-2F-2FlHnPii7groVQjQrxcrVEGCSgFxqhMuP2gbANud-=
+2BkqZdxdiSZcf-2FO-2FaQUl8lSD-2FgRTXifNlQvIFbFje8VdOd3emIGDopR4VYWsfp9qDacG"=
+ alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !import=
+ant;width:1px !important;border-width:0 !important;margin-top:0 !important;=
+margin-bottom:0 !important;margin-right:0 !important;margin-left:0 !importa=
+nt;padding-top:0 !important;padding-bottom:0 !important;padding-right:0 !im=
+portant;padding-left:0 !important;"/></body>
+</html>
+
+--e9b8efbd9c8594e3618d6fc1cdbd9d8741c285f5d4a458c8327d2373e9be--

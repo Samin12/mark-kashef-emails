@@ -1,0 +1,509 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:c17:b0:276:d788:7eda with SMTP id dh23csp1902073geb;
+        Sun, 28 Sep 2025 16:42:54 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IGX8UR+koUo0NeFe+M+I0aaGLnrSA6TtNr09V8wPGQR0Bcf/hKfi1yWiyBZoS8Cc09vauvl
+X-Received: by 2002:a6b:6818:0:b0:887:7723:3c72 with SMTP id ca18e2360f4ac-90152e9fa0emr1702653739f.8.1759102974705;
+        Sun, 28 Sep 2025 16:42:54 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1759102974; cv=none;
+        d=google.com; s=arc-20240605;
+        b=TttZoTn4D+KnVnoTeE+cy6veqbbhR9D3C8LEWw+hzQ7w4Pq/jtNrL2vrQqzDUEoFS4
+         V35w3V99HrEjlWQr13sfdZG1kwhKhjsyVM4ducEhdOx2i4eUkjZA64zVn1L4bzWMew/P
+         DJiUcaXBA/OLOydO2mFLiqUmnD/1Rcrbx14lhLFjmsXtyZqlODvQL+QypxgKUGxeB0Nb
+         RRQK109e1WsXYvoyucAV7BTkMOxMN/MSF0M2pMxfdYVpdVDuKmvGoc6Tb0uL979gnKEL
+         PSNFQJldxoX2cls2mIYfS8bWFw1Rt/EMy5viD1qkO/mW1Prym/hM7XGfod+TloYVnPlM
+         k0Fg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:list-unsubscribe-post:list-unsubscribe:subject:message-id
+         :mime-version:from:date:dkim-signature;
+        bh=npEI6/j8tHJoRXqjisDwDUbK/iuXfU4yTezX+N+A/ic=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=Q3SengLklPDclU2drykWY1Kn0cQB3E7Y1N2a99IGRp2N+feIW3FzPd8CGVa9BO/LcG
+         7bWaoXvFFrvAtH7PJctBpWcaftV4zLV+VctUriqaQxWe8f9oJqhsu3WaSA1ZHgtRuHT/
+         unEOKE4S3MGVQ3zeGyMlP67gLCbA9KWDKlhlX2+2HAIrQj03D+zy+F0tg/zoFIlhlQ7X
+         XOLZlS00EuHxXhK0gU9ffUE1zSUcyxbUzRU0KjFChlJRK6jB3C5vj2S294SsxNlztneE
+         sosuVEqqftvxav+Cc2FOmCtJkrSwTNu+uNawIvgU11G+QPUkkTSs51ROWMWeiASJffy5
+         zhsA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=eULodCD0;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 167.89.93.30 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+Return-Path: <bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com>
+Received: from o7.m.dripemail2.com (o7.m.dripemail2.com. [167.89.93.30])
+        by mx.google.com with ESMTPS id ca18e2360f4ac-903facb432esi1202281839f.64.2025.09.28.16.42.54
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 28 Sep 2025 16:42:54 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 167.89.93.30 as permitted sender) client-ip=167.89.93.30;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=eULodCD0;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 167.89.93.30 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=earlyaidopterscommunity.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=s1; bh=npEI6/j8tHJoRXqjisDwDUbK/iuXfU4yTezX+N+A/ic=;
+	b=eULodCD0WrXihGcj/CLNM7QYFjaExcNJJj/mzy14Izn04RPLjHZOrbx8Xk+GBrRsK4L8
+	DJAXomy19qDEEx2ZsSs4n2rw0EbAwHYFtv3Ke835e2URyU25i4K3Rnw0DolInqpQzIaUa3
+	RAgpmktNckNz1byxypnMAURUdYBn4YY72fJBR5I3OSOX0xM8i6AgCfLE1VCi/zBn1CA0Lk
+	XlQLdXzoC9wZB7vXw5CJhVamzjUJcCiEDu6NRGJiF1G8/mc8EgEfsACd9OFdODsiR9scpK
+	Cdjw+thxxbiqN8j1TcI9U2TqXI4Xrxp0tz0S/wjbONzAtTOsFbqlzVq4K8dwNK7A==
+Received: by recvd-85b768ccf6-sqlqb with SMTP id recvd-85b768ccf6-sqlqb-1-68D9C7FC-69
+	2025-09-28 23:42:52.979743534 +0000 UTC m=+10047487.986682350
+Received: from NTQ0OTM2MzI (unknown)
+	by geopod-ismtpd-34 (SG) with HTTP
+	id NsDCHIl8TfabPgIGKuwbaQ
+	Sun, 28 Sep 2025 23:42:52.969 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=42aad2c82ea8ee760262bb0e264c874d59bf13f8b61ae35144b2886467b1
+Date: Sun, 28 Sep 2025 23:36:22 +0000 (UTC)
+From: Mark Kashef <Mark@earlyaidopterscommunity.com>
+Mime-Version: 1.0
+Message-ID: <NsDCHIl8TfabPgIGKuwbaQ@geopod-ismtpd-34>
+Subject: [Day 27/30] Get perfect research in seconds
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3Aunsubscribe=40unsubscribe=2Edripemail3=2Ecom=3Fsubject=3DeyJhbGc?=
+ =?us-ascii?Q?iOiJIUzI1NiJ9=2EeyJhdWQiOiJtYWlsdG9fdW5zd?=
+ =?us-ascii?Q?WJzY3JpYmVfbGFtYmRhIiwiaXNzIjoibW9ub2xp?=
+ =?us-ascii?Q?dGgiLCJzdWIiOiJsaXN0X3Vuc3Vic2NyaWJlIiw?=
+ =?us-ascii?Q?iaWF0IjoxNzU5MTAyNTgyLCJuYmYiOjE3NTkxMD?=
+ =?us-ascii?Q?I1ODIsImFjY291bnRfcHVibGljX2lkIjoyNTkwO?=
+ =?us-ascii?Q?Dg0LCJzdWJzY3JpYmVyX3Rva2VuIjoiaW4yeHQx?=
+ =?us-ascii?Q?MXY2OWZ6ZnhwZjZodzciLCJkZWxpdmVyeV90b2t?=
+ =?us-ascii?Q?lbiI6ImdpZGxnYTRjNWFqdXphNmV5bm1tIn0=2ExN?=
+ =?us-ascii?Q?w8oIou2G1t0RqK-hcwrfojsrgXLngNnFRIsVccR?=
+ =?us-ascii?Q?e0=3E=2C=3Chttps=3A=2F=2Funsubscribe=2Edripemail3=2Ecom?=
+ =?us-ascii?Q?=3Fsubject=3DeyJhbGciOiJIUzI1NiJ9=2EeyJhdWQiO?=
+ =?us-ascii?Q?iJtYWlsdG9fdW5zdWJzY3JpYmVfbGFtYmRhIiwi?=
+ =?us-ascii?Q?aXNzIjoibW9ub2xpdGgiLCJzdWIiOiJsaXN0X3V?=
+ =?us-ascii?Q?uc3Vic2NyaWJlIiwiaWF0IjoxNzU5MTAyNTgyLC?=
+ =?us-ascii?Q?JuYmYiOjE3NTkxMDI1ODIsImFjY291bnRfcHVib?=
+ =?us-ascii?Q?GljX2lkIjoyNTkwODg0LCJzdWJzY3JpYmVyX3Rv?=
+ =?us-ascii?Q?a2VuIjoiaW4yeHQxMXY2OWZ6ZnhwZjZodzciLCJ?=
+ =?us-ascii?Q?kZWxpdmVyeV90b2tlbiI6ImdpZGxnYTRjNWFqdX?=
+ =?us-ascii?Q?phNmV5bm1tIn0=2ExNw8oIou2G1t0RqK-hcwrfojs?=
+ =?us-ascii?Q?rgXLngNnFRIsVccRe0=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Drip-SendingAccount: 2590884
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E6eBaPdxcfApVZPcAjiWHCtYY32+8GNb65B8Fs8nHquErO6NVFDA5xwBFC?=
+ =?us-ascii?Q?7s80Exk26gGvOHWkqW0TokIdneEAoyGTS=2Fa70fT?=
+ =?us-ascii?Q?eSbh=2Fr22T3R0=2FiCpEXxcIltbuIF+bC0q4I8C6rV?=
+ =?us-ascii?Q?WkuCOeXcZzSp2YGaSUE0C2T0slBDJFBdrjZ2zaP?=
+ =?us-ascii?Q?q5CGaPxIoLcVmEAQG4X6uLSYnJRVkB5a9TEmP7P?=
+ =?us-ascii?Q?6sOiSGKggB9AT63qmccHLwaIZlp4VumsvsnQ1Aj?= =?us-ascii?Q?tygl?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCAf2TSkkcsbWsXt?=
+ =?us-ascii?Q?+6pnbIhLKjo01NLcsC9mAsu49gp18pvticXUWU6?=
+ =?us-ascii?Q?VndfluKXUHhOZz4+eQTyYCtXrO2xPwmcT1NP71+?=
+ =?us-ascii?Q?gWW3ugnWZ2GLwxmOB6hDrVgghaz9oeGTcr6zM5G?=
+ =?us-ascii?Q?9LE2kiRPbjGiz1jfyOUJLe96qHbVxhI3eDNQIPI?=
+ =?us-ascii?Q?i9LPlLR5oVgqlvRjMONjSKeK1jkjWq7kcNNIZxM?=
+ =?us-ascii?Q?u6pqENvlMOeT5d6Z6u8WzUPf54Kic3qegZkJF6Y?=
+ =?us-ascii?Q?DqGyfCyMS2+Ri=2Fk6DxPRPsVW6026h6uBUbAZZ49?=
+ =?us-ascii?Q?ZFmO8e3ffBMuQVZ1GNsR2f8ZtFw7V0YhxEN52Av?=
+ =?us-ascii?Q?gILkwkHNWWUQyDtFZPg+138eYlo4LeTlRwfIkYG?=
+ =?us-ascii?Q?9dKRena9rJZPd95pOf3JHAECWFj+JLVM6ovqJa4?=
+ =?us-ascii?Q?spZGtId=2F1c5AJ=2FvEVSfon0RmcMNTehQpHuYcjqS?=
+ =?us-ascii?Q?2zUMPojaw2rRWtITW6FJA0XEdk7RpPzyefDXEwb?=
+ =?us-ascii?Q?JSpwcdJ9pagLsEqI9l1zhMyzXQOc1P6oYwrJanT?=
+ =?us-ascii?Q?1yXLrSgsgHxUO2XrH0Mu=2Fr+BuDeJ6xHTuFU4O6H?=
+ =?us-ascii?Q?L0PXWKLj2l1tbjfap3hkoCLi7yD9csoXHNCTBSB?=
+ =?us-ascii?Q?1NJqy2WMRt3EWE6DI0PFv31KnUa2SotnV34vyNy?=
+ =?us-ascii?Q?HlWh1sSL3l6j5Ioy4G4x7QC?=
+To: samin@aianswer.us
+X-Entity-ID: u001.1+i5zutebWrt+J7XS/YReg==
+
+--42aad2c82ea8ee760262bb0e264c874d59bf13f8b61ae35144b2886467b1
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=us-ascii
+Mime-Version: 1.0
+
+Hey there,
+
+Research doesn't have to drain your entire afternoon.
+I just posted how to reclaim hours of your day.=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MTAyOTcyLCJuYmYi=
+OjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnaWRsZ2E=
+0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhNGM1YWp1emE2ZXlubW0iLCJzZW5kX2F0Ij=
+oxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjY=
+XN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNv=
+bS93YXRjaD92PVQwWWRHVjEyODVVJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.9RXhmUYyI-=
+J6pPbsRhH2x7WPqWWBzF2jF6vUM_rVYZE )
+
+Every Google search becomes a rabbit hole...
+
+Click one link, need three more.
+
+Open tabs until your browser crashes.
+
+Spend 2 hours to answer one simple question.
+
+There's a better way that gives you back your time.
+
+AI search delivers the actual answer instead of more links to
+chase. Complete research in minutes, not hours.
+
+More time for work that actually moves your projects forward.
+
+See how it works ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQi=
+OiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU=
+5MTAyOTcyLCJuYmYiOjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcn=
+lfaWQiOiJnaWRsZ2E0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhNGM1YWp1emE2ZXlub=
+W0iLCJzZW5kX2F0IjoxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAsImVtYWlsYWJsZV90=
+eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmwiOiJodHRwczovL3d=
+3dy55b3V0dWJlLmNvbS93YXRjaD92PVQwWWRHVjEyODVVJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNm=
+h3NyJ9.9RXhmUYyI-J6pPbsRhH2x7WPqWWBzF2jF6vUM_rVYZE )
+
+Stop losing afternoons to search rabbit holes.
+
+Mark
+
+P.S. I made everything dead simple. Templates, instructions, the
+works. All free in my Early AI Adopters community. Zero coding
+required. Join here. ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJh=
+dWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0Ijo=
+xNzU5MTAyOTcyLCJuYmYiOjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaX=
+ZlcnlfaWQiOiJnaWRsZ2E0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhNGM1YWp1emE2Z=
+XlubW0iLCJzZW5kX2F0IjoxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAsImVtYWlsYWJs=
+ZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmwiOiJodHRwczo=
+vL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In=
+0.-XppUHLXbr2ocOvjTxvQ_LOYWjQWD-_On5RQBhsnagw )
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want o=
+ut of
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zU5MTAyOTcyLCJuYmYiOjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiJnaWRsZ2E0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhNGM1YWp1emE2ZXl=
+ubW0iLCJzZW5kX2F0IjoxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAsImVtYWlsYWJsZV=
+90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmwiOiJodHRwczovL=
+3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_=
+ZD1naWRsZ2E0YzVhanV6YTZleW5tbSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ=
+4cGY2aHc3In0.oun6MLqgYYKLK80qRdWKN6Xlpg0paVx6YDebrw0r3vM">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+
+--42aad2c82ea8ee760262bb0e264c874d59bf13f8b61ae35144b2886467b1
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=iso-8859-1
+Mime-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+
+<style>img {
+max-width: 100%; margin-bottom: 14px;
+}
+body {
+background-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-ad=
+just: none; width: 100% !important; height: 100%; line-height: 1.6;
+}
+.ExternalClass {
+width: 100%;
+}
+.ExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+a:visited {
+color: purple !important;
+}
+a:hover {
+color: #e2911a !important;
+}
+a:active {
+color: #0d3d62 !important;
+}
+.cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+</style></head>
+<body style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.6; ba=
+ckground-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: none; width: 100% !important; height: 100%;' bgcolor=3D"#ffffff">
+<!--[if mso 16]>
+    <style type=3D"text/css">
+        a{
+            text-decoration:none !important;
+        }
+    </style>
+<![endif]-->
+
+<table class=3D"body-wrap" style=3D'font-family: "Helvetica Neue", "Helveti=
+ca", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px;=
+ line-height: 1.5; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background=
+-color: #ffffff; width: 100%;' bgcolor=3D"#ffffff">
+  <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+    <td class=3D"container" style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; vertical-align: top; display: block !important; max-wid=
+th: 600px !important; overflow: visible; clear: both !important; margin: 0;=
+' valign=3D"top">
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table class=3D"main" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"main-content" style=3D"font-family: 'Helvetica Neu=
+e', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5; vertical-align: top; color: #222222; padding: 25px;" =
+valign=3D"top">
+              Hey there,<br style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica=
+", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; l=
+ine-height: 1.5;'>Research doesn't have to drain your entire afternoon.<br =
+style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans=
+-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br dat=
+a-pasted=3D"true" style=3D'font-family: "Helvetica Neue", "Helvetica", Helv=
+etica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-hei=
+ght: 1.5;'><strong style=3D'font-family: "Helvetica Neue", "Helvetica", Hel=
+vetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-he=
+ight: 1.5; font-weight: bold;'><u style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5;'><a href=3D"https://t.dripemail2.com/c/eyJhbGciOi=
+JIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9s=
+aW5rIiwiaWF0IjoxNzU5MTAyOTcyLCJuYmYiOjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTk=
+wODg0IiwiZGVsaXZlcnlfaWQiOiJnaWRsZ2E0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbG=
+dhNGM1YWp1emE2ZXlubW0iLCJzZW5kX2F0IjoxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0M=
+jAsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1=
+cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVQwWWRHVjEyODVVJl9fcz1pbjJ=
+4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2=
+FtcGFpZ249JTVCRGF5KzI3JTJGMzAlNUQrR2V0K3BlcmZlY3QrcmVzZWFyY2graW4rc2Vjb25kc=
+yJ9.KUrdJoiakS75bi6gTs5vMkm_08hlvoCa-LpMkpSVCfo" target=3D"_blank" style=3D=
+'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; =
+box-sizing: border-box; font-size: 14px; line-height: 1.5; color: #4477bd; =
+text-decoration: underline;'><strong style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5; font-weight: bold;'><u style=3D'font-family: "=
+Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bor=
+der-box; font-size: 14px; line-height: 1.5;'>I just posted how to reclaim h=
+ours of your day.</u></strong></a></u></strong><br style=3D'font-family: "H=
+elvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bord=
+er-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helv=
+etica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-=
+box; font-size: 14px; line-height: 1.5;'>Every Google search becomes a rabb=
+it hole...<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, =
+Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.=
+5;'>Click one link, need three more.=A0<br style=3D'font-family: "Helvetica=
+ Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; =
+font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Ne=
+ue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; fon=
+t-size: 14px; line-height: 1.5;'>Open tabs until your browser crashes.=A0<b=
+r style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sa=
+ns-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br s=
+tyle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-=
+serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Spend 2 =
+hours to answer one simple question.<br style=3D'font-family: "Helvetica Ne=
+ue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; fon=
+t-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5;'>There's a better way that gives you back your=
+ time.<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, A=
+rial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5=
+;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>=
+AI search delivers the actual answer instead of more links to chase. Comple=
+te research in minutes, not hours.<br style=3D'font-family: "Helvetica Neue=
+", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-=
+size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", =
+"Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-siz=
+e: 14px; line-height: 1.5;'>More time for work that actually moves your pro=
+jects forward.<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helv=
+etica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-hei=
+ght: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helveti=
+ca, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height=
+: 1.5;'><strong style=3D'font-family: "Helvetica Neue", "Helvetica", Helvet=
+ica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-heigh=
+t: 1.5; font-weight: bold;'><u style=3D'font-family: "Helvetica Neue", "Hel=
+vetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 1=
+4px; line-height: 1.5;'><a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIU=
+zI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5=
+rIiwiaWF0IjoxNzU5MTAyOTcyLCJuYmYiOjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTkwOD=
+g0IiwiZGVsaXZlcnlfaWQiOiJnaWRsZ2E0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhN=
+GM1YWp1emE2ZXlubW0iLCJzZW5kX2F0IjoxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAs=
+ImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmw=
+iOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVQwWWRHVjEyODVVJl9fcz1pbjJ4dD=
+ExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2Ftc=
+GFpZ249JTVCRGF5KzI3JTJGMzAlNUQrR2V0K3BlcmZlY3QrcmVzZWFyY2graW4rc2Vjb25kcyJ9=
+.KUrdJoiakS75bi6gTs5vMkm_08hlvoCa-LpMkpSVCfo" target=3D"_blank" style=3D'fo=
+nt-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box=
+-sizing: border-box; font-size: 14px; line-height: 1.5; color: #4477bd; tex=
+t-decoration: underline;'><strong style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5; font-weight: bold;'><u style=3D'font-family: "Hel=
+vetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border=
+-box; font-size: 14px; line-height: 1.5;'>See how it works</u></strong></a>=
+</u></strong><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helve=
+tica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-heig=
+ht: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>Stop losing afternoons to search rabbit holes.<br style=3D'font-fami=
+ly: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing=
+: border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family:=
+ "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: b=
+order-box; font-size: 14px; line-height: 1.5;'>Mark<br style=3D'font-family=
+: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: =
+border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "=
+Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bor=
+der-box; font-size: 14px; line-height: 1.5;'>P.S. I made everything dead si=
+mple. Templates, instructions, the works. <strong style=3D'font-family: "He=
+lvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: borde=
+r-box; font-size: 14px; line-height: 1.5; font-weight: bold;'><u style=3D'f=
+ont-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; bo=
+x-sizing: border-box; font-size: 14px; line-height: 1.5;'><a href=3D"https:=
+//t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb=
+25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MTAyOTcyLCJuYmYiOjE3NTkx=
+MDI5NzIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJnaWRsZ2E0YzVhanV=
+6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhNGM1YWp1emE2ZXlubW0iLCJzZW5kX2F0IjoxNzU5MT=
+AyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZ=
+W1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlh=
+aWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWV=
+kaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj0lNUJEYXkrMjclMkYzMCU1RCtHZXQrcGVyZmVjdCtyZX=
+NlYXJjaCtpbitzZWNvbmRzIn0.i7_SX1t_dICOCpzF6TSCrp_HwwOcsX1PPWfMDmkwyMU" targ=
+et=3D"_blank" style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5; color: #4477bd; text-decoration: underline;'><strong style=3D'font-fa=
+mily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizi=
+ng: border-box; font-size: 14px; line-height: 1.5; font-weight: bold;'><u s=
+tyle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-=
+serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>All free=
+ in my Early AI Adopters community. Zero coding required. Join here.</u></s=
+trong></a></u></strong>
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D'=
+font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; b=
+ox-sizing: border-box; font-size: 14px; line-height: 1.5; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"footer-content" style=3D"font-family: 'Helvetica N=
+eue', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; vertical-align: top; width: 100%; clear: both; colo=
+r: #777; border-top-width: 1px; border-top-color: #d0d0d0; border-top-style=
+: solid; padding: 25px;" valign=3D"top">
+              To make sure you keep getting these emails, please add Mark@e=
+arlyaidopterscommunity.com to your address book or allow list. Want out of =
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zU5MTAyOTcyLCJuYmYiOjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiJnaWRsZ2E0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhNGM1YWp1emE2ZXl=
+ubW0iLCJzZW5kX2F0IjoxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAsImVtYWlsYWJsZV=
+90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmwiOiJodHRwczovL=
+3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_=
+ZD1naWRsZ2E0YzVhanV6YTZleW5tbSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ=
+4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj0lNU=
+JEYXkrMjclMkYzMCU1RCtHZXQrcGVyZmVjdCtyZXNlYXJjaCtpbitzZWNvbmRzIn0._Pg3GzFmi=
+Jrp80VAy4T_5WXH_FgofFKZpai_Yh4u2Z8" style=3D'font-family: "Helvetica Neue",=
+ "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-si=
+ze: 14px; line-height: 1.5; color: #4477bd; text-decoration: underline;'>Un=
+subscribe</a>.
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+    </td>
+  </tr>
+</table>
+<a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRv=
+dXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzU5MTAyOTc=
+yLCJuYmYiOjE3NTkxMDI5NzIsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOi=
+JnaWRsZ2E0YzVhanV6YTZleW5tbSIsInRva2VuIjoiZ2lkbGdhNGM1YWp1emE2ZXlubW0iLCJzZ=
+W5kX2F0IjoxNzU5MTAyNTgyLCJlbWFpbF9pZCI6MTExMDA0MjAsImVtYWlsYWJsZV90eXBlIjoi=
+QnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NDQ1MTA0LCJ1cmwiOiJodHRwczovL2dldGRyaXA=
+uY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.ZkmXzwCM1ybzfLv5BuRaTXVHMq6xOeS=
+OYCdxgUYCEGY" style=3D'display: none; font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; color: #4477bd; text-decoration: underline;' aria-hidd=
+en=3D"true">Click Me</a><img src=3D"https://u54493632.ct.sendgrid.net/wf/op=
+en?upn=3Du001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2=
+Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0Br=
+NKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zuVV5Cum57=
+PKrpRa43ORwrS2NGko7PueEQWFE9U2gMSMBfwjzl5nACZmCnsQaYnrdlTGzLa5givteU0u5E3oL=
+fHnkxNSypAkiv2U3r8cc1TXz5JsUiZem3XrJMAIe2Nu9Jz3U6ipjQB5NY0yhllKpp9V-2FvzeF3=
+7veDKesBwPIfc6cuAI-2BvCfaGJOYn81y8zcoLHBaOd-2BP81fRLQuFUgz3LFJJpiUvF26kG8mX=
+SwFdofO-2B9hwEf5GC2y9hl-2B2NEMAJtOyURabjchhFfuydTfvwIoIbs0momD2QlHgJGjM6SOQ=
+CYuZBrvW6bbyKywLh1ofLFC2H27dzMrXIQKGgO0erEOlLX2epi26M1qC2DjNi5plXYSd9M3IsOZ=
+J8qdni-2BfSFUDAuH0UD6zNPKToLcEPF3E-2Bx-2BC94q1VD9otXuaSYWc9APX5ZU91w7ZLAX98=
+iElOlxqy9Zg0EmZfeMMO-2FtJYlLzzAquixy45piC0xuLWwYzNJbc-2Fm1UJ0kczjTclVNDazXl=
+iRbyVkjQppwBoj3YwuCXokgpbe4KHBp5MaRulnSbYMGH4b4-2FyljTU390O2a2WrtPv1Qa399Zw=
+BQ5z3hlFBcy1TojOl30PsrDeeFiP4A-2BV0j1oaCIQWepkz8v2CCqGiyHan0UFnpKNMznUwLHhR=
+GQ3lHiMUjOx-2FupSm4FQOmU4-3D" alt=3D"" width=3D"1" height=3D"1" border=3D"0=
+" style=3D"height:1px !important;width:1px !important;border-width:0 !impor=
+tant;margin-top:0 !important;margin-bottom:0 !important;margin-right:0 !imp=
+ortant;margin-left:0 !important;padding-top:0 !important;padding-bottom:0 !=
+important;padding-right:0 !important;padding-left:0 !important;"/></body>
+</html>
+
+--42aad2c82ea8ee760262bb0e264c874d59bf13f8b61ae35144b2886467b1--

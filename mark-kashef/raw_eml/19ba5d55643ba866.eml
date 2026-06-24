@@ -1,0 +1,1247 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:14a8:b0:2ed:89a0:eadd with SMTP id bw40csp1991732geb;
+        Fri, 9 Jan 2026 18:56:21 -0800 (PST)
+X-Received: by 2002:a05:600c:4703:b0:475:e007:baf1 with SMTP id 5b1f17b1804b1-47d84b49e27mr115228475e9.34.1768013780788;
+        Fri, 09 Jan 2026 18:56:20 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1768013780; cv=none;
+        d=google.com; s=arc-20240605;
+        b=PdSiojnMBHrkmI4vzLjvjZw+vJgw8ciaCwmrk1KwrJXmBwSO8Ts8RMqDcY10JKwirm
+         o0fVCwZzIxK3R5IkKO7kUmu/oQXZPS0c92rEL/6W80GHxrtLuKFZeLu4CTxa6j35eIZh
+         tpIfUnrzqmevd5HcO4W1JT/GPzNYAIr/qhq7yzlQtPBVBDnSqkSKvrRjBtomMl1wgpq6
+         mCVi8Gh0mo/X7dlPYcm9j33IxQxkfYZh+1UZxBnzmmgq49WdPLVd4sUEORiXYFaWnV7a
+         +1iBSLTa6lD7GpQNy7lK0OkdoLdmLtdjG2IGrhdKaM/nlNJDptZb0mIn/683pDbuvVHN
+         QFXA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:from:subject:date:message-id:sender:reply-to:mime-version
+         :dkim-signature:dkim-signature;
+        bh=OKqgV/iroRpSxGGwV7CZnfneizM1FrQu3I8rv6psDCk=;
+        fh=8F7fca6hErcp5nv8DWE04qb8R4RmqrJ8TcJ9f4nCBKI=;
+        b=kB+SM3f3oRaquexi3adsQii7xOw5WQbivKJXCncl/5G2K7x0XLWz5gXJQYkRnkL6t4
+         QLCAUo4v1aI4tZFhOllEn2UEWh6bxigiFDrSKwPw231RzHDRxuAxApo38AvdYHkOh+8S
+         93FBrnPI1toSsQWVjDWwO/yaMwswe4PR9sDCf2v3ckG7tIq2rtr6Fq6cZgIBKEhcUzQt
+         QemKNSm6EFuP5MoA8CbgjAaQG+gf8jYbaflCr/SMfDpmunBiyZEMaqouBpf3hoNHcVAX
+         KMeH64ihYKljs56iSS1f0yTLw4nRp6bMxSnwV05mAJpFUZ8eZuSHDeLXvgA9tqdBYHWy
+         qftw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@google.com header.s=20230601 header.b=ABkqJEPl;
+       dkim=pass header.i=@promptadvisers.com header.s=google header.b="KWPD/Biu";
+       spf=pass (google.com: domain of mark@promptadvisers.com designates 209.85.220.73 as permitted sender) smtp.mailfrom=mark@promptadvisers.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=promptadvisers.com;
+       dara=neutral header.i=@aianswer.us
+Return-Path: <mark@promptadvisers.com>
+Received: from mail-sor-f73.google.com (mail-sor-f73.google.com. [209.85.220.73])
+        by mx.google.com with SMTPS id 5b1f17b1804b1-47d7f61384esor14519745e9.15.2026.01.09.18.56.20
+        for <samin@aianswer.us>
+        (Google Transport Security);
+        Fri, 09 Jan 2026 18:56:20 -0800 (PST)
+Received-SPF: pass (google.com: domain of mark@promptadvisers.com designates 209.85.220.73 as permitted sender) client-ip=209.85.220.73;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@google.com header.s=20230601 header.b=ABkqJEPl;
+       dkim=pass header.i=@promptadvisers.com header.s=google header.b="KWPD/Biu";
+       spf=pass (google.com: domain of mark@promptadvisers.com designates 209.85.220.73 as permitted sender) smtp.mailfrom=mark@promptadvisers.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=promptadvisers.com;
+       dara=neutral header.i=@aianswer.us
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=google.com; s=20230601; t=1768013780; x=1768618580; darn=aianswer.us;
+        h=to:from:subject:date:message-id:sender:reply-to:mime-version:from
+         :to:cc:subject:date:message-id:reply-to;
+        bh=OKqgV/iroRpSxGGwV7CZnfneizM1FrQu3I8rv6psDCk=;
+        b=ABkqJEPllCiubRn+JC5zLe8yEMlEcqgICBLT4P4+HHS5LpFQnbuHJY1aZJ3UI674k/
+         6ovfnBJmY3w7d8HD0/AIShDcUz4Mxb4ozP2mXN6ufAZbUScdl8UBxXNEwTN4kJ3jeXAw
+         yjTFf0vEhS1ZZJhIEE5EM/+3qJMRxosz9hbGsdmyRDOomfRTOrcPXbCl+wzqqg1DecwS
+         BIqY4WK4J/WCOK0o+AXaEeDonUj4TbMNVQ7LIkL+Q6c8sc2y50MlqUY3RBnJTWb094EF
+         QCr5BlPyVv4AtNwqrWwPfJ9k+9bo+jTy653DZVZypSIE1On8xB+QLEAcbptberaxU6A5
+         73Mg==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=promptadvisers.com; s=google; t=1768013780; x=1768618580; darn=aianswer.us;
+        h=to:from:subject:date:message-id:sender:reply-to:mime-version:from
+         :to:cc:subject:date:message-id:reply-to;
+        bh=OKqgV/iroRpSxGGwV7CZnfneizM1FrQu3I8rv6psDCk=;
+        b=KWPD/Biu1gj58S0IOrXe8w34Mkx1a1Ly7vLCmBOThLE2lAtntpV+8pgRJ2MdzPvGOi
+         oJCpsOnLzClHdMn9iEnFdVAd2EBCf/IPuXw8iO9DN36aPiai21rwpsBQAZx61J/dIFyX
+         w/F+xSF6RKcwZOouuY3dQre+SM4QdfAJybyo9th/BoEF+mNQ/9bUhLhdd4pVuQMha0tc
+         TLSpnXAGKlk2LeJKNwD0xdlGsQUtaZQUg7hIyLkX2BwYry/SXd4ArLAA8hlBPbpSkwFi
+         xQl593GN5Kv+aspdYbOOfIyb6l8MImlrJAjUITKRBmq7m9AYLZy4UAi/LoIfg3IPBXU6
+         y4Dw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1768013780; x=1768618580;
+        h=to:from:subject:date:message-id:sender:reply-to:mime-version
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=OKqgV/iroRpSxGGwV7CZnfneizM1FrQu3I8rv6psDCk=;
+        b=LtxzWuXk/J9jQsJzpzIAALDPrfBJw3y/D/jq8DVSHBB5Iv/HIFMYz/0gCqi9tqaok7
+         gDSqbzIAcsVY88+Qw6tvcm8YQzAvs9WHC15AE9Z49E80lYhS3RMzLv7ULAhz8mGX9njB
+         SjR2G8DKwcwVEkt8xIS58q+RnyE6rPUb+Vec7lZc5pKl+dF/sht7ZPnj+yYhvFWHzzDs
+         vkKGC9oYLqHAOdQJGm/rlcx13Pujwc3pwFQ4Jb+B/49CqprHZgzFrakLSd0s7dqrFm6U
+         Uif9JyuKx49vuE3G7rdpSIOJ/wbpYQnsm/JT0WZX71tV9bZbpjYKyynkHwCehHdj2qwv
+         gaxA==
+X-Gm-Message-State: AOJu0YyGRZYpL5yzNeJEoPLMt5HZyzbw3t7iF9EDRPGLec73X/jSCUjp
+	y/R5ej0WAcZLSd7/aWYeQ4124mbiaQnMv0U5Ajbq4Tw2G8EyaUGDDrpuC6eA68FSW2d9ZAL/uXH
+	IypicLQJzUfy0l/SvN757LFSgRGKATptqDduNRSZlC6bMwSVWCN4B/Q==
+X-Google-Smtp-Source: AGHT+IF1gKRrWb3xi7minG6Ohn/KyTQIpE2jVwaAQdWcR6HJbk5aRa90/BTMcxQiphN1+A7dA0znvWukq758I5CgsOvp
+MIME-Version: 1.0
+X-Received: by 2002:a05:600c:8b6d:b0:47a:814c:eea1 with SMTP id
+ 5b1f17b1804b1-47d84b4a7b4mr137976465e9.35.1768013780201; Fri, 09 Jan 2026
+ 18:56:20 -0800 (PST)
+Reply-To: Mark Kashef <mark@promptadvisers.com>
+Sender: Google Calendar <calendar-notification@google.com>
+Message-ID: <calendar-46f21787-381a-43ac-b1c5-a83950a18076@google.com>
+Date: Sat, 10 Jan 2026 02:56:20 +0000
+Subject: Updated invitation: AI Mafia (recurring) @ Weekly from 3pm to 4pm on
+ Wednesday from Wed Jan 7 to Tue Jan 13 (EST) (samin@aianswer.us)
+From: Mark Kashef <mark@promptadvisers.com>
+To: samin@aianswer.us, Shaz Mathew <shaz@attractai.io>, 
+	Emil Faschang <emil@omnifusion.ai>, jannis@integraticus.com, 
+	Brock Mesarich <brockmesarich@gmail.com>, Serdar Bisi <serdar@omnifusion.ai>, 
+	riccardo@upliftedconsulting.com, liam@morningside.ai, 
+	"Taha E.H" <team@allmyte.com>, Samin Yasar <samin.yasar12@gmail.com>, 
+	Dave Ebbelaar <dave@datalumina.com>, Akil Wade <akilwadebusiness@gmail.com>, 
+	Bo Sar <bohdan@bosar.agency>, riccardobcontarini@gmail.com, 
+	tyler@automationunlocked.co, riccardo@martes-ai.com, 
+	Taha El Harti <taha@promptadvisers.com>, nick@leftclick.ai, jack@aiautomationswithjack.com, 
+	henryk@lunarisai.com, nate@truehorizon.ai, adam@apgsoftware.com, 
+	sirioberati@gmail.com, albert@shiney.ai, tyler@fridaylabs.com, 
+	nateherk@uppitai.com
+Content-Type: multipart/mixed; boundary="00000000000053bf880647ffc9f1"
+
+--00000000000053bf880647ffc9f1
+Content-Type: multipart/alternative; boundary="00000000000053bf870647ffc9ef"
+
+--00000000000053bf870647ffc9ef
+Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+Content-Transfer-Encoding: base64
+
+VGhpcyBldmVudCBoYXMgYmVlbiB1cGRhdGVkDQpDaGFuZ2VkOiB0aW1lDQoNCg0KQUkgTWFmaWEg
+KHJlY3VycmluZykNCldlZWtseSBmcm9tIDNwbSB0byA0cG0gb24gV2VkbmVzZGF5IGZyb20gV2Vk
+bmVzZGF5IEphbiA3IHRvIFR1ZXNkYXkgSmFuIDEzDQpFYXN0ZXJuIFRpbWUgLSBOZXcgWW9yaw0K
+DQpKb2luIHdpdGggR29vZ2xlIE1lZXQNCmh0dHBzOi8vbWVldC5nb29nbGUuY29tL29yZS1tb3Vy
+LW1hcz9ocz0yMjQNCg0KDQoJDQpKb2luIGJ5IHBob25lDQooQ0EpICsxIDIyNi0yMTQtODIwNw0K
+UElOOiAzNzYyOTY4MzkNCg0KTW9yZSBwaG9uZSBudW1iZXJzDQpodHRwczovL3RlbC5tZWV0L29y
+ZS1tb3VyLW1hcz9waW49MTA2OTMzMjg4MjkyMCZocz0wDQoNCg0KT3JnYW5pemVyDQpNYXJrIEth
+c2hlZg0KbWFya0Bwcm9tcHRhZHZpc2Vycy5jb20NCg0KR3Vlc3RzDQpNYXJrIEthc2hlZiAtIG9y
+Z2FuaXplcg0KU2hheiBNYXRoZXcNCkVtaWwgRmFzY2hhbmcNCmphbm5pc0BpbnRlZ3JhdGljdXMu
+Y29tDQpzYW1pbkBhaWFuc3dlci51cw0KQnJvY2sgTWVzYXJpY2gNClNlcmRhciBCaXNpDQpyaWNj
+YXJkb0B1cGxpZnRlZGNvbnN1bHRpbmcuY29tDQpsaWFtQG1vcm5pbmdzaWRlLmFpDQpUYWhhIEUu
+SA0KU2FtaW4gWWFzYXINCkRhdmUgRWJiZWxhYXINCkFraWwgV2FkZQ0KQm8gU2FyDQpyaWNjYXJk
+b2Jjb250YXJpbmlAZ21haWwuY29tDQp0eWxlckBhdXRvbWF0aW9udW5sb2NrZWQuY28NCnJpY2Nh
+cmRvQG1hcnRlcy1haS5jb20NClRhaGEgRWwgSGFydGkNCm5pY2tAbGVmdGNsaWNrLmFpDQpqYWNr
+QGFpYXV0b21hdGlvbnN3aXRoamFjay5jb20NCmhlbnJ5a0BsdW5hcmlzYWkuY29tDQpuYXRlQHRy
+dWVob3Jpem9uLmFpDQphZGFtQGFwZ3NvZnR3YXJlLmNvbQ0Kc2lyaW9iZXJhdGlAZ21haWwuY29t
+DQphbGJlcnRAc2hpbmV5LmFpDQp0eWxlckBmcmlkYXlsYWJzLmNvbQ0KbmF0ZWhlcmtAdXBwaXRh
+aS5jb20NClZpZXcgYWxsIGd1ZXN0IGluZm8gIA0KaHR0cHM6Ly9jYWxlbmRhci5nb29nbGUuY29t
+L2NhbGVuZGFyL2V2ZW50P2FjdGlvbj1WSUVXJmVpZD1kWE0zZFdOaE0zUTJNV2x6Tm1odU56UjFk
+bUp5Y0dFemMySmZVakl3TWpZd01UQTNWREl3TURBd01DQnpZVzFwYmtCaGFXRnVjM2RsY2k1MWN3
+JnRvaz1Nak1qYldGeWEwQndjbTl0Y0hSaFpIWnBjMlZ5Y3k1amIyMDRaVFU0TkRRd05EYzJPVFkw
+TVdKa1lqZGhPVE00WTJWbFpERXhZVFF3T1RCak5HUmxNRGN6JmN0ej1BbWVyaWNhJTJGTmV3X1lv
+cmsmaGw9ZW4mZXM9MQ0KDQpSZXBseSBmb3Igc2FtaW5AYWlhbnN3ZXIudXMgYW5kIHZpZXcgbW9y
+ZSBkZXRhaWxzICANCmh0dHBzOi8vY2FsZW5kYXIuZ29vZ2xlLmNvbS9jYWxlbmRhci9ldmVudD9h
+Y3Rpb249VklFVyZlaWQ9ZFhNM2RXTmhNM1EyTVdsek5taHVOelIxZG1KeWNHRXpjMkpmVWpJd01q
+WXdNVEEzVkRJd01EQXdNQ0J6WVcxcGJrQmhhV0Z1YzNkbGNpNTFjdyZ0b2s9TWpNamJXRnlhMEJ3
+Y205dGNIUmhaSFpwYzJWeWN5NWpiMjA0WlRVNE5EUXdORGMyT1RZME1XSmtZamRoT1RNNFkyVmxa
+REV4WVRRd09UQmpOR1JsTURjeiZjdHo9QW1lcmljYSUyRk5ld19Zb3JrJmhsPWVuJmVzPTENCllv
+dXIgYXR0ZW5kYW5jZSBpcyBvcHRpb25hbC4NCg0Kfn4vL35+DQpJbnZpdGF0aW9uIGZyb20gR29v
+Z2xlIENhbGVuZGFyOiBodHRwczovL2NhbGVuZGFyLmdvb2dsZS5jb20vY2FsZW5kYXIvDQoNCllv
+dSBhcmUgcmVjZWl2aW5nIHRoaXMgZW1haWwgYmVjYXVzZSB5b3UgYXJlIHN1YnNjcmliZWQgdG8g
+Y2FsZW5kYXIgIA0Kbm90aWZpY2F0aW9ucy4gVG8gc3RvcCByZWNlaXZpbmcgdGhlc2UgZW1haWxz
+LCBnbyB0byAgDQpodHRwczovL2NhbGVuZGFyLmdvb2dsZS5jb20vY2FsZW5kYXIvci9zZXR0aW5n
+cywgc2VsZWN0IHRoaXMgY2FsZW5kYXIsIGFuZCAgDQpjaGFuZ2UgIk90aGVyIG5vdGlmaWNhdGlv
+bnMiLg0KDQpGb3J3YXJkaW5nIHRoaXMgaW52aXRhdGlvbiBjb3VsZCBhbGxvdyBhbnkgcmVjaXBp
+ZW50IHRvIHNlbmQgYSByZXNwb25zZSB0byAgDQp0aGUgb3JnYW5pemVyLCBiZSBhZGRlZCB0byB0
+aGUgZ3Vlc3QgbGlzdCwgaW52aXRlIG90aGVycyByZWdhcmRsZXNzIG9mICANCnRoZWlyIG93biBp
+bnZpdGF0aW9uIHN0YXR1cywgb3IgbW9kaWZ5IHlvdXIgUlNWUC4NCg0KTGVhcm4gbW9yZSBodHRw
+czovL3N1cHBvcnQuZ29vZ2xlLmNvbS9jYWxlbmRhci9hbnN3ZXIvMzcxMzUjZm9yd2FyZGluZw0K
+--00000000000053bf870647ffc9ef
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html><html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:=
+schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:offi=
+ce"><head><title></title><!--[if !mso]><meta http-equiv=3D"X-UA-Compatible"=
+ content=3D"IE=3Dedge"><![endif]--><meta http-equiv=3D"Content-Type" conten=
+t=3D"text/html; charset=3DUTF-8"><meta name=3D"viewport" content=3D"width=
+=3Ddevice-width,initial-scale=3D1"><meta name=3D"color-scheme" content=3D"l=
+ight dark"><meta name=3D"supported-color-schemes" content=3D"light dark">
+    <style>
+      body, html {
+        font-family: Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        -webkit-font-smoothing: antialiased;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+
+      #outlook a {
+        padding: 0;
+      }
+
+      .ReadMsgBody {
+        width: 100%;
+      }
+
+      .ExternalClass {
+        width: 100%;
+      }
+
+      .ExternalClass * {
+        line-height: 100%;
+      }
+
+      table,
+      td {
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+
+      img {
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+      }
+
+      p {
+        display: block;
+        margin: 13px 0;
+      }
+    </style>
+    <!--[if !mso]><!-->
+    <style>
+      @media only screen and (max-width:580px) {
+        @-ms-viewport {
+          width: 320px;
+        }
+
+        @viewport {
+          width: 320px;
+        }
+      }
+    </style>
+    <!--<![endif]-->
+    <!--[if mso]>
+          <xml>
+          <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+          </o:OfficeDocumentSettings>
+          </xml>
+          <![endif]-->
+    <!--[if lte mso 11]>
+          <style>
+            .outlook-group-fix { width:100% !important; }
+          </style>
+    <![endif]-->
+
+    <!--[if !mso]><!-- -->
+  <style>body, html {font-family:Roboto,Helvetica,Arial,sans-serif;}@font-f=
+ace {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  src: url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUA=
+MQXC89YmC2DPNWubEbVmUiA8.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: normal;
+  src: url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUA=
+MQXC89YmC2DPNWub2bVmUiA8.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  src: url(//fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUA=
+MQXC89YmC2DPNWuYjalmUiA8.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Material Icons Extended';
+  font-style: normal;
+  font-weight: 400;
+  src: url(//fonts.gstatic.com/s/materialiconsextended/v154/kJEjBvgX7BgnkSr=
+UwT8UnLVc38YydejYY-oE_LvM.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Google Material Icons';
+  font-style: normal;
+  font-weight: 400;
+  src: url(//fonts.gstatic.com/s/googlematerialicons/v144/Gw6kwdfw6UnXLJCcm=
+afZyFRXb3BL9rvi0QZG3g.otf) format('opentype');
+}
+
+.google-material-icons {
+  font-family: 'Google Material Icons';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+}
+@font-face {
+  font-family: 'Google Material Icons Filled';
+  font-style: normal;
+  font-weight: 400;
+  src: url(//fonts.gstatic.com/s/googlematerialiconsfilled/v118/WWXFlimHYg6=
+HKI3TavMkbKdhBmDvgach8TVpeGsuueSZJH4.otf) format('opentype');
+}
+
+.google-material-icons-filled {
+  font-family: 'Google Material Icons Filled';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+}
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url(//fonts.gstatic.com/s/googlesans/v14/4UaGrENHsxJlGDuGo1OIlL3Owps=
+.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: url(//fonts.gstatic.com/s/googlesans/v14/4UabrENHsxJlGDuGo1OIlLU94Yt=
+zCwM.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url(//fonts.gstatic.com/s/googlesans/v14/4UabrENHsxJlGDuGo1OIlLV154t=
+zCwM.ttf) format('truetype');
+}
+</style><!--<![endif]-->
+      <style>
+        .body-container {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+      </style>
+ =20
+      <style>
+        u+.body .body-container,
+        body[data-outlook-cycle] .body-container,
+        #MessageViewBody .body-container {
+          padding-left: 0;
+          padding-right: 0;
+        }
+      </style>
+ =20
+    <style>
+      @media only screen and (min-width:580px) {
+        .column-per-37 {
+          width: 37% !important;
+          max-width: 37%;
+        }
+
+        .column-per-63 {
+          width: 63% !important;
+          max-width: 63%;
+        }
+      }
+    </style>
+ =20
+    <style>
+      .appointment-buttons th {
+        display: block;
+        clear: both;
+        float: left;
+        margin-top: 12px;
+      }
+
+      .appointment-buttons th a {
+        float: left;
+      }
+
+      #MessageViewBody .appointment-buttons th {
+       margin-top: 24px;
+      }
+    </style>
+ =20
+    <style>
+      @media only screen and (max-width:580px) {
+        table.full-width-mobile {
+          width: 100% !important;
+        }
+
+        td.full-width-mobile {
+          width: auto !important;
+        }
+      }
+    </style>
+    <style>
+      .main-container-inner,
+      .info-bar-inner {
+        padding: 12px 16px !important;
+      }
+
+      .main-column-table-ltr {
+        padding-right: 0 !important;
+      }
+
+      .main-column-table-rtl {
+        padding-left: 0 !important;
+      }
+
+      @media only screen and (min-width:580px) {
+        .main-container-inner {
+          padding: 24px 32px !important;
+        }
+
+        .info-bar-inner {
+          padding: 12px 32px !important;
+        }
+
+        .main-column-table-ltr {
+          padding-right: 32px !important;
+        }
+
+        .main-column-table-rtl {
+          padding-left: 32px !important;
+        }
+
+        .appointment-buttons th {
+          display: table-cell;
+          clear: none;
+        }
+      }
+
+      .primary-text {
+        color: #3c4043 !important;
+      }
+
+      .secondary-text,
+      .phone-number a {
+        color: #70757a !important;
+      }
+
+      .accent-text {
+        color: #1a73e8 !important;
+      }
+
+      .accent-text-dark {
+        color: #185abc !important;
+      }
+
+      .grey-button-text,
+      .attachment-chip a {
+        color: #5f6368 !important;
+      }
+
+      .primary-button {
+        background-color: #1a73e8 !important;
+      }
+
+      .primary-button-text {
+        color: #fff !important;
+      }
+
+      .underline-on-hover:hover {
+        text-decoration: underline !important;
+      }
+
+      .grey-infobar-text {
+        color: #202124 !important;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        .primary-text:not([class^=3D"x_"]) {
+          color: #e8eaed !important;
+        }
+
+        .secondary-text:not([class^=3D"x_"]),
+        .phone-number:not([class^=3D"x_"]) a {
+          color: #9aa0a6 !important;
+        }
+
+        .grey-button-text:not([class^=3D"x_"]),
+        .attachment-chip:not([class^=3D"x_"]) a {
+          color: #bdc1c6 !important;
+        }
+
+        .accent-text:not([class^=3D"x_"]),
+        .hairline-button-text:not([class^=3D"x_"]) {
+          color: #8ab4f8 !important;
+        }
+
+        .primary-button:not([class^=3D"x_"]) {
+          background-color: #8ab4f8 !important;
+        }
+
+        .primary-button-text:not([class^=3D"x_"]) {
+          color: #202124 !important;
+        }
+      }
+    </style>
+    <style>
+      @media (prefers-color-scheme: dark) {
+        .cse-banner:not([class^=3D"x_"]) {
+          background-color: #3c4043 !important; /* Google Grey 800 */
+        }
+
+        .encryption-icon:not([class^=3D"x_"]) {
+          /* WARNING: This causes the whole style tag to get stripped in Gm=
+ail. */
+          background-image: url('https://fonts.gstatic.com/s/i/googlemateri=
+aliconsfilled/encrypted/v3/gm_grey200-24dp/2x/gm_filled_encrypted_gm_grey20=
+0_24dp.png') !important;
+        }
+      }
+    </style>
+    <!--[if !mso]><!-->
+    <style>
+      .prevent-link a {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+    </style>
+    <!--<![endif]-->
+
+    <!--[if mso | IE]>
+      <style>
+        .main-container-inner {
+          padding: 24px 32px !important;
+        }
+
+        .info-bar-inner {
+          padding: 12px 32px !important;
+        }
+
+        .cse-banner .encryption-icon {
+          /* We use the IE workaround instead. */
+          background-image: none !important;
+        }
+
+        .cse-banner .encryption-icon .ms-fallback {
+          display: block !important;
+        }
+
+        /* NB: Some MS clients ignore dark-scheme styling and apply their o=
+wn, so there's nothing we can do to help there. */
+        @media (prefers-color-scheme: dark) {
+          .cse-banner:not([class^=3D"x_"]) .encryption-icon .ms-fallback {
+            display: none !important;
+          }
+
+          .cse-banner:not([class^=3D"x_"]) .encryption-icon .ms-fallback-da=
+rk {
+            display: block !important;
+          }
+        }
+      </style>
+    <![endif]-->
+  </head><body class=3D"body"><span itemscope itemtype=3D"http://schema.org=
+/InformAction"><span itemprop=3D"object" itemscope itemtype=3D"http://schem=
+a.org/Event"><meta itemprop=3D"eventStatus" content=3D"http://schema.org/Ev=
+entRescheduled"/><span itemprop=3D"publisher" itemscope itemtype=3D"http://=
+schema.org/Organization"><meta itemprop=3D"name" content=3D"Google Calendar=
+"/></span><meta itemprop=3D"eventId/googleCalendar" content=3D"us7uca3t61is=
+6hn74uvbrpa3sb_R20260107T200000"/><span style=3D"display: none; font-size: =
+1px; color: #fff; line-height: 1px; height: 0; max-height: 0; width: 0; max=
+-width: 0; opacity: 0; overflow: hidden;" itemprop=3D"name">AI Mafia (recur=
+ring)</span><meta itemprop=3D"url" content=3D"https://calendar.google.com/c=
+alendar/event?action=3DVIEW&amp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc2JfU=
+jIwMjYwMTA3VDIwMDAwMCBzYW1pbkBhaWFuc3dlci51cw&amp;tok=3DMjMjbWFya0Bwcm9tcHR=
+hZHZpc2Vycy5jb204ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&amp;c=
+tz=3DAmerica%2FNew_York&amp;hl=3Den&amp;es=3D1"/><span aria-hidden=3D"true"=
+><time itemprop=3D"startDate" datetime=3D"20260107T200000Z"></time><time it=
+emprop=3D"endDate" datetime=3D"20260107T210000Z"></time></span><div style=
+=3D"display: none; font-size: 1px; color: #fff; line-height: 1px; height: 0=
+; max-height: 0; width: 0; max-width: 0; opacity: 0; overflow: hidden;">Joi=
+n with Google Meet =E2=80=93 You have been invited by Mark Kashef to attend=
+ an event named AI Mafia (recurring) on Weekly from 3pm to 4pm on Wednesday=
+ from Wednesday Jan 7 to Tuesday Jan 13 (Eastern Time - New York).</div><ta=
+ble border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" =
+align=3D"center" style=3D"width:100%;" class=3D"body-container"><tbody><tr>=
+<td style=3D"" class=3D"" align=3D"left"><!--[if mso | IE]><table border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"><tr><td heigh=
+t=3D"16" style=3D"height:16px;"><![endif]--><div style=3D"height:16px;" ari=
+a-hidden=3D"true"> &nbsp; </div><!--[if mso | IE]></td></tr></table><![endi=
+f]--><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" align=3D"center" style=3D"width:100%;" class=3D""><tbody><tr><td st=
+yle=3D"background-color: #e6f4ea;color: #0d5327;padding: 12px 32px; border-=
+radius: 8px;font-family: Roboto, sans-serif;font-size: 14px; line-height: 2=
+0px;text-align: left;" class=3D"info-bar-inner"><span style=3D"font-weight:=
+ 700;">This event has been updated</span><br/><span style=3D"display:none" =
+itemprop=3D"about" itemscope itemtype=3D"http://schema.org/Thing/Clock"><me=
+ta itemprop=3D"description" content=3D"Time updated"/></span><div style=3D"=
+"><span style=3D"font-weight: 700;">Changed:</span> time</div></td></tr></t=
+body></table><!--[if mso | IE]><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" role=3D"presentation"><tr><td height=3D"12" style=3D"height:12p=
+x;"><![endif]--><div style=3D"height:12px;" aria-hidden=3D"true"> &nbsp; </=
+div><!--[if mso | IE]></td></tr></table><![endif]--><table border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" align=3D"center" sty=
+le=3D"width:100%;" class=3D""><tbody><tr><td style=3D"border: solid 1px #da=
+dce0; border-radius: 8px; direction: rtl; font-size: 0; padding: 24px 32px;=
+ text-align: left; vertical-align: top;" class=3D"main-container-inner"><!-=
+-[if mso | IE]><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation"><tr><![endif]--><!--[if mso | IE]><td class=3D"" style=3D=
+"vertical-align:top;width:37%;" ><![endif]--><div class=3D"column-per-37 ou=
+tlook-group-fix" style=3D"font-size: 13px; text-align: left; direction: ltr=
+; display: inline-block; vertical-align: top; width: 100%;overflow: hidden;=
+ word-wrap: break-word;"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"vertica=
+l-align:top;padding:0;"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" width=3D"100%"><tr><td style=3D"font-size: 0; =
+padding: 0; text-align: left; word-break: break-word;;padding-bottom:28px;"=
+><a href=3D"https://meet.google.com/ore-mour-mas?hs=3D224" class=3D"primary=
+-button-text" style=3D"display: inline-block;font-family: &#39;Google Sans&=
+#39;, Roboto, sans-serif;font-size: 14px; letter-spacing: 0.25px; line-heig=
+ht: 20px; mso-line-height-rule: exactly; text-decoration: none; text-transf=
+orm: none; word-wrap: break-word; white-space: nowrap;color: #fff;font-weig=
+ht: 700;white-space: normal;" target=3D"_blank"><table border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"display: inline=
+-block"><tr><td align=3D"center" role=3D"presentation" valign=3D"middle" st=
+yle=3D"background-color: #1a73e8; cursor: auto; padding: 10px 25px; border:=
+ none; border-radius: 4px; margin: 0;" class=3D"primary-button"><!--[if mso=
+]><a href=3D"https://meet.google.com/ore-mour-mas?hs=3D224" class=3D"primar=
+y-button-text" target=3D"_blank"><![endif]--><span class=3D"primary-button-=
+text" style=3D"font-family: &#39;Google Sans&#39;, Roboto, sans-serif;font-=
+size: 14px; letter-spacing: 0.25px; line-height: 20px; mso-line-height-rule=
+: exactly; text-decoration: none; text-transform: none; word-wrap: break-wo=
+rd; white-space: nowrap;color: #fff;font-weight: 700;white-space: normal;">=
+Join with Google Meet</span><!--[if mso]></a><![endif]--></td></tr></table>=
+</a></td></tr><tr><td style=3D"font-size: 0; padding: 0; text-align: left; =
+word-break: break-word;;padding-bottom:24px;"><div style=3D"font-family: Ro=
+boto, sans-serif;font-size: 14px; line-height: 20px; mso-line-height-rule: =
+exactly; text-align: left;"><table border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" role=3D"presentation" style=3D"padding-bottom: 4px;"><tr><td><h2 c=
+lass=3D"primary-text" style=3D"font-size: 14px;color: #3c4043; text-decorat=
+ion: none;font-weight: 700;-webkit-font-smoothing: antialiased;margin: 0; p=
+adding: 0;">Meeting link</h2></td></tr></table><!-- Use grey text for the M=
+eet link--><div><a style=3D"display: inline-block;;color: #70757a; text-dec=
+oration: none;" class=3D"secondary-text underline-on-hover" href=3D"https:/=
+/meet.google.com/ore-mour-mas?hs=3D224">meet.google.com/ore-mour-mas</a></d=
+iv></div></td></tr><tr><td style=3D"font-size: 0; padding: 0; text-align: l=
+eft; word-break: break-word;;padding-bottom:24px;"><div style=3D"font-famil=
+y: Roboto, sans-serif;font-size: 14px; line-height: 20px; mso-line-height-r=
+ule: exactly; text-align: left;"><table border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" style=3D"padding-bottom: 4px;"><tr><td>=
+<h2 class=3D"primary-text" style=3D"font-size: 14px;color: #3c4043; text-de=
+coration: none;font-weight: 700;-webkit-font-smoothing: antialiased;margin:=
+ 0; padding: 0;">Join by phone</h2></td></tr></table><span class=3D"seconda=
+ry-text" style=3D"color: #70757a; text-decoration: none;;">(CA) </span><a h=
+ref=3D"tel:+1-226-214-8207%3B376296839%23" style=3D"display: inline-block;c=
+olor: #1a73e8; text-decoration: none;" target=3D"_blank" class=3D"accent-te=
+xt underline-on-hover">+1 226-214-8207</a> <br><span class=3D"secondary-tex=
+t" style=3D"color: #70757a; text-decoration: none;;">PIN: 376296839</span><=
+br><br><a href=3D"https://tel.meet/ore-mour-mas?pin=3D1069332882920&amp;hs=
+=3D0" style=3D"display: inline-block;color: #1a73e8; text-decoration: none;=
+" target=3D"_blank" class=3D"accent-text underline-on-hover">More phone num=
+bers</a><br></div></td></tr></table></td></tr></tbody></table></div><!--[if=
+ mso | IE]></td><![endif]--><!--[if mso | IE]><td class=3D"" style=3D"verti=
+cal-align:top;width:63%;padding-right:32px;" ><![endif]--><div class=3D"col=
+umn-per-63 outlook-group-fix" style=3D"font-size: 13px; text-align: left; d=
+irection: ltr; display: inline-block; vertical-align: top; width: 100%;over=
+flow: hidden; word-wrap: break-word;"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" width=3D"100%" class=3D"main-colum=
+n-table-ltr" style=3D"padding-right: 32px; padding-left: 0;;table-layout: f=
+ixed;"><tbody><tr><td class=3D"main-column-td" style=3D"padding:0; vertical=
+-align:top;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" width=3D"100%" style=3D"table-layout: fixed;"><tr><td sty=
+le=3D"font-size: 0; padding: 0; text-align: left; word-break: break-word;;p=
+adding-bottom:24px;"><div style=3D"font-family: Roboto, sans-serif;font-sty=
+le: normal; font-weight: 400; font-size: 14px; line-height: 20px; letter-sp=
+acing: 0.2px;color: #3c4043; text-decoration: none;" class=3D"primary-text"=
+ role=3D"presentation"><span aria-hidden=3D"true"><time itemprop=3D"startDa=
+te" datetime=3D"20260107T200000Z"></time><time itemprop=3D"endDate" datetim=
+e=3D"20260107T210000Z"></time></span><table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" role=3D"presentation" style=3D"padding-bottom: 4px;"><tr>=
+<td><h2 class=3D"primary-text" style=3D"font-size: 14px;color: #3c4043; tex=
+t-decoration: none;font-weight: 700;-webkit-font-smoothing: antialiased;mar=
+gin: 0; padding: 0;">When</h2></td><td style=3D"width: 8px;"></td><td style=
+=3D"padding-top: 2px; padding-bottom: 3px;"><div style=3D"background-color:=
+ #1e8e3e; border-radius: 10px; padding: 1px 5px; line-height: 13px;"><span =
+style=3D"color: white; font-size: 11px; font-weight: 700; letter-spacing: 0=
+.8px; text-transform: uppercase; vertical-align: top;">CHANGED</span></div>=
+</td></tr></table><span>Weekly from 3pm to 4pm on Wednesday from Wednesday =
+Jan 7 to Tuesday Jan 13 (Eastern Time - New York)<br/><span style=3D"text-d=
+ecoration: line-through;"><del><span style=3D"display: none; font-size: 1px=
+; color: #fff; line-height: 1px; height: 0; max-height: 0; width: 0; max-wi=
+dth: 0; opacity: 0; overflow: hidden;font-size: 0; display: block;">Old: </=
+span>Weekly from 3pm to 4pm on Wednesday (Eastern Time - New York)</del></s=
+pan></span></div></td></tr><tr><td style=3D"font-size: 0; padding: 0; text-=
+align: left; word-break: break-word;;padding-bottom:24px;"><div style=3D"fo=
+nt-family: Roboto, sans-serif;font-style: normal; font-weight: 400; font-si=
+ze: 14px; line-height: 20px; letter-spacing: 0.2px;color: #3c4043; text-dec=
+oration: none;" class=3D"primary-text" role=3D"presentation"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"p=
+adding-bottom: 4px;"><tr><td><h2 class=3D"primary-text" style=3D"font-size:=
+ 14px;color: #3c4043; text-decoration: none;font-weight: 700;-webkit-font-s=
+moothing: antialiased;margin: 0; padding: 0;">Guests</h2></td></tr></table>=
+<div style=3D"padding-bottom: 4px; text-align: left;;color: #3c4042;"><div>=
+<span itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Person"=
+><span itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text und=
+erline-on-hover" style=3D"display: inline-block;;color: #3c4043; text-decor=
+ation: none;" href=3D"mailto:mark@promptadvisers.com">Mark Kashef</a></span=
+><meta itemprop=3D"email" content=3D"mark@promptadvisers.com"/></span><span=
+ itemprop=3D"organizer" itemscope itemtype=3D"http://schema.org/Person"><me=
+ta itemprop=3D"name" content=3D"Mark Kashef"/><meta itemprop=3D"email" cont=
+ent=3D"mark@promptadvisers.com"/></span><span class=3D"secondary-text" styl=
+e=3D"color: #70757a; text-decoration: none;"> - organizer</span></div><div>=
+<span itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Person"=
+><span itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text und=
+erline-on-hover" style=3D"display: inline-block;;color: #3c4043; text-decor=
+ation: none;" href=3D"mailto:shaz@attractai.io">Shaz Mathew</a></span><meta=
+ itemprop=3D"email" content=3D"shaz@attractai.io"/></span><span class=3D"se=
+condary-text" style=3D"color: #70757a; text-decoration: none;"></span></div=
+><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/P=
+erson"><span itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-te=
+xt underline-on-hover" style=3D"display: inline-block;;color: #3c4043; text=
+-decoration: none;" href=3D"mailto:emil@omnifusion.ai">Emil Faschang</a></s=
+pan><meta itemprop=3D"email" content=3D"emil@omnifusion.ai"/></span><span c=
+lass=3D"secondary-text" style=3D"color: #70757a; text-decoration: none;"></=
+span></div><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://sc=
+hema.org/Person"><span itemprop=3D"name" class=3D"notranslate"><a class=3D"=
+primary-text underline-on-hover" style=3D"display: inline-block;;color: #3c=
+4043; text-decoration: none;" href=3D"mailto:jannis@integraticus.com">janni=
+s@integraticus.com</a></span><meta itemprop=3D"email" content=3D"jannis@int=
+egraticus.com"/></span><span class=3D"secondary-text" style=3D"color: #7075=
+7a; text-decoration: none;"></span></div><div><span itemprop=3D"attendee" i=
+temscope itemtype=3D"http://schema.org/Person"><span itemprop=3D"name" clas=
+s=3D"notranslate"><a class=3D"primary-text underline-on-hover" style=3D"dis=
+play: inline-block;;color: #3c4043; text-decoration: none;" href=3D"mailto:=
+samin@aianswer.us">samin@aianswer.us</a></span><meta itemprop=3D"email" con=
+tent=3D"samin@aianswer.us"/></span><span class=3D"secondary-text" style=3D"=
+color: #70757a; text-decoration: none;"></span></div><div><span itemprop=3D=
+"attendee" itemscope itemtype=3D"http://schema.org/Person"><span itemprop=
+=3D"name" class=3D"notranslate"><a class=3D"primary-text underline-on-hover=
+" style=3D"display: inline-block;;color: #3c4043; text-decoration: none;" h=
+ref=3D"mailto:brockmesarich@gmail.com">Brock Mesarich</a></span><meta itemp=
+rop=3D"email" content=3D"brockmesarich@gmail.com"/></span><span class=3D"se=
+condary-text" style=3D"color: #70757a; text-decoration: none;"></span></div=
+><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/P=
+erson"><span itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-te=
+xt underline-on-hover" style=3D"display: inline-block;;color: #3c4043; text=
+-decoration: none;" href=3D"mailto:serdar@omnifusion.ai">Serdar Bisi</a></s=
+pan><meta itemprop=3D"email" content=3D"serdar@omnifusion.ai"/></span><span=
+ class=3D"secondary-text" style=3D"color: #70757a; text-decoration: none;">=
+</span></div><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://=
+schema.org/Person"><span itemprop=3D"name" class=3D"notranslate"><a class=
+=3D"primary-text underline-on-hover" style=3D"display: inline-block;;color:=
+ #3c4043; text-decoration: none;" href=3D"mailto:riccardo@upliftedconsultin=
+g.com">riccardo@upliftedconsulting.com</a></span><meta itemprop=3D"email" c=
+ontent=3D"riccardo@upliftedconsulting.com"/></span><span class=3D"secondary=
+-text" style=3D"color: #70757a; text-decoration: none;"></span></div><div><=
+span itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Person">=
+<span itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text unde=
+rline-on-hover" style=3D"display: inline-block;;color: #3c4043; text-decora=
+tion: none;" href=3D"mailto:liam@morningside.ai">liam@morningside.ai</a></s=
+pan><meta itemprop=3D"email" content=3D"liam@morningside.ai"/></span><span =
+class=3D"secondary-text" style=3D"color: #70757a; text-decoration: none;"><=
+/span></div><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://s=
+chema.org/Person"><span itemprop=3D"name" class=3D"notranslate"><a class=3D=
+"primary-text underline-on-hover" style=3D"display: inline-block;;color: #3=
+c4043; text-decoration: none;" href=3D"mailto:team@allmyte.com">Taha E.H</a=
+></span><meta itemprop=3D"email" content=3D"team@allmyte.com"/></span><span=
+ class=3D"secondary-text" style=3D"color: #70757a; text-decoration: none;">=
+</span></div><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://=
+schema.org/Person"><span itemprop=3D"name" class=3D"notranslate"><a class=
+=3D"primary-text underline-on-hover" style=3D"display: inline-block;;color:=
+ #3c4043; text-decoration: none;" href=3D"mailto:samin.yasar12@gmail.com">S=
+amin Yasar</a></span><meta itemprop=3D"email" content=3D"samin.yasar12@gmai=
+l.com"/></span><span class=3D"secondary-text" style=3D"color: #70757a; text=
+-decoration: none;"></span></div><div><span itemprop=3D"attendee" itemscope=
+ itemtype=3D"http://schema.org/Person"><span itemprop=3D"name" class=3D"not=
+ranslate"><a class=3D"primary-text underline-on-hover" style=3D"display: in=
+line-block;;color: #3c4043; text-decoration: none;" href=3D"mailto:dave@dat=
+alumina.com">Dave Ebbelaar</a></span><meta itemprop=3D"email" content=3D"da=
+ve@datalumina.com"/></span><span class=3D"secondary-text" style=3D"color: #=
+70757a; text-decoration: none;"></span></div><div><span itemprop=3D"attende=
+e" itemscope itemtype=3D"http://schema.org/Person"><span itemprop=3D"name" =
+class=3D"notranslate"><a class=3D"primary-text underline-on-hover" style=3D=
+"display: inline-block;;color: #3c4043; text-decoration: none;" href=3D"mai=
+lto:akilwadebusiness@gmail.com">Akil Wade</a></span><meta itemprop=3D"email=
+" content=3D"akilwadebusiness@gmail.com"/></span><span class=3D"secondary-t=
+ext" style=3D"color: #70757a; text-decoration: none;"></span></div><div><sp=
+an itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Person"><s=
+pan itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text underl=
+ine-on-hover" style=3D"display: inline-block;;color: #3c4043; text-decorati=
+on: none;" href=3D"mailto:bohdan@bosar.agency">Bo Sar</a></span><meta itemp=
+rop=3D"email" content=3D"bohdan@bosar.agency"/></span><span class=3D"second=
+ary-text" style=3D"color: #70757a; text-decoration: none;"></span></div><di=
+v><span itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Perso=
+n"><span itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text u=
+nderline-on-hover" style=3D"display: inline-block;;color: #3c4043; text-dec=
+oration: none;" href=3D"mailto:riccardobcontarini@gmail.com">riccardobconta=
+rini@gmail.com</a></span><meta itemprop=3D"email" content=3D"riccardobconta=
+rini@gmail.com"/></span><span class=3D"secondary-text" style=3D"color: #707=
+57a; text-decoration: none;"></span></div><div><span itemprop=3D"attendee" =
+itemscope itemtype=3D"http://schema.org/Person"><span itemprop=3D"name" cla=
+ss=3D"notranslate"><a class=3D"primary-text underline-on-hover" style=3D"di=
+splay: inline-block;;color: #3c4043; text-decoration: none;" href=3D"mailto=
+:tyler@automationunlocked.co">tyler@automationunlocked.co</a></span><meta i=
+temprop=3D"email" content=3D"tyler@automationunlocked.co"/></span><span cla=
+ss=3D"secondary-text" style=3D"color: #70757a; text-decoration: none;"></sp=
+an></div><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://sche=
+ma.org/Person"><span itemprop=3D"name" class=3D"notranslate"><a class=3D"pr=
+imary-text underline-on-hover" style=3D"display: inline-block;;color: #3c40=
+43; text-decoration: none;" href=3D"mailto:riccardo@martes-ai.com">riccardo=
+@martes-ai.com</a></span><meta itemprop=3D"email" content=3D"riccardo@marte=
+s-ai.com"/></span><span class=3D"secondary-text" style=3D"color: #70757a; t=
+ext-decoration: none;"></span></div><div><span itemprop=3D"attendee" itemsc=
+ope itemtype=3D"http://schema.org/Person"><span itemprop=3D"name" class=3D"=
+notranslate"><a class=3D"primary-text underline-on-hover" style=3D"display:=
+ inline-block;;color: #3c4043; text-decoration: none;" href=3D"mailto:taha@=
+promptadvisers.com">Taha El Harti</a></span><meta itemprop=3D"email" conten=
+t=3D"taha@promptadvisers.com"/></span><span class=3D"secondary-text" style=
+=3D"color: #70757a; text-decoration: none;"></span></div><div><span itempro=
+p=3D"attendee" itemscope itemtype=3D"http://schema.org/Person"><span itempr=
+op=3D"name" class=3D"notranslate"><a class=3D"primary-text underline-on-hov=
+er" style=3D"display: inline-block;;color: #3c4043; text-decoration: none;"=
+ href=3D"mailto:nick@leftclick.ai">nick@leftclick.ai</a></span><meta itempr=
+op=3D"email" content=3D"nick@leftclick.ai"/></span><span class=3D"secondary=
+-text" style=3D"color: #70757a; text-decoration: none;"></span></div><div><=
+span itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Person">=
+<span itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text unde=
+rline-on-hover" style=3D"display: inline-block;;color: #3c4043; text-decora=
+tion: none;" href=3D"mailto:jack@aiautomationswithjack.com">jack@aiautomati=
+onswithjack.com</a></span><meta itemprop=3D"email" content=3D"jack@aiautoma=
+tionswithjack.com"/></span><span class=3D"secondary-text" style=3D"color: #=
+70757a; text-decoration: none;"></span></div><div><span itemprop=3D"attende=
+e" itemscope itemtype=3D"http://schema.org/Person"><span itemprop=3D"name" =
+class=3D"notranslate"><a class=3D"primary-text underline-on-hover" style=3D=
+"display: inline-block;;color: #3c4043; text-decoration: none;" href=3D"mai=
+lto:henryk@lunarisai.com">henryk@lunarisai.com</a></span><meta itemprop=3D"=
+email" content=3D"henryk@lunarisai.com"/></span><span class=3D"secondary-te=
+xt" style=3D"color: #70757a; text-decoration: none;"></span></div><div><spa=
+n itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Person"><sp=
+an itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text underli=
+ne-on-hover" style=3D"display: inline-block;;color: #3c4043; text-decoratio=
+n: none;" href=3D"mailto:nate@truehorizon.ai">nate@truehorizon.ai</a></span=
+><meta itemprop=3D"email" content=3D"nate@truehorizon.ai"/></span><span cla=
+ss=3D"secondary-text" style=3D"color: #70757a; text-decoration: none;"></sp=
+an></div><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://sche=
+ma.org/Person"><span itemprop=3D"name" class=3D"notranslate"><a class=3D"pr=
+imary-text underline-on-hover" style=3D"display: inline-block;;color: #3c40=
+43; text-decoration: none;" href=3D"mailto:adam@apgsoftware.com">adam@apgso=
+ftware.com</a></span><meta itemprop=3D"email" content=3D"adam@apgsoftware.c=
+om"/></span><span class=3D"secondary-text" style=3D"color: #70757a; text-de=
+coration: none;"></span></div><div><span itemprop=3D"attendee" itemscope it=
+emtype=3D"http://schema.org/Person"><span itemprop=3D"name" class=3D"notran=
+slate"><a class=3D"primary-text underline-on-hover" style=3D"display: inlin=
+e-block;;color: #3c4043; text-decoration: none;" href=3D"mailto:sirioberati=
+@gmail.com">sirioberati@gmail.com</a></span><meta itemprop=3D"email" conten=
+t=3D"sirioberati@gmail.com"/></span><span class=3D"secondary-text" style=3D=
+"color: #70757a; text-decoration: none;"></span></div><div><span itemprop=
+=3D"attendee" itemscope itemtype=3D"http://schema.org/Person"><span itempro=
+p=3D"name" class=3D"notranslate"><a class=3D"primary-text underline-on-hove=
+r" style=3D"display: inline-block;;color: #3c4043; text-decoration: none;" =
+href=3D"mailto:albert@shiney.ai">albert@shiney.ai</a></span><meta itemprop=
+=3D"email" content=3D"albert@shiney.ai"/></span><span class=3D"secondary-te=
+xt" style=3D"color: #70757a; text-decoration: none;"></span></div><div><spa=
+n itemprop=3D"attendee" itemscope itemtype=3D"http://schema.org/Person"><sp=
+an itemprop=3D"name" class=3D"notranslate"><a class=3D"primary-text underli=
+ne-on-hover" style=3D"display: inline-block;;color: #3c4043; text-decoratio=
+n: none;" href=3D"mailto:tyler@fridaylabs.com">tyler@fridaylabs.com</a></sp=
+an><meta itemprop=3D"email" content=3D"tyler@fridaylabs.com"/></span><span =
+class=3D"secondary-text" style=3D"color: #70757a; text-decoration: none;"><=
+/span></div><div><span itemprop=3D"attendee" itemscope itemtype=3D"http://s=
+chema.org/Person"><span itemprop=3D"name" class=3D"notranslate"><a class=3D=
+"primary-text underline-on-hover" style=3D"display: inline-block;;color: #3=
+c4043; text-decoration: none;" href=3D"mailto:nateherk@uppitai.com">nateher=
+k@uppitai.com</a></span><meta itemprop=3D"email" content=3D"nateherk@uppita=
+i.com"/></span><span class=3D"secondary-text" style=3D"color: #70757a; text=
+-decoration: none;"></span></div></div><a href=3D"https://calendar.google.c=
+om/calendar/event?action=3DVIEW&amp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc=
+2JfUjIwMjYwMTA3VDIwMDAwMCBzYW1pbkBhaWFuc3dlci51cw&amp;tok=3DMjMjbWFya0Bwcm9=
+tcHRhZHZpc2Vycy5jb204ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&a=
+mp;ctz=3DAmerica%2FNew_York&amp;hl=3Den&amp;es=3D1" style=3D"display: inlin=
+e-block;;color: #1a73e8; text-decoration: none;font-weight: 700;" target=3D=
+"_blank" class=3D"accent-text underline-on-hover">View all guest info</a></=
+div></td></tr><tr><td style=3D"font-size: 0; padding: 0; text-align: left; =
+word-break: break-word;;padding-bottom:0px;"><div style=3D"color: #3c4043; =
+text-decoration: none;;font-family: Roboto, sans-serif;font-size: 14px; lin=
+e-height: 20px; mso-line-height-rule: exactly; text-align: left;" class=3D"=
+primary-text"><div><span style=3D"font-weight: 700;-webkit-font-smoothing: =
+antialiased;">RSVP</span><span class=3D"secondary-text" style=3D"color: #70=
+757a; text-decoration: none;"> for <a class=3D"secondary-text underline-on-=
+hover" style=3D"display: inline-block;;color: #70757a; text-decoration: non=
+e;" href=3D"mailto:samin@aianswer.us">samin@aianswer.us</a> for all events =
+in this series</span></div></div></td></tr><tr><td style=3D"font-size: 0; p=
+adding: 0; text-align: left; word-break: break-word;;padding-bottom:16px;">=
+<div style=3D"font-family: Roboto, sans-serif;font-size: 14px; line-height:=
+ 20px; mso-line-height-rule: exactly; text-align: left;"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border=
+-collapse: separate;"><tr><td style=3D"padding-top: 8px; padding-left: 0; p=
+adding-right: 12px;"><!-- RSVP buttons --><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border: solid 1px #=
+dadce0; border-radius: 16px; border-collapse: separate;font-family: &#39;Go=
+ogle Sans&#39;, Roboto, sans-serif;;display: inline-block;;margin-right: 12=
+px; margin-left: 0;"><tr><td align=3D"center" vertical-align=3D"middle" rol=
+e=3D"presentation"><span itemprop=3D"potentialaction" itemscope itemtype=3D=
+"http://schema.org/RsvpAction"><meta itemprop=3D"attendance" content=3D"htt=
+p://schema.org/RsvpAttendance/Yes"/><span itemprop=3D"handler" itemscope it=
+emtype=3D"http://schema.org/HttpActionHandler"><link itemprop=3D"method" hr=
+ef=3D"http://schema.org/HttpRequestMethod/GET"/><span style=3D"color: #5f63=
+67;"><a href=3D"https://calendar.google.com/calendar/event?action=3DRESPOND=
+&amp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc2JfUjIwMjYwMTA3VDIwMDAwMCBzYW1p=
+bkBhaWFuc3dlci51cw&amp;rst=3D1&amp;tok=3DMjMjbWFya0Bwcm9tcHRhZHZpc2Vycy5jb2=
+04ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&amp;ctz=3DAmerica%2F=
+New_York&amp;hl=3Den&amp;es=3D1" style=3D"font-weight: 400;font-family: &#3=
+9;Google Sans&#39;, Roboto, sans-serif;color: #5f6368; font-size: 14px; lin=
+e-height: 120%; mso-line-height-rule: exactly; margin: 0; text-decoration: =
+none; text-transform: none;" class=3D"grey-button-text" itemprop=3D"url" ta=
+rget=3D"_blank"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation"><tr><td align=3D"center" role=3D"presentation" valign=3D=
+"middle" style=3D"padding: 6px 0; padding-left: 16px; padding-right: 12px; =
+white-space: nowrap;"><!--[if mso]><a href=3D"https://calendar.google.com/c=
+alendar/event?action=3DRESPOND&amp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc2=
+JfUjIwMjYwMTA3VDIwMDAwMCBzYW1pbkBhaWFuc3dlci51cw&amp;rst=3D1&amp;tok=3DMjMj=
+bWFya0Bwcm9tcHRhZHZpc2Vycy5jb204ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTB=
+jNGRlMDcz&amp;ctz=3DAmerica%2FNew_York&amp;hl=3Den&amp;es=3D1" class=3D"gre=
+y-button-text" itemprop=3D"url" target=3D"_blank"><![endif]--><span class=
+=3D"grey-button-text" style=3D"font-weight: 400;font-family: &#39;Google Sa=
+ns&#39;, Roboto, sans-serif;color: #5f6368; font-size: 14px; line-height: 1=
+20%; mso-line-height-rule: exactly; margin: 0; text-decoration: none; text-=
+transform: none;">Yes</span><!--[if mso]></a><![endif]--></td></tr></table>=
+</a></span></span></span></td><td align=3D"center" vertical-align=3D"middle=
+" role=3D"presentation" style=3D"border-left: solid 1px #dadce0; border-rig=
+ht: solid 1px #dadce0;"><span itemprop=3D"potentialaction" itemscope itemty=
+pe=3D"http://schema.org/RsvpAction"><meta itemprop=3D"attendance" content=
+=3D"http://schema.org/RsvpAttendance/No"/><span itemprop=3D"handler" itemsc=
+ope itemtype=3D"http://schema.org/HttpActionHandler"><link itemprop=3D"meth=
+od" href=3D"http://schema.org/HttpRequestMethod/GET"/><span style=3D"color:=
+ #5f6367;"><a href=3D"https://calendar.google.com/calendar/event?action=3DR=
+ESPOND&amp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc2JfUjIwMjYwMTA3VDIwMDAwMC=
+BzYW1pbkBhaWFuc3dlci51cw&amp;rst=3D2&amp;tok=3DMjMjbWFya0Bwcm9tcHRhZHZpc2Vy=
+cy5jb204ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&amp;ctz=3DAmer=
+ica%2FNew_York&amp;hl=3Den&amp;es=3D1" style=3D"font-weight: 400;font-famil=
+y: &#39;Google Sans&#39;, Roboto, sans-serif;color: #5f6368; font-size: 14p=
+x; line-height: 120%; mso-line-height-rule: exactly; margin: 0; text-decora=
+tion: none; text-transform: none;" class=3D"grey-button-text" itemprop=3D"u=
+rl" target=3D"_blank"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" role=3D"presentation"><tr><td align=3D"center" role=3D"presentation" val=
+ign=3D"middle" style=3D"padding: 6px 12px; white-space: nowrap;"><!--[if ms=
+o]><a href=3D"https://calendar.google.com/calendar/event?action=3DRESPOND&a=
+mp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc2JfUjIwMjYwMTA3VDIwMDAwMCBzYW1pbk=
+BhaWFuc3dlci51cw&amp;rst=3D2&amp;tok=3DMjMjbWFya0Bwcm9tcHRhZHZpc2Vycy5jb204=
+ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&amp;ctz=3DAmerica%2FNe=
+w_York&amp;hl=3Den&amp;es=3D1" class=3D"grey-button-text" itemprop=3D"url" =
+target=3D"_blank"><![endif]--><span class=3D"grey-button-text" style=3D"fon=
+t-weight: 400;font-family: &#39;Google Sans&#39;, Roboto, sans-serif;color:=
+ #5f6368; font-size: 14px; line-height: 120%; mso-line-height-rule: exactly=
+; margin: 0; text-decoration: none; text-transform: none;">No</span><!--[if=
+ mso]></a><![endif]--></td></tr></table></a></span></span></span></td><td a=
+lign=3D"center" vertical-align=3D"middle" role=3D"presentation"><span itemp=
+rop=3D"potentialaction" itemscope itemtype=3D"http://schema.org/RsvpAction"=
+><meta itemprop=3D"attendance" content=3D"http://schema.org/RsvpAttendance/=
+Maybe"/><span itemprop=3D"handler" itemscope itemtype=3D"http://schema.org/=
+HttpActionHandler"><link itemprop=3D"method" href=3D"http://schema.org/Http=
+RequestMethod/GET"/><span style=3D"color: #5f6367;"><a href=3D"https://cale=
+ndar.google.com/calendar/event?action=3DRESPOND&amp;eid=3DdXM3dWNhM3Q2MWlzN=
+mhuNzR1dmJycGEzc2JfUjIwMjYwMTA3VDIwMDAwMCBzYW1pbkBhaWFuc3dlci51cw&amp;rst=
+=3D3&amp;tok=3DMjMjbWFya0Bwcm9tcHRhZHZpc2Vycy5jb204ZTU4NDQwNDc2OTY0MWJkYjdh=
+OTM4Y2VlZDExYTQwOTBjNGRlMDcz&amp;ctz=3DAmerica%2FNew_York&amp;hl=3Den&amp;e=
+s=3D1" style=3D"font-weight: 400;font-family: &#39;Google Sans&#39;, Roboto=
+, sans-serif;color: #5f6368; font-size: 14px; line-height: 120%; mso-line-h=
+eight-rule: exactly; margin: 0; text-decoration: none; text-transform: none=
+;" class=3D"grey-button-text" itemprop=3D"url" target=3D"_blank"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"><tr><td=
+ align=3D"center" role=3D"presentation" valign=3D"middle" style=3D"padding:=
+ 6px 0; padding-left: 12px; padding-right: 16px; white-space: nowrap;"><!--=
+[if mso]><a href=3D"https://calendar.google.com/calendar/event?action=3DRES=
+POND&amp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc2JfUjIwMjYwMTA3VDIwMDAwMCBz=
+YW1pbkBhaWFuc3dlci51cw&amp;rst=3D3&amp;tok=3DMjMjbWFya0Bwcm9tcHRhZHZpc2Vycy=
+5jb204ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&amp;ctz=3DAmeric=
+a%2FNew_York&amp;hl=3Den&amp;es=3D1" class=3D"grey-button-text" itemprop=3D=
+"url" target=3D"_blank"><![endif]--><span class=3D"grey-button-text" style=
+=3D"font-weight: 400;font-family: &#39;Google Sans&#39;, Roboto, sans-serif=
+;color: #5f6368; font-size: 14px; line-height: 120%; mso-line-height-rule: =
+exactly; margin: 0; text-decoration: none; text-transform: none;">Maybe</sp=
+an><!--[if mso]></a><![endif]--></td></tr></table></a></span></span></span>=
+</td></tr></table><!-- More options --><a href=3D"https://calendar.google.c=
+om/calendar/event?action=3DVIEW&amp;eid=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc=
+2JfUjIwMjYwMTA3VDIwMDAwMCBzYW1pbkBhaWFuc3dlci51cw&amp;tok=3DMjMjbWFya0Bwcm9=
+tcHRhZHZpc2Vycy5jb204ZTU4NDQwNDc2OTY0MWJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&a=
+mp;ctz=3DAmerica%2FNew_York&amp;hl=3Den&amp;es=3D1" style=3D"display: inlin=
+e-block;;font-weight: 400;font-family: &#39;Google Sans&#39;, Roboto, sans-=
+serif;color: #5f6368; font-size: 14px; line-height: 120%; mso-line-height-r=
+ule: exactly; margin: 0; text-decoration: none; text-transform: none;" clas=
+s=3D"grey-button-text" target=3D"_blank"><table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" role=3D"presentation" style=3D"border: solid 1px #dad=
+ce0; border-radius: 16px; border-collapse: separate;font-family: &#39;Googl=
+e Sans&#39;, Roboto, sans-serif;"><tr><td align=3D"center" vertical-align=
+=3D"middle" role=3D"presentation" style=3D"padding: 6px 0; padding-left: 16=
+px; padding-right: 12px; white-space: nowrap;;color: #5f6367;"><!--[if mso]=
+><a href=3D"https://calendar.google.com/calendar/event?action=3DVIEW&amp;ei=
+d=3DdXM3dWNhM3Q2MWlzNmhuNzR1dmJycGEzc2JfUjIwMjYwMTA3VDIwMDAwMCBzYW1pbkBhaWF=
+uc3dlci51cw&amp;tok=3DMjMjbWFya0Bwcm9tcHRhZHZpc2Vycy5jb204ZTU4NDQwNDc2OTY0M=
+WJkYjdhOTM4Y2VlZDExYTQwOTBjNGRlMDcz&amp;ctz=3DAmerica%2FNew_York&amp;hl=3De=
+n&amp;es=3D1" class=3D"grey-button-text" target=3D"_blank"><![endif]--><spa=
+n class=3D"grey-button-text" style=3D"font-weight: 400;font-family: &#39;Go=
+ogle Sans&#39;, Roboto, sans-serif;color: #5f6368; font-size: 14px; line-he=
+ight: 120%; mso-line-height-rule: exactly; margin: 0; text-decoration: none=
+; text-transform: none;">More options</span><!--[if mso]></a><![endif]--></=
+td></tr></table></a></td></tr></table></div></td></tr></table></td></tr></t=
+body></table></div><!--[if mso | IE]></td><![endif]--><!--[if mso | IE]></t=
+r></table><![endif]--></td></tr></tbody></table><table border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" role=3D"presentation" align=3D"center" style=
+=3D"width:100%;" class=3D""><tbody><tr><td style=3D"font-size: 0; padding: =
+0; text-align: left; word-break: break-word;;padding:4px 12px;" class=3D"" =
+align=3D"left"><div class=3D"secondary-text" style=3D"color: #70757a; text-=
+decoration: none;font-family: Roboto, sans-serif;font-size: 12px; line-heig=
+ht: 16px; mso-line-height-rule: exactly; text-align: left;"><p>Invitation f=
+rom <a href=3D"https://calendar.google.com/calendar/" class=3D"accent-text =
+underline-on-hover" style=3D"font-family: Roboto, sans-serif;font-size: 12p=
+x; line-height: 16px; mso-line-height-rule: exactly;;color: #1a73e8; text-d=
+ecoration: none;" target=3D"_blank">Google Calendar</a></p><p>You are recei=
+ving this email because you are subscribed to calendar notifications. To st=
+op receiving these emails, go to <a href=3D"https://calendar.google.com/cal=
+endar/r/settings" class=3D"accent-text underline-on-hover" style=3D"font-fa=
+mily: Roboto, sans-serif;font-size: 12px; line-height: 16px; mso-line-heigh=
+t-rule: exactly;;color: #1a73e8; text-decoration: none;" target=3D"_blank">=
+Calendar settings</a>, select this calendar, and change "Other notification=
+s".</p><p>Forwarding this invitation could allow any recipient to send a re=
+sponse to the organizer, be added to the guest list, invite others regardle=
+ss of their own invitation status, or modify your RSVP. <a class=3D"accent-=
+text underline-on-hover" style=3D"font-family: Roboto, sans-serif;font-size=
+: 12px; line-height: 16px; mso-line-height-rule: exactly;;color: #1a73e8; t=
+ext-decoration: none;" href=3D"https://support.google.com/calendar/answer/3=
+7135#forwarding">Learn more</a></p></div></td></tr></tbody></table></td></t=
+r></tbody></table></span></span></body></html>
+--00000000000053bf870647ffc9ef
+Content-Type: text/calendar; charset="UTF-8"; method=REQUEST
+Content-Transfer-Encoding: 7bit
+
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+X-LIC-LOCATION:America/Toronto
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=America/Toronto:20260107T150000
+DTEND;TZID=America/Toronto:20260107T160000
+RRULE:FREQ=WEEKLY;UNTIL=20260114T045959Z;BYDAY=WE
+DTSTAMP:20260110T025620Z
+ORGANIZER;CN=Mark Kashef:mailto:mark@promptadvisers.com
+UID:us7uca3t61is6hn74uvbrpa3sb_R20260107T200000@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=Shaz Mathew;X-NUM-GUESTS=0:mailto:shaz@attractai.io
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Emil Faschang;X-NUM-GUESTS=0:mailto:emil@omnifusion.ai
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=jannis@integraticus.com;X-NUM-GUESTS=0:mailto:jannis@integraticus.c
+ om
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=samin@aianswer.us;X-NUM-GUESTS=0:mailto:samin@aianswer.us
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Brock Mesarich;X-NUM-GUESTS=0:mailto:brockmesarich@gmail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=Serdar Bisi;X-NUM-GUESTS=0:mailto:serdar@omnifusion.ai
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=riccardo@upliftedconsulting.com;X-NUM-GUESTS=0:mailto:riccardo@uplifted
+ consulting.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Mark Kashef;X-NUM-GUESTS=0:mailto:mark@promptadvisers.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=liam@morningside.ai;X-NUM-GUESTS=0:mailto:liam@morningside.ai
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=Taha E.H;X-NUM-GUESTS=0:mailto:team@allmyte.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=Samin Yasar;X-NUM-GUESTS=0:mailto:samin.yasar12@gmail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=Dave Ebbelaar;X-NUM-GUESTS=0:mailto:dave@datalumina.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Akil Wade;X-NUM-GUESTS=0:mailto:akilwadebusiness@gmail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Bo Sar;X-NUM-GUESTS=0:mailto:bohdan@bosar.agency
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=DELETED;RSVP=TRUE;
+ CN=riccardobcontarini@gmail.com;X-NUM-GUESTS=0:mailto:riccardobcontarini@gm
+ ail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=tyler@automationunlocked.co;X-NUM-GUESTS=0:mailto:tyler@automationu
+ nlocked.co
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=riccardo@martes-ai.com;X-NUM-GUESTS=0:mailto:riccardo@martes-ai.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Taha El Harti;X-NUM-GUESTS=0:mailto:taha@promptadvisers.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=nick@leftclick.ai;X-NUM-GUESTS=0:mailto:nick@leftclick.ai
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=jack@aiautomationswithjack.com;X-NUM-GUESTS=0:mailto:jack@aiautomations
+ withjack.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=henryk@lunarisai.com;X-NUM-GUESTS=0:mailto:henryk@lunarisai.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=nate@truehorizon.ai;X-NUM-GUESTS=0:mailto:nate@truehorizon.ai
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=adam@apgsoftware.com;X-NUM-GUESTS=0:mailto:adam@apgsoftware.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=sirioberati@gmail.com;X-NUM-GUESTS=0:mailto:sirioberati@gmail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=albert@shiney.ai;X-NUM-GUESTS=0:mailto:albert@shiney.ai
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=tyler@fridaylabs.com;X-NUM-GUESTS=0:mailto:tyler@fridaylabs.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=nateherk@uppitai.com;X-NUM-GUESTS=0:mailto:nateherk@uppitai.com
+X-GOOGLE-CONFERENCE:https://meet.google.com/ore-mour-mas
+X-MICROSOFT-CDO-OWNERAPPTID:330180526
+CREATED:20240212T230655Z
+DESCRIPTION:-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~
+ :~:~:~:~:~:~:~:~::~:~::-\nJoin with Google Meet: https://meet.google.com/or
+ e-mour-mas\nOr dial: (CA) +1 226-214-8207 PIN: 376296839#\nMore phone numbe
+ rs: https://tel.meet/ore-mour-mas?pin=1069332882920&hs=7\n\nLearn more abou
+ t Meet at: https://support.google.com/a/users/answer/9282720\n\nPlease do n
+ ot edit this section.\n-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:
+ ~:~:~:~:~:~:~:~:~:~:~:~:~:~::~:~::-
+LAST-MODIFIED:20260110T025618Z
+LOCATION:https://meet.google.com/ore-mour-mas
+SEQUENCE:6
+STATUS:CONFIRMED
+SUMMARY:AI Mafia (recurring)
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+
+--00000000000053bf870647ffc9ef--
+--00000000000053bf880647ffc9f1
+Content-Type: application/ics; name="invite.ics"
+Content-Disposition: attachment; filename="invite.ics"
+Content-Transfer-Encoding: base64
+
+QkVHSU46VkNBTEVOREFSDQpQUk9ESUQ6LS8vR29vZ2xlIEluYy8vR29vZ2xlIENhbGVuZGFyIDcw
+LjkwNTQvL0VODQpWRVJTSU9OOjIuMA0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UkVRVUVT
+VA0KQkVHSU46VlRJTUVaT05FDQpUWklEOkFtZXJpY2EvVG9yb250bw0KWC1MSUMtTE9DQVRJT046
+QW1lcmljYS9Ub3JvbnRvDQpCRUdJTjpEQVlMSUdIVA0KVFpPRkZTRVRGUk9NOi0wNTAwDQpUWk9G
+RlNFVFRPOi0wNDAwDQpUWk5BTUU6RURUDQpEVFNUQVJUOjE5NzAwMzA4VDAyMDAwMA0KUlJVTEU6
+RlJFUT1ZRUFSTFk7QllNT05USD0zO0JZREFZPTJTVQ0KRU5EOkRBWUxJR0hUDQpCRUdJTjpTVEFO
+REFSRA0KVFpPRkZTRVRGUk9NOi0wNDAwDQpUWk9GRlNFVFRPOi0wNTAwDQpUWk5BTUU6RVNUDQpE
+VFNUQVJUOjE5NzAxMTAxVDAyMDAwMA0KUlJVTEU6RlJFUT1ZRUFSTFk7QllNT05USD0xMTtCWURB
+WT0xU1UNCkVORDpTVEFOREFSRA0KRU5EOlZUSU1FWk9ORQ0KQkVHSU46VkVWRU5UDQpEVFNUQVJU
+O1RaSUQ9QW1lcmljYS9Ub3JvbnRvOjIwMjYwMTA3VDE1MDAwMA0KRFRFTkQ7VFpJRD1BbWVyaWNh
+L1Rvcm9udG86MjAyNjAxMDdUMTYwMDAwDQpSUlVMRTpGUkVRPVdFRUtMWTtVTlRJTD0yMDI2MDEx
+NFQwNDU5NTlaO0JZREFZPVdFDQpEVFNUQU1QOjIwMjYwMTEwVDAyNTYyMFoNCk9SR0FOSVpFUjtD
+Tj1NYXJrIEthc2hlZjptYWlsdG86bWFya0Bwcm9tcHRhZHZpc2Vycy5jb20NClVJRDp1czd1Y2Ez
+dDYxaXM2aG43NHV2YnJwYTNzYl9SMjAyNjAxMDdUMjAwMDAwQGdvb2dsZS5jb20NCkFUVEVOREVF
+O0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BBUlRTVEFUPU5FRURTLUFD
+VElPTjtSU1ZQPQ0KIFRSVUU7Q049U2hheiBNYXRoZXc7WC1OVU0tR1VFU1RTPTA6bWFpbHRvOnNo
+YXpAYXR0cmFjdGFpLmlvDQpBVFRFTkRFRTtDVVRZUEU9SU5ESVZJRFVBTDtST0xFPVJFUS1QQVJU
+SUNJUEFOVDtQQVJUU1RBVD1BQ0NFUFRFRDtSU1ZQPVRSVUUNCiA7Q049RW1pbCBGYXNjaGFuZztY
+LU5VTS1HVUVTVFM9MDptYWlsdG86ZW1pbEBvbW5pZnVzaW9uLmFpDQpBVFRFTkRFRTtDVVRZUEU9
+SU5ESVZJRFVBTDtST0xFPVJFUS1QQVJUSUNJUEFOVDtQQVJUU1RBVD1ORUVEUy1BQ1RJT047UlNW
+UD0NCiBUUlVFO0NOPWphbm5pc0BpbnRlZ3JhdGljdXMuY29tO1gtTlVNLUdVRVNUUz0wOm1haWx0
+bzpqYW5uaXNAaW50ZWdyYXRpY3VzLmMNCiBvbQ0KQVRURU5ERUU7Q1VUWVBFPUlORElWSURVQUw7
+Uk9MRT1SRVEtUEFSVElDSVBBTlQ7UEFSVFNUQVQ9QUNDRVBURUQ7UlNWUD1UUlVFDQogO0NOPXNh
+bWluQGFpYW5zd2VyLnVzO1gtTlVNLUdVRVNUUz0wOm1haWx0bzpzYW1pbkBhaWFuc3dlci51cw0K
+QVRURU5ERUU7Q1VUWVBFPUlORElWSURVQUw7Uk9MRT1SRVEtUEFSVElDSVBBTlQ7UEFSVFNUQVQ9
+QUNDRVBURUQ7UlNWUD1UUlVFDQogO0NOPUJyb2NrIE1lc2FyaWNoO1gtTlVNLUdVRVNUUz0wOm1h
+aWx0bzpicm9ja21lc2FyaWNoQGdtYWlsLmNvbQ0KQVRURU5ERUU7Q1VUWVBFPUlORElWSURVQUw7
+Uk9MRT1SRVEtUEFSVElDSVBBTlQ7UEFSVFNUQVQ9TkVFRFMtQUNUSU9OO1JTVlA9DQogVFJVRTtD
+Tj1TZXJkYXIgQmlzaTtYLU5VTS1HVUVTVFM9MDptYWlsdG86c2VyZGFyQG9tbmlmdXNpb24uYWkN
+CkFUVEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BBUlRTVEFU
+PUFDQ0VQVEVEO1JTVlA9VFJVRQ0KIDtDTj1yaWNjYXJkb0B1cGxpZnRlZGNvbnN1bHRpbmcuY29t
+O1gtTlVNLUdVRVNUUz0wOm1haWx0bzpyaWNjYXJkb0B1cGxpZnRlZA0KIGNvbnN1bHRpbmcuY29t
+DQpBVFRFTkRFRTtDVVRZUEU9SU5ESVZJRFVBTDtST0xFPVJFUS1QQVJUSUNJUEFOVDtQQVJUU1RB
+VD1BQ0NFUFRFRDtSU1ZQPVRSVUUNCiA7Q049TWFyayBLYXNoZWY7WC1OVU0tR1VFU1RTPTA6bWFp
+bHRvOm1hcmtAcHJvbXB0YWR2aXNlcnMuY29tDQpBVFRFTkRFRTtDVVRZUEU9SU5ESVZJRFVBTDtS
+T0xFPVJFUS1QQVJUSUNJUEFOVDtQQVJUU1RBVD1BQ0NFUFRFRDtSU1ZQPVRSVUUNCiA7Q049bGlh
+bUBtb3JuaW5nc2lkZS5haTtYLU5VTS1HVUVTVFM9MDptYWlsdG86bGlhbUBtb3JuaW5nc2lkZS5h
+aQ0KQVRURU5ERUU7Q1VUWVBFPUlORElWSURVQUw7Uk9MRT1SRVEtUEFSVElDSVBBTlQ7UEFSVFNU
+QVQ9TkVFRFMtQUNUSU9OO1JTVlA9DQogVFJVRTtDTj1UYWhhIEUuSDtYLU5VTS1HVUVTVFM9MDpt
+YWlsdG86dGVhbUBhbGxteXRlLmNvbQ0KQVRURU5ERUU7Q1VUWVBFPUlORElWSURVQUw7Uk9MRT1S
+RVEtUEFSVElDSVBBTlQ7UEFSVFNUQVQ9TkVFRFMtQUNUSU9OO1JTVlA9DQogVFJVRTtDTj1TYW1p
+biBZYXNhcjtYLU5VTS1HVUVTVFM9MDptYWlsdG86c2FtaW4ueWFzYXIxMkBnbWFpbC5jb20NCkFU
+VEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BBUlRTVEFUPU5F
+RURTLUFDVElPTjtSU1ZQPQ0KIFRSVUU7Q049RGF2ZSBFYmJlbGFhcjtYLU5VTS1HVUVTVFM9MDpt
+YWlsdG86ZGF2ZUBkYXRhbHVtaW5hLmNvbQ0KQVRURU5ERUU7Q1VUWVBFPUlORElWSURVQUw7Uk9M
+RT1SRVEtUEFSVElDSVBBTlQ7UEFSVFNUQVQ9QUNDRVBURUQ7UlNWUD1UUlVFDQogO0NOPUFraWwg
+V2FkZTtYLU5VTS1HVUVTVFM9MDptYWlsdG86YWtpbHdhZGVidXNpbmVzc0BnbWFpbC5jb20NCkFU
+VEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BBUlRTVEFUPUFD
+Q0VQVEVEO1JTVlA9VFJVRQ0KIDtDTj1CbyBTYXI7WC1OVU0tR1VFU1RTPTA6bWFpbHRvOmJvaGRh
+bkBib3Nhci5hZ2VuY3kNCkFUVEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJ
+Q0lQQU5UO1BBUlRTVEFUPURFTEVURUQ7UlNWUD1UUlVFOw0KIENOPXJpY2NhcmRvYmNvbnRhcmlu
+aUBnbWFpbC5jb207WC1OVU0tR1VFU1RTPTA6bWFpbHRvOnJpY2NhcmRvYmNvbnRhcmluaUBnbQ0K
+IGFpbC5jb20NCkFUVEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5U
+O1BBUlRTVEFUPU5FRURTLUFDVElPTjtSU1ZQPQ0KIFRSVUU7Q049dHlsZXJAYXV0b21hdGlvbnVu
+bG9ja2VkLmNvO1gtTlVNLUdVRVNUUz0wOm1haWx0bzp0eWxlckBhdXRvbWF0aW9udQ0KIG5sb2Nr
+ZWQuY28NCkFUVEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BB
+UlRTVEFUPUFDQ0VQVEVEO1JTVlA9VFJVRQ0KIDtDTj1yaWNjYXJkb0BtYXJ0ZXMtYWkuY29tO1gt
+TlVNLUdVRVNUUz0wOm1haWx0bzpyaWNjYXJkb0BtYXJ0ZXMtYWkuY29tDQpBVFRFTkRFRTtDVVRZ
+UEU9SU5ESVZJRFVBTDtST0xFPVJFUS1QQVJUSUNJUEFOVDtQQVJUU1RBVD1BQ0NFUFRFRDtSU1ZQ
+PVRSVUUNCiA7Q049VGFoYSBFbCBIYXJ0aTtYLU5VTS1HVUVTVFM9MDptYWlsdG86dGFoYUBwcm9t
+cHRhZHZpc2Vycy5jb20NCkFUVEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJ
+Q0lQQU5UO1BBUlRTVEFUPU5FRURTLUFDVElPTjtSU1ZQPQ0KIFRSVUU7Q049bmlja0BsZWZ0Y2xp
+Y2suYWk7WC1OVU0tR1VFU1RTPTA6bWFpbHRvOm5pY2tAbGVmdGNsaWNrLmFpDQpBVFRFTkRFRTtD
+VVRZUEU9SU5ESVZJRFVBTDtST0xFPVJFUS1QQVJUSUNJUEFOVDtQQVJUU1RBVD1BQ0NFUFRFRDtS
+U1ZQPVRSVUUNCiA7Q049amFja0BhaWF1dG9tYXRpb25zd2l0aGphY2suY29tO1gtTlVNLUdVRVNU
+Uz0wOm1haWx0bzpqYWNrQGFpYXV0b21hdGlvbnMNCiB3aXRoamFjay5jb20NCkFUVEVOREVFO0NV
+VFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BBUlRTVEFUPUFDQ0VQVEVEO1JT
+VlA9VFJVRQ0KIDtDTj1oZW5yeWtAbHVuYXJpc2FpLmNvbTtYLU5VTS1HVUVTVFM9MDptYWlsdG86
+aGVucnlrQGx1bmFyaXNhaS5jb20NCkFUVEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVR
+LVBBUlRJQ0lQQU5UO1BBUlRTVEFUPUFDQ0VQVEVEO1JTVlA9VFJVRQ0KIDtDTj1uYXRlQHRydWVo
+b3Jpem9uLmFpO1gtTlVNLUdVRVNUUz0wOm1haWx0bzpuYXRlQHRydWVob3Jpem9uLmFpDQpBVFRF
+TkRFRTtDVVRZUEU9SU5ESVZJRFVBTDtST0xFPVJFUS1QQVJUSUNJUEFOVDtQQVJUU1RBVD1ORUVE
+Uy1BQ1RJT047UlNWUD0NCiBUUlVFO0NOPWFkYW1AYXBnc29mdHdhcmUuY29tO1gtTlVNLUdVRVNU
+Uz0wOm1haWx0bzphZGFtQGFwZ3NvZnR3YXJlLmNvbQ0KQVRURU5ERUU7Q1VUWVBFPUlORElWSURV
+QUw7Uk9MRT1SRVEtUEFSVElDSVBBTlQ7UEFSVFNUQVQ9TkVFRFMtQUNUSU9OO1JTVlA9DQogVFJV
+RTtDTj1zaXJpb2JlcmF0aUBnbWFpbC5jb207WC1OVU0tR1VFU1RTPTA6bWFpbHRvOnNpcmlvYmVy
+YXRpQGdtYWlsLmNvbQ0KQVRURU5ERUU7Q1VUWVBFPUlORElWSURVQUw7Uk9MRT1SRVEtUEFSVElD
+SVBBTlQ7UEFSVFNUQVQ9QUNDRVBURUQ7UlNWUD1UUlVFDQogO0NOPWFsYmVydEBzaGluZXkuYWk7
+WC1OVU0tR1VFU1RTPTA6bWFpbHRvOmFsYmVydEBzaGluZXkuYWkNCkFUVEVOREVFO0NVVFlQRT1J
+TkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BBUlRTVEFUPU5FRURTLUFDVElPTjtSU1ZQ
+PQ0KIFRSVUU7Q049dHlsZXJAZnJpZGF5bGFicy5jb207WC1OVU0tR1VFU1RTPTA6bWFpbHRvOnR5
+bGVyQGZyaWRheWxhYnMuY29tDQpBVFRFTkRFRTtDVVRZUEU9SU5ESVZJRFVBTDtST0xFPVJFUS1Q
+QVJUSUNJUEFOVDtQQVJUU1RBVD1ORUVEUy1BQ1RJT047UlNWUD0NCiBUUlVFO0NOPW5hdGVoZXJr
+QHVwcGl0YWkuY29tO1gtTlVNLUdVRVNUUz0wOm1haWx0bzpuYXRlaGVya0B1cHBpdGFpLmNvbQ0K
+WC1HT09HTEUtQ09ORkVSRU5DRTpodHRwczovL21lZXQuZ29vZ2xlLmNvbS9vcmUtbW91ci1tYXMN
+ClgtTUlDUk9TT0ZULUNETy1PV05FUkFQUFRJRDozMzAxODA1MjYNCkNSRUFURUQ6MjAyNDAyMTJU
+MjMwNjU1Wg0KREVTQ1JJUFRJT046LTo6fjp+Ojp+On46fjp+On46fjp+On46fjp+On46fjp+On46
+fjp+On46fjp+On46fjp+On46fjp+On46fjp+DQogOn46fjp+On46fjp+On46fjo6fjp+OjotXG5K
+b2luIHdpdGggR29vZ2xlIE1lZXQ6IGh0dHBzOi8vbWVldC5nb29nbGUuY29tL29yDQogZS1tb3Vy
+LW1hc1xuT3IgZGlhbDogKENBKSArMSAyMjYtMjE0LTgyMDcgUElOOiAzNzYyOTY4MzkjXG5Nb3Jl
+IHBob25lIG51bWJlDQogcnM6IGh0dHBzOi8vdGVsLm1lZXQvb3JlLW1vdXItbWFzP3Bpbj0xMDY5
+MzMyODgyOTIwJmhzPTdcblxuTGVhcm4gbW9yZSBhYm91DQogdCBNZWV0IGF0OiBodHRwczovL3N1
+cHBvcnQuZ29vZ2xlLmNvbS9hL3VzZXJzL2Fuc3dlci85MjgyNzIwXG5cblBsZWFzZSBkbyBuDQog
+b3QgZWRpdCB0aGlzIHNlY3Rpb24uXG4tOjp+On46On46fjp+On46fjp+On46fjp+On46fjp+On46
+fjp+On46fjp+On46fjp+On46DQogfjp+On46fjp+On46fjp+On46fjp+On46fjp+Ojp+On46Oi0N
+CkxBU1QtTU9ESUZJRUQ6MjAyNjAxMTBUMDI1NjE4Wg0KTE9DQVRJT046aHR0cHM6Ly9tZWV0Lmdv
+b2dsZS5jb20vb3JlLW1vdXItbWFzDQpTRVFVRU5DRTo2DQpTVEFUVVM6Q09ORklSTUVEDQpTVU1N
+QVJZOkFJIE1hZmlhIChyZWN1cnJpbmcpDQpUUkFOU1A6T1BBUVVFDQpFTkQ6VkVWRU5UDQpFTkQ6
+VkNBTEVOREFSDQo=
+--00000000000053bf880647ffc9f1--

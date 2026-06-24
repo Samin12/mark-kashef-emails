@@ -1,0 +1,550 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:15:20b0:300:f046:23cc with SMTP id b21-n2csp1562140geo;
+        Mon, 8 Jun 2026 12:00:50 -0700 (PDT)
+X-Received: by 2002:a05:6a21:4688:b0:3b3:bdfd:762c with SMTP id adf61e73a8af0-3b4ccd77cd5mr19874468637.17.1780945250229;
+        Mon, 08 Jun 2026 12:00:50 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1780945250; cv=none;
+        d=google.com; s=arc-20240605;
+        b=B2ivhFyPTWBLbavOlHPHVLlvLtkSOYEWfZ0HRL0fALJEOApDNY57CVbwmI1otBLxaK
+         2Gq6f1PvTUcZlrTWx0ezRypVaPdZKKft/g42cESA7h7ByB1KA1cV75JYrivA6/w5cvIW
+         +x+yRuxzagEaBLGWQQpqSnO3x95Kw5ipx86+2fh1iwSo2pWYQSaax9GBVziZPM30u//R
+         HsF1tVDN4TGQKN+M8QU+ZZTpOQftY/+CDuVrTphLRjWNBgL6rHI/2xcAR8B2RVaXAaEZ
+         Y1v0vR8Y4KZrz5noxn2E+mYgY9mXiGf5kpneliIA0Hp28iIisYyS4yDlkNvPKd4iT7SC
+         wxFQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=q5U1mNT0gvNrA8WcLaN87V+KfszcDvDmvqlZUFANWuw=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=hkyb9w12n/J5wJCUNsdijzIicXt1Xju7Iw+K65OdZ1UTMTUTZz86Fbwq9l3hrUoPgf
+         +e411EgIzwlEATKdOhQVHp8TYyAsBn41RCu7mdz16RUO924nBdA81W5B3QOzdqAWBetv
+         F9q/lwXYXqiDt8P06fiomXQHTWVvDFy47m57dcpbIeHP/yi0imytzm9O0kloTaZp17DS
+         F6zeaPeICcrYK0Hrjs38XM1PSBmOOviqIRpMolh/+O6sWvNRAByhDMV8jTVKenmALvLk
+         6UkVbzQVXofht+tex2Va3Cxy0OOGoMPJnH9ocNVLz1fCIy6gHqD+zr2qXm8yTsPFgtcu
+         M1dA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=jaEFzKdv;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.158.9 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o27.ck.m.convertkit.com (o27.ck.m.convertkit.com. [149.72.158.9])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-c85df1e5d34si27547026a12.283.2026.06.08.12.00.49
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 08 Jun 2026 12:00:50 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.158.9 as permitted sender) client-ip=149.72.158.9;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=jaEFzKdv;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.158.9 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; t=1780945248;
+	bh=q5U1mNT0gvNrA8WcLaN87V+KfszcDvDmvqlZUFANWuw=;
+	b=jaEFzKdvkEg46u4ILjUky5xwnNbhzrFNvndasXE37vbiKEV7VKL9JHJt4oK+fZz6TLET
+	aMx69kq09zMrRO+8vYgsshXmJTt9FQrk7tftLZ6YsFfCEaTgbkvuMas9wcJne55F5sUurd
+	KoTDT4iS2RdJ8LJGz6fmeoks6+/WGOojE=
+Received: by recvd-5d6f66c776-5fmmx with SMTP id recvd-5d6f66c776-5fmmx-1-6A27115F-273
+	2026-06-08 19:00:47.737943541 +0000 UTC m=+3533038.600632748
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-40 (SG) with HTTP
+	id bHK4gK0VQeCvA-3eAsKX8Q
+	Mon, 08 Jun 2026 19:00:47.697 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=589eee62e8ff9b1dd28c906162d87011ba487571aea227a75a19af832a46
+Date: Mon, 08 Jun 2026 19:00:48 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <lmu9oqe9pkamhnmwqrwi6h8wmexpobgh348o7@kit-mail3.com>
+Subject: Lesson 6 of 8: Monthly Retainer Framework
+Feedback-ID: 22070868:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+lmu9oqe9pkamhnmwqrwi6h8wmexpobgh348o7@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Ekit-mail3=2Ecom=2Flmu9oqe9pkamhnmwqr?=
+ =?us-ascii?Q?wi6h8wmexpobgh348o7=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCYmF7JsZqhM0?=
+ =?us-ascii?Q?FE0YpzkDWgx8GQ1MeXb1Pd9LQvKOckygcRHmXMw?=
+ =?us-ascii?Q?Q86cqFRKcLtWb6DWpluT6=2F7Fwmy3jjm0402u2jH?=
+ =?us-ascii?Q?4cBoDZxnML62yoBHZtc9LiFWgZmC4wteNPFxcOi?=
+ =?us-ascii?Q?bQe6eS8A8khXk50oZ3JdGMUYhe=2FmOr5PIzDHq2d?= =?us-ascii?Q?cm8g?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZcJx2Mu2UWgPZLBN48rcyR5+PGc5nJsFW?=
+ =?us-ascii?Q?yojaD1roXSEWmt8TZlCJGaf51GJzQREA3i1qI20?=
+ =?us-ascii?Q?TTP8fJRSNjPach3dbXTwSITih=2FKDRdNYuqcnNQZ?=
+ =?us-ascii?Q?qF5IGQPxmkkeKwcISRLqwOkxIX7mqTvCaOKOt8m?=
+ =?us-ascii?Q?QcsaO4AoPWBIWjkvuBIIQhmXj7tlAmkhHRcP3FB?=
+ =?us-ascii?Q?RWZy=2F84BxGaBVhZHhLHkp61HFHqE5i5NhTMc7lx?=
+ =?us-ascii?Q?xW+v96I17VsuB8aorSPH=2Fcmr=2FvNalZe9=2Fy=2FX1lV?=
+ =?us-ascii?Q?dDdvLLOlw2oVaGGgw7Jbgxilf3ss8RlSIlqfVgl?=
+ =?us-ascii?Q?fB+cxEGHn4HaLC+OlHfR=2FczypR2Z6bR9jCylg=3D=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--589eee62e8ff9b1dd28c906162d87011ba487571aea227a75a19af832a46
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Writing my AI success story.
+Helping others write theirs.
+
+Hey Samin,
+
+This might be the most valuable lesson we=E2=80=99ve released in this serie=
+s.
+
+Because this is the difference between building an actual AI agency=E2=80=
+=A6
+
+And getting stuck in the endless cycle of one-off projects.
+
+Most people land a client.
+
+They build the automation.
+
+They get paid once.
+
+Then they=E2=80=99re straight back to chasing the next deal.
+
+No predictability.
+
+No compounding.
+
+No real business.
+
+That=E2=80=99s why so many people get a few clients early, hit the wall a f=
+ew months in, and convince themselves =E2=80=9CAI agencies don=E2=80=99t wo=
+rk.=E2=80=9D
+
+But the problem usually isn=E2=80=99t the opportunity.
+
+It=E2=80=99s the model.
+
+At Morningside, shifting to retainers has helped us make 6x more from clien=
+ts in the last 6 months.
+
+Jennifer just landed a solar client at $4,000/month USD.
+
+Anton just signed a large insurance company at $10,000/month.
+
+And at Morningside, we currently have a client paying $45,000/month.
+
+Month after month, these clients continue to pay.
+
+Then, as new clients come in, the revenue starts to stack.
+
+The pressure of needing to find a brand new client every single month start=
+s to disappear.
+
+That is the power of the retainer model.
+
+And in today=E2=80=99s free lesson, we break down the exact 3-step process =
+we use to turn AI projects into monthly retainers.
+
+I genuinely don=E2=80=99t believe an AI agency can succeed long term withou=
+t this.
+
+So if you only watch one lesson from this series, make it this one.
+
+Click below, watch the free training, take notes, and start implementing it=
+.
+
+=E2=80=8BAccess the free training HERE ( https://70f9e634.click.kit-mail3.c=
+om/lmu9oqe9pkamhnmwqrwi6h8wmexpobgh348o7/48hvhehmee363daxh7/aHR0cHM6Ly9haW9=
+zLmFhYWFjY2VsZXJhdG9yLmNvbS9yZXRhaW5lcg=3D=3D )=E2=80=8B
+
+I=E2=80=99m leaving it up for the next 24 hours.
+
+Happy building,
+Liam.
+
+=E2=80=8B
+=E2=80=8B
+
+=E2=80=8BUnsubscribe ( https://70f9e634.unsubscribe.kit-mail3.com/lmu9oqe9p=
+kamhnmwqrwi6h8wmexpobgh348o7 ) | Update your profile ( https://preferences.=
+kit-mail3.com/lmu9oqe9pkamhnmwqrwi6h8wmexpobgh348o7 ) | 1 Albert Street, Au=
+ckland, CBD 1010
+--589eee62e8ff9b1dd28c906162d87011ba487571aea227a75a19af832a46
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div id=3D"preview-text">
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            (Free Gift)
+          </span>
+
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            =E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD
+          </span>
+        </div>
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#F3F2EB;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/6BYWU=
+DMifToxNtRuXiY14D/email" width=3D"197" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Writing </em><strong><em>my</em></strong><em> AI success st=
+ory. <br>Helping </em><strong><em>others</em></strong><em> write theirs.</e=
+m></figcaption></figure></td></tr></tbody></table></td></tr></tbody></table=
+></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#F3F2EB;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Hey Samin,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">This might be the <strong>most valuable lesson </strong>we=E2=80=
+=99ve released in this series.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Because this is the difference between building an actual AI agen=
+cy=E2=80=A6</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">And getting stuck in the endless cycle of one-off projects.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5"><strong>Most people land a client.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">They build the automation.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5"><strong>They get paid once.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Then they=E2=80=99re straight back to chasing the next deal.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">No predictability.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">No compounding.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">No real business.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s why so many people get a few clients early, hit th=
+e wall a few months in, and convince themselves =E2=80=9C<strong>AI agencie=
+s don=E2=80=99t work</strong>.=E2=80=9D</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">But the problem usually isn=E2=80=99t the opportunity.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5"><strong>It=E2=80=99s the model.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">At Morningside, shifting to retainers has helped us make <strong>=
+6x more from clients in the last 6 months.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Jennifer just landed a solar client at <strong>$4,000/month USD.<=
+/strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Anton just signed a large insurance company at <strong>$10,000/mo=
+nth.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">And at Morningside, we currently have a client paying <strong>$45=
+,000/month.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Month after month, these clients continue to pay.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Then, as new clients come in, the revenue starts to stack.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">The pressure of needing to find a brand new client every single m=
+onth starts to disappear.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That is the <strong>power of the retainer model.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">And in today=E2=80=99s free lesson, <strong>we break down the exa=
+ct 3-step process</strong> we use to turn AI projects into monthly retainer=
+s.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I genuinely don=E2=80=99t believe an AI agency can succeed long t=
+erm without this.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5"><strong>So if you only watch one lesson from this series, make it=
+ this one.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Click below, watch the free training, take notes, and start imple=
+menting it.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<a href=3D"https://70f9e634.click.kit-mail3.com/lmu9oqe9=
+pkamhnmwqrwi6h8wmexpobgh348o7/48hvhehmee363daxh7/aHR0cHM6Ly9haW9zLmFhYWFjY2=
+VsZXJhdG9yLmNvbS9yZXRhaW5lcg=3D=3D" target=3D"_blank" class=3D"ck-link" rel=
+=3D"noopener noreferrer" style=3D"color:#E4781C" url-id=3D"1861242018"><str=
+ong>Access the free training HERE</strong></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I=E2=80=99m leaving it up for the next <strong>24 hours.</strong>=
+</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Happy building,<br>Liam. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<br>=E2=80=8B</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.kit-mail3.com/lmu9oqe9pkamhnmwqrwi6h8wmexp=
+obgh348o7" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" =
+style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">Unsubscr=
+ibe</a> | <a href=3D"https://preferences.kit-mail3.com/lmu9oqe9pkamhnmwqrwi=
+6h8wmexpobgh348o7" target=3D"_blank" class=3D"ck-link" rel=3D"noopener nore=
+ferrer" style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">=
+Update your profile</a>  | 1 Albert Street, Auckland, CBD 1010</p></td></tr=
+></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.kit-mail3.com/lmu9oqe9pkamhnmwqrwi6h8wmex=
+pobgh348o7" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-=
+height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;=
+max-width:100%">
+</body>
+</html>
+
+--589eee62e8ff9b1dd28c906162d87011ba487571aea227a75a19af832a46--

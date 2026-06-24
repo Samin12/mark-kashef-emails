@@ -1,0 +1,313 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:4351:b0:300:f046:23cc with SMTP id g17csp962727gee;
+        Sat, 18 Apr 2026 16:00:50 -0700 (PDT)
+X-Received: by 2002:a05:6a00:4088:b0:81e:b2ba:5b3a with SMTP id d2e1a72fcca58-82f8c84db9bmr8207687b3a.8.1776553250693;
+        Sat, 18 Apr 2026 16:00:50 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1776553250; cv=none;
+        d=google.com; s=arc-20240605;
+        b=bzyQYk/Eaja47WYjP6+BbzvzjtPGKd6ZZMsOm2n4Y7bnboGLE/rd2CFhLSkhNSj7jb
+         +IQm8Es3wIcFitXHzn2qN0g7JpwZyraLIlvlpjOL9Onvt+lKDVydu8brmJ3NO2Dw3JPb
+         l8sFboQiSLw6eHPNdC2mOvVCz1pLddWJkabp8HsrM51LukG5OBv8nOImVzO0JO3Wf/kX
+         XkDdqT/kjLiXKbL3bSRg7SnOaE/rePN7J1PJBJ5sMJ7JD+BiZSszahiV19h3+q4/Na0x
+         IoIl7KaWP26vKxRS00hKn9pneRgAMl2K923QalrWFVWBkpoGxA4MYyyGNzdRHQvNiBOu
+         YP4A==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=XwnnruxVxqpuBPTNOy8RLz7R+e8JAcOZsOgPJil/GDo=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=YMczqyFbYrPWzgVSISX+c283p+KyMY98vESrWpGxlPUckWFNxNHFQdDF+895acfFA/
+         0RJ6DXBMxuw1SJX75ZhBO3SPzg7Jb9h0b1nDoxR/VbwvVGd4N0Sw3NHpDjVckPvkyJKx
+         A8W0hX490FVL4mD/RMN4a3jRF9uJYB3PDp4OHq61OiL/SPQORdZw2YjW0Sb/1F8Czy7N
+         UQY/6JYsCAS0krTmMuAiGYlfTo6RL8i2qgZlmmK5D+/PWA+uNz/jeMQlqRhCepAW9iuM
+         TTot6+QrqKF2fZLTXQJFJ96s89XKmYeEinbgItb4Rj4DkryQ4WsvqsBjEXgwCZ4QWg4D
+         iJpw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=Kd5qty9M;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.60.6 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o47.ck.n.convertkit.com (o47.ck.n.convertkit.com. [149.72.60.6])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-82f8ec0eadasi13087723b3a.154.2026.04.18.16.00.50
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 18 Apr 2026 16:00:50 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.60.6 as permitted sender) client-ip=149.72.60.6;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=Kd5qty9M;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.60.6 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; t=1776553249; bh=XwnnruxVxqpuBPTNOy8RLz7R+e8JAcOZsOgPJil/GDo=;
+	b=Kd5qty9Mf0OYwMvxXMngVuchDXZsLE3guqso25wrszUceV7QPC7hR6i0jBNHdvQN2rla
+	KMVDGv8vTcf7bQMHqqCpHx+OXRHqtCzzVTjn1M9b1arZXX/LOYAv4OBGZjl5mzV95k8gRq
+	ID7JnpcTOuyYDK2zkQzKBhxPBBRweXeoM=
+Received: by recvd-85cddcd959-pbcn9 with SMTP id recvd-85cddcd959-pbcn9-1-69E40D21-6B
+	2026-04-18 23:00:49.198408287 +0000 UTC m=+712635.108196675
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-88 (SG) with HTTP
+	id j-qdva1bShumKZwRWBAPTA
+	Sat, 18 Apr 2026 23:00:49.156 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=afb8d724517fde4eb7799049e2fb9ecf6adabcffafc15678c722bfb86806
+Date: Sat, 18 Apr 2026 23:00:49 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <xmuwodpwl7t6hp0ookgc5h2e86qnoanhp2vkd@kit-mail3.com>
+Subject: the ai news cycle is keeping you broke
+Feedback-ID: 21435599:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+xmuwodpwl7t6hp0ookgc5h2e86qnoanhp2vkd@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Ekit-mail3=2Ecom=2Fxmuwodpwl7t6hp0ook?=
+ =?us-ascii?Q?gc5h2e86qnoanhp2vkd=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCYFpye+k4zXm?=
+ =?us-ascii?Q?l8pbqv=2FCbFeVn=2FR6uB1GrlUnQsRG0LI=2F+YW11Am?=
+ =?us-ascii?Q?1kZ6HJT9SEqcGgdyAuC0MwrHo8NLYuEjXVtFnzK?=
+ =?us-ascii?Q?6uEs+gmmZuRR+VWVEdxqIP9Z3GlEd2lIXF=2FlnAF?=
+ =?us-ascii?Q?sJO+7NmFWJdKPNYIvkC3otb5tQdSqZ2ewi8ZzDg?= =?us-ascii?Q?6N+y?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZmGrMWxrbcgfMXbpDkUH4W=2Fxi1VX07DEQ?=
+ =?us-ascii?Q?kPJK7k1DdBjXPsgJju3Kei2b7J9ypweSz8H5s5A?=
+ =?us-ascii?Q?VbmaoNRmLPP5NdltWpONzXmsD9niZLhmfOPR18w?=
+ =?us-ascii?Q?cD9PUxo9H4mitV9779GyG8eL5CIGwuyVsaAGB64?=
+ =?us-ascii?Q?BKS6pLkrigyem823eT7GhXMXFfVWUPoM0kBO6DD?=
+ =?us-ascii?Q?OGIIcPESWWqa7PMssKyXhhRADBMXlPiJYSv7tgf?=
+ =?us-ascii?Q?hFqhhMizxDUecNTap12d0LFistEOcuFbAKjBzmb?=
+ =?us-ascii?Q?2kF2d5Ckrs4ODW7Ze1xjQTfJBuc7UspJPh9kTm9?=
+ =?us-ascii?Q?Ai2HO4MioMCV5TEbaGtKjCrdPQeT+2KUJUa0w=3D=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--afb8d724517fde4eb7799049e2fb9ecf6adabcffafc15678c722bfb86806
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Writing my AI success story.
+Helping others write theirs.
+
+Hey Samin =E2=80=94 Liam here.
+
+If every AI announcement stresses you out, it=E2=80=99s because you
+haven=E2=80=99t picked a lane yet.
+
+Andrei Karpathy coined =E2=80=9Cvibe coding,=E2=80=9D co-founded OpenAI, an=
+d
+recently said he=E2=80=99s never felt more behind as an engineer.
+
+If he can=E2=80=99t =E2=80=9Ckeep up=E2=80=9D, nobody can.
+
+The move isn=E2=80=99t more information.
+
+Your information diet is destroying your focus.
+
+It=E2=80=99s time to dial in and block everything else out.
+
+I just dropped a video (
+https://70f9e634.click.kit-mail3.com/xmuwodpwl7t6hp0ookgc5h2e86qnoanhp2vkd/=
+25h2hoh3wgq56oh3/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj0zTHFudGRiT1d0cw=
+=3D=3D
+) breaking down how I=E2=80=99ve navigated this while building in the
+fastest-moving space on the planet.
+
+As I=E2=80=99ve been sharing, building AI Operating Systems is the next
+move, and people who are installing these for businesses are
+already seeing crazy returns.
+
+Erik, a coach in my Accelerator, has sold $150k+ worth of AIOS
+installs in the past 60 days alone!
+
+He=E2=80=99s breaking down how he=E2=80=99s been able to position this offe=
+r and
+why it=E2=80=99s the master key that gets your foot in the door of any
+business smart enough to know they need it.
+
+=E2=86=92 Save your spot in the webinar (
+https://70f9e634.click.kit-mail3.com/xmuwodpwl7t6hp0ookgc5h2e86qnoanhp2vkd/=
+g3hnh5hmwn0vr3br/aHR0cHM6Ly9haW9zLmFhYWFjY2VsZXJhdG9yLmNvbS93ZWJpbmFy
+)=E2=80=8B
+
+Lock in,
+
+Liam =F0=9F=92=AA
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.kit-mail3.com/xmuwodpwl7t6hp0ookgc5h2e86qnoanh=
+p2vkd
+) | Update your profile (
+https://preferences.kit-mail3.com/xmuwodpwl7t6hp0ookgc5h2e86qnoanhp2vkd
+) | 1 Albert Street, Auckland, CBD 1010
+--afb8d724517fde4eb7799049e2fb9ecf6adabcffafc15678c722bfb86806
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#F3F2EB;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/6BYWU=
+DMifToxNtRuXiY14D/email" width=3D"197" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Writing </em><strong><em>my</em></strong><em> AI success st=
+ory. <br>Helping </em><strong><em>others</em></strong><em> write theirs.</e=
+m></figcaption></figure></td></tr></tbody></table></td></tr></tbody></table=
+></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#F3F2EB;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Hey Samin =E2=80=94 Liam here.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">If every AI announcement stresses you out, it=E2=80=99s because y=
+ou haven=E2=80=99t picked a lane yet.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Andrei Karpathy coined =E2=80=9Cvibe coding,=E2=80=9D co-founded =
+OpenAI, and recently said he=E2=80=99s <em>never felt more behind</em> as a=
+n engineer.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">If he can=E2=80=99t =E2=80=9Ckeep up=E2=80=9D, nobody can.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">The move isn=E2=80=99t more information.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Your information diet is <strong>destroying your focus</strong>.<=
+/p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">It=E2=80=99s time to dial in and block everything else out.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I just <a href=3D"https://70f9e634.click.kit-mail3.com/xmuwodpwl7=
+t6hp0ookgc5h2e86qnoanhp2vkd/25h2hoh3wgq56oh3/aHR0cHM6Ly93d3cueW91dHViZS5jb2=
+0vd2F0Y2g_dj0zTHFudGRiT1d0cw=3D=3D" target=3D"_blank" class=3D"ck-link" rel=
+=3D"noopener noreferrer" style=3D"color:#E4781C" url-id=3D"1848627990">drop=
+ped a video</a> breaking down how I=E2=80=99ve navigated this while buildin=
+g in the fastest-moving space on the planet.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">As I=E2=80=99ve been sharing, building <strong>AI Operating Syste=
+ms i</strong>s the next move, and people who are installing these for busin=
+esses are <em>already</em> seeing crazy returns.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Erik, a coach in my Accelerator, has sold <strong>$150k+ worth of=
+ AIOS installs</strong> in the past 60 days alone!</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">He=E2=80=99s breaking down how he=E2=80=99s been able to position=
+ this offer and why it=E2=80=99s the master key that gets your foot in the =
+door of any business smart enough to know they need it.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">=E2=86=92 <a href=3D"https://70f9e634.click.kit-mail3.com/xmuwodp=
+wl7t6hp0ookgc5h2e86qnoanhp2vkd/g3hnh5hmwn0vr3br/aHR0cHM6Ly9haW9zLmFhYWFjY2V=
+sZXJhdG9yLmNvbS93ZWJpbmFy" target=3D"_blank" class=3D"ck-link" rel=3D"noope=
+ner noreferrer" style=3D"color:#E4781C" url-id=3D"1848627992">Save your spo=
+t in the webinar</a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Lock in,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Liam =F0=9F=92=AA</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.kit-mail3.com/xmuwodpwl7t6hp0ookgc5h2e86qn=
+oanhp2vkd" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" =
+style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">Unsubscr=
+ibe</a> | <a href=3D"https://preferences.kit-mail3.com/xmuwodpwl7t6hp0ookgc=
+5h2e86qnoanhp2vkd" target=3D"_blank" class=3D"ck-link" rel=3D"noopener nore=
+ferrer" style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">=
+Update your profile</a>  | 1 Albert Street, Auckland, CBD 1010</p></td></tr=
+></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.kit-mail3.com/xmuwodpwl7t6hp0ookgc5h2e86q=
+noanhp2vkd" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-=
+height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;=
+max-width:100%">
+</body>
+</html>
+
+--afb8d724517fde4eb7799049e2fb9ecf6adabcffafc15678c722bfb86806--

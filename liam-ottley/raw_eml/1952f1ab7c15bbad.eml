@@ -1,0 +1,602 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:2719:b0:25c:9142:3b81 with SMTP id ds25csp997532geb;
+        Sat, 22 Feb 2025 11:20:35 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IHl1u3264XSJPsyouOlXGfW71HT5ymp9z/esB9CKNlcKMChwdD1YVE163WP1SjOcAc6oa74
+X-Received: by 2002:a17:903:2312:b0:221:1eac:bf7a with SMTP id d9443c01a7336-2218c765b1amr202650145ad.24.1740252034915;
+        Sat, 22 Feb 2025 11:20:34 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1740252034; cv=none;
+        d=google.com; s=arc-20240605;
+        b=g+X75xJdsLAQLXFHgPYUoFeizDwYeRcRklW3z+a0KBnjWuyx7bF61aj1d0jp9syKjP
+         aceSHSMeso6N4S9cBrmEyNoMOTMHW5pC9gNcgLLSmGWLNwXVS+m6cwu3WsjfmrrgkEfY
+         WsUySHr96kTWQ+mgceV4eZxNvmAIXU+S1Okx6MxTzTua8whi09BPdf1U1V80GHn1LYOC
+         sU85MoteK+hHvGHKU7oZ+Pr0lH+fbBk+YyrFkzi0K9f9AjYPjW+vxHujFVFMiLPPKu6E
+         SGt0W2rnNTG6pyv/agwyF2FXK6pywndZ6CWMwiObeCQoeXmTT0EUZMoeo0mnmuyljvOF
+         oyyQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=C+BYcYYd0B1tocFbBGI+SFijUpCy8s+0hF7s+w7obig=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=VVdlqnsMSb2/5PnG62N/u3hZGgHiN1c9YZheYGWckNyf5hG2uopq6hMSaUttQ4zUoX
+         7IVEJm/XPLmmog9j9M3z7pyJvQHsN2B5W/XJqSibHv8XUxB/3EPRX+nhTrgpHZ5i/o1q
+         vbY2drJWsWHeGm5K6rvKct0R5WvDD1rEAxxIUftF2OUbitoNexfs0CP+HIQqIZtLBAeL
+         qgLAYUSB32YtQsYT+iYztpNukRIeWNEg0rjPbsKTRT00xMPocwrvPW49Qh8k3pKjPm4c
+         AKkDV/R8WVwv2O/E9hPe/pMXATpDJhuKEtr2reBAoinv1OIPuT9aw4LKKQUC1Q3wGpPQ
+         rU1A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=A0UTvOmg;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 159.183.200.47 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com>
+Received: from o51.ck.n.convertkit.com (o51.ck.n.convertkit.com. [159.183.200.47])
+        by mx.google.com with ESMTPS id d9443c01a7336-2217dccafc2si137881775ad.528.2025.02.22.11.20.34
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 22 Feb 2025 11:20:34 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 159.183.200.47 as permitted sender) client-ip=159.183.200.47;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=A0UTvOmg;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 159.183.200.47 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=n.convertkit.com;
+	h=content-type:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:from:subject:to;
+	s=s1; bh=C+BYcYYd0B1tocFbBGI+SFijUpCy8s+0hF7s+w7obig=;
+	b=A0UTvOmgI4mfYyp/3PZU7ziHwl6fMz6c3oLgd9EIZvYIGHNw5ZNFu0ZkRAbkFV1dXe5r
+	JhNVgM1se439HU/Gi4sCxek15cq+N2Hzw8OO45FxZjkaV0sSQl+N1v97FiItleAVT2/jwF
+	0f+q852qeHMC2CEwssl59D+aXykG5dENSJnCFeFJ1FwqlFDBcprVdwovQmI309DNzZwmEl
+	wep04/V27zh7lXw9b8xFM5+oyS/Rd2gl25mR7xzMY4yu3IxDGwuPtmnSTd/SSVVUQYH1Tk
+	N8CslBRzsHQ0gk+PwvME+ZtAdzXewc7ZLsxcoayikKsJ7Qfh3fK5sgyIyC6R2sPw==
+Received: by recvd-7ffdcdfbd6-4kvcc with SMTP id recvd-7ffdcdfbd6-4kvcc-1-67BA2380-1A
+	2025-02-22 19:20:32.878606421 +0000 UTC m=+8632600.573875485
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-10 (SG) with HTTP
+	id m88dW2acSpu6Ee0f8KSEmg
+	Sat, 22 Feb 2025 19:20:32.804 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=b091b12830d484cd8c5560081245e52df3212da53edfb5c2b7c2500ee3ec
+Date: Sat, 22 Feb 2025 19:20:33 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <wvuv782vk4c6u593vr9b7hn0dgxxxu8@convertkit-mail2.com>
+Subject: no excuses
+Feedback-ID: 8034216:2088243:emailtemplate:CK
+List-Unsubscribe: 
+ <mailto:unsub+wvuv782vk4c6u593vr9b7hn0dgxxxu8@convertkit-mail.com>,
+ <https://unsubscribe.kit.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@convertkit.com>
+X-Report-Spam: <abuse@convertkit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCQN1ZnHVZIXF?=
+ =?us-ascii?Q?uT5kdND38O5Rat8JiAmz5v2ByjcOo+9q3=2Fg9i3g?=
+ =?us-ascii?Q?l+EDOfmQwf6=2FQn9LLyAvrCgPW1nHjt8Bt66n95O?=
+ =?us-ascii?Q?DRoAVPqg9T+UuateueQYiY+oYkQ=2FhABXst1Zjd4?=
+ =?us-ascii?Q?oWc78pSZ1Hwk0FS1UdsjLk=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZ7UT5QB1ggirH+XG1OuSdCS+gcn6N74tH?=
+ =?us-ascii?Q?mFi4IKNOt3knnAykQWpPJuHr9ceCDyfXEXsNjJW?=
+ =?us-ascii?Q?w2EjP86AB5H2qDLWJB5+PlxbRq+pKvdAiowP=2FR5?=
+ =?us-ascii?Q?KmdsHwSjQ8d3ViEf8c4odO0d66dbB4XHeG3WRbX?=
+ =?us-ascii?Q?oPNDPsQ9QcbSjz+lxx9DgcGXj0vrCoEmDuAmyMj?=
+ =?us-ascii?Q?VvH4Z1GuhOWy2p=2FlVqJEAOWuu9TrntjFL=2FQ4vdv?=
+ =?us-ascii?Q?DbpiaUg21URJqdxEMsghzuMQdBKRDUqZDvjblUy?=
+ =?us-ascii?Q?Bhz3FeynhF7mRkfjbH=2FpEvfCOJPUdvlTU=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--b091b12830d484cd8c5560081245e52df3212da53edfb5c2b7c2500ee3ec
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Hi there - Liam here.
+
+Over the past 2 days since joining my Skool community (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/z2hghnh3=
+g7zlrxtp/aHR0cHM6Ly93d3cuc2tvb2wuY29tL2xlYXJuLWFp
+), I've shown you how the AI Automation Agency model is the best
+way for you to grab your slice of the AI revolution.
+
+But knowing the business model isn't enough.
+
+You need to know what to actually sell.
+
+Today, I'm revealing the exact AI solutions that are selling like
+hotcakes in our 100,000-person community.
+-----------------------------------------------------------------
+
+But first, you need to understand why businesses are throwing
+money at these systems in the first place=E2=80=A6
+
+If you missed my last email, I=E2=80=99ll bring you up to speed on the AI
+Automation Agency model:
+
+It's basically the AI equivalent of a web development company.
+
+Back in the 90s and 2000s, every business needed to make the
+shift online. Websites started off as a =E2=80=98nice to have=E2=80=99, but
+quickly became mandatory. Soon businesses were forking over
+thousands of dollars to create an online presence.
+
+Nowadays, no website means no business.
+
+The same thing is happening with AI.
+
+Right now, AI is a "nice to have". But more and more, businesses
+that use AI are crushing their competition. The ones that don't
+adapt will die. And like web-dev agencies, AI Automation Agencies
+are right there to help businesses with their transition.
+
+Here's the data:
+
+=E2=80=8BMcKinsey (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/p8heh9hz=
+vdeq50aq/aHR0cHM6Ly9nYXBlci5pby8xNS1qb2JzLXdpbGwtYWktcmVwbGFjZS1ieS0yMDMwLy=
+M6fjp0ZXh0PUFjY29yZGluZyUyMHRvJTIwYSUyMHJlcG9ydCUyMGZyb20lMjBNY0tpbnNleSUyM=
+Edsb2JhbCUyMEluc3RpdHV0ZSUyQyUyMDUwJTI1JTIwb2YsaW52b2x2ZSUyMG1hbnVhbCUyMGFu=
+ZCUyMGFkbWluaXN0cmF0aXZlJTIwd29yay4=3D
+) predicts AI will automate 50% of current work tasks by 2030.
+
+To make this happen, businesses will need to invest $8 trillion (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/x0hph6hw=
+gzmqdvi5/aHR0cHM6Ly93d3cuYmFpbi5jb20vY29udGVudGFzc2V0cy9mYTg5ODI2NTQ0OTM0ZT=
+QyOWY3YjY0NDFkNmE1YzU0Mi9iYWluX3JlcG9ydF9sYWJvcl8yMDMwLnBkZg=3D=3D
+) over the next decade. That's where AI Automation Agencies come
+in =E2=80=93 they're going to pay us to build these systems for them.
+
+The end result? $13 trillion added to the global economy.
+
+These are big numbers, so let's make them a bit more tangible:
+
+How much would it take to build the life of your dreams? $10,000
+per month? $20,000? $50,000?
+
+To make $20,000 per month from this $8 trillion opportunity, you
+need just 0.00000025% of it.
+
+That's it. A tiny slice of a slice of a slice.
+
+Two years ago, I started my journey to get a =E2=80=98slice=E2=80=99.
+
+I launched my AI Automation Agency Morningside AI from my spare
+bedroom. Today, we've built multiple successful AI businesses
+which have generated over $5M in revenue. And I=E2=80=99ve been lucky
+enough to build a team of 40+ people from all across the world.
+
+We even opened up our first office (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/dpheh0h0=
+33d0xdum/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_cHA9eWdWQmQyaDVJR2tnWjJGMl=
+pTQjFjQ0JrYVdkcGRHRnNJRzV2YldGa0lHeHBabVVnWm05eUlHRWdjbVZoYkNCdlptWnBZMlVnY=
+Vc0Z2JtVjNJSHBsWVd4aGJtUSUzRCZ0PTEzMTFzJnY9SFhEMlJDS21yeEU=3D
+) in Auckland earlier this year!
+
+But what's even better than my success is seeing complete
+beginners in our community dive into the AAA opportunity and see
+results:
+
+* Isaiah's making $25,000 monthly without writing a single line
+of code (click here (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/6qheh8h7=
+qw496mho/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj04RUlReTBYSlc0dw=3D=3D
+) for our interview).
+* Humza is just 18 years old and is making $9,000 monthly as a
+student (click here (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/kkhmh6hl=
+7epx2xil/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj0tal81QXFNam5vOA=3D=3D
+) for our interview).
+* Will transformed his struggling SMMA into a $250,000/yr AI
+career in just 5 months! (click here (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/58hvh7hm=
+e0w6o4b6/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1LV090TDMxaWtpVQ=3D=3D
+) for our interview).
+
+The belief that you have to be a =E2=80=98coder=E2=80=99 to start an AI bus=
+iness
+is what is stopping most people from getting into the AI space.
+
+While development skills are a huge plus, they are no longer
+mandatory.
+
+The truth is, no-code and low-code platforms are incredible these
+days and allow anyone to build powerful AI systems now, if you=E2=80=99re
+willing to put in the effort to learn them.
+
+You can make money with these tools because at the end of the
+day, clients don't actually care how you build it =E2=80=93 they just
+want the results AI can bring.
+
+Once I explain this to people, I always get the same question:
+
+"Okay Liam, but what exactly should I sell?"=E2=80=8B
+=E2=80=8B
+Well, I=E2=80=99ve put together a document with the top selling AI
+solutions for 2025 to get you started:
+
+=E2=80=8BCLICK HERE TO ACCESS >>> (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/25h2hoh2=
+5gxm0xu3/aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xY3JPLWs3bUtsNmhQRW=
+VJTm9oVElia243X0xfM0I1dE1YZzZKRTBkNGpEMC9lZGl0P3VzcD1zaGFyaW5n
+)=E2=80=8B
+=E2=80=8B
+Keep going,
+
+Liam =F0=9F=92=AA=F0=9F=8F=BC
+
+=E2=80=8B (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/qvh8h7hr=
+xv3k2xil/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/9qhzhnhp=
+7x85lqu9/aHR0cHM6Ly94LmNvbS9saWFtb3R0bGV5Xw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/3ohphkh7=
+wr8pn2ar/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/n2hohvh3=
+dg47kgs6/aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv
+)
+=E2=80=8B
+
+=E2=80=8BUpdate your email preferences (
+https://preferences.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8
+) or unsubscribe here (
+https://unsubscribe.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8
+)=E2=80=8B
+
+=C2=A9 2025 Morningside Ventures LLC
+
+1 Albert Street, Auckland, CBD 1010
+--b091b12830d484cd8c5560081245e52df3212da53edfb5c2b7c2500ee3ec
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html style=3D"line-height:1.5">
+<head>
+<style>@media only screen{body,table,td,a{-webkit-text-size-adjust:100%;-ms=
+-text-size-adjust:100%;}}
+@media only screen{*{-webkit-font-smoothing:antialiased;-moz-osx-font-smoot=
+hing:grayscale;}}
+@media only screen and (max-width:600px){.email-container{padding:0 !import=
+ant;}}
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-padding-left-none { padding-=
+left:0px !important; } .ck-padding-right-none { padding-right:0px !importan=
+t; } .ck-padding-left-mobile-friendly { padding-left:18px !important; } .ck=
+-padding-right-mobile-friendly { padding-right:18px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%;line-height:1.5">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;background:#=
+fff !important;width:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+<div class=3D"email-container normal" style=3D"padding-top:0;padding-left:0=
+;padding-bottom:30px;padding-right:0;margin:0 auto;max-width:100%"><table c=
+ellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#fff" style=3D"border-collaps=
+e:separate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:=
+100%;margin:0 auto;background-color:#fff"><tbody><tr><td style=3D"mso-table=
+-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">
+<div class=3D"ck-section" style=3D"margin:0px auto 36px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Hi there - Liam here.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Over the past 2 days since joining <a href=3D"https://click.convertkit-m=
+ail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/z2hghnh3g7zlrxtp/aHR0cHM6Ly93d3cuc=
+2tvb2wuY29tL2xlYXJuLWFp" target=3D"_blank" rel=3D"noopener noreferrer" styl=
+e=3D"color:#0000ff" url-id=3D"1713275248"><strong>my Skool community</stron=
+g></a>, I've shown you how the <strong>AI Automation Agency model</strong> =
+is the best way for you to grab your slice of the AI revolution.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But knowing the business model isn't enough.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">You need to know what to actually <strong>sell.</strong></p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D"">
+<strong>Today, I'm revealing the </strong><strong><u>exact</u></strong><str=
+ong> AI solutions that are selling like hotcakes in our 100,000-person comm=
+unity.</strong>
+</h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But first, you need to understand <em><u>why</u></em> businesses are thr=
+owing money at these systems in the first place=E2=80=A6</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you missed my last email, I=E2=80=99ll bring you up to speed on the A=
+I Automation Agency model: </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">It's basically the <strong>AI </strong>equivalent of a <strong>web devel=
+opment company</strong>.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Back in the 90s and 2000s, every business needed to make the shift onlin=
+e. Websites <strong>started off</strong> as a =E2=80=98nice to have=E2=80=
+=99, but quickly became <strong>mandatory</strong>. Soon businesses were fo=
+rking over <strong>thousands of dollars</strong> to create an online presen=
+ce.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Nowadays, no website means <u>no business</u>.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The same thing is happening with AI.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Right now, AI is a <strong>"nice to have"</strong>. But more and more, b=
+usinesses that use AI are <em><u>crushing</u></em> their competition. The o=
+nes that don't adapt will <strong>die</strong>. And like web-dev agencies, =
+AI Automation Agencies are right there to help businesses with their transi=
+tion.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Here's the data:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/wvuv782vk4c6u593v=
+r9b7hn0dgxxxu8/p8heh9hzvdeq50aq/aHR0cHM6Ly9nYXBlci5pby8xNS1qb2JzLXdpbGwtYWk=
+tcmVwbGFjZS1ieS0yMDMwLyM6fjp0ZXh0PUFjY29yZGluZyUyMHRvJTIwYSUyMHJlcG9ydCUyMG=
+Zyb20lMjBNY0tpbnNleSUyMEdsb2JhbCUyMEluc3RpdHV0ZSUyQyUyMDUwJTI1JTIwb2YsaW52b=
+2x2ZSUyMG1hbnVhbCUyMGFuZCUyMGFkbWluaXN0cmF0aXZlJTIwd29yay4=3D" target=3D"_b=
+lank" rel=3D"noopener noreferrer" style=3D"color:#0000ff" url-id=3D"1713275=
+249"><strong>McKinsey</strong></a> predicts AI will automate <strong>50%</s=
+trong> of current work tasks by <strong>2030</strong>.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">To make this happen, businesses will need to invest <a href=3D"https://c=
+lick.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/x0hph6hwgzmqdvi5/=
+aHR0cHM6Ly93d3cuYmFpbi5jb20vY29udGVudGFzc2V0cy9mYTg5ODI2NTQ0OTM0ZTQyOWY3YjY=
+0NDFkNmE1YzU0Mi9iYWluX3JlcG9ydF9sYWJvcl8yMDMwLnBkZg=3D=3D" target=3D"_blank=
+" rel=3D"noopener noreferrer" style=3D"color:#0000ff" url-id=3D"1713275250"=
+><strong>$8 trillion</strong></a> over the next decade. That's where AI Aut=
+omation Agencies come in =E2=80=93 <strong><em>they're going to pay us to b=
+uild these systems for them.</em></strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The end result? $13 trillion added to the global economy.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">These are big numbers, so let's make them a bit more tangible:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">How much would it take to build the life of your dreams? $10,000 per mon=
+th? $20,000? $50,000?</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">To make <strong>$20,000 per month</strong> from this <strong>$8 trillion=
+ opportunity</strong>, you need just <strong>0.00000025%</strong> of it.</p=
+>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">That's it. A tiny <em>slice of a slice of a slice.</em></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Two years ago, I started my journey to get a =E2=80=98slice=E2=80=99.</p=
+>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">I launched my AI Automation Agency Morningside AI from <strong>my spare =
+bedroom</strong>. Today, we've built multiple successful AI businesses whic=
+h have generated over <strong>$5M</strong> in revenue. And I=E2=80=99ve bee=
+n lucky enough to build a team of <strong>40+ people</strong> from all acro=
+ss the world.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">We even opened up our <a href=3D"https://click.convertkit-mail2.com/wvuv=
+782vk4c6u593vr9b7hn0dgxxxu8/dpheh0h033d0xdum/aHR0cHM6Ly93d3cueW91dHViZS5jb2=
+0vd2F0Y2g_cHA9eWdWQmQyaDVJR2tnWjJGMlpTQjFjQ0JrYVdkcGRHRnNJRzV2YldGa0lHeHBab=
+VVnWm05eUlHRWdjbVZoYkNCdlptWnBZMlVnYVc0Z2JtVjNJSHBsWVd4aGJtUSUzRCZ0PTEzMTFz=
+JnY9SFhEMlJDS21yeEU=3D" target=3D"_blank" rel=3D"noopener noreferrer" style=
+=3D"color:#0000ff" url-id=3D"1719779869"><strong>first office</strong></a> =
+in Auckland earlier this year!</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But what's even better than my success is seeing complete beginners in o=
+ur community dive into the AAA opportunity and see results:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Isaiah's making <strong>$25,000 monthly</strong> without writing a =
+single line of code (<a href=3D"https://click.convertkit-mail2.com/wvuv782v=
+k4c6u593vr9b7hn0dgxxxu8/6qheh8h7qw496mho/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2=
+F0Y2g_dj04RUlReTBYSlc0dw=3D=3D" target=3D"_blank" rel=3D"noopener noreferre=
+r" style=3D"color:#0000ff" url-id=3D"1713275251">click here</a> for our int=
+erview).</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Humza is just 18 years old and is making <strong>$9,000 monthly</st=
+rong> as a student (<a href=3D"https://click.convertkit-mail2.com/wvuv782vk=
+4c6u593vr9b7hn0dgxxxu8/kkhmh6hl7epx2xil/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F=
+0Y2g_dj0tal81QXFNam5vOA=3D=3D" target=3D"_blank" rel=3D"noopener noreferrer=
+" style=3D"color:#0000ff" url-id=3D"1713275252">click here</a> for our inte=
+rview).</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Will transformed his struggling SMMA into a <strong>$250,000/yr</st=
+rong> AI career in just 5 months! (<a href=3D"https://click.convertkit-mail=
+2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/58hvh7hme0w6o4b6/aHR0cHM6Ly93d3cueW91=
+dHViZS5jb20vd2F0Y2g_dj1LV090TDMxaWtpVQ=3D=3D" target=3D"_blank" rel=3D"noop=
+ener noreferrer" style=3D"color:#0000ff" url-id=3D"1713275253">click here</=
+a> for our interview).</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The belief that you have to be a <strong><em>=E2=80=98coder=E2=80=99</em=
+></strong> to start an AI business is what is stopping most people from get=
+ting into the AI space.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">While development skills are a huge plus, <strong>they are no longer man=
+datory.</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The truth is, <strong>no-code and low-code platforms</strong> are incred=
+ible these days and allow anyone to build powerful AI systems now, <em>if y=
+ou=E2=80=99re willing to put in the effort to learn them. </em></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">You can make money with these tools because at the end of the day, clien=
+ts <strong>don't actually care</strong> how you build it =E2=80=93 they jus=
+t want the <strong><em>results</em></strong> AI can bring.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Once I explain this to people, I always get the same question:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><em>"Okay Liam, but what exactly should I sell?"</em>=E2=80=8B<br>=E2=80=
+=8B<br>Well, I=E2=80=99ve put together a document with the <strong>top sell=
+ing AI solutions for 2025</strong> to get you started<strong>:</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/wvuv782vk4c6u593v=
+r9b7hn0dgxxxu8/25h2hoh25gxm0xu3/aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQ=
+vZC8xY3JPLWs3bUtsNmhQRWVJTm9oVElia243X0xfM0I1dE1YZzZKRTBkNGpEMC9lZGl0P3VzcD=
+1zaGFyaW5n" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"color:#0=
+000ff" url-id=3D"1713275254"><strong>CLICK HERE TO ACCESS &gt;&gt;&gt;</str=
+ong></a>=E2=80=8B<br>=E2=80=8B<br>Keep going,</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Liam =F0=9F=92=AA=F0=9F=8F=BC</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+<div class=3D"ck-section" style=3D"margin:0px auto 0px auto"><center><table=
+ cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;line=
+-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 a=
+uto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px"><div>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto"><tbody><tr><td style=3D"mso-table-lspace:0pt;mso-table-rspace:0p=
+t;vertical-align:top"><div style=3D"text-align:center;margin-top:16px;margi=
+n-bottom:16px">
+<a href=3D"https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxx=
+u8/qvh8h7hrxv3k2xil/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D" sty=
+le=3D"display:inline-block;padding-right:8px;border:none;text-decoration:no=
+ne" url-id=3D"1713275255"><img src=3D"https://functions-js.convertkit.com/i=
+cons?icon=3Dyoutube&amp;foreground=3D000&amp;background=3D44b1ff&amp;shape=
+=3Dicon-only&amp;v=3D3" alt=3D"youtube" width=3D"32" height=3D"32" style=3D=
+"display:block;border:0;height:auto;line-height:100%;outline:none;-webkit-t=
+ext-decoration:none;text-decoration:none;-ms-interpolation-mode:bicubic;max=
+-width:100%;border:0 none;width:32px;height:32px;display:inline-block"><!--=
+[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.convertkit=
+-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/9qhzhnhp7x85lqu9/aHR0cHM6Ly94LmN=
+vbS9saWFtb3R0bGV5Xw=3D=3D" style=3D"display:inline-block;padding-right:8px;=
+border:none;text-decoration:none" url-id=3D"1713275257"><img src=3D"https:/=
+/functions-js.convertkit.com/icons?icon=3Dx-twitter&amp;foreground=3D000&am=
+p;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" alt=3D"x-twitter" wi=
+dth=3D"32" height=3D"32" style=3D"display:block;border:0;height:auto;line-h=
+eight:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;-=
+ms-interpolation-mode:bicubic;max-width:100%;border:0 none;width:32px;heigh=
+t:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a=
+ href=3D"https://click.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8=
+/3ohphkh7wr8pn2ar/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D"=
+ style=3D"display:inline-block;padding-right:8px;border:none;text-decoratio=
+n:none" url-id=3D"1713275258"><img src=3D"https://functions-js.convertkit.c=
+om/icons?icon=3Dinstagram&amp;foreground=3D000&amp;background=3D44b1ff&amp;=
+shape=3Dicon-only&amp;v=3D3" alt=3D"instagram" width=3D"32" height=3D"32" s=
+tyle=3D"display:block;border:0;height:auto;line-height:100%;outline:none;-w=
+ebkit-text-decoration:none;text-decoration:none;-ms-interpolation-mode:bicu=
+bic;max-width:100%;border:0 none;width:32px;height:32px;display:inline-bloc=
+k"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.con=
+vertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8/n2hohvh3dg47kgs6/aHR0cHM6=
+Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv" style=3D"display:inline-block=
+;padding-right:8px;border:none;text-decoration:none" url-id=3D"1713275259">=
+<img src=3D"https://functions-js.convertkit.com/icons?icon=3Dlinkedin&amp;f=
+oreground=3D000&amp;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" al=
+t=3D"linkedin" width=3D"32" height=3D"32" style=3D"display:block;border:0;h=
+eight:auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-=
+decoration:none;-ms-interpolation-mode:bicubic;max-width:100%;border:0 none=
+;width:32px;height:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-=
+->=E2=80=8B</a>
+</div></td></tr></tbody></table>=E2=80=8B</div></div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table></center></div>
+<div class=3D"ck-section ck-hide-in-public-posts" style=3D"margin:0px auto =
+24px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;border-radius:0px;box-sizing:border-box;mso-padding-alt:0px 0p=
+x 0px 0px"><div class=3D"ck-inner-section ck-padding-left-none ck-padding-r=
+ight-none" style=3D"padding:0px 0px 0px 0px"><div style=3D"margin-left:auto=
+;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=E2=80=8B<a href=3D"https://preferences.convertkit-mai=
+l2.com/wvuv782vk4c6u593vr9b7hn0dgxxxu8" target=3D"_blank" rel=3D"noopener n=
+oreferrer" style=3D"color:#000">Update your email preferences</a> or unsubs=
+cribe <a href=3D"https://unsubscribe.convertkit-mail2.com/wvuv782vk4c6u593v=
+r9b7hn0dgxxxu8" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"colo=
+r:#000">here</a>=E2=80=8B</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=C2=A9 2025 Morningside Ventures LLC</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">1 Albert Street, Auckland, CBD 1010</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+</td></tr></tbody></table></div></td>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+</td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://open.convertkit-mail2.com/wvuv782vk4c6u593vr9b7hn0dgxxx=
+u8" alt=3D"" style=3D"border:0 none;display:block;border:0;height:auto;line=
+-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none=
+;-ms-interpolation-mode:bicubic;max-width:100%">
+</body>
+</html>
+
+--b091b12830d484cd8c5560081245e52df3212da53edfb5c2b7c2500ee3ec--

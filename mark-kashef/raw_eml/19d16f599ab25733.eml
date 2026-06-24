@@ -1,0 +1,531 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:26c5:b0:2ff:5861:5f89 with SMTP id dc5csp252274geb;
+        Sun, 22 Mar 2026 12:11:27 -0700 (PDT)
+X-Received: by 2002:a05:620a:6919:b0:8cd:a3ab:352d with SMTP id af79cd13be357-8cfc7f74fd8mr1657266985a.61.1774206687634;
+        Sun, 22 Mar 2026 12:11:27 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1774206687; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Z0y7ZGHOs4skibpY7D1dVWZCszB0xe5znuVKkjF5fJgubhKp7W7odQfxZvyOMpDRg2
+         sREALHPFFCrxHT311U1qCT7gZbSRclpWghorgqSCuP325iuMylv/notDyz9ce9UYs5oK
+         aLhjZjmaiBP/z++Mz41vZQq4RBFuf9kdtBqxMor12JwxT32jfR3uNtg3ZhAe8QM4UZ8b
+         ZHF+kfoh3yTh/xKvx5RGAPPwhhZ0lmGkzY2hHqQB2bFAq5d739zlatIUP6d4eKn9HWiO
+         gFLP6B1tRzi2twyjPnW0To6NPoLwUql07ngcJPAgURch5/s0f36BnIOTSNHlQ4ZU8aJo
+         QowQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:list-unsubscribe-post:list-unsubscribe:subject:message-id
+         :mime-version:from:date:dkim-signature;
+        bh=B0bfdRs1yf7q+YDTKhFAaTQpFy2aY5jlSrHAGBelDy8=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=HE8xqBo3k9Xg5Jst+pWvUC7MEr5wwXACausiEYr/SYngHqbawoC2d8Ebjksysd2lgL
+         2mlGh1n2TMhgU4gHI127wSQtJD5sSmGl0eGOnhu4dhWqAch+kSP9BWIgk5nuapmM38wy
+         zzX5zGZYzD3N2HbXIa23bH0BC2lst2MYpCDrN6l2PbmsSfc3bnjO4LDjeSD07Tn3fQrI
+         FSXlpCXQ5nXvZZ7AC4ttsD6Ntlq05ZppiYBdY3MMM1ZprJsP0SqBrie8dQnpnl5OmUD3
+         BIxr5LNe1YpX6blqxVH9EbPy3KtXm81+nOvxApdM40GSrh/oamGencxM5z23Ix9d2ixO
+         gX1Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=S8fVtQLz;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 167.89.79.139 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+Return-Path: <bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com>
+Received: from o6.m.dripemail2.com (o6.m.dripemail2.com. [167.89.79.139])
+        by mx.google.com with ESMTPS id af79cd13be357-8cfc90d19adsi1132991085a.216.2026.03.22.12.11.27
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 22 Mar 2026 12:11:27 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 167.89.79.139 as permitted sender) client-ip=167.89.79.139;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=S8fVtQLz;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 167.89.79.139 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=earlyaidopterscommunity.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=s1; t=1774206685; bh=B0bfdRs1yf7q+YDTKhFAaTQpFy2aY5jlSrHAGBelDy8=;
+	b=S8fVtQLzdXmHdBxZ8+E02sCfQ63sn8N0ZbDdynrFRfG7VN/jM+RwgJmjkddASIg6qlkJ
+	wYnky612Uf8AJhTLzghDlLcW1SdXwFsOEhytuk3bkQ75AKn2lBjsyYPw1tbmw6NTV7G2x7
+	6tsm6vFoYAJODGqMEMm8Alt9aXPShkk4nk7Mdbau/EvtQg5OEZX0sEIDJH08KFkHWeTyC5
+	GpX4+uyXtDQiJtstjIbkcs7qNBIu0oc7frUMwK8wQUVd/ozX5VwqVNlkzXSUbGgExLj6hQ
+	2WoIhPHGuHMuA/XOJ1MAQ97rBB3JCPsd67fvyggVaMJC8xFZie09hxwcfL4WAOow==
+Received: by recvd-canary-594498f695-sfphn with SMTP id recvd-canary-594498f695-sfphn-1-69C03EDD-76
+	2026-03-22 19:11:25.903611522 +0000 UTC m=+1124387.186961002
+Received: from NTQ0OTM2MzI (unknown)
+	by geopod-ismtpd-55 (SG) with HTTP
+	id ZEJ6CLbHRJWYrMD-1p0OmA
+	Sun, 22 Mar 2026 19:11:25.893 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=bfb168823f87b2fe4c2e3a698f5ad38afd07707bf40a552e1f8346d6803b
+Date: Sun, 22 Mar 2026 19:06:49 +0000 (UTC)
+From: Mark Kashef <Mark@earlyaidopterscommunity.com>
+Mime-Version: 1.0
+Message-ID: <ZEJ6CLbHRJWYrMD-1p0OmA@geopod-ismtpd-55>
+Subject: Claude Code certification just became official
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3Aunsubscribe=40unsubscribe=2Edripemail3=2Ecom=3Fsubject=3DeyJhbGc?=
+ =?us-ascii?Q?iOiJIUzI1NiJ9=2EeyJhdWQiOiJtYWlsdG9fdW5zd?=
+ =?us-ascii?Q?WJzY3JpYmVfbGFtYmRhIiwiaXNzIjoibW9ub2xp?=
+ =?us-ascii?Q?dGgiLCJzdWIiOiJsaXN0X3Vuc3Vic2NyaWJlIiw?=
+ =?us-ascii?Q?iaWF0IjoxNzc0MjA2NDA5LCJuYmYiOjE3NzQyMD?=
+ =?us-ascii?Q?Y0MDksImFjY291bnRfcHVibGljX2lkIjoyNTkwO?=
+ =?us-ascii?Q?Dg0LCJzdWJzY3JpYmVyX3Rva2VuIjoiaW4yeHQx?=
+ =?us-ascii?Q?MXY2OWZ6ZnhwZjZodzciLCJkZWxpdmVyeV90b2t?=
+ =?us-ascii?Q?lbiI6Im00ZG9keDZyMW9ham40YXl6eDA5In0=2EVN?=
+ =?us-ascii?Q?kvfHwHRO6xEtZCG3ykc=5FOMx42hroCcbGrT6bf-k?=
+ =?us-ascii?Q?wI=3E=2C=3Chttps=3A=2F=2Funsubscribe=2Edripemail3=2Ecom?=
+ =?us-ascii?Q?=3Fsubject=3DeyJhbGciOiJIUzI1NiJ9=2EeyJhdWQiO?=
+ =?us-ascii?Q?iJtYWlsdG9fdW5zdWJzY3JpYmVfbGFtYmRhIiwi?=
+ =?us-ascii?Q?aXNzIjoibW9ub2xpdGgiLCJzdWIiOiJsaXN0X3V?=
+ =?us-ascii?Q?uc3Vic2NyaWJlIiwiaWF0IjoxNzc0MjA2NDA5LC?=
+ =?us-ascii?Q?JuYmYiOjE3NzQyMDY0MDksImFjY291bnRfcHVib?=
+ =?us-ascii?Q?GljX2lkIjoyNTkwODg0LCJzdWJzY3JpYmVyX3Rv?=
+ =?us-ascii?Q?a2VuIjoiaW4yeHQxMXY2OWZ6ZnhwZjZodzciLCJ?=
+ =?us-ascii?Q?kZWxpdmVyeV90b2tlbiI6Im00ZG9keDZyMW9ham?=
+ =?us-ascii?Q?40YXl6eDA5In0=2EVNkvfHwHRO6xEtZCG3ykc=5FOMx?=
+ =?us-ascii?Q?42hroCcbGrT6bf-kwI=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Drip-SendingAccount: 2590884
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E6eBaPdxcfApVZPcAjiWHCtYY32+8GNb65B8Fs8nHquErO6NVFDA5xwBFC?=
+ =?us-ascii?Q?7s80Exk26gGvOHWkqW0TokIdneEAoyGTS=2Fa70fT?=
+ =?us-ascii?Q?eSbh=2Fr22T3ToCDiUV8dTbplZ2sNWdpqIpDB2Q=2FL?=
+ =?us-ascii?Q?sHmFzBi2lhKbYJ0s3kaddxTfkUfFkPnYUA2=2FvLQ?=
+ =?us-ascii?Q?A=2Fp=2FBChKF5qTfDr=2FAbpF4JrYF2+CgN5EMPsVu0F?=
+ =?us-ascii?Q?h+T+VDK7eJ6TAq+YDs8VjZt6b+FO3LxfweVgJca?=
+ =?us-ascii?Q?GaY4=2FaRAU8JPQ+RJbGaowzTHgA=3D=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCAf2TSkkcsbWsXt?=
+ =?us-ascii?Q?+6pnbIhLKjo01NLcsC9mAsu49gp18pvticXUWU6?=
+ =?us-ascii?Q?VndfluKXUHhOZz4+eQTyYCtXrO2xPwmcT1NP71+?=
+ =?us-ascii?Q?gWW3ugnWZ2GLwxmOB6hDrVgghaz9oeGTcr6zM5G?=
+ =?us-ascii?Q?9LE2kiRPbjGiz1jfyOPDi5jD72Xrjp04NqR9+t4?=
+ =?us-ascii?Q?OCsDpuvbCh13wX1LyoqQro1RjHgII9B9KSHwr7y?=
+ =?us-ascii?Q?0ToURMEIe5oPVnGHGk5l5GMYol5wJT7PBLsT506?=
+ =?us-ascii?Q?dKp2=2FKkVfe7JI2+ZNy6AFGQ7vVMskN3+P+CJTWY?=
+ =?us-ascii?Q?vW0g0Wm=2FfAgIwTysTN+e76tz73j5Iusjc8kUCnn?=
+ =?us-ascii?Q?34BFDIHAf+XkytaN2xbY9BiRzO6596V=2FHDGEi6n?=
+ =?us-ascii?Q?1DzNNwIw9aYVaXPrOY11MCyljVmhlWdgp4NRziw?=
+ =?us-ascii?Q?ms54lwaKtqXZxJQZoeY17k4cIBvjJKJSsq50OKZ?=
+ =?us-ascii?Q?H7WOAHeE8x1669GNg8ThpuwQ37Ll6O1tK8gskdf?=
+ =?us-ascii?Q?G+Sjl8xgGoF0Mzed3sZVOb7bwhAhwYtzo2sjmGg?=
+ =?us-ascii?Q?ok6JT74NnjMVV0cvOdBLpVdnD8qLmFiZAtSNXAS?=
+ =?us-ascii?Q?ohRxPjExD3vfD1ynq5EIrp8rqqPPbQnYaCLOcqa?=
+ =?us-ascii?Q?hj+4YIEnwlJBsoWOQVY1funhjhiAD5KtXvAXkGy?=
+ =?us-ascii?Q?j8tdB+LqkgB2dNXWF9ypEbk?=
+To: samin@aianswer.us
+X-Entity-ID: u001.1+i5zutebWrt+J7XS/YReg==
+
+--bfb168823f87b2fe4c2e3a698f5ad38afd07707bf40a552e1f8346d6803b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=us-ascii
+Mime-Version: 1.0
+
+Hey there,
+
+Anthropic just released the Claude Certified Architect
+certification.
+Real exam. Pass or fail. 40-page study guide.
+
+5 core domains:
+
+* Agentic Architecture - How Claude thinks, coordinates, enforces
+rules
+* Tool & MCP Integration - Why agents call the wrong tool
+(embarrassingly simple fix)
+* Claude Code Configuration - Skills, commands, the 3-layer
+CloudMD system
+* Prompt Engineering - Why 2 examples beat a page of instructions
+* Context Management - The "lost in the middle" effect that kills
+long sessions
+
+I read all 40 pages. Not through an LLM. Cover to cover.
+
+Breaking down every domain, every concept, every anti-pattern to
+avoid.
+
+The most important takeaway: Prompts vs hooks.
+
+Prompts are suggestions. Hooks are laws.
+
+One works 90% of the time. The other works 100% of the time.
+
+Knowing when to use which determines everything.
+
+Whether you're taking the exam or just want to master Claude
+Code, this is the roadmap.
+
+Watch the full breakdown here=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc0MjA2Njg1LCJuYmYi=
+OjE3NzQyMDY2ODUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJtNGRvZHg=
+2cjFvYWpuNGF5engwOSIsInRva2VuIjoibTRkb2R4NnIxb2FqbjRheXp4MDkiLCJzZW5kX2F0Ij=
+oxNzc0MjA2NDA5LCJlbWFpbF9pZCI6MTE2MjkyNTEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjY=
+XN0IiwiZW1haWxhYmxlX2lkIjo0NjY2MDA3LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNv=
+bS93YXRjaD92PXZpemdGV2l4cXVFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.cW4aKo358b=
+3UczRV2pSW18tZfxjfN6RM-ivjdL0RRyY )
+
+Inside the Early AI Adopters community, we're already using this
+guide as a framework to go deeper on Claude Code - I built an
+interactive study skill that quizzes you domain by domain,
+generates mock exams, and breaks down any concept visually right
+in your terminal
+
+Whether you sit the exam or not, the 40 pages alone are one of
+the best resources for actually understanding how Claude Code
+works under the hood - and we're studying it together
+
+Join the Early AI-dopters community here=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc0MjA2Njg1LCJuYmYi=
+OjE3NzQyMDY2ODUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJtNGRvZHg=
+2cjFvYWpuNGF5engwOSIsInRva2VuIjoibTRkb2R4NnIxb2FqbjRheXp4MDkiLCJzZW5kX2F0Ij=
+oxNzc0MjA2NDA5LCJlbWFpbF9pZCI6MTE2MjkyNTEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjY=
+XN0IiwiZW1haWxhYmxlX2lkIjo0NjY2MDA3LCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20v=
+ZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.VDvi_krxjQPIkki7bhS=
+66TfD9iTD5BFTNWe38W8i3V4 )
+
+Best,
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want o=
+ut of
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zc0MjA2Njg1LCJuYmYiOjE3NzQyMDY2ODUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiJtNGRvZHg2cjFvYWpuNGF5engwOSIsInRva2VuIjoibTRkb2R4NnIxb2FqbjRheXp=
+4MDkiLCJzZW5kX2F0IjoxNzc0MjA2NDA5LCJlbWFpbF9pZCI6MTE2MjkyNTEsImVtYWlsYWJsZV=
+90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjY2MDA3LCJ1cmwiOiJodHRwczovL=
+3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_=
+ZD1tNGRvZHg2cjFvYWpuNGF5engwOSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ=
+4cGY2aHc3In0.8uxDELUohIIuG-0VmN4Ezmqn6yAacRTCAc6v1UW4dXY">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+
+--bfb168823f87b2fe4c2e3a698f5ad38afd07707bf40a552e1f8346d6803b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Mime-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+
+<style>img {
+max-width: 100%; margin-bottom: 14px;
+}
+body {
+background-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-ad=
+just: none; width: 100% !important; height: 100%; line-height: 1.6;
+}
+.ExternalClass {
+width: 100%;
+}
+.ExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+a:visited {
+color: purple !important;
+}
+a:hover {
+color: #e2911a !important;
+}
+a:active {
+color: #0d3d62 !important;
+}
+.cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+</style></head>
+<body style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.6; ba=
+ckground-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: none; width: 100% !important; height: 100%;' bgcolor=3D"#ffffff">
+<!--[if mso 16]>
+    <style type=3D"text/css">
+        a{
+            text-decoration:none !important;
+        }
+    </style>
+<![endif]-->
+
+<table class=3D"body-wrap" style=3D'font-family: "Helvetica Neue", "Helveti=
+ca", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px;=
+ line-height: 1.5; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background=
+-color: #ffffff; width: 100%;' bgcolor=3D"#ffffff">
+  <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+    <td class=3D"container" style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; vertical-align: top; display: block !important; max-wid=
+th: 600px !important; overflow: visible; clear: both !important; margin: 0;=
+' valign=3D"top">
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table class=3D"main" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"main-content" style=3D"font-family: 'Helvetica Neu=
+e', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5; vertical-align: top; color: #222222; padding: 25px;" =
+valign=3D"top">
+              Hey there,<br style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica=
+", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; l=
+ine-height: 1.5;'>Anthropic just released the Claude Certified Architect ce=
+rtification.<br data-pasted=3D"true" style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5;'>Real exam. Pass or fail. 40-page study guide.<br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br st=
+yle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-s=
+erif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>5 core do=
+mains:<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, A=
+rial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5=
+;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>=
+* Agentic Architecture - How Claude thinks, coordinates, enforces rules<br =
+style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans=
+-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>* Tool =
+&amp; MCP Integration - Why agents call the wrong tool (embarrassingly simp=
+le fix)<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, =
+Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.=
+5;'>* Claude Code Configuration - Skills, commands, the 3-layer CloudMD sys=
+tem<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>=
+* Prompt Engineering - Why 2 examples beat a page of instructions<br style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>* Context Ma=
+nagement - The "lost in the middle" effect that kills long sessions<br styl=
+e=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-ser=
+if; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>I read all 4=
+0 pages. Not through an LLM. Cover to cover.<br style=3D'font-family: "Helv=
+etica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-=
+box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>Breaking down every domain, every con=
+cept, every anti-pattern to avoid.<br style=3D'font-family: "Helvetica Neue=
+", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-=
+size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", =
+"Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-siz=
+e: 14px; line-height: 1.5;'>The most important takeaway: Prompts vs hooks.<=
+br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, s=
+ans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br =
+style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans=
+-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Prompts=
+ are suggestions. Hooks are laws.<br style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5;'>One works 90% of the time. The other works 100% =
+of the time.<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvet=
+ica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-heigh=
+t: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica=
+, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: =
+1.5;'>Knowing when to use which determines everything.<br style=3D'font-fam=
+ily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizin=
+g: border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family=
+: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: =
+border-box; font-size: 14px; line-height: 1.5;'>Whether you're taking the e=
+xam or just want to master Claude Code, this is the roadmap.<br style=3D'fo=
+nt-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box=
+-sizing: border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-=
+family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-si=
+zing: border-box; font-size: 14px; line-height: 1.5;'><a href=3D"https://t.=
+dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vb=
+Gl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc0MjA2Njg1LCJuYmYiOjE3NzQyMDY2=
+ODUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJtNGRvZHg2cjFvYWpuNGF=
+5engwOSIsInRva2VuIjoibTRkb2R4NnIxb2FqbjRheXp4MDkiLCJzZW5kX2F0IjoxNzc0MjA2ND=
+A5LCJlbWFpbF9pZCI6MTE2MjkyNTEsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1ha=
+WxhYmxlX2lkIjo0NjY2MDA3LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92=
+PXZpemdGV2l4cXVFJl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXR=
+tX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249Q2xhdWRlK0NvZGUrY2VydGlmaWNhdGlvbitqdX=
+N0K2JlY2FtZStvZmZpY2lhbCJ9.Xg-77AAAinqHQkwjpZ_qw7e0LfwtnwXJd72iMd909OM" tar=
+get=3D"_blank" style=3D'font-family: "Helvetica Neue", "Helvetica", Helveti=
+ca, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height=
+: 1.5; color: #4477bd; text-decoration: underline;'><strong style=3D'font-f=
+amily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-siz=
+ing: border-box; font-size: 14px; line-height: 1.5; font-weight: bold;'>Wat=
+ch the full breakdown here</strong></a><br style=3D'font-family: "Helvetica=
+ Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; =
+font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Ne=
+ue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; fon=
+t-size: 14px; line-height: 1.5;'>Inside the Early AI Adopters community, we=
+'re already using this guide as a framework to go deeper on Claude Code - I=
+ built an interactive study skill that quizzes you domain by domain, genera=
+tes mock exams, and breaks down any concept visually right in your terminal=
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Whethe=
+r you sit the exam or not, the 40 pages alone are one of the best resources=
+ for actually understanding how Claude Code works under the hood - and we'r=
+e studying it together<br style=3D'font-family: "Helvetica Neue", "Helvetic=
+a", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; =
+line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica",=
+ Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; lin=
+e-height: 1.5;'><a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.=
+eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF=
+0IjoxNzc0MjA2Njg1LCJuYmYiOjE3NzQyMDY2ODUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZG=
+VsaXZlcnlfaWQiOiJtNGRvZHg2cjFvYWpuNGF5engwOSIsInRva2VuIjoibTRkb2R4NnIxb2Fqb=
+jRheXp4MDkiLCJzZW5kX2F0IjoxNzc0MjA2NDA5LCJlbWFpbF9pZCI6MTE2MjkyNTEsImVtYWls=
+YWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjY2MDA3LCJ1cmwiOiJodHR=
+wczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aH=
+c3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1DbGF1ZGUrQ=
+29kZStjZXJ0aWZpY2F0aW9uK2p1c3QrYmVjYW1lK29mZmljaWFsIn0.7NVZnrWkgi7wTbMYDd-r=
+Ssce8Lsd1EfIZRYdBnF3bo4" target=3D"_blank" style=3D'font-family: "Helvetica=
+ Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; =
+font-size: 14px; line-height: 1.5; color: #4477bd; text-decoration: underli=
+ne;'><strong style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica=
+, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: =
+1.5; font-weight: bold;'>Join the Early AI-dopters community here</strong><=
+/a><strong style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, =
+Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.=
+5; font-weight: bold;'></strong><br style=3D'font-family: "Helvetica Neue",=
+ "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-si=
+ze: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "H=
+elvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size:=
+ 14px; line-height: 1.5;'>Best,<br style=3D'font-family: "Helvetica Neue", =
+"Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-siz=
+e: 14px; line-height: 1.5;'>Mark<br style=3D'font-family: "Helvetica Neue",=
+ "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-si=
+ze: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "H=
+elvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size:=
+ 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helv=
+etica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5;'>
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D'=
+font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; b=
+ox-sizing: border-box; font-size: 14px; line-height: 1.5; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"footer-content" style=3D"font-family: 'Helvetica N=
+eue', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; vertical-align: top; width: 100%; clear: both; colo=
+r: #777; border-top-width: 1px; border-top-color: #d0d0d0; border-top-style=
+: solid; padding: 25px;" valign=3D"top">
+              To make sure you keep getting these emails, please add Mark@e=
+arlyaidopterscommunity.com to your address book or allow list. Want out of =
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zc0MjA2Njg1LCJuYmYiOjE3NzQyMDY2ODUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiJtNGRvZHg2cjFvYWpuNGF5engwOSIsInRva2VuIjoibTRkb2R4NnIxb2FqbjRheXp=
+4MDkiLCJzZW5kX2F0IjoxNzc0MjA2NDA5LCJlbWFpbF9pZCI6MTE2MjkyNTEsImVtYWlsYWJsZV=
+90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjY2MDA3LCJ1cmwiOiJodHRwczovL=
+3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_=
+ZD1tNGRvZHg2cjFvYWpuNGF5engwOSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ=
+4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1DbG=
+F1ZGUrQ29kZStjZXJ0aWZpY2F0aW9uK2p1c3QrYmVjYW1lK29mZmljaWFsIn0.q_Eo1Jl5VjJF6=
+UdvDjjs7zTqo5GAzMuTHAKBgBY6rV8" style=3D'font-family: "Helvetica Neue", "He=
+lvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; color: #4477bd; text-decoration: underline;'>Unsubs=
+cribe</a>.
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+    </td>
+  </tr>
+</table>
+<a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRv=
+dXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzc0MjA2Njg=
+1LCJuYmYiOjE3NzQyMDY2ODUsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOi=
+JtNGRvZHg2cjFvYWpuNGF5engwOSIsInRva2VuIjoibTRkb2R4NnIxb2FqbjRheXp4MDkiLCJzZ=
+W5kX2F0IjoxNzc0MjA2NDA5LCJlbWFpbF9pZCI6MTE2MjkyNTEsImVtYWlsYWJsZV90eXBlIjoi=
+QnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjY2MDA3LCJ1cmwiOiJodHRwczovL2dldGRyaXA=
+uY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.wBAR2pC8ZMAWZMUPIdGcWA2B2uT081J=
+6CDGEnFg_ReI" style=3D'display: none; font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; color: #4477bd; text-decoration: underline;' aria-hidd=
+en=3D"true">Click Me</a><img src=3D"https://u54493632.ct.sendgrid.net/wf/op=
+en?upn=3Du001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2=
+Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0Br=
+NKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6zTxuKTyQe9=
+wi0-2BYtNet-2BPjFKFxljRFmkYtWdbOUlyMoLcxwWZDyoGU3z02vvcUPeRbVTRAlAy-2BgW0Pr=
+ZmD6cIKAPpcmEbOfVenAwZlzNypNrrRonP6y6jnGUID0nphBmJ1nZys9gBhcNWjux3eeKtIPWsN=
+DEQ2cwfZVlv7cFOhWLnWo08rKH0AEIhV6TKKpF-2FD27vKCpIoLR64a1qSk4N96sM9PAHh3cZOD=
+26UGmMRQoLcYUQBlwgBckfedBfC7ntNn2oyoVW82I7FohzreFrxytyT2-2Bc3K6akt2ccV7IjST=
+eKwKQnNNOanf8I0LDFfYb5C849ARojBAP1MfUeCsM52sGrSaa1yGCMbBMA49o9vMQYHtYUfmju6=
+TjXp8iNhmekJZIiOwMwzJQkbvMiQ0QH13Ut18tGoR-2BGmXKf-2F-2Bkdn6nDEEcgw3QRtlwZG3=
+Mi-2F5zlO4GXc8J17KYEOMGOe-2BweC4sx2N2Ih-2F-2FBMvNbOqX8cRveTx11ShCVUeEs6VbDJ=
+W9o589dBldzfbIBCNPOQpdUp6bnrYFS8Qp-2BAM6Hi-2FBA0i9Igj5z9zH1g-2Bo5KBcY-2FQjr=
+asOuXJm-2BJ600-2FG758MOAtsFpVTQo45UU-2FVWaBus5H64bVChNAvpKuS6bsW1w8zVfWYK-2=
+F56OZ2jVpVaO2TRzZE50MgM4IhylDP7XzRK0L0E-3D" alt=3D"" width=3D"1" height=3D"=
+1" border=3D"0" style=3D"height:1px !important;width:1px !important;border-=
+width:0 !important;margin-top:0 !important;margin-bottom:0 !important;margi=
+n-right:0 !important;margin-left:0 !important;padding-top:0 !important;padd=
+ing-bottom:0 !important;padding-right:0 !important;padding-left:0 !importan=
+t;"/></body>
+</html>
+
+--bfb168823f87b2fe4c2e3a698f5ad38afd07707bf40a552e1f8346d6803b--

@@ -1,0 +1,287 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:26c5:b0:2ff:5861:5f89 with SMTP id dc5csp309093geb;
+        Sun, 22 Mar 2026 15:01:05 -0700 (PDT)
+X-Received: by 2002:a05:6214:5e03:b0:89c:5c57:98c with SMTP id 6a1803df08f44-89c859ead7bmr153339686d6.18.1774216864854;
+        Sun, 22 Mar 2026 15:01:04 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1774216864; cv=none;
+        d=google.com; s=arc-20240605;
+        b=fK/hD3JUSHRrxh5rmEhTRm7EXoJt2rzI2/Z5m/cSE6lAv8Dqek2pbRdq7vHwR2LACK
+         qHpnzeR07gABzkzfWx4CtJmN4NP/gzD7/jzeiADRopcFzTVKh+NNgsBg7c4zIokXFkEG
+         xE4VwxO4OPdCiz1G7JjknZ/Wu8b5mC+Xpug5sBK6URoq+s1mgqOrpzD0e2+KmQWraLED
+         bKteDLTlWXQ2yBcrLo4P9JRmuZiMN9VRj1kHMAB4alu3TCJMLwO8XhE4zIJHJeOTF5G/
+         5c6CQYGtd5pFEPvGzyMRbmtT4ZvSaTezSXptnRjjZRJtLEYPw90af+alhQ/uaUO4/Wi3
+         xHGw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=QE+IgpC0J01EXVcX4lFHAvvn6f2vm2qdb+/42bxq1h4=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=PHcv1+WaHL0pERZVBL7LMIXO50a0vRo4Nk8p/aGb00CQ576+LQdCvjBNLTdZCp29xE
+         8gQ+oOCc+9sBTH6uwiuAUfZKka+d6XWiJyUPFZtKtz2KzcmqcgCzAG3b+EWSIyEyDET+
+         /oZ+NLxV/tIpGfYycifO6bpqpWoYn361Jhg24z+d2O/iWHJf1Ma/gns40AKc+Ovu7+rF
+         fcYTjC9iB12MEE5/BQMehPzJAMDcwriHAObpoghaUE8XTJ/HPqJ9NIRRfmUbCRnltEpJ
+         zafMv8RR4o0x6Fn7kWpBGokOHCiu0k66p62Kuzs8SvjofxVnulF+/UyThgxTylOIk09T
+         R9Vw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=QoDx4Eik;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.193.89 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o48.ck.n.convertkit.com (o48.ck.n.convertkit.com. [149.72.193.89])
+        by mx.google.com with ESMTPS id 6a1803df08f44-89c8530c1b7si131105306d6.216.2026.03.22.15.01.04
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 22 Mar 2026 15:01:04 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.193.89 as permitted sender) client-ip=149.72.193.89;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=QoDx4Eik;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.193.89 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; t=1774216862; bh=QE+IgpC0J01EXVcX4lFHAvvn6f2vm2qdb+/42bxq1h4=;
+	b=QoDx4Eikz+bzlh16R4a0yGFUF3MlUCkHtKxZ5pcX7DPc65pED0CAjJDH/S6vQzp7dLXH
+	8me33ELPFGbcEUA/VnDF/dvb6Uxyy4oYQq3GuMP5MFU83Ul+1OIuejimNc5ET0fDang5GT
+	pFdkViBPyJvUhb2a9Ucrek36T+JjnbV0U=
+Received: by recvd-6b595bcf97-s8d2j with SMTP id recvd-6b595bcf97-s8d2j-1-69C0669E-215
+	2026-03-22 22:01:02.859307508 +0000 UTC m=+1133118.854810395
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-22 (SG) with HTTP
+	id gz96xdWYT4qXdjbK-CMa2g
+	Sun, 22 Mar 2026 22:01:02.836 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=69dbac670e9901713d547018f4b9c92cb41394a43013949de0e9e99fbe70
+Date: Sun, 22 Mar 2026 22:01:02 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <r8ul5w8l9pfoh3ddz46c2hdn58olli7hmxwr3@kit-mail3.com>
+Subject: my agents course just got a 2026 upgrade
+Feedback-ID: 21118820:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+r8ul5w8l9pfoh3ddz46c2hdn58olli7hmxwr3@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Ekit-mail3=2Ecom=2Fr8ul5w8l9pfoh3ddz4?=
+ =?us-ascii?Q?6c2hdn58olli7hmxwr3=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCSQABM2HT6fo?=
+ =?us-ascii?Q?6tDHA9muInCRwrgJWQbF8ccucerFbk8Zs7cNDRr?=
+ =?us-ascii?Q?m=2FJoZj2qwIWHigGaQQVnwI70ik75g=2FqTZWShPa8?=
+ =?us-ascii?Q?8ghZFa9mk+41cErUIMqO1iXphzFUzwiubixFWRR?=
+ =?us-ascii?Q?kPvKjwSV0U+4Ydh9Vd4ujLMb1ezI7nPmgBlSvG7?= =?us-ascii?Q?osE7?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZHmVmLKryuc+O0266fOaexQmJHIwVxZu+?=
+ =?us-ascii?Q?+6PNBgj1EN419yjVdaGUT8qpDMaHtga6e7cEjQB?=
+ =?us-ascii?Q?Wn=2FnArTmo62iQpWV+cpeMX+0CR4H+QIE0MkQ5Uj?=
+ =?us-ascii?Q?gBUovm8gPf2ZZQJs=2FlztyL0c86sbuI1P0LrDKsk?=
+ =?us-ascii?Q?icd+nkL2Mz6WfJMLxd6lqHXIXJ4vzENkSt5+yjp?=
+ =?us-ascii?Q?PusG5uVrCdnWJZEv+VlgRtsyROHUQwkpXkJ3X+5?=
+ =?us-ascii?Q?ZQbzVve5c5IRJRnuSYaPCQooeRiNcA86XTsuiZb?=
+ =?us-ascii?Q?L5LQlbKwV75n7VxDJnOGQ4OQ1ARdRl8qhilR+aE?=
+ =?us-ascii?Q?trSGmT4FNuQmw1ps3QA=2FD3Tohn9usGYa7T1Cg=3D=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--69dbac670e9901713d547018f4b9c92cb41394a43013949de0e9e99fbe70
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Writing my AI success story.
+Helping others write theirs.
+
+Hey Samin - Liam here.
+
+My AI agents tutorial has over 2 million views.
+
+I just rebuilt the whole thing from scratch.
+
+New tools. New builds. New monetization playbook. And it=E2=80=99s
+completely free.
+
+You=E2=80=99ll build 4 real agents from scratch:
+
+* Telegram expense tracker
+* Website lead gen chatbot
+* Voice agent that auto-qualifies new leads
+* Full sales copilot with its own frontend
+
+Plus the blueprint for turning these skills into income =E2=80=94 whether
+you want to build or consult.
+
+=E2=80=8BWatch the full course here. (
+https://70f9e634.click.kit-mail3.com/r8ul5w8l9pfoh3ddz46c2hdn58olli7hmxwr3/=
+wnh2hghq7rkx3vf7/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj1BWVF0UnFXMXhYNA=
+=3D=3D
+)=E2=80=8B
+
+Keep going,
+
+Liam =F0=9F=92=AA
+
+P.S. There=E2=80=99s currently 1 AI service provider for every 1,100
+businesses that need help. That gap won=E2=80=99t stay open.
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.kit-mail3.com/r8ul5w8l9pfoh3ddz46c2hdn58olli7h=
+mxwr3
+) | Update your profile (
+https://preferences.kit-mail3.com/r8ul5w8l9pfoh3ddz46c2hdn58olli7hmxwr3
+) | 1 Albert Street, Auckland, CBD 1010
+--69dbac670e9901713d547018f4b9c92cb41394a43013949de0e9e99fbe70
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#F3F2EB;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/6BYWU=
+DMifToxNtRuXiY14D/email" width=3D"197" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Writing </em><strong><em>my</em></strong><em> AI success st=
+ory. <br>Helping </em><strong><em>others</em></strong><em> write theirs.</e=
+m></figcaption></figure></td></tr></tbody></table></td></tr></tbody></table=
+></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#F3F2EB;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Hey Samin - Liam here.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">My AI agents tutorial has over 2 million views.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I just rebuilt the whole thing from scratch.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">New tools. New builds. New monetization playbook. And it=E2=80=99=
+s completely free.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">You=E2=80=99ll build 4 real agents from scratch:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#1D1D1D;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Telegram expense tracker</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Website lead gen chatbot</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Voice agent that auto-qualifies new leads</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Full sales copilot with its own frontend</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Plus the blueprint for turning these skills into income =E2=80=94=
+ whether you want to build or consult.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<a href=3D"https://70f9e634.click.kit-mail3.com/r8ul5w8l=
+9pfoh3ddz46c2hdn58olli7hmxwr3/wnh2hghq7rkx3vf7/aHR0cHM6Ly93d3cueW91dHViZS5j=
+b20vd2F0Y2g_dj1BWVF0UnFXMXhYNA=3D=3D" target=3D"_blank" class=3D"ck-link" r=
+el=3D"noopener noreferrer" style=3D"color:#E4781C" url-id=3D"1841722108">Wa=
+tch the full course here.</a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Keep going,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Liam =F0=9F=92=AA</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">P.S. There=E2=80=99s currently 1 AI service provider for every 1,=
+100 businesses that need help. That gap won=E2=80=99t stay open.</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.kit-mail3.com/r8ul5w8l9pfoh3ddz46c2hdn58ol=
+li7hmxwr3" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" =
+style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">Unsubscr=
+ibe</a> | <a href=3D"https://preferences.kit-mail3.com/r8ul5w8l9pfoh3ddz46c=
+2hdn58olli7hmxwr3" target=3D"_blank" class=3D"ck-link" rel=3D"noopener nore=
+ferrer" style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">=
+Update your profile</a>  | 1 Albert Street, Auckland, CBD 1010</p></td></tr=
+></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.kit-mail3.com/r8ul5w8l9pfoh3ddz46c2hdn58o=
+lli7hmxwr3" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-=
+height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;=
+max-width:100%">
+</body>
+</html>
+
+--69dbac670e9901713d547018f4b9c92cb41394a43013949de0e9e99fbe70--

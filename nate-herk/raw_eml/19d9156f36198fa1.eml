@@ -1,0 +1,624 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:3396:b0:300:f046:23cc with SMTP id d22csp548264gef;
+        Wed, 15 Apr 2026 06:31:27 -0700 (PDT)
+X-Received: by 2002:a05:6a00:2190:b0:827:3222:c4c with SMTP id d2e1a72fcca58-82f0c3459b3mr22972633b3a.39.1776259887696;
+        Wed, 15 Apr 2026 06:31:27 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1776259887; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ZcA47z+ygMLo+gsP1OoVeZt/C7sxmN3Yo/W5J2hNFLjjJKQIP+malrIMQKqBeWXCSx
+         w/+X5VT/x28SL4V4Teg/hsRgIo1snaB6VC7+XzKE8Qc0m/szkKIk+jy2bT1zHJJbOj/c
+         RipdTogNt4Don6GfMfve3Txakdupgw12AUBIvGK1GNxTHms1BiV9XyvoXbkKheyK+NKF
+         4xB1wN5nOVBy/MQl9jzdCtiA9Go+nCQRdnmj/qPvysXse+KU/ddrXjYpuW8v1RFf2GB/
+         1tfIpWnUKDHrq58bsRS8Rlc5HUFRCRk/EMnPFhU9G1a4dYHhebYK49CBxesbH6BejPyw
+         Ts5g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=lBWQgR/tdcQA3Ypmguqa3x9BbeIzyGb003h15VVV2jo=;
+        fh=1F8r4tw3GoseHSMh9UU9b8baTSFfwknri2TjNdMQ1go=;
+        b=h2hDp2Tdc4wT51L/UelJOkY1LNiLcqoLUPA2lmKJBLL7Hw7smnhFBYyGelVvgVys7a
+         QDJPB2NcxIADLilNPhHEsq1Y0YqWueRl9aitLSYGEaKfezeGKwZtZBkxh/e/DIEUw6b2
+         HtnNPb3rMYSEef8fiKXhA4THKAHcK4NiPri0w2sGpTVdas3zheyTCngEU8eFt8E7TXNN
+         9wuzTwufiC/JGZfgORrToIG2bm4Kv4VK3xavXcqlvNoiPxeWAd/sxJYfLMvBsK7cGui9
+         +/OhWVA3Wf+1bqmW5kp3FMR5EIIV/83SZewZnw8LfmLFDncOabwoXeSxZg2pqlW2RhPW
+         WYyw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mail.beehiiv.com header.s=s1 header.b=jxAEIwrB;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.141.187 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=beehiiv.com
+Return-Path: <bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com>
+Received: from o15.ptr5735.mail.beehiiv.com (o15.ptr5735.mail.beehiiv.com. [159.183.141.187])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-82f675145a3si4537757b3a.240.2026.04.15.06.31.27
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 15 Apr 2026 06:31:27 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.141.187 as permitted sender) client-ip=159.183.141.187;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mail.beehiiv.com header.s=s1 header.b=jxAEIwrB;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.141.187 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=beehiiv.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mail.beehiiv.com;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=s1; t=1776259886; bh=lBWQgR/tdcQA3Ypmguqa3x9BbeIzyGb003h15VVV2jo=;
+	b=jxAEIwrB/5hzrrt1/JMKrg7FhNJ+cWTzF3YpmQ8PjKbThZT4IRwFcqPEahrajYN5j5Y8
+	e8WCd4Ye+6w8oulpEgymQ6X1olAzvCmYgPio1ccyAg7oXNUPO6Czrs9h9m4lmC8BSnxqPD
+	TKnbARoNdF+ouhUD1pYAYq5ljv/pUMWaz4RCTSUzKcvBOIM85225l1jd7rT6NptAF9nskh
+	MlRHJHzUKe2l/Lhrixnwg5usomGgIZ0e+lcoT5BBoHHuAKKRKpFGJiPGc3C+o67sAgZR9f
+	NCsTF6i69SbkdVuShT559duxlkEmjpTGayFPlfZX5LW0YrwIdk6MdoXxNtI7BUcA==
+Received: by recvd-77cc857b9f-hns9g with SMTP id recvd-77cc857b9f-hns9g-1-69DF9321-163
+	2026-04-15 13:31:13.513013818 +0000 UTC m=+419242.115872203
+Received: from NTgzNTE1MjA (unknown)
+	by geopod-ismtpd-18 (SG) with HTTP
+	id 5y4GDWaLSSexZkiKlj6eWA
+	Wed, 15 Apr 2026 13:31:13.466 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=838effaea26e33ea4608bcd12bcdf92adec0206a4d70ae8f26476e837346
+Date: Wed, 15 Apr 2026 13:31:26 +0000 (UTC)
+From: Nate Herk <uppitai@mail.beehiiv.com>
+Mime-Version: 1.0
+Message-ID: <5y4GDWaLSSexZkiKlj6eWA@geopod-ismtpd-18>
+Subject: This One Plugin Just 10x'd Claude Code
+Reply-To: Nate Herk <nate@aiautomationsociety.ai>
+Feedback-ID: 
+ =?us-ascii?Q?b764424c-1d7b-4649-a675-b8b71e77905f=3Anewsletter=3A27395fb3-4555-?=
+ =?us-ascii?Q?45c9-bbe9-536407bef680=3Aa6be79ad12e198b?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A27395fb3-4555-45c9-bbe9-536407bef680+ebd98d65-4d16-420?=
+ =?us-ascii?Q?3-8af5-5de2cca7918e+b764424c-1d7b-4649-?=
+ =?us-ascii?Q?a675-b8b71e77905f=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2Funsubscribe=2FeyJ0eXA?=
+ =?us-ascii?Q?iOiJKV1QiLCJhbGciOiJIUzI1NiJ9=2EeyJzdWJzY?=
+ =?us-ascii?Q?3JpYmVyX2lkIjoiZWJkOThkNjUtNGQxNi00MjAz?=
+ =?us-ascii?Q?LThhZjUtNWRlMmNjYTc5MThlIiwicG9zdF9pZCI?=
+ =?us-ascii?Q?6ImI3NjQ0MjRjLTFkN2ItNDY0OS1hNjc1LWI4Yj?=
+ =?us-ascii?Q?cxZTc3OTA1ZiIsImxhc3RfcmVzb3VyY2VfZ3VpZ?=
+ =?us-ascii?Q?CI6IlBvc3Q6Yjc2NDQyNGMtMWQ3Yi00NjQ5LWE2?=
+ =?us-ascii?Q?NzUtYjhiNzFlNzc5MDVmIn0=2ElshnQBPbiuTVmVZ?=
+ =?us-ascii?Q?voDfZaDvqgM=5F=5FaQnX7b4o00o7-t0=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 27395fb3-4555-45c9-bbe9-536407bef680
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2F=22=2C=22?=
+ =?us-ascii?Q?campaign=5Fid=22=3A=22b764424c-1d7b-4649-a675-b?=
+ =?us-ascii?Q?8b71e77905f=22=2C=22category=22=3A=22newsletter=22=2C=22e?=
+ =?us-ascii?Q?mail=5Fgenerated=5Fat=22=3A1776259873=2C=22user=5Fid=22?=
+ =?us-ascii?Q?=3A=2227395fb3-4555-45c9-bbe9-536407bef680=22?=
+ =?us-ascii?Q?}?=
+x-beehiiv-type: newsletter
+x-list-id: 27395fb3-4555-45c9-bbe9-536407bef680
+x-list-owner: <mailto:nate@aiautomationsociety.ai>
+x-newsletter: https://newsletter.aiautomationsociety.ai/p/new-post-323a
+x-newsletter-id: https://newsletter.aiautomationsociety.ai/
+x-newsletter-signup: https://newsletter.aiautomationsociety.ai/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E18jU5NDkSEilFADDS4AUly40yPiS7nEyntyt4TC9vkBLVRDz9c2MgeGB+?=
+ =?us-ascii?Q?=2FneVrthweuQr2d2MJYhWdnOfoseZ8L0jR53yo5l?=
+ =?us-ascii?Q?rQKNO28zZL=2FzfU+jJAm6SKA4s=2FTg5gI9vzw1Jwi?=
+ =?us-ascii?Q?6V88kX+nySbu82P6hsOfcmB6bs=2FAONvsdnTbVS=2F?=
+ =?us-ascii?Q?8GXOgLqnpK+T8=2FzAEDy0a7J5847RnldgsCjTfqj?=
+ =?us-ascii?Q?WqpJ2quTN7A8Uiz2YGKaJFApIAXDmX+PWB4++Qt?= =?us-ascii?Q?b9KH?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc0BsL9eHs0XhjqZk9ZL6SfyuN2bMQcRXM?=
+ =?us-ascii?Q?banKI4S24mYsrKMbWGHfci4d4R6NRsP6ZblBG3T?=
+ =?us-ascii?Q?crZwhS3LRDIQE7=2FVS4z47BDLpHHegNwfVvNO7mC?=
+ =?us-ascii?Q?zEC8BLRlU0XhKlpOUkMJ+e3bHS9oVY8ai=2FBjD69?=
+ =?us-ascii?Q?YI4uWakwbUgn9RcOuh5EKMUfrX+rr5wlzuvScT7?=
+ =?us-ascii?Q?QI9niM5WazipRrioR8B=2Fllu6A0Ds0N0y1ozsbgA?=
+ =?us-ascii?Q?tbFRYxa8=2FMK=2FO9bZ6JtX6DRSm39GkuxVQz+=2FRGG?=
+ =?us-ascii?Q?Bkh3KIySvFhowE58KyuysuHdj80hZxXjjaYxUL7?=
+ =?us-ascii?Q?SjEF1JpG86gN8jUEegg97T1OIv988douGihBtDi?=
+ =?us-ascii?Q?NMwXrBM9IF945KfufHji+U+6rwwHdc9Z=2FcZD262?=
+ =?us-ascii?Q?jL0WN=2F0OA8RolVQ2BeY1b=2FQ=3D=3D?=
+To: "samin@aianswer.us" <samin@aianswer.us>
+X-Entity-ID: u001.A4iBUOcaZEPUdrDzga8L9A==
+
+--838effaea26e33ea4608bcd12bcdf92adec0206a4d70ae8f26476e837346
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://newsletter.aiautomationsociety.ai/p/new-post-323a
+
+--838effaea26e33ea4608bcd12bcdf92adec0206a4d70ae8f26476e837346
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>This One Plugin Just 10x&#39;d Claude Code</title><!--[if mso]><xml><o:Of=
+ficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:=
+OfficeDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#030712; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#EAEBEC; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h2 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h3 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h4 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h5 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h6 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:1.75;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:1.5;padding-bottom:4px;pa=
+dding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:1.25;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:1.125;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:1;padding-bottom:4px;padd=
+ing-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:0.875;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:16px;line-height:1.5;padding-bottom:12px;padding-top:12px;mso-m=
+argin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0C4A6E !important;text-decoration:underline;text-decoration-color:#0C4A6E;f=
+ont-style:italic; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-size=
+:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-siz=
+e:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.8;font-siz=
+e:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#0C4A6E !important; }
+  .h2 p a { color:#0C4A6E !important; }
+  .h3 p a { color:#0C4A6E !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #030712; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #0C4A6E;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#0C4A6E;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:1.5;font-weight:400;color:#000000;font-style:italic;padding:0px; }
+  .v { border-radius:8px;border:solid 0px #030712;background-color:#030712;=
+font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style-ty=
+pe:disc !important;font-size:16px; }
+  ul ul { list-style-type:circle !important; }
+  ul ul ul { list-style-type:square !important; }
+  ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul { list-style-type:square !important; }
+  ul ul ul ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul ul ul ul { list-style-type:square !important; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"en" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> A plu=
+gin that cuts Claude Code token spend, =E2=82=AC200/hr website builds, and =
+HeyGen&#39;s new Avatar V &#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+; </div><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" =
+align=3D"center" cellpadding=3D"0" class=3D"gg"><tr><td align=3D"center" va=
+lign=3D"top"><table role=3D"none" width=3D"670" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" class=3D"aa" style=3D"width:670px;table-layout:fixed;=
+"><tr><td class=3D"bodyWrapper" align=3D"center" valign=3D"top" style=3D"pa=
+dding:10px 5px 10px 5px;"><table role=3D"none" width=3D"100%" border=3D"0" =
+cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"cente=
+r" valign=3D"top" style=3D"border-width:0px 0px 0px 0px;border-style: solid=
+; border-color: #FFFFFF;border-radius:10px 10px 0px 0px;background-color:#F=
+FFFFF;" class=3D"c"><table role=3D"none" width=3D"100%" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0" align=3D"center"><tr id=3D"header"><td style=
+=3D"padding:15px 15px 0px 15px;"><div style=3D"padding-top:0px;padding-righ=
+t:0px;padding-bottom:20px;padding-left:0px;"><table role=3D"none" width=3D"=
+100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr=
+><td class=3D"f" align=3D"right" valign=3D"top"><p> April 15, 2026 </p></td=
+></tr><tr><td class=3D"dd" align=3D"center" valign=3D"top" style=3D"padding=
+:15px 0;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top=
+"><h1 style=3D"text-align:left;font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif;font-weight:Bold;font-size:32px;color:#2A2A2A;padding:2px =
+0;line-height:38px;"> This One Plugin Just 10x&#39;d Claude Code </h1><p st=
+yle=3D"text-align:left;font-family:'Helvetica',Arial,sans-serif;font-weight=
+:normal;font-size:20px;color:#3E3E3E;padding:5px 0;line-height:24px;"> A pl=
+ugin that cuts Claude Code token spend, =E2=82=AC200/hr website builds, and=
+ HeyGen&#39;s new Avatar V </p></td></tr></table></td></tr><tr><td style=3D=
+"line-height:0;"><div data-open-tracking=3D"true"> <img src=3D"https://link=
+.mail.beehiiv.com/ss/o/u001.jtfl9GLPjtrGHr0IMmdRtw/4pt/Su1IxWvsQxOR6anpjSds=
+VA/ho.gif" alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1=
+px !important;width:1px !important;border-width:0 !important;margin-top:0 !=
+important;margin-bottom:0 !important;margin-right:0 !important;margin-left:=
+0 !important;padding-top:0 !important;padding-bottom:0 !important;padding-r=
+ight:0 !important;padding-left:0 !important;"/> </div></td></tr></table></d=
+iv></td></tr><tr id=3D"content-blocks"><td class=3D"email-card-body" align=
+=3D"center" valign=3D"top" style=3D"padding-bottom:15px;"><table role=3D"no=
+ne" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td style=3D"padding:4px 15px"><table width=3D"100%" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"max-width: 600px; margi=
+n: 0 auto; font-family: Arial, sans-serif; color: #1a1a1a;"><tbody><tr><td =
+style=3D"padding: 24px 0;"><h2 style=3D"margin: 0 0 12px 0; font-size: 18px=
+; color: #1a1a1a;">In This Issue</h2><ul style=3D"margin: 0; padding: 0 0 0=
+ 20px; font-size: 15px; line-height: 1.6; color: #333333;"><li style=3D"mar=
+gin-bottom: 6px;">How one free plugin makes Claude Code smarter, cheaper, a=
+nd more likely to get your build right the first time</li><li style=3D"marg=
+in-bottom: 6px;">Malek charged =E2=82=AC200/hour to build 10 websites in un=
+der 10 minutes each using Claude Code</li><li style=3D"margin-bottom: 6px;"=
+>HeyGen just dropped Avatar V: a 15-second phone recording that generates a=
+ studio-quality AI avatar with no identity drift</li></ul></td></tr><tr><td=
+ style=3D"padding: 0;"><hr style=3D"border: none; border-top: 1px solid #ee=
+eeee; margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"><p style=3D"=
+margin: 0 0 4px 0; font-size: 13px; font-weight: bold; color: #888888; text=
+-transform: uppercase; letter-spacing: 1px;">New Video:</p><h2 style=3D"mar=
+gin: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">This One Plugin Just 10x=
+'d Claude Code</h2><a href=3D"https://link.mail.beehiiv.com/ss/c/u001.Vkhey=
+C2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMQzZGWBMyTTcLjiCG5Bj6pNRxAfb4kHao8iENvQ=
+__YeCz-NH_tvUFPIyvJ_4c-TQ006gW4HwbrvtBFI1Vwob-LMjkWk_57uP7MHFJPdpda5jOsC0rH=
+Is3VOS_C0KKnK8M-shVMp_UWeh19BFbexHcE0Xh5mvKsm3MugudtDXKxBKlrT4l0RdJLGA8G0S-=
+j_a7ZqvEPxsf3Nz8v8s3gRrDQXA3dpTgxPgVrxvZQ2wxbZKHhxS0_J8s7CgE7dq1csh-U/4pt/S=
+u1IxWvsQxOR6anpjSdsVA/h0/h001.et4Ym-qhIypV6q5iOtdEDq9eU5RUjUfm7kXvGleaXRo" =
+style=3D"display: block; margin: 0 0 16px 0;"><img src=3D"https://img.youtu=
+be.com/vi/4XqVR6xI6Kw/maxresdefault.jpg" alt=3D"This One Plugin Just 10x'd =
+Claude Code" style=3D"width: 100%; max-width: 600px; height: auto; border-r=
+adius: 6px; display: block;"></a><p style=3D"margin: 0 0 16px 0; font-size:=
+ 15px; line-height: 1.6; color: #333333;">Install the Superpowers plugin an=
+d Claude Code stops jumping straight to code. Instead, it walks through a d=
+isciplined sequence (clarify, design, plan, code, verify) that catches misu=
+nderstandings early, cuts token usage by 14% on medium and complex tasks, a=
+nd produces cleaner, more correct output.</p><p style=3D"margin: 0 0 16px 0=
+; font-size: 15px; line-height: 1.6; color: #333333;"><strong>The mistake m=
+ost people make:</strong> Most people assume more structure means more time=
+ and more cost. On a simple task, they are right (the overhead adds up with=
+out much benefit). But on anything complex, skipping the planning phase is =
+what makes Claude expensive. You burn tokens on revisions instead of gettin=
+g it right the first time.</p><p style=3D"margin: 0 0 24px 0; font-size: 15=
+px; line-height: 1.6; color: #333333;"><strong>How this helps you:</strong>=
+ You get a free plugin that installs in five seconds and runs quietly in th=
+e background. No new commands to memorize, no workflow to rebuild. Just bet=
+ter results on the projects that actually matter.</p><table cellpadding=3D"=
+0" cellspacing=3D"0" border=3D"0"><tbody><tr><td style=3D"background-color:=
+ #007bff; border-radius: 6px;"><a href=3D"https://link.mail.beehiiv.com/ss/=
+c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMQzZGWBMyTTcLjiCG5Bj6pNRxAf=
+b4kHao8iENvQ__YeCz-NH_tvUFPIyvJ_4c-TQ006gW4HwbrvtBFI1Vwob-LMjkWk_57uP7MHFJP=
+dpda5jOsC0rHIs3VOS_C0KKnK8M-shVMp_UWeh19BFbexHcE0Xh5mvKsm3MugudtDXKxBKtLuTw=
+NwGLjF2E_Bc1Clf1w-edSaKEs21tmUb0xinyRcDupo5SiThhjJCQK6EW6r9HWopWY6IRfW5F0UN=
+7pUTZw/4pt/Su1IxWvsQxOR6anpjSdsVA/h1/h001.8O1hiraLSx0N2yswMFWsNpOIfjwtY2BjL=
+lMZywo_ZrU" style=3D"display: inline-block; padding: 12px 24px; font-family=
+: Arial, sans-serif; font-size: 15px; font-weight: bold; color: #ffffff; te=
+xt-decoration: none;">Watch and Discuss</a></td></tr></tbody></table></td><=
+/tr><tr><td style=3D"padding: 0;"><hr style=3D"border: none; border-top: 1p=
+x solid #eeeeee; margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"><=
+p style=3D"margin: 0 0 4px 0; font-size: 13px; font-weight: bold; color: #8=
+88888; text-transform: uppercase; letter-spacing: 1px;">Winning Is All We D=
+o</p><h2 style=3D"margin: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">=E2=
+=82=AC200/hour for websites built in 10 minutes each</h2><img src=3D"https:=
+//beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/bbc0ff83-90=
+22-4181-a276-074a5266515e/Screenshot_at_Apr_14_14-24-23.png" alt=3D"Student=
+ win screenshot" style=3D"width: 100%; max-width: 600px; height: auto; bord=
+er-radius: 6px; display: block; margin: 0 0 16px 0;"><p style=3D"margin: 0 =
+0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;"><strong>What =
+happened:</strong> Malek attended a business event in Mannheim and built cu=
+stom websites for 10 local businesses, live, back to back. Each one took ab=
+out 10 minutes. He used Claude Code inside VS Code with a set of skill file=
+s (small instruction documents that shape how Claude behaves and turn it in=
+to a senior web designer). His Claude subscription: =E2=82=AC20/month. His =
+rate for the strategy behind each site: =E2=82=AC200/hour.</p><p style=3D"m=
+argin: 0 0 24px 0; font-size: 15px; line-height: 1.6; color: #333333;"><str=
+ong>The opportunity for you:</strong> The code itself is nearly free now. W=
+hat clients pay for is the thinking: understanding their audience, position=
+ing, goals, and brand before anything gets built. If you can provide that c=
+larity, Claude Code handles the rest.</p><p style=3D"margin: 0 0 24px 0; fo=
+nt-size: 13px; line-height: 1.5; color: #555555; font-style: italic;">This =
+is one of many success stories from AI Automation Society Plus. If you're n=
+ot a member, you're missing out.</p><table cellpadding=3D"0" cellspacing=3D=
+"0" border=3D"0"><tbody><tr><td style=3D"background-color: #007bff; border-=
+radius: 6px;"><a href=3D"https://link.mail.beehiiv.com/ss/c/u001.sUMBhgQeRd=
+9Qnhv4nbgBFzMOQQ8QVEsqhqtd_5TB8UqmpZv-n0v97IvP73VQj3nS0vJkAiw4-xW9XasYLpq76=
+t-NylJoDnO8KnziSeij3ZXIPAKpKHh0SvzKSmTSWkOG86up6fBwdKpjfJvUrTyz_wAleTC4JE-q=
+KsBTKbBV4svP0SDcC6uzqYzb7DhRiR5nGnY1EhzMkWzQtpeUopJToxOh9q6vJcjN-5xoUD7ZJRY=
+FJIsz1tz_H4Rl59D9NiOi2iITy0NkAErWul5UweY5DOOTF9mCzDj9Feya8m_y05A/4pt/Su1IxW=
+vsQxOR6anpjSdsVA/h2/h001.fY26SjhlURhaOrvjNgOzECjDwJ-SvV3pyUrhWHk4qmI" style=
+=3D"display: inline-block; padding: 12px 24px; font-family: Arial, sans-ser=
+if; font-size: 15px; font-weight: bold; color: #ffffff; text-decoration: no=
+ne;">Join the Fun</a></td></tr></tbody></table></td></tr><tr><td style=3D"p=
+adding: 0;"><hr style=3D"border: none; border-top: 1px solid #eeeeee; margi=
+n: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"><p style=3D"margin: 0 0=
+ 4px 0; font-size: 13px; font-weight: bold; color: #888888; text-transform:=
+ uppercase; letter-spacing: 1px;">In the News</p><h2 style=3D"margin: 0 0 1=
+6px 0; font-size: 22px; color: #1a1a1a;">HeyGen Just Dropped the Most Reali=
+stic AI Avatar Model Ever Built</h2><p style=3D"margin: 0 0 16px 0; font-si=
+ze: 15px; line-height: 1.6; color: #333333;"><strong>The news:</strong> Hey=
+Gen launched Avatar V, their most advanced AI avatar model. You record 15 s=
+econds of video on your phone and it generates a digital twin that holds up=
+ across angles, longer formats, and different looks. No studio, no crew, no=
+ professional lighting. It solves the "identity drift" problem that has pla=
+gued every other AI avatar tool, where the avatar starts looking like you a=
+nd slowly stops.</p><p style=3D"margin: 0 0 24px 0; font-size: 15px; line-h=
+eight: 1.6; color: #333333;"><strong>How it affects automation:</strong> Vi=
+deo content just got a lot easier to produce at scale. If you are building =
+automations for clients in coaching, education, or marketing, Avatar V mean=
+s you can add personalized talking-head video to workflows without a camera=
+ crew. Course content, sales videos, onboarding sequences =E2=80=94 all of =
+it becomes something you can generate programmatically. This is worth watch=
+ing closely.</p></td></tr></tbody></table></td></tr></table></td></tr></tab=
+le></td></tr><tr><td align=3D"center" valign=3D"top"><table role=3D"none" w=
+idth=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cen=
+ter"><tr><td><tr><td class=3D"b" align=3D"center" valign=3D"top" bgcolor=3D=
+"#030712" style=3D"padding:0px 0px 0px 0px;border-style:solid;border-width:=
+ 0px 0px 0px 0px;border-color: #FFFFFF;border-bottom-left-radius:10px;borde=
+r-bottom-right-radius:10px;"><table role=3D"none" width=3D"100%" border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td height=3D"1=
+0" style=3D"line-height:1px;font-size:1px;height:10px;"> &nbsp; </td></tr><=
+tr><td class=3D"w" align=3D"center" valign=3D"top" style=3D"padding:15px 15=
+px 15px 15px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"center" valign=
+=3D"top"><p style=3D"font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!=
+important;"> Update your <a href=3D'https://link.mail.beehiiv.com/ss/c/u001=
+.jK05ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPKh771oUvkJQL_1=
+u_nb19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejl2y5mMQQZDZ8PJnrhviDIW=
+sUG5lVkByBSNFTyYfHu07avIeiiLPL48rL4LV9_iA8ZmpoAOmkcjZJS2jSEnbmrAYXtXmg92Y7n=
+GodK808tYcvxyiz36qAl-SjbUHVWQTc5KzaJZ-1o4kJmcTBhTrXXv4s9MUtOBlVcZpmTYNtB3X2=
+QvuqWqcDfO0giTLKvEwPkcWvWIGYWZfjqbwU9AsP0uOqL4KPO2WFIPGT44wQFgO61LYPPXXAz1O=
+NQqJmwH_Gv-I1CU-vmsDfcP6g_BvPNMDQhBqj9iUxTolwKHaCaWjyS6faolztIcBkvx2gCqbSce=
+HPMZumKfl3m_F4_xG3HM1zfigV6V_KW27D1DBqjM0u9pO2dHuw0dwemwTa-Kvsaj86yhkb6CYS_=
+U0NJG0CtRUv2TTX0MjL4k9iT668M3qs8AJdPw_9RciPcl4hp9IKGw9P9q_Utei4XLotpWkAYEIh=
+xlgqIBGyS9o0pvDmhOcyQ88PuyRdDcjk1YFzijC1Q8MWXn_L2Ms4DySnnxHMIP82EY7oy0VoSfy=
+CT6wChlbeVu68-fHJegz2UfG2RniySjx-BVXdrfOF_QpBf2vuEocKmhqf_MFuRoK-5MgxWF6ndj=
+wv4ca0CJhV8D6GahuAcqlP9joye-eNlbZqWoYVdpQ/4pt/Su1IxWvsQxOR6anpjSdsVA/h3/h00=
+1.HhM4Rtp8sU-4JwYzmBTGD4O3Uvma5-LKmWrGwCOqh1E' style=3D'text-decoration:und=
+erline;text-decoration-color:#FFFFFF!important;color:#FFFFFF!important;'>em=
+ail preferences</a> or unsubscribe <a class=3D"link" href=3D"https://link.m=
+ail.beehiiv.com/ss/c/u001.jK05ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLac=
+tbCb-Nyk9XPKh771oUvkJQL_1u_nb19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibj=
+nejlXx8wOTGE5FGqQNnJYmbIWQna-B6IAu9SavqCzDeBxcBtVFEqx16WcgwbwgTBhx-70beSgB6=
+-D9TM_IAWppotqt-_SrLjys5mekaL87LiOY90_kBoVp8Nt1rUws7_DAwCpWaFrSoTOB76wq52kj=
+f3W3_t8zYQ8pYdKtkLBN97iXnBbH05KQqVItQ9yhXJKtWVCKoU7zR1l_RUuDynUfeTCZNg5JQSR=
+RFstAxtdVgRPhGo4NsgZmXGD4pI85utxWZCB0Tv-DPNViJR7keJqUuY-bgbobLEN6NH-gBnGC1f=
+TD3XmnMKBfxH8FgUIJB8IabDw-FMdpdqnSYq_02TleGx8IkFqHQZeR1FdaZT-1ezAWESfwStYZT=
+kPRAkuSUaIjf0P1mQToTEFr8q02B5DWHobeFTMpgagg2XIs7RTzn0luVllvpqSS0sZfu1Fzw5tN=
+q46Xkm7Ol4dQZYPTlPTp863rFWbPEkmwn2uRVq0gSeGGsgHTSMjhFuCDH4FYoFtd6j60jjxDHPV=
+EGNMl2ISzP2T42BTe3yBub4h9PY0FkO4LJUIE0dSxhkVawYtL5jkzfDtlQzYLCEL9avHH3vSJHE=
+CtcYHg9FcfMbU1PU6eeKitSJIk_Yk2u0IQf0VfDT-qNb0kHWMPqSRD3tHWim0W3PL78lUvZyFAP=
+u9TmeXQCj6cvBQrZOMu3C5Ub--NpJj2q1WPxQVPyDVZ76rPRnk2GAdXvtLdDjPcCPIVoBwaV_PX=
+zQ1iPMfSrg-U_J3z6b-oKAJ1lltn0oEyeM8Zd2oJLVJBC7kiFe00rDzzwutDk4IIUB_WNsWDcuK=
+4SNXA0EA9ZnVNxv50YUADSdB4RDnDvae3X5Uuyv_AGw2l0NEPBF_3o-btxydTWw5eEbckNKlxO5=
+R42asuoqQaZtmo3HRy16P5OGlwxa0JBfD08OvyEWg879m10faUYik9cvwzElMpAg/4pt/Su1IxW=
+vsQxOR6anpjSdsVA/h4/h001.0sN9NCAxF1i1Kdp686ZyhDuAiBlReJD8nKdjj8FNen8" style=
+=3D"text-decoration:underline;text-decoration-color:#FFFFFF!important;color=
+:#FFFFFF!important;"> here</a></p><p class=3D"copyright" style=3D"font-fami=
+ly:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> &copy; 2026 AI Au=
+tomation Society </p><p style=3D"font-family:'Verdana',Geneva,sans-serif;co=
+lor:#FFFFFF!important;"> 228 Park Ave S, #29976, New York, New York 10003, =
+United States </p></td></tr><tr style=3D"display: table-row !important;"><t=
+d align=3D"center" valign=3D"top" style=3D"padding-top:20px;" style=3D"disp=
+lay:table-cell !important;"><table role=3D"none" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center" style=3D"display:table !important=
+;"><tr style=3D"display:table-row !important;"><td class=3D"u" align=3D"cen=
+ter" valign=3D"middle" height=3D"32" style=3D"height:32px;display:table-cel=
+l !important; max-height: 32px !important;margin:0px !important; background=
+-color: #ffffff !important;"><a style=3D"line-height:32px !important;text-d=
+ecoration:none;display:block !important;" href=3D"https://link.mail.beehiiv=
+.com/ss/c/u001.VkheyC2iT8s9YixUfVE0FB77aKylHJ4DWweOpvRIEChDwB1LOWNuuJ3fsio9=
+KVOATKWfeRespA5zlBix4we-5r3zUcmlgIGa_B4324YODKNkhMcIIhQqhv0Qgr0FmiPGNeIO7_w=
+oL9AiAU-jatbKJIghW56ugcotGoCxrth5espJagGL6kvoyRYLCFzmT5PGdyDuMLTldeb4vAQAPv=
+zjW_Qtb_ieRCaC0LswOnMalT1q3hEnG2ZvOPvMjf9OYh3a/4pt/Su1IxWvsQxOR6anpjSdsVA/h=
+5/h001.RVmqHApUXYF7R5MLkePB7b5HBlG6Kz7rupIRIN6e86Y"><img src=3D"https://med=
+ia.beehiiv.com/output-onlinepngtools.png" width=3D"16" alt=3D"beehiiv logo"=
+ style=3D"display:inline-block !important;max-width:16px !important; vertic=
+al-align:-3px !important;width: 16px !important;" border=3D"0"/><span style=
+=3D"padding-left:11px !important;display: inline-block !important;">Powered=
+ by beehiiv</span></a></td></tr></table></td></tr><tr><td align=3D"left" va=
+lign=3D"top" height=3D"2" style=3D"height:2px;"><a href=3D'https://link.mai=
+l.beehiiv.com/ss/c/u001.l7vKFDNKCZxgwvWTJY80nZr2TcO7fzPJUXICCgBVZEhlAMRiJyd=
+IersrPGt5B5u_S6G7PaHzd63YANXLh19_bokiHaDgWfuydf9KjmP7Mw0/4pt/Su1IxWvsQxOR6a=
+npjSdsVA/h6/h001.lLtEz1SYabhf13X40m4zwZ7mHuU9NdLqf086U0EQXFk' style=3D"colo=
+r: #030712 !important; cursor: default; font-size: 1px; text-decoration: no=
+ne;"> Terms of Service </a></td></tr><tr><td align=3D"left" valign=3D"top" =
+height=3D"2" style=3D"height:2px;"><a href=3D'https://email.beehiivstatus.c=
+om/2c19dd0e241b6fd3fdb8f1a8bdfcf925e018f093/hclick' clicktracking=3D"off" s=
+tyle=3D"color: #030712 !important; cursor: default; font-size: 1px; text-de=
+coration: none;"></a></td></tr></table></td></tr></table></td></tr></td></t=
+r></table></td></tr></table></td></tr></table></td></tr></table></div></bod=
+y></html>
+--838effaea26e33ea4608bcd12bcdf92adec0206a4d70ae8f26476e837346--

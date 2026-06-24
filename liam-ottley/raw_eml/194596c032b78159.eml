@@ -1,0 +1,669 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:900f:b0:254:620f:1f10 with SMTP id h15csp1008182gei;
+        Sat, 11 Jan 2025 23:30:38 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGuqIyl7bK/VqqNJ2FtHDfD96iqxZJgR4MwmjX9ccK0emN3YQoUFnNXQG7VOuhHIBtoTkZn
+X-Received: by 2002:a05:622a:2cd:b0:467:45f2:58b with SMTP id d75a77b69052e-46c995bed81mr61010711cf.6.1736667038281;
+        Sat, 11 Jan 2025 23:30:38 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1736667038; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ahSYmKB/ZcOblLYspLUMWvlveCrzY/lHOL6gD/ojIvfjCzQBWI2Gfkv0PTlGWhDUEW
+         /L+Cpz+TGivbWp0VbXXcC2eppH1QWaYrYLIBfJ68dQUl2vND0zxkpJNP1iCmKPjfrAKZ
+         ah7OgtwqyhHxmaPbi/ZHltjHAHlykswvZ2smiXQnBZPrQez9b/jeI7z/CpNND8npKJL2
+         p8D7AXfpBtIBHadHunyxQhxofBz6/lsX/Iif9UKdgacKBUoKQDLPB9DAdIwi/wuojXbx
+         rAAOPvgBBBjHnjsJBRBFMN8J836EecJF8lE/muRD4AulVhlVuWJvxNwlRFGcVP2TmSmi
+         FPIA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=T3irYFmyhe6HY4XjyxVOMJvkdpYx9wFIAco4rjvlmk0=;
+        fh=1F8r4tw3GoseHSMh9UU9b8baTSFfwknri2TjNdMQ1go=;
+        b=lQd2/SUBrr3te4hYlFxlXB/m5w9A6s+8V1axvtQoK2J9o9o8uXOn227Avr1bMJm8uz
+         66R4+eImLB8FUdfqn/qLS4o7LO3o8h1Wme6rZHBV4h9rVuM0NDM3lo1D2PY55DfsqkxG
+         Chm1Z3WcmtOZV9Tvf9+eMoxot7+Cn8MG1puxzSjHjTeOb8I2aVYgmKJXruh+mTIw7hph
+         KED0E/Ou2v53ho0ELLmtgs3/2Hz6/fGfPD9Bh5ndStf2QhbJFvgbeYbxsFKh4g7eMFOA
+         z3A+LiXn5hE+JajQrR9AQ5CgRkqrL8K6FxBIPJD1CyedsJe8BBo9zR0rwT18QEBcdtmE
+         56eA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mail.beehiiv.com header.s=s1 header.b=R9JNp6Q0;
+       spf=pass (google.com: domain of bounces+33204003-f336-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.141.187 as permitted sender) smtp.mailfrom="bounces+33204003-f336-samin=aianswer.us@em2003.mail.beehiiv.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=beehiiv.com
+Return-Path: <bounces+33204003-f336-samin=aianswer.us@em2003.mail.beehiiv.com>
+Received: from o15.ptr5735.mail.beehiiv.com (o15.ptr5735.mail.beehiiv.com. [159.183.141.187])
+        by mx.google.com with ESMTPS id d75a77b69052e-46c87413447si59630761cf.540.2025.01.11.23.30.38
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 11 Jan 2025 23:30:38 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+33204003-f336-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.141.187 as permitted sender) client-ip=159.183.141.187;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mail.beehiiv.com header.s=s1 header.b=R9JNp6Q0;
+       spf=pass (google.com: domain of bounces+33204003-f336-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.141.187 as permitted sender) smtp.mailfrom="bounces+33204003-f336-samin=aianswer.us@em2003.mail.beehiiv.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=beehiiv.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mail.beehiiv.com;
+	h=content-type:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:from:subject:to;
+	s=s1; bh=T3irYFmyhe6HY4XjyxVOMJvkdpYx9wFIAco4rjvlmk0=;
+	b=R9JNp6Q0r5hbEs/rTl0ev+alCmk+ySuURMwhoNBWdSLxpVdC4qQG9vAsC2e21cZKVqwY
+	k2eqTS+jMWfx75O0TVUCMu2quFi4H6gh2DwmBvtUfOVtpboU3/u3gyXGNy6UsJj/opcpnJ
+	N9pujdG8R14q3t1n2JAodjI4CLjdS0p7gHUyXQp7X/RKiniDmY5tyfHWK82JezcAVxclUX
+	ZEElSWxnDH2QY9aDX5sekOEwM/nPMv6MdzTRNkkRjHvLkkxhyVv2npp1cHbPHE8/PMJU+r
+	Ekl4NrAuXZ0m7ddQS41ixvfez8akEVMtACKPGw1RtFQpQgpfVvJIGxv+Zr4EXpTA==
+Received: by recvd-6f546cf478-zndwv with SMTP id recvd-6f546cf478-zndwv-1-67836F90-91
+	2025-01-12 07:30:24.427330329 +0000 UTC m=+5047708.367020840
+Received: from MzMyMDQwMDM (unknown)
+	by geopod-ismtpd-1 (SG) with HTTP
+	id _7rs90IaSXOoTDaroA54LQ
+	Sun, 12 Jan 2025 07:30:24.357 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=28b28e1a55cc8287192a4ba4ee981b106b68bce9f304005ed7583a9a0d2f
+Date: Sun, 12 Jan 2025 07:30:37 +0000 (UTC)
+From: Liam Ottley <morningsideai@mail.beehiiv.com>
+Mime-Version: 1.0
+Message-ID: <_7rs90IaSXOoTDaroA54LQ@geopod-ismtpd-1>
+Subject: Find Your Perfect AI Niche for 2025
+Reply-To: Liam Ottley <admin@liamottley.com>
+Feedback-ID: 
+ =?us-ascii?Q?b5142117-910c-4c38-a3dd-821afebc5963=3Anewsletter=3A5a010521-801a-?=
+ =?us-ascii?Q?47df-86ed-f6e0e9bc24d5=3Ab966422fb3e60b2?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A5a010521-801a-47df-86ed-f6e0e9bc24d5+ebd98d65-4d16-420?=
+ =?us-ascii?Q?3-8af5-5de2cca7918e+b5142117-910c-4c38-?=
+ =?us-ascii?Q?a3dd-821afebc5963=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Fmorningsideai=2Ebeehiiv=2Ecom=2Funsubscribe=2FeyJ0eXAiOiJKV1Q?=
+ =?us-ascii?Q?iLCJhbGciOiJIUzI1NiJ9=2EeyJzdWJzY3JpYmVyX?=
+ =?us-ascii?Q?2lkIjoiZWJkOThkNjUtNGQxNi00MjAzLThhZjUt?=
+ =?us-ascii?Q?NWRlMmNjYTc5MThlIiwicG9zdF9pZCI6ImI1MTQ?=
+ =?us-ascii?Q?yMTE3LTkxMGMtNGMzOC1hM2RkLTgyMWFmZWJjNT?=
+ =?us-ascii?Q?k2MyIsImxhc3RfcmVzb3VyY2VfZ3VpZCI6IlBvc?=
+ =?us-ascii?Q?3Q6YjUxNDIxMTctOTEwYy00YzM4LWEzZGQtODIx?=
+ =?us-ascii?Q?YWZlYmM1OTYzIn0=2EInW-yCW6llOasJ4SWiujCqw?=
+ =?us-ascii?Q?zM4d2tgrVTXSJPbLkYbY=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 5a010521-801a-47df-86ed-f6e0e9bc24d5
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fmorningsideai=2Ebeehiiv=2Ecom=2F=22=2C=22campaign?=
+ =?us-ascii?Q?=5Fid=22=3A=22b5142117-910c-4c38-a3dd-821afebc5?=
+ =?us-ascii?Q?963=22=2C=22category=22=3A=22newsletter=22=2C=22email=5Fgen?=
+ =?us-ascii?Q?erated=5Fat=22=3A1736667024=2C=22user=5Fid=22=3A=225a0105?=
+ =?us-ascii?Q?21-801a-47df-86ed-f6e0e9bc24d5=22}?=
+x-beehiiv-type: newsletter
+x-list-id: 5a010521-801a-47df-86ed-f6e0e9bc24d5
+x-list-owner: <mailto:admin@liamottley.com>
+x-newsletter: 
+ https://morningsideai.beehiiv.com/p/need-help-finding-your-ai-niche
+x-newsletter-id: https://morningsideai.beehiiv.com/
+x-newsletter-signup: https://morningsideai.beehiiv.com/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwdrFqANhQD+2jtIw=2Fypo4TZLNTqgw9X3zlQ8l?=
+ =?us-ascii?Q?59XlO2lDYw2GPU5srwGAWrcNVpbxQXIFzPU7a+K?=
+ =?us-ascii?Q?zVsenT4+9GXXXpb5kVPj6oaEt2RuiWVHxtqrGVz?=
+ =?us-ascii?Q?tPu6Bg9lheL1VM4BdJa2EHBGxIy9XUmXqzm0gSy?=
+ =?us-ascii?Q?d00sgN8Tmmzi1QYvKHk5MSkpnR6=2FHxDreXGZ3=2Fo?=
+ =?us-ascii?Q?nIM2g0LBUQKpJrRg1=2F34zPnVIhtZMGAomYzT+H=2F?=
+ =?us-ascii?Q?wV4R?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprAVgeiC8iaV7rEmQ?=
+ =?us-ascii?Q?+cYi2k78mpCZCDFHOiIuLKCgESsgFNYibnY8ebO?=
+ =?us-ascii?Q?+U=2FYdDtJ6L56PlXGi1E930e=2FNOdOJ4=2FT3ZcbGii?=
+ =?us-ascii?Q?P3VobzVbGpbmxR14PyDkdh=2F7yWZef9seMZ97FGo?=
+ =?us-ascii?Q?uF0WQp78NnP5zrg6OpFUMCHMcfEgM5PUHwGrewi?=
+ =?us-ascii?Q?ZKm2W3Iy7SNyorr1YGmgR1BgggvOCBqxdyGY63f?=
+ =?us-ascii?Q?Yhs3eUxyn=2FbgWzkQ68EXtId8NQ=3D=3D?=
+To: "samin@aianswer.us" <samin@aianswer.us>
+X-Entity-ID: u001.DlbTuAwWpmasrTeSfQP0Yw==
+
+--28b28e1a55cc8287192a4ba4ee981b106b68bce9f304005ed7583a9a0d2f
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Most AI Agency owners pick the **wrong niche** and wonder why they're strug=
+gling.
+
+In my latest video, I reveal the exact framework from my **Accelerator** pr=
+ogram that helps you find your **unfair advantage**.=20
+
+After seeing **thousands** of AI Agencies in my community, I've discovered =
+the **four** critical factors that determine the **perfect niche for you in=
+ 2025.**
+
+**FREE** Accelerator resource inside!
+
+Click Here to Watch (https://www.youtube.com/watch?v=3DE0dpx80h9uo)
+
+View image: (https://media.beehiiv.com/cdn-cgi/image/fit=3Dscale-down,forma=
+t=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/5af16a00-27c1-4=
+764-90fa-8c3449cd7591/Screen_Shot_2025-01-12_at_7.33.15_PM.png?t=3D17366636=
+20)
+Follow image link: (https://www.youtube.com/watch?v=3DE0dpx80h9uo)
+Caption:=20
+
+Keep going,
+
+Liam =F0=9F=92=AA
+
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://morningsideai.beehiiv.com/p/need-help-finding-your-ai-niche
+
+--28b28e1a55cc8287192a4ba4ee981b106b68bce9f304005ed7583a9a0d2f
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>Find Your Perfect AI Niche for 2025</title><!--[if mso]><xml><o:OfficeDoc=
+umentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeD=
+ocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#ffffff; }
+  .b { background-color:#ffffff; }
+  .c  { background-color:#ffffff; }
+  .d { background-color:#e1e1e1; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:none;color:#000000 !important; }
+  h2 a { text-decoration:none;color:#000000 !important; }
+  h3 a { text-decoration:none;color:#222222 !important; }
+  h4 a { text-decoration:none;color:#2A2A2A !important; }
+  h5 a { text-decoration:none;color:#2A2A2A !important; }
+  h6 a { text-decoration:none;color:#2A2A2A !important; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Bitter','Lucida Bright','PT Serif',Georgia,serif;font-w=
+eight:Bold;font-size:24px;color:#000000;line-height:36px;padding-bottom:4px=
+;padding-top:8px;mso-margin-top-alt:8px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Bitter','Lucida Bright','PT Serif',Georgia,serif;font-w=
+eight:Bold;font-size:20px;color:#000000;line-height:30px;padding-bottom:4px=
+;padding-top:8px;mso-margin-top-alt:8px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Bitter','Lucida Bright','PT Serif',Georgia,serif;font-w=
+eight:normal;font-size:18px;color:#222222;line-height:27px;padding-bottom:4=
+px;padding-top:8px;mso-margin-top-alt:8px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Bitter','Lucida Bright','PT Serif',Georgia,serif;font-w=
+eight:Bold;font-size:15px;color:#2A2A2A;line-height:23px;padding-bottom:4px=
+;padding-top:8px;mso-margin-top-alt:8px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Bitter','Lucida Bright','PT Serif',Georgia,serif;font-w=
+eight:normal;font-size:15px;color:#2A2A2A;line-height:23px;padding-bottom:4=
+px;padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Helvetica',Arial,sans-serif;font-weight:normal;font-siz=
+e:14px;color:#2A2A2A;line-height:21px;padding-bottom:4px;padding-top:16px;m=
+so-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Gothic A1',Arial,Helvetica,sans-serif;color:#121212;font=
+-size:15px;line-height:23px;padding-bottom:10px;padding-top:10px;mso-margin=
+-top-alt:10px;mso-margin-bottom-alt:10px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0075ff !important;text-decoration:none;font-weight:bold; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#121212; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#121212;padding:0; }
+  .f p a { color:#121212 !important; }
+  .g p { font-family:'Gothic A1',Arial,Helvetica,sans-serif;font-size:15px;=
+line-height:21px;font-weight:Normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-siz=
+e:15px;color:#222222; }
+  .i p a { color:#222222 !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-si=
+ze:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:43px;font-si=
+ze:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#595959 !important; }
+  .h2 p a { color:#595959 !important; }
+  .h3 p a { color:#595959 !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:1px Dotted #000000; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#ffffff;border:1px solid #F1F1F1;border-radius:6px;=
+ }
+  .o p { font-family:'Montserrat','DejaVu Sans',Verdana,sans-serif;padding:=
+0px;margin:0px; }
+  .l p,
+  .l p a { font-size:14px;line-height:20px;font-weight: bold;color:#2D2D2D;=
+padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Bitter','Lucida Bright','PT Serif',Georgia,serif;font=
+-size:12px;line-height:18px;font-weight:400;color:#222222;font-style:normal=
+;padding:12px 7px 0px;}
+  .v { border-radius:6px;border:solid 0px #000000;background-color:#000000;=
+font-family:'Gothic A1',Arial,Helvetica,sans-serif;color:#ffffff; }
+  .v a { text-decoration:none;display:block;color:#ffffff; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#000000; }
+  .w p a { text-decoration: underline !important;color:#000000 !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#222222;line-height:24px;list-style:di=
+sc;font-size:16px; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #222222; list-styl=
+e:disc; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#222222;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #222222; list-styl=
+e:decimal; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#12=
+1212;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-stack {display:block !important;width:100% !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:25px 4px 25px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><style>
+  @font-face {
+    font-family: 'Gothic A1';
+    font-style: normal;
+    font-weight: 400;
+    src: url('https://fonts.gstatic.com/s/gothica1/v13/CSR94z5ZnPydRjlCCwlK=
+a8cvYtF2vA.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Gothic A1';
+    font-style: normal;
+    font-weight: 700;
+    src: url('https://fonts.gstatic.com/s/gothica1/v13/CSR44z5ZnPydRjlCCwlC=
+0OI6T_N7luYtEw.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Gothic A1';
+    font-style: italic;
+    font-weight: 400;
+    src: url('') format('woff2');
+  }
+  @font-face {
+    font-family: 'Gothic A1';
+    font-style: italic;
+    font-weight: 700;
+    src: url('') format('woff2');
+  }
+</style><style>
+  @font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    src: url('https://fonts.gstatic.com/s/montserrat/v24/JTUSjIg1_i6t8kCHKm=
+459WlhyyTh89Y.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 700;
+    src: url('https://fonts.gstatic.com/s/montserrat/v24/JTUSjIg1_i6t8kCHKm=
+459WlhyyTh89Y.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Montserrat';
+    font-style: italic;
+    font-weight: 400;
+    src: url('https://fonts.gstatic.com/s/montserrat/v24/JTUQjIg1_i6t8kCHKm=
+459WxRyS7m0dR9pA.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Montserrat';
+    font-style: italic;
+    font-weight: 700;
+    src: url('https://fonts.gstatic.com/s/montserrat/v24/JTUQjIg1_i6t8kCHKm=
+459WxRyS7m0dR9pA.woff2') format('woff2');
+  }
+</style><style>
+  @font-face {
+    font-family: 'Bitter';
+    font-style: normal;
+    font-weight: 400;
+    src: url('https://fonts.gstatic.com/s/bitter/v26/rax8HiqOu8IVPmn7f4xpLj=
+pSmw.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Bitter';
+    font-style: normal;
+    font-weight: 700;
+    src: url('https://fonts.gstatic.com/s/bitter/v26/rax8HiqOu8IVPmn7f4xpLj=
+pSmw.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Bitter';
+    font-style: italic;
+    font-weight: 400;
+    src: url('https://fonts.gstatic.com/s/bitter/v26/rax-HiqOu8IVPmn7erxrJD=
+1wmULY.woff2') format('woff2');
+  }
+  @font-face {
+    font-family: 'Bitter';
+    font-style: italic;
+    font-weight: 700;
+    src: url('https://fonts.gstatic.com/s/bitter/v26/rax8HiqOu8IVPmn7f4xpLj=
+pSmw.woff2') format('woff2');
+  }
+</style></head><body class=3D"a" style=3D"margin:0px auto;padding:0px;word-=
+wrap:normal;word-spacing:normal;background-color:#ffffff;"><div role=3D"art=
+icle" aria-roledescription=3D"email" aria-label=3D"email_name" lang=3D"en" =
+style=3D"font-size:1rem"><div style=3D"display:none;max-height:0px;overflow=
+:hidden;"> Access my AAA Accelerator resource for free! &#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204; </div><table role=3D"none" width=3D"100%" b=
+order=3D"0" cellspacing=3D"0" align=3D"center" cellpadding=3D"0" class=3D"g=
+g"><tr><td align=3D"center" valign=3D"top"><table role=3D"none" width=3D"67=
+0" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"aa" style=3D"w=
+idth:670px;table-layout:fixed;"><tr><td class=3D"bodyWrapper" align=3D"cent=
+er" valign=3D"top" style=3D"padding:25px 5px 25px 5px;"><table role=3D"none=
+" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"=
+center"><tr><td align=3D"center" valign=3D"top" style=3D"border:0px solid #=
+ffffff;border-radius:0px;background-color:#ffffff;" class=3D"c"><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" a=
+lign=3D"center"><tr><td class=3D"f" align=3D"Left" valign=3D"top" style=3D"=
+padding:20px 30px;"><p> January 12, 2025 </p></td></tr><tr><td style=3D"hei=
+ght:0px;width:0px;"><div style=3D"height:1px;" data-open-tracking=3D"true">=
+ <img src=3D"https://link.mail.beehiiv.com/ss/o/u001.Eq0KdGPoZcc65DwXr1JJ3Q=
+/4d3/IR5Oje46QFCEboxnuLunrA/ho.gif" alt=3D"" width=3D"1" height=3D"1" borde=
+r=3D"0" style=3D"height:1px !important;width:1px !important;border-width:0 =
+!important;margin-top:0 !important;margin-bottom:0 !important;margin-right:=
+0 !important;margin-left:0 !important;padding-top:0 !important;padding-bott=
+om:0 !important;padding-right:0 !important;padding-left:0 !important;"/> </=
+div></td></tr><tr id=3D"content-blocks"><td class=3D"email-card-body" align=
+=3D"center" valign=3D"top" style=3D"padding-bottom:30px;"><table role=3D"no=
+ne" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 30px;t=
+ext-align:left;word-break:break-word;"><p style=3D"color: ;"> Most AI Agenc=
+y owners pick the <b>wrong niche</b> and wonder why they&#39;re struggling.=
+ </p></td></tr><tr><td class=3D"dd" align=3D"left" style=3D"padding:0px 30p=
+x;text-align:left;word-break:break-word;"><p style=3D"color: ;"> In my late=
+st video, I reveal the exact framework from my <b>Accelerator</b> program t=
+hat helps you find your <b>unfair advantage</b>. </p></td></tr><tr><td clas=
+s=3D"dd" align=3D"left" style=3D"padding:0px 30px;text-align:left;word-brea=
+k:break-word;"><p style=3D"color: ;"> After seeing <b>thousands</b> of AI A=
+gencies in my community, I&#39;ve discovered the <b>four</b> critical facto=
+rs that determine the <b>perfect niche for you in 2025.</b></p></td></tr><t=
+r><td class=3D"dd" align=3D"left" style=3D"padding:0px 30px;text-align:left=
+;word-break:break-word;"><p style=3D"color: ;"><b>FREE</b> Accelerator reso=
+urce inside! </p></td></tr><tr><td align=3D"center" valign=3D"top" style=3D=
+"padding-bottom:15px;padding-left:30px;padding-right:30px;padding-top:15px;=
+text-align:center;width:100%;word-break:break-word;" class=3D"dd"><table ro=
+le=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cente=
+r" style=3D""><tr><td align=3D"center" valign=3D"middle" height=3D"52" styl=
+e=3D"height:52px;background-color:#000000;border-radius:6px;border:solid 0p=
+x #000000;color:#ffffff;font-family:'Gothic A1',Arial,Helvetica,sans-serif;=
+"><a href=3D"https://link.mail.beehiiv.com/ss/c/u001.mI6jYeVCKJSnp54zU1pwlK=
+OIQUG6lxNYQkVOhvtOt4iE3LOLDIUdursB6LZDYV88KDfdFh6ElMXSRnT4mLXLrVeTr0-KZEGNu=
+Ku-v0OxBBTTvALlc3J1a-oWICjJrqN0thB2kEZGsQJFEzgaqIm3KtBmqjZfn4r-9TPh-bfjEUEE=
+7LzrK6Gjwie-VdZTE-GBlWpwu72pygNOxTsZDeZDpQNw4qKzcFwlOHgTg94JOLZkes6sJJ3b4oh=
+nmkPzOheM4PZsAkIHdXIwsRFcXOT4OQ/4d3/IR5Oje46QFCEboxnuLunrA/h0/h001.c5lIPrNM=
+DeznzhXnhsY4LBoeLjfC_idD1TijniAAuaU" target=3D"_blank" rel=3D"noopener nore=
+ferrer nofollow" style=3D"color:#ffffff;display:block;font-size:17px;paddin=
+g:0px 22px;text-decoration:none;"> Click Here to Watch </a></td></tr></tabl=
+e></td></tr><tr><td align=3D"center" valign=3D"top" style=3D"padding: 15px =
+30px 15px; " class=3D"dd"><table role=3D"none" border=3D"0" cellspacing=3D"=
+0" cellpadding=3D"0" style=3D"margin:0 auto 0 auto;"><tr><td align=3D"cente=
+r" valign=3D"top" style=3D"width:600px;"><a href=3D"https://link.mail.beehi=
+iv.com/ss/c/u001.mI6jYeVCKJSnp54zU1pwlKOIQUG6lxNYQkVOhvtOt4iE3LOLDIUdursB6L=
+ZDYV88KDfdFh6ElMXSRnT4mLXLrVeTr0-KZEGNuKu-v0OxBBTTvALlc3J1a-oWICjJrqN0thB2k=
+EZGsQJFEzgaqIm3KtBmqjZfn4r-9TPh-bfjEUEE7LzrK6Gjwie-VdZTE-GBlWpwu72pygNOxTsZ=
+DeZDpfxalf-jgh_sfOw7XNHoHElnHZqAmWOAIGvpnM_8GylN3AOlHh4UCyoCThcmAoldmA/4d3/=
+IR5Oje46QFCEboxnuLunrA/h1/h001.honRXLjPTEb2GQ76Fdqz2JZI1VxMJYM3KJtIlP4QNqM"=
+ rel=3D"noopener noreferrer nofollow" style=3D"text-decoration:none;" targe=
+t=3D"_blank"><img src=3D"https://media.beehiiv.com/cdn-cgi/image/fit=3Dscal=
+e-down,format=3Dauto,onerror=3Dredirect,quality=3D80/uploads/asset/file/5af=
+16a00-27c1-4764-90fa-8c3449cd7591/Screen_Shot_2025-01-12_at_7.33.15_PM.png?=
+t=3D1736663620" alt=3D"" height=3D"auto" width=3D"600" style=3D"display:blo=
+ck;width:100%;" border=3D"0"/></a></td></tr></table></td></tr><tr><td class=
+=3D"dd" align=3D"left" style=3D"padding:0px 30px;text-align:left;word-break=
+:break-word;"><p style=3D"color: ;"> Keep going, </p></td></tr><tr><td clas=
+s=3D"dd" align=3D"left" style=3D"padding:0px 30px;text-align:left;word-brea=
+k:break-word;"><p style=3D"color: ;"> Liam =F0=9F=92=AA </p></td></tr></tab=
+le></td></tr><tr><td class=3D"b" align=3D"center" valign=3D"top" bgcolor=3D=
+"#ffffff" style=3D"padding:0px;border-bottom-left-radius:0px;border-bottom-=
+right-radius:0px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspa=
+cing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"center" vali=
+gn=3D"top" bgcolor=3D"#ffffff" style=3D"padding:12px"><table role=3D"none" =
+width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"ce=
+nter"><tr><td><span style=3D"padding-left:1px;"></span></td><td align=3D"ce=
+nter" valign=3D"middle" width=3D"75" style=3D"width:75px;"><a href=3D"https=
+://link.mail.beehiiv.com/ss/c/u001.jDwjKIMyLNwBVOwJbg2ViqzMVmbMABBXXec1AlDS=
+d40iWetuaV2S4TIGffimQgjbrA5HYDu44AjrLHQPhWz28WQjakc63udaw2i1MXhXGrw21lWI6zy=
+o34GwUpUriPLIsXLWWecrnVXFu1BKBR0hGpsHcaW8Mi6xUufad1XcUP8juZWQo0-c-KVQTtoYMH=
+r1yUCSlonRRsXaxACy4DEb4nTz-jXG5tPdYIDW9ekPSknXjNmmZ6ULAUyeDrav4jme/4d3/IR5O=
+je46QFCEboxnuLunrA/h2/h001.rl5hEq1w4X5DWrE27S8-m6EhTPDZ0fWWqV4HGYoi5vY" sty=
+le=3D"text-decoration:none;"><img width=3D"22" alt=3D"tw" border=3D"0" styl=
+e=3D"display:block;max-width:22px;" src=3D"https://media.beehiiv.com/cdn-cg=
+i/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/stat=
+ic_assets/x_dark.png"/></a></td><td align=3D"center" valign=3D"middle" widt=
+h=3D"75" style=3D"width:75px;"><a href=3D"https://link.mail.beehiiv.com/ss/=
+c/u001.mI6jYeVCKJSnp54zU1pwlOzYD6RjvX3vkx8rLZs1kYXvihgKobv7y5Z5WGM263JcVJwJ=
+QNOQg7GaCYfjVHyYBACBYUHxk-EfCDASx2XmqXoynvR0nFUinX2TpUPfMrgSmVcRcgh16yRbvXH=
+2oTxyvwOzt17BHW_Yl10-SHUFG3HsAPJxvLkK0bUADJsdmIk7gogjXkr0ACl38H7jZ0UR9hw8-O=
+SiGcSPEilW0SO9hg5SQW2G2G1T-DDDY_Mmid_i3ybyLmgBTsRkPmcPyMfQtw/4d3/IR5Oje46QF=
+CEboxnuLunrA/h3/h001.GBxEWKXkTD6BISOYU0yvQRpnOmaOyIHtdeIl9tVIUsQ" style=3D"=
+text-decoration:none;"><img width=3D"22" alt=3D"ig" border=3D"0" style=3D"d=
+isplay:block;max-width:22px;" src=3D"https://media.beehiiv.com/cdn-cgi/imag=
+e/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/static_ass=
+ets/instagram_dark.png"/></a></td><td align=3D"center" valign=3D"middle" wi=
+dth=3D"75" style=3D"width:75px;"><a href=3D"https://link.mail.beehiiv.com/s=
+s/c/u001.mI6jYeVCKJSnp54zU1pwlCzod1kZJ5d9POeclmUDuJh9HM9qeVLh29D3jtLEENwhhl=
+zk-YzVAWVPxqWj8oel3QkVcfFMqyQT-iMa15IlWIWdmvUzvWp27XNUx3qNAbvmLMaCGNpdUKSmv=
+J3LkcP2qnkLGJ6-iJtx-soOjRgcqwWdjV-rXCXwfvT19tl-P0FwvQW7qrMpsT2kOE_sywOkxKcG=
+MBK_z0Xb7ov1vJWMFJ6asAe-iFJ4Wq5GdPa6FQRrMA8BJYwJP42cw2WFIUGjkQ/4d3/IR5Oje46=
+QFCEboxnuLunrA/h4/h001.CmSRA7Femd2VV8Gb7e0loOqAj1pmY1bjNq7nuRGEecI" style=
+=3D"text-decoration:none;"><img width=3D"22" alt=3D"yt" border=3D"0" style=
+=3D"display:block;max-width:22px;" src=3D"https://media.beehiiv.com/cdn-cgi=
+/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/stati=
+c_assets/youtube_dark.png"/></a></td><td align=3D"center" valign=3D"middle"=
+ width=3D"75" style=3D"width:75px;"><a href=3D"https://link.mail.beehiiv.co=
+m/ss/c/u001.mI6jYeVCKJSnp54zU1pwlDFtciHZLFZNHDAm5hW1Is1XfGzyKGAJVkTKy3i5KsU=
+HAUHrHG5CHsCpISgtSsi2nUxegn-N6fsHQwOwf6msuruDf1Bo2qq1wPAlQrXen6glzjfF_epEBu=
+0vqTNV9BLrIxTYBeticFR6SE0zb7m-DfTZhNf7DmUb_NO5_RlBOu3OPgJDMGbAucbi3lCLPEx4-=
+xuUmuEBQEv4kVIZkkEDXySzC2pEa-s4_0pbq22S4BqWBtXY3G9j59RXfPHsoYFbWA/4d3/IR5Oj=
+e46QFCEboxnuLunrA/h5/h001.Odg6HLbHPBldhr9T-qfDZE2CNQVc_ZEM_GlmPbzT5gA" styl=
+e=3D"text-decoration:none;"><img width=3D"22" alt=3D"tk" border=3D"0" style=
+=3D"display:block;max-width:22px;" src=3D"https://media.beehiiv.com/cdn-cgi=
+/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/stati=
+c_assets/tiktok_dark.png"/></a></td><td align=3D"center" valign=3D"middle" =
+width=3D"75" style=3D"width:75px;"><a href=3D"https://link.mail.beehiiv.com=
+/ss/c/u001.mI6jYeVCKJSnp54zU1pwlASvct_peNSMjii-AfEvo8LbrWdcA_GTUF-C6A553MIS=
+BvdllUZkCM1jBdm5qCgtZC3SG1zOw_TzX-Bpttf8LLrfyLHIcLc_sQGVbyziEU-rSnCh4HtOYR3=
+jEv6Cj6F-8C-XAL1pUWv40iK4GpYzlF6KobzDAh4qczR80um2iJX-lrHhIgUIwlyIcuW9txXxS0=
+5PUqo7gXjH4AGRAL2VMHaTWe-xu9Oq_Bi5kvDwySbq2ABXwHWSaiOshl4MUz814A/4d3/IR5Oje=
+46QFCEboxnuLunrA/h6/h001.esDi8z3EkqhGvm53_Vo3QxIdTkEnR5Pkgfcsbc3h5ik" style=
+=3D"text-decoration:none;"><img width=3D"22" alt=3D"in" border=3D"0" style=
+=3D"display:block;max-width:22px;" src=3D"https://media.beehiiv.com/cdn-cgi=
+/image/fit=3Dscale-down,format=3Dauto,onerror=3Dredirect,quality=3D80/stati=
+c_assets/linkedin_dark.png"/></a></td><td><span style=3D"padding-left:1px;"=
+></span></td></tr></table></td></tr><tr><td height=3D"10" style=3D"line-hei=
+ght:1px;font-size:1px;height:10px;"> &nbsp; </td></tr><tr><td class=3D"w" a=
+lign=3D"center" valign=3D"top" style=3D"padding:14px;"><table role=3D"none"=
+ width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"c=
+enter"><tr><td align=3D"center" valign=3D"top"><p style=3D"font-family:'Hel=
+vetica',Arial,sans-serif;color:#000000!important;"> Update your email prefe=
+rences or unsubscribe <a class=3D"link" href=3D"https://link.mail.beehiiv.c=
+om/ss/c/u001.B7tMzn_qpXM6ULpC14Fd_cVdEoKEa5JoPPVeAFMyI1THI7Lpst1q8nOtrTSBx4=
+o5fC5NuJq5LRV2sORMjFplKpKMBtws-ypbRhgokdAKxkMdVA8zVga5NE9fvno0V8DanGjLqmRiO=
+ubHAwheTE-HY-u0dj-FMgqMXjWjGr9GB2o_in0PQgIEnahgFkZt8JbP0f8tL2nbxnQzUto_NxLG=
+MWKe-lELzA0eHJuBLdwLE6Qzn5X56fNlH1aumR0gq65G0_dUJo2mXR5z7GiCDaPRXawUF0AHYd9=
+_3MuG3Zm6XvPCZYj4qr_zUb_8OJ3ABdzppbrmmv-ohpfBQknHwOpQ0RP6xwDe66ns2HxBOXdL-k=
+1qWkEbOutF7ofamV4Li0QFPinWvlXEuSjrKtAHHZAuUj2OuYAAof4Mjt6JEeXKDhgrQhqxctiXx=
+UD5f9abnbRqsP1JrRdwY_VrRC61Y3iemSLjkJqdrAroegp--DHSYgVUDKrleglRaruMYIiXLtoC=
+_XX5rKwpRv04UtkYd4GRiGqGvdOfgscxQ2bkfUHGvNP_oA6_46EZv-44dDoo6Mg-KycNaHGVljj=
+eG6UN4NN8HRzHoHMWNTGfaXsC-AqlZDVuZ62hrWuZCInI04_jWpIuUmPartgleAFttrabJpElRR=
+JOqTZan3JFhFLBOFV-Wuuzz1kB_Sbsj6Gcp23k8QozBuaTDvgKHp7_rWU5Ikvw7qxwraDfcqvwq=
+2kpnU9DdS8iR5gRkn9cBrkBptp1H0PbxD1gfHrUaJQV6aT7b0m1xojMFhCT4kKhJpKBG5lW45Pm=
+UCEcE0trqLg6XpUHIs4p9mERiUX3ypgxE5B7fe07moeFfo9aXDsxAWSFUaiwusw/4d3/IR5Oje4=
+6QFCEboxnuLunrA/h7/h001.c29xitL3-_jqYkgx-BtS5KMx5g0hnAGzmoWZ0-mHQqM" style=
+=3D"text-decoration:underline;text-decoration-color:#000000!important;color=
+:#000000!important;"> here</a></p><p class=3D"copyright" style=3D"font-fami=
+ly:'Helvetica',Arial,sans-serif;color:#000000!important;"> &copy; 2025 Morn=
+ingside Ventures LLC </p><p style=3D"font-family:'Helvetica',Arial,sans-ser=
+if;color:#000000!important;"> Morningside Ventures<br>1 Albert Street, Auck=
+land 1010, New Zealand </p></td></tr><tr style=3D"display: table-row !impor=
+tant;"><td align=3D"center" valign=3D"top" style=3D"padding-top:20px;" styl=
+e=3D"display:table-cell !important;"><table role=3D"none" border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" align=3D"center" style=3D"display:table !im=
+portant;"><tr style=3D"display:table-row !important;"><td class=3D"u" align=
+=3D"center" valign=3D"middle" height=3D"32" style=3D"height:32px;display:ta=
+ble-cell !important; max-height: 32px !important;margin:0px !important; bac=
+kground-color: #ffffff !important;"><a style=3D"line-height:32px !important=
+;text-decoration:none;display:block !important;" href=3D"https://link.mail.=
+beehiiv.com/ss/c/u001.mI6jYeVCKJSnp54zU1pwlFFdpQScPgVrFf_2_VVUnCxhccZjcL19V=
+5Gg3MPVJ5TicDCZqrE8pLCbFIilo6JJ7AU-A15NNChdkvwnt9-mjPv_MUxipxIOTKh5egQtHJ7F=
+I9nQAduCGzJEM2BgatsWgHNdlkm53kemgqPfV-wQfyKexp5qFosW8PoT8vXW_cEZTVTlDclW1n7=
+C4XOS70fh54avvoMWGQzss7EJADYrYNQ/4d3/IR5Oje46QFCEboxnuLunrA/h8/h001.MwbUm_3=
+sgHpVPgPY-9VwDbgqOiN8krEwJH3cLoEjqz8"><img src=3D"https://media.beehiiv.com=
+/output-onlinepngtools.png" width=3D"16" alt=3D"beehiiv logo" style=3D"disp=
+lay:inline-block !important;max-width:16px !important; vertical-align:-3px =
+!important;width: 16px !important;" border=3D"0"/><span style=3D"padding-le=
+ft:11px !important;display: inline-block !important;">Powered by beehiiv</s=
+pan></a></td></tr></table></td></tr><tr><td align=3D"left" valign=3D"top" h=
+eight=3D"2" style=3D"height:2px;"><a href=3D'https://link.mail.beehiiv.com/=
+ss/c/u001.M9bIEnwRgWLSnrNv6HaL5MRN_M2M-fCe76L2jB_iMoaQ70aA-K5NV9pLbsKJqoviW=
+M9fk4G-Yozw_4cCABtLIFBUUAjnX7z7QWGpxICEFXM/4d3/IR5Oje46QFCEboxnuLunrA/h9/h0=
+01.bXtgNaBQzsOg6wGk3vVX17B_-5XCPX7gHlX8hSCH7os' style=3D"color: #ffffff !im=
+portant; cursor: default; font-size: 1px; text-decoration: none;"> Terms of=
+ Service </a></td></tr></table></td></tr></table></td></tr></table></td></t=
+r></table></td></tr></table></td></tr></table></div></body></html>
+--28b28e1a55cc8287192a4ba4ee981b106b68bce9f304005ed7583a9a0d2f--

@@ -1,0 +1,529 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:b513:b0:2fa:ddfd:c5cd with SMTP id hp19csp614191geb;
+        Thu, 26 Feb 2026 06:47:18 -0800 (PST)
+X-Received: by 2002:a9d:6347:0:b0:7d4:bca1:1d9d with SMTP id 46e09a7af769-7d58576a6efmr1249785a34.11.1772117237785;
+        Thu, 26 Feb 2026 06:47:17 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1772117237; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ZzK4aIQBgHlV9tvo9bpYfGIUii+SG/iTSDHNaGvUxoUsrEoa8102X+mcpNqGFCs5o1
+         53WmVK8ecQCmBgNU0N1REzxSZFzk0LaoveABqajx6qTLJBwGOW2ltuRwKFr+NTrIt1GH
+         hkWmR3Ok6+5fNEJLeshyM/f19v82tLQTCyDfpxIpWLxjBB0m5PCvgOAQY+fgcls4S4dL
+         4Y52rOsZ9HwVe+KJPm+r5s0mAx38p0cfpLAseBN7Xsr2sq7FViD96FJSynRvidrXscbV
+         MumVQCzmDnshju7//W02ImxyPPvuGpb47ODQDHSpNFdViiohudWs8049f2YBXa1LV07J
+         ZqQA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:from:subject:date:message-id:references:reply-to:mime-version
+         :dkim-signature;
+        bh=sgJpqi91oCVpyW2ceCaluT3KOnv3xco+2p4oMLhKLFg=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=gaJFy7KAbhmo3Y8/G4iw65yihD88H06FoX4Sl6e7DN2w7RJrXgKWBe7U4x8FIK8dR/
+         qnNXRh6XEosEKUlXZlpMllL7x0t7bdUkUKN5xb2raEPK5cQEAI5uBnkCQYKxKgi7utR2
+         61dMjeCle2WKlKrPPrZQ7rrCJqp1FuMS//yvGQHMChuh2WAzvTNEaxrpyaI2nNjGlnqo
+         Z0Z6bFtJS/XpoX8paffZK7hbTzIPfrdy9nIzsREcgqzWycZsqlZRQ3J1KFNOgy9ZkO+P
+         HV6XJDGQpaoezIWiOMKyGH0tpnTxVAUx5i/aIqdMpxainb4O1ZTeK3/8scsIRJpsYG6F
+         APHA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@google.com header.s=20230601 header.b="Ihlr3KV/";
+       spf=pass (google.com: domain of 39vygarckbyqlzq3m-0pizm0-lu-vwzmxt6owwotm.kwu0iuqviqiv04mz.20@doclist.bounces.google.com designates 209.85.220.69 as permitted sender) smtp.mailfrom=39VygaRcKBYQlzq3m-0pizm0-lu-vwzmxt6owwotm.kwu0iuqviqiv04mz.20@doclist.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com;
+       dara=neutral header.i=@aianswer.us
+Return-Path: <39VygaRcKBYQlzq3m-0pizm0-lu-vwzmxt6owwotm.kwu0iuqviqiv04mz.20@doclist.bounces.google.com>
+Received: from mail-sor-f69.google.com (mail-sor-f69.google.com. [209.85.220.69])
+        by mx.google.com with SMTPS id 46e09a7af769-7d5864665a6sor627832a34.1.2026.02.26.06.47.17
+        for <samin@aianswer.us>
+        (Google Transport Security);
+        Thu, 26 Feb 2026 06:47:17 -0800 (PST)
+Received-SPF: pass (google.com: domain of 39vygarckbyqlzq3m-0pizm0-lu-vwzmxt6owwotm.kwu0iuqviqiv04mz.20@doclist.bounces.google.com designates 209.85.220.69 as permitted sender) client-ip=209.85.220.69;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@google.com header.s=20230601 header.b="Ihlr3KV/";
+       spf=pass (google.com: domain of 39vygarckbyqlzq3m-0pizm0-lu-vwzmxt6owwotm.kwu0iuqviqiv04mz.20@doclist.bounces.google.com designates 209.85.220.69 as permitted sender) smtp.mailfrom=39VygaRcKBYQlzq3m-0pizm0-lu-vwzmxt6owwotm.kwu0iuqviqiv04mz.20@doclist.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com;
+       dara=neutral header.i=@aianswer.us
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=google.com; s=20230601; t=1772117237; x=1772722037; darn=aianswer.us;
+        h=to:from:subject:date:message-id:references:reply-to:mime-version
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=sgJpqi91oCVpyW2ceCaluT3KOnv3xco+2p4oMLhKLFg=;
+        b=Ihlr3KV/ZnMIxX+j7mY/xu/rReWm8fKNfti0QxpjQZmR1TmWQv6Md1FWRinNSvjQpO
+         3thfuHuA7p+6Jbf0ZCeH2ac+NSlx6yGuxHAEgaTq2tSdOZ0uCOS8aDBRY1Wxls6wHDkx
+         m+LxKdtJPSiFwVhavGAz0j2NJt1MmwdCkeVXc4bxpIX4pWuErNNBKPRRplyQvuC++Xqc
+         lRTJdUJ/kF+Z4m2RUikryae2N44vPM29jCkaRi0KV8jjRyynXTYSw+joJ22Y3771OHNu
+         g50ByqPvxsPVKDqWnj9McNbKYTWv9AUVwyzoZEwu38P2rIv1GGT/aWX45BdEhBYazjs8
+         4PcQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1772117237; x=1772722037;
+        h=to:from:subject:date:message-id:references:reply-to:mime-version
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=sgJpqi91oCVpyW2ceCaluT3KOnv3xco+2p4oMLhKLFg=;
+        b=eJJ7IrixfPjUon5lcrALowSJuttwfmjMTnJ7O/rMH//LX0cwDYWCpCQoXSuBL0niDk
+         Qwytdgwgz3lLMrxsG7Ju19RD7kqkj/o9mf731eI3WeKwLTo4P36gkZnrX/WnyDmJ6k0E
+         5vGiV16mB91Jugp4RIgWK2HqmnomQ4qOHR8aaixpCw2qchnIhi0z9JpQLgFk2VhTnkzs
+         PM2FA/xDbiNUM41hFGXl4W2r07r7Tym98VUVeS7lgnvOijZCDBor7ThRtb7O6jQVT6J6
+         R9XoeSL8fI+CmRqiCePyZq74+fevKHyG8fGrltauQPVl6DTF4/CWarGXBmU7BOKeM3RD
+         sVfw==
+X-Gm-Message-State: AOJu0Yzrm5raSnfJs5zRysM9qx3ju3WHuPFzDYtzaspxLd27MnjjSOQn
+	HwU5sj9tJkyU16fLoug1DSBvrBwvMgM1VkVQGF2i+eh4c4JcmdEriVmn4DsvFUA3aPDOvlAcJfK
+	3HzTdxJFHUxC4J4RR8Lat1z3/dMU=
+MIME-Version: 1.0
+X-Received: by 2002:a05:6820:2298:b0:674:5797:1238 with SMTP id
+ 006d021491bc7-679f2211fe1mr1875273eaf.2.1772117237219; Thu, 26 Feb 2026
+ 06:47:17 -0800 (PST)
+Reply-To: Nate Herk <nate@uppitai.com>
+X-No-Auto-Attachment: 1
+References: <332fa869-2681-44f0-befd-389152e81016@docs-share.google.com>
+Message-ID: <autogen-java-eb6e00ee-7bd5-4281-a98e-7fba5ee0734e@google.com>
+Date: Thu, 26 Feb 2026 14:47:17 +0000
+Subject: Folder shared with you: "$10 Clawdbot"
+From: "Nate Herk (via Google Drive)" <drive-shares-dm-noreply@google.com>
+To: samin@aianswer.us
+Content-Type: multipart/alternative; boundary="0000000000006cd220064bbb321f"
+
+--0000000000006cd220064bbb321f
+Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+
+I've shared an item with you:
+
+$10 Clawdbot
+https://drive.google.com/drive/folders/1nZ98-OR9fa-mQiPycoiknKbiIx4XERyP?usp=sharing&ts=69a05cf5
+
+It's not an attachment -- it's stored online. To open this item, just click  
+the link above.
+
+--0000000000006cd220064bbb321f
+Content-Type: text/x-amp-html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html><html amp4email><head><meta charset=3D"utf-8"><script async =
+src=3D"https://cdn.ampproject.org/v0.js"></script><script async custom-elem=
+ent=3D"amp-list" src=3D"https://cdn.ampproject.org/v0/amp-list-0.1.js"></sc=
+ript><script async custom-template=3D"amp-mustache" src=3D"https://cdn.ampp=
+roject.org/v0/amp-mustache-0.2.js"></script><script async custom-element=3D=
+"amp-form" src=3D"https://cdn.ampproject.org/v0/amp-form-0.1.js"></script><=
+script async custom-element=3D"amp-bind" src=3D"https://cdn.ampproject.org/=
+v0/amp-bind-0.1.js"></script><script async custom-element=3D"amp-timeago" s=
+rc=3D"https://cdn.ampproject.org/v0/amp-timeago-0.1.js"></script><style amp=
+4email-boilerplate>body{visibility:hidden}</style><style amp-custom>.materi=
+al-button-filled{background-color: #0B57D0; color: #fff; outline: 2px solid=
+ transparent;}.material-button-filled:hover{background-color: #1f64d4; box-=
+shadow: 0 1px 2px 0 rgba(0,0,0,0.3), 0 1px 3px 1px rgba(0,0,0,0.15);}.mater=
+ial-button-filled:focus{background-color: #276bd6;}.material-button-filled:=
+active{background-color: #276bd6;}.material-button-filled:disabled{backgrou=
+nd-color: rgba(31,31,31,.12); color: rgba(31,31,31,.38);}.material-button{-=
+webkit-appearance: none; cursor: pointer; outline: none;}.material-button:f=
+ocus {outline: 1px solid transparent;}.material-button:disabled{cursor: ini=
+tial; outline: none;}.material-button-transparent {background-color: transp=
+arent; color: #0B57D0;}.material-button-transparent:hover {background-color=
+: rgba(11, 87, 208, .08);}.material-button-transparent:focus {background-co=
+lor: rgba(11, 87, 208, .10);}.material-button-transparent:active {backgroun=
+d-color: rgba(11, 87, 208, .10); box-shadow: 0 1px 3px 1px rgba(60, 64, 67,=
+ .15);}.material-button-transparent:disabled{background-color: transparent;=
+ color: #3c4043; opacity: 0.38;}@media screen and (max-width: 600px){.conte=
+nt-spacer{height: 24px;}.content-spacer-small{height: 12px;}}@media screen =
+and (min-width: 601px){.content-spacer{height: 32px;}.content-spacer-small{=
+height: 20px;}}.dynamic-content-container-wrapper {margin-left: -6px; table=
+-layout: fixed; width: calc(100% + 12px);}.dynamic-content-container-wrappe=
+r * {hyphens: auto; overflow-wrap: break-word; word-wrap: break-word; word-=
+break: break-word;}#dynamic-content-container {border-radius: 8px; border: =
+1px solid #DADCE0;box-sizing: border-box;}.thumbnail-link {border-radius: 8=
+px; border: 1px solid #DADCE0;box-sizing: border-box;}#dynamic-content-cont=
+ainer {display: inline-block; max-width: 100%; padding: 20px; width: 405px;=
+}#dynamic-content-container > * + * {margin-top: 18px;}.dynamic-content-hea=
+ding {display: flex; flex-direction: row;}.dynamic-content-heading > * + * =
+{margin-left: 10px;}#star-form, #star-button {height: 22px; position: relat=
+ive; width: 22px;}#star-button {background: none; border: none; display: bl=
+ock; outline: none; z-index: 1;}#star-button[disabled] {opacity: 0.4;}#star=
+-button:not([disabled]) {cursor: pointer;}#star-button:not([disabled]):hove=
+r + .star-button-circle, #star-button:not([disabled]):focus + .star-button-=
+circle{display: block; outline: 1px solid transparent;}.star-button-circle =
+{background-color: #dde3ea; border-radius: 50%; display: none; height: 32px=
+; left: 50%; position: absolute; top: 50%; transform: translate(-50%, -50%)=
+; width: 32px;}.unstarred-icon, .starred-icon {bottom: 0; left: 0; position=
+: absolute; right: 0; top: 0; visibility: hidden;}#star-button.starred > .s=
+tarred-icon, #star-button.unstarred > .unstarred-icon {visibility: visible;=
+}#star-error-message {color: #D93025; font: 400 14px/16px Roboto, Arial, He=
+lvetica, sans-serif; margin-top: 5px;}.display-none {display: none;}.thumbn=
+ail-link {display: block; overflow: hidden; position: relative;}.thumbnail-=
+open {align-items: center; background-color: #202124; bottom: 0; color: whi=
+te; display: none; font: 400 14px/16px Google Sans, Roboto, Arial, Helvetic=
+a, sans-serif; justify-content: center; left: 0; letter-spacing: 0.15px; op=
+acity: 65%; position: absolute; right: 0; top: 0; z-index: 1;}.thumbnail-li=
+nk:hover > .thumbnail-open, .thumbnail-link:focus > .thumbnail-open {displa=
+y: flex;}amp-img.cover img {object-fit: cover; object-position: 0 0;}.large=
+-icon-container {align-items: center; display: flex; height: 100%; justify-=
+content: center;}.external-badge {background-color: #fcbd00; border: 1px so=
+lid #fcbd00; border-radius: 4px; display: inline-block; height: 13px; paddi=
+ng: 2px; margin: auto; text-align: center; width: 13px;bottom: 8px; border:=
+ 1px solid black; height: 16px; left: 8px; position: absolute; width: 16px;=
+}.dynamic-message {align-items: center; display: flex; flex-direction: row;=
+}.dynamic-message > amp-img {flex-shrink: 0;}.dynamic-message > span {color=
+: #5F6368;font: 400 14px/18px Roboto, Arial, Helvetica, sans-serif; letter-=
+spacing: 0; margin-left: 18px;}.dynamic-message-summary {margin-left: 16px;=
+ margin-top: 4px;}.blue-text-header {color: #1a73e8; font-weight: 500;}.hor=
+izontal-rule-wrapper {margin-top: 16px;}#amp-timeago {display: inline;}</st=
+yle></head><body><amp-list diffable binding=3D"refresh-evaluate" src=3D"htt=
+ps://drive.google.com/sharing/boq/dynamicmail/fetchinvite?ts=3D69a05cf5&amp=
+;shareService=3Dsmores&amp;hl=3Den&amp;id=3D1nZ98-OR9fa-mQiPycoiknKbiIx4XER=
+yP&amp;dynamicEmailToken=3DATMJqe3wsZRgi5mm-wXsuhhVpyJBV41dfr1POaRnEso574Uv=
+7EuBUvkLwMB5leH8KvglA6hYUlxQb2Zk8ZGblj54XUReaL9wKTVIZXk9sjwyLfIro3Ry2R_UhNn=
+_DiQ%3D&amp;resourcekey&amp;buildLabel=3Ddrive.explorer_20260219.11_p1" sin=
+gle-item items=3D"." layout=3D"container"><template type=3D"amp-mustache"><=
+table style=3D"border-collapse: collapse; width: 100%; background-color: wh=
+ite; text-align: center;" role=3D"presentation"><tr><td style=3D"padding: 2=
+4px 0 16px 0;"><table style=3D"border-collapse: collapse;font-family: Robot=
+o, Arial, Helvetica, sans-serif;hyphens: auto; overflow-wrap: break-word; w=
+ord-wrap: break-word; word-break: break-word;width: 90%; margin: auto;max-w=
+idth: 700px;min-width: 280px; text-align: left;" role=3D"presentation"><tr>=
+<td style=3D"padding: 0;"><table style=3D"width:100%; border: 1px solid #da=
+dce0; border-radius: 8px; border-spacing: 0; table-layout:fixed; border-col=
+lapse: separate;" role=3D"presentation"><tr><td style=3D"padding: 4.5%;" di=
+r=3D"ltr"><div style=3D"margin-bottom:32px;font-family: Google Sans, Roboto=
+, Arial, Helvetica, sans-serif; font-style: normal; font-size: 28px; line-h=
+eight: 36px; color: #3c4043;">Nate Herk shared a folder</div><table style=
+=3D"border-collapse: collapse;font-family: Roboto, Arial, Helvetica, sans-s=
+erif; font-size:16px; line-height:24px; color:#202124; letter-spacing:0.1px=
+; table-layout:fixed; width:100%; overflow-wrap: break-word;" role=3D"prese=
+ntation"><tr><td style=3D"padding: 0; vertical-align:top; width:50px;"><div=
+><amp-img style=3D"border-radius:50%; display:block;" width=3D"50" height=
+=3D"50" src=3D"https://lh3.googleusercontent.com/a-/ALV-UjWBwbsttJgC4Ngm6Xz=
+dT58ojvGHXq4Gm7UzXRv7C_0YMbzeyRSMPpS-GMlAGcI59d-aqD-m1Bko68Wv4x8GLknB7IQhqi=
+hlRgklDXoAbi19NUuiSuijZ_2hrB7YEoawJ46a_SoghycUIdt949DXvkvGzGlw0V3_6ntGw4ehw=
+dkncnn5KHhwxasBOb_D5jzBQiVm8C1EaFK7qTF_2Ao5k9ynkbyTCHSrn4mRnZDLJXwAl6s58cOj=
+81_-xmyzxUslujHl2r3hExrCz5F7RkEaWh5Gp3PLtqVlUVgOMRewXIo-nY69AL52XvUukBA08lH=
+2AaRc4VhhH8HMyrFlhug6uBpU9G_eFZZerxpFU94cAUVeVbOt0Huuw6ofluR_t-9o1KnQWevzlV=
+9blYoxe1Ce3LkS7sB7Y1YWd93zSoyzH6I7cgtzyYE8QRuMfDhTkL29hybXZztS-lzPDOVrqEuRE=
+ND39VXKo4P4Cf4oVI9qLkSEUNKDHV9CL8S-gVenp2cpwDnopIWHJXAa_awqYH7fT8hZI6K7Ruy4=
+OR1sY1vOw7cwmAYMhLfQ0neaJ0x7kLtr9NIPtwck7JeeejOG4eFgSipVTcAzFZjHT5Nqn9EnTm4=
+USfpQmlHIQSEScqS_Jq3bbEkBxjZTtZDtNH7zAQ512DtNQfz4EnOTXt68tamflIX1m2qmCnliAA=
+YO0g8YWv4gQB9jb7n-K82UZM0Wt66sG82tJOmJGy3_K96SMf8K67BvIDZJk3PY3AR-jlV1NBRA4=
+Gt1vobmaL0XcjnwA4XQdINBtILzT56hvRDf7JnC_EAaHSHGUhQCL1zPyS-71tWl1rTsB4kH8vHX=
+9tlwgSnG3hKhaRo-_3yJnzn8qzwZfu88wYfiSTN33EB8aPtOUFP-Nsj9AbVaZp5Z0HbAw_QUlng=
+oz8Kjo5X9K-T3-dU0TH-oR3UqBnkDvv_8h33nkUtF_c_pmL7pGV6yz0JuBViu6ipZNMIZtDPAWJ=
+hjWguQkqIMC_fs6akOAMqvkhInho-MbtjZFHGy821HvIA7ME7R-h3lp9XqV4CdxaO7JrPIzYpFB=
+a2H3VrGMg=3Ds64" alt=3D"Header profile photo"></amp-img></div></td><td styl=
+e=3D"padding: 0; vertical-align:top; padding-left:12px;"><div style=3D"padd=
+ing-top:12px;">Nate Herk (<a href=3D"mailto:nate@uppitai.com" style=3D"colo=
+r:inherit;text-decoration:none">nate@uppitai.com</a>) has invited you to <b=
+>contribute to</b> the following shared folder:</div></td></tr></table><tab=
+le class=3D"dynamic-content-container-wrapper" role=3D"presentation"><tr st=
+yle=3D"height: 20px;"></tr><tr><td id=3D"dynamic-content-container" role=3D=
+"presentation" tabindex=3D"0"><div class=3D"dynamic-content-heading"><a hre=
+f=3D"https://drive.google.com/drive/folders/1nZ98-OR9fa-mQiPycoiknKbiIx4XER=
+yP?usp=3Dsharing_eil_se_dm&amp;ts=3D69a05cf5" target=3D"_blank" style=3D"co=
+lor: #3c4043; display: inline-block; max-width: 100%; text-decoration: none=
+; vertical-align: top;display: flex; flex-direction: column; justify-conten=
+t: center;"><div style=3D"line-height: 18px; overflow: hidden; text-overflo=
+w: ellipsis;display: flex;"><span style=3D"display: inline-block; vertical-=
+align: middle; min-width: 26px; width: 26px;"><amp-img src=3D"https://ssl.g=
+static.com/docs/documents/share/images/services/folder-3.png" width=3D"18" =
+height=3D"18" style=3D"vertical-align: top;" role=3D"presentation"></amp-im=
+g></span><span style=3D"font: 500 14px/18px Google Sans, Roboto, Arial, Hel=
+vetica, sans-serif; display: inline; letter-spacing: 0.2px; vertical-align:=
+ middle;">$10 Clawdbot</span></div></a><form id=3D"star-form" action-xhr=3D=
+"https://drive.google.com/sharing/boq/dynamicmail/star?ts=3D69a05cf5&amp;sh=
+areService=3Dsmores&amp;hl=3Den&amp;id=3D1nZ98-OR9fa-mQiPycoiknKbiIx4XERyP&=
+amp;dynamicEmailToken=3DATMJqe3wsZRgi5mm-wXsuhhVpyJBV41dfr1POaRnEso574Uv7Eu=
+BUvkLwMB5leH8KvglA6hYUlxQb2Zk8ZGblj54XUReaL9wKTVIZXk9sjwyLfIro3Ry2R_UhNn_Di=
+Q%3D&amp;resourcekey&amp;buildLabel=3Ddrive.explorer_20260219.11_p1" method=
+=3D"post" on=3D"submit: dynamic-content-container.focus, AMP.setState({star=
+Button: {value: starButton =3D=3D null ? {{starredByRequester}} : starButto=
+n.value, inProgress: true, error: false}}); submit-success: AMP.setState({s=
+tarButton: {value: !starButton.value, inProgress: false, error: false}}); s=
+ubmit-error: AMP.setState({starButton: {inProgress: false, error: true}});"=
+><input type=3D"hidden" name=3D"starred" value=3D"{{#starredByRequester}}fa=
+lse{{/starredByRequester}}{{^starredByRequester}}true{{/starredByRequester}=
+}" data-amp-bind-value=3D"starButton.value ? 'false' : 'true'"><button id=
+=3D"star-button" class=3D"{{#starredByRequester}}starred{{/starredByRequest=
+er}}{{^starredByRequester}}unstarred{{/starredByRequester}}" data-amp-bind-=
+class=3D"starButton.value ? 'starred' : 'unstarred'" type=3D"submit" aria-l=
+ive=3D"polite" aria-label=3D"{{#starredByRequester}}Starred{{/starredByRequ=
+ester}}{{^starredByRequester}}Unstarred{{/starredByRequester}}" data-amp-bi=
+nd-aria-label=3D"starButton.value ? 'Starred' : 'Unstarred'" title=3D"Star =
+in Drive" data-amp-bind-disabled=3D"starButton.inProgress"><amp-img src=3D"=
+https://fonts.gstatic.com/s/i/googlematerialicons/star_border/v8/gm_grey-48=
+dp/1x/gm_star_border_gm_grey_48dp.png" layout=3D"fixed" width=3D"22" height=
+=3D"22" role=3D"presentation" aria-hidden=3D"true" class=3D"unstarred-icon"=
+></amp-img><amp-img src=3D"https://fonts.gstatic.com/s/i/googlematerialicon=
+s/star/v8/gm_grey-48dp/1x/gm_star_gm_grey_48dp.png" layout=3D"fixed" width=
+=3D"22" height=3D"22" role=3D"presentation" aria-hidden=3D"true" class=3D"s=
+tarred-icon"></amp-img></button><div class=3D"star-button-circle"></div></f=
+orm></div><div id=3D"star-error-message" class=3D"display-none" data-amp-bi=
+nd-class=3D"starButton.error ? '' : 'display-none'">Something went wrong. T=
+ry again</div><a href=3D"https://drive.google.com/drive/folders/1nZ98-OR9fa=
+-mQiPycoiknKbiIx4XERyP?usp=3Dsharing_eil_se_dm&amp;ts=3D69a05cf5" target=3D=
+"_blank" class=3D"thumbnail-link"><amp-layout layout=3D"responsive" width=
+=3D"386" height=3D"202">{{#thumbnailUrl}}<amp-img class=3D"cover" src=3D"{{=
+thumbnailUrl}}" layout=3D"fill"><div class=3D"large-icon-container" fallbac=
+k><amp-img src=3D"https://drive-thirdparty.googleusercontent.com/256/type/a=
+pplication/vnd.google-apps.folder" width=3D"80" height=3D"80"></amp-img></d=
+iv></amp-img>{{/thumbnailUrl}}{{^thumbnailUrl}}<div class=3D"large-icon-con=
+tainer"><amp-img src=3D"https://drive-thirdparty.googleusercontent.com/256/=
+type/application/vnd.google-apps.folder" width=3D"80" height=3D"80"></amp-i=
+mg></div>{{/thumbnailUrl}}</amp-layout><div class=3D"thumbnail-open">Open</=
+div></a>{{#summaryDescription}}<div><div class=3D"dynamic-message"><amp-img=
+ src=3D"https://www.gstatic.com/docs/documents/share/images/smart_summary.p=
+ng" layout=3D"fixed" width=3D"16" height=3D"16" role=3D"presentation" aria-=
+hidden=3D"true"></amp-img><span><span class=3D"blue-text-header">Summary</s=
+pan></span></div><div class=3D"dynamic-message dynamic-message-summary"><sp=
+an>{{summaryDescription}}</span></div><div class=3D"horizontal-rule-wrapper=
+"><div style=3D"height: 1px; background-color: #DADCE0;"></div></div></div>=
+{{/summaryDescription}}{{#ownerOrCreatorMessage}}<div class=3D"dynamic-mess=
+age"><amp-img src=3D"https://www.gstatic.com/docs/documents/share/images/pe=
+rson_with_whitespace_128_128.png" layout=3D"fixed" width=3D"16" height=3D"1=
+6" role=3D"presentation" aria-hidden=3D"true"></amp-img><span>{{ownerOrCrea=
+torMessage}}</span></div>{{/ownerOrCreatorMessage}}{{#lastEdited}}<div clas=
+s=3D"dynamic-message"><amp-img src=3D"https://www.gstatic.com/docs/document=
+s/share/images/clock_with_whitespace_128_128.png" layout=3D"fixed" width=3D=
+"16" height=3D"16" role=3D"presentation" aria-hidden=3D"true"></amp-img><sp=
+an>{{#lastEdited.editor}}Last edited by {{lastEdited.editor}} <amp-timeago =
+id=3D"amp-timeago" layout=3D"fixed-height" height=3D"1" datetime=3D"{{lastE=
+dited.datetime}}" locale=3D"en">{{lastEdited.datetime}}</amp-timeago>{{/las=
+tEdited.editor}}{{^lastEdited.editor}}Last edited <amp-timeago id=3D"amp-ti=
+meago" layout=3D"fixed-height" height=3D"1" datetime=3D"{{lastEdited.dateti=
+me}}" locale=3D"en">{{lastEdited.datetime}}</amp-timeago>{{/lastEdited.edit=
+or}}</span></div>{{/lastEdited}}</td></tr></table><table style=3D"border-co=
+llapse: collapse;" role=3D"presentation"><tr style=3D"height: 24px"><td></t=
+d></tr></table><div style=3D"background: #fef7e0; border-radius: 4px; paddi=
+ng:12px 16px;"><div style=3D"display: table-cell; vertical-align: middle;">=
+<amp-img src=3D"https://ssl.gstatic.com/docs/documents/share/images/warning=
+_callout_outline_yellow.png" width=3D"24px" height=3D"24px" style=3D"margin=
+-left: 7px; margin-right: 19px; vertical-align: middle;"></amp-img></div><d=
+iv style=3D"color: #3c4043; display: table-cell; font-size: 14px; line-heig=
+ht: 20px; vertical-align: middle;"><a href=3D"mailto:nate@uppitai.com" styl=
+e=3D"color:inherit;text-decoration:none">Nate Herk</a> is outside your orga=
+nization.</div></div><table style=3D"border-collapse: collapse;" role=3D"pr=
+esentation"><tr style=3D"height: 32px"><td></td></tr></table><div><a href=
+=3D"https://drive.google.com/drive/folders/1nZ98-OR9fa-mQiPycoiknKbiIx4XERy=
+P?usp=3Dsharing_eip_se_dm&amp;ts=3D69a05cf5" class=3D"material-button mater=
+ial-button-filled" target=3D"_blank" tabindex=3D"0" role=3D"link" style=3D"=
+padding: 0 24px;font: 500 14px/36px Google Sans, Roboto, Arial, Helvetica, =
+sans-serif; border: none; border-radius: 18px; box-sizing: border-box; disp=
+lay: inline-block; letter-spacing: .25px; min-height: 36px; text-align: cen=
+ter; text-decoration: none;">Open</a></div></td></tr></table><table style=
+=3D"border-collapse: collapse; width: 100%;" role=3D"presentation"><tr><td =
+style=3D"padding: 24px 4.5%"><table style=3D"border-collapse: collapse; wid=
+th: 100%;" dir=3D"ltr"><tr><td style=3D"padding: 0;font-family: Roboto, Ari=
+al, Helvetica, sans-serif; color: #5F6368; width: 100%; font-size: 12px; li=
+ne-height: 16px; min-height: 40px; letter-spacing: .3px;"><div>Does this it=
+em look suspicious? <a href=3D"https://drive.google.com/drive/blockuser?blo=
+ckerEmail=3Dsamin@aianswer.us&amp;blockeeEmail=3Dnate@uppitai.com&amp;usp=
+=3Dsharing_eib_se_dm" target=3D"_blank" style=3D"color: #0B57D0; text-decor=
+ation: underline;;">Block sender</a></div> <br/>Google LLC, 1600 Amphitheat=
+re Parkway, Mountain View, CA 94043, USA<br/> You have received this email =
+because <a href=3D"mailto:nate@uppitai.com" style=3D"color:inherit;text-dec=
+oration:none">nate@uppitai.com</a> shared a file or folder located in Googl=
+e Drive with you.</td><td style=3D"padding: 0;padding-left: 20px; min-width=
+: 96px"><a href=3D"https://workspace.google.com/" target=3D"_blank" style=
+=3D"text-decoration: none"><amp-img src=3D"https://www.gstatic.com/docs/doc=
+uments/share/images/googleworkspace_logo_192x80.png" width=3D"96" height=3D=
+"40" alt=3D"Google" style=3D"font-size:16px;font-weight:500;color:#5F6368">=
+</amp-img></a></td></tr></table></td></tr></table></td></tr></table></td></=
+tr></table></template><div role=3D"list"><table style=3D"border-collapse: c=
+ollapse; width: 100%; background-color: white; text-align: center;" role=3D=
+"presentation"><tr><td style=3D"padding: 24px 0 16px 0;"><table style=3D"bo=
+rder-collapse: collapse;font-family: Roboto, Arial, Helvetica, sans-serif;h=
+yphens: auto; overflow-wrap: break-word; word-wrap: break-word; word-break:=
+ break-word;width: 90%; margin: auto;max-width: 700px;min-width: 280px; tex=
+t-align: left;" role=3D"presentation"><tr><td style=3D"padding: 0;"><table =
+style=3D"width:100%; border: 1px solid #dadce0; border-radius: 8px; border-=
+spacing: 0; table-layout:fixed; border-collapse: separate;" role=3D"present=
+ation"><tr><td style=3D"padding: 4.5%;" dir=3D"ltr"><div style=3D"margin-bo=
+ttom:32px;font-family: Google Sans, Roboto, Arial, Helvetica, sans-serif; f=
+ont-style: normal; font-size: 28px; line-height: 36px; color: #3c4043;">Nat=
+e Herk shared a folder</div><table style=3D"border-collapse: collapse;font-=
+family: Roboto, Arial, Helvetica, sans-serif; font-size:16px; line-height:2=
+4px; color:#202124; letter-spacing:0.1px; table-layout:fixed; width:100%; o=
+verflow-wrap: break-word;" role=3D"presentation"><tr><td style=3D"padding: =
+0; vertical-align:top; width:50px;"><div><amp-img style=3D"border-radius:50=
+%; display:block;" width=3D"50" height=3D"50" src=3D"https://lh3.googleuser=
+content.com/a-/ALV-UjWBwbsttJgC4Ngm6XzdT58ojvGHXq4Gm7UzXRv7C_0YMbzeyRSMPpS-=
+GMlAGcI59d-aqD-m1Bko68Wv4x8GLknB7IQhqihlRgklDXoAbi19NUuiSuijZ_2hrB7YEoawJ46=
+a_SoghycUIdt949DXvkvGzGlw0V3_6ntGw4ehwdkncnn5KHhwxasBOb_D5jzBQiVm8C1EaFK7qT=
+F_2Ao5k9ynkbyTCHSrn4mRnZDLJXwAl6s58cOj81_-xmyzxUslujHl2r3hExrCz5F7RkEaWh5Gp=
+3PLtqVlUVgOMRewXIo-nY69AL52XvUukBA08lH2AaRc4VhhH8HMyrFlhug6uBpU9G_eFZZerxpF=
+U94cAUVeVbOt0Huuw6ofluR_t-9o1KnQWevzlV9blYoxe1Ce3LkS7sB7Y1YWd93zSoyzH6I7cgt=
+zyYE8QRuMfDhTkL29hybXZztS-lzPDOVrqEuREND39VXKo4P4Cf4oVI9qLkSEUNKDHV9CL8S-gV=
+enp2cpwDnopIWHJXAa_awqYH7fT8hZI6K7Ruy4OR1sY1vOw7cwmAYMhLfQ0neaJ0x7kLtr9NIPt=
+wck7JeeejOG4eFgSipVTcAzFZjHT5Nqn9EnTm4USfpQmlHIQSEScqS_Jq3bbEkBxjZTtZDtNH7z=
+AQ512DtNQfz4EnOTXt68tamflIX1m2qmCnliAAYO0g8YWv4gQB9jb7n-K82UZM0Wt66sG82tJOm=
+JGy3_K96SMf8K67BvIDZJk3PY3AR-jlV1NBRA4Gt1vobmaL0XcjnwA4XQdINBtILzT56hvRDf7J=
+nC_EAaHSHGUhQCL1zPyS-71tWl1rTsB4kH8vHX9tlwgSnG3hKhaRo-_3yJnzn8qzwZfu88wYfiS=
+TN33EB8aPtOUFP-Nsj9AbVaZp5Z0HbAw_QUlngoz8Kjo5X9K-T3-dU0TH-oR3UqBnkDvv_8h33n=
+kUtF_c_pmL7pGV6yz0JuBViu6ipZNMIZtDPAWJhjWguQkqIMC_fs6akOAMqvkhInho-MbtjZFHG=
+y821HvIA7ME7R-h3lp9XqV4CdxaO7JrPIzYpFBa2H3VrGMg=3Ds64" alt=3D"Header profil=
+e photo"></amp-img></div></td><td style=3D"padding: 0; vertical-align:top; =
+padding-left:12px;"><div style=3D"padding-top:12px;">Nate Herk (<a href=3D"=
+mailto:nate@uppitai.com" style=3D"color:inherit;text-decoration:none">nate@=
+uppitai.com</a>) has invited you to <b>contribute to</b> the following shar=
+ed folder:</div></td></tr></table><table style=3D"border-spacing:0 4px; tab=
+le-layout:fixed; width:100%; overflow-wrap: break-word;" role=3D"presentati=
+on"><tr style=3D"height:28px;"></tr><tr><td style=3D"padding: 0;"><a href=
+=3D"https://drive.google.com/drive/folders/1nZ98-OR9fa-mQiPycoiknKbiIx4XERy=
+P?usp=3Dsharing_eil_se_dm&amp;ts=3D69a05cf5" target=3D"_blank" style=3D"col=
+or: #3c4043; display: inline-block; max-width: 100%; text-decoration: none;=
+ vertical-align: top;border: 1px solid #DADCE0; border-radius: 16px; white-=
+space: nowrap;"><div style=3D"line-height: 18px; overflow: hidden; text-ove=
+rflow: ellipsis;padding: 6px 12px;"><span style=3D"display: inline-block; v=
+ertical-align: middle; min-width: 26px; width: 26px;"><amp-img src=3D"https=
+://ssl.gstatic.com/docs/documents/share/images/services/folder-3.png" width=
+=3D"18" height=3D"18" style=3D"vertical-align: top;" role=3D"presentation">=
+</amp-img></span><span style=3D"font: 500 14px/18px Google Sans, Roboto, Ar=
+ial, Helvetica, sans-serif; display: inline; letter-spacing: 0.2px; vertica=
+l-align: middle;">$10 Clawdbot</span></div></a></td></tr></table><table sty=
+le=3D"border-collapse: collapse;" role=3D"presentation"><tr style=3D"height=
+: 24px"><td></td></tr></table><div style=3D"background: #fef7e0; border-rad=
+ius: 4px; padding:12px 16px;"><div style=3D"display: table-cell; vertical-a=
+lign: middle;"><amp-img src=3D"https://ssl.gstatic.com/docs/documents/share=
+/images/warning_callout_outline_yellow.png" width=3D"24px" height=3D"24px" =
+style=3D"margin-left: 7px; margin-right: 19px; vertical-align: middle;"></a=
+mp-img></div><div style=3D"color: #3c4043; display: table-cell; font-size: =
+14px; line-height: 20px; vertical-align: middle;"><a href=3D"mailto:nate@up=
+pitai.com" style=3D"color:inherit;text-decoration:none">Nate Herk</a> is ou=
+tside your organization.</div></div><table style=3D"border-collapse: collap=
+se;" role=3D"presentation"><tr style=3D"height: 32px"><td></td></tr></table=
+><div><a href=3D"https://drive.google.com/drive/folders/1nZ98-OR9fa-mQiPyco=
+iknKbiIx4XERyP?usp=3Dsharing_eip_se_dm&amp;ts=3D69a05cf5" class=3D"material=
+-button material-button-filled" target=3D"_blank" tabindex=3D"0" role=3D"li=
+nk" style=3D"padding: 0 24px;font: 500 14px/36px Google Sans, Roboto, Arial=
+, Helvetica, sans-serif; border: none; border-radius: 18px; box-sizing: bor=
+der-box; display: inline-block; letter-spacing: .25px; min-height: 36px; te=
+xt-align: center; text-decoration: none;">Open</a></div></td></tr></table><=
+table style=3D"border-collapse: collapse; width: 100%;" role=3D"presentatio=
+n"><tr><td style=3D"padding: 24px 4.5%"><table style=3D"border-collapse: co=
+llapse; width: 100%;" dir=3D"ltr"><tr><td style=3D"padding: 0;font-family: =
+Roboto, Arial, Helvetica, sans-serif; color: #5F6368; width: 100%; font-siz=
+e: 12px; line-height: 16px; min-height: 40px; letter-spacing: .3px;"><div>D=
+oes this item look suspicious? <a href=3D"https://drive.google.com/drive/bl=
+ockuser?blockerEmail=3Dsamin@aianswer.us&amp;blockeeEmail=3Dnate@uppitai.co=
+m&amp;usp=3Dsharing_eib_se_dm" target=3D"_blank" style=3D"color: #0B57D0; t=
+ext-decoration: underline;;">Block sender</a></div> <br/>Google LLC, 1600 A=
+mphitheatre Parkway, Mountain View, CA 94043, USA<br/> You have received th=
+is email because <a href=3D"mailto:nate@uppitai.com" style=3D"color:inherit=
+;text-decoration:none">nate@uppitai.com</a> shared a file or folder located=
+ in Google Drive with you.</td><td style=3D"padding: 0;padding-left: 20px; =
+min-width: 96px"><a href=3D"https://workspace.google.com/" target=3D"_blank=
+" style=3D"text-decoration: none"><amp-img src=3D"https://www.gstatic.com/d=
+ocs/documents/share/images/googleworkspace_logo_192x80.png" width=3D"96" he=
+ight=3D"40" alt=3D"Google" style=3D"font-size:16px;font-weight:500;color:#5=
+F6368"></amp-img></a></td></tr></table></td></tr></table></td></tr></table>=
+</td></tr></table></div></amp-list></body></html>
+--0000000000006cd220064bbb321f
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><head></head><body><table style=3D"border-collapse: collapse; width: =
+100%; background-color: white; text-align: center;" role=3D"presentation"><=
+tr><td style=3D"padding: 24px 0 16px 0;"><table style=3D"border-collapse: c=
+ollapse;font-family: Roboto, Arial, Helvetica, sans-serif;hyphens: auto; ov=
+erflow-wrap: break-word; word-wrap: break-word; word-break: break-word;widt=
+h: 90%; margin: auto;max-width: 700px;min-width: 280px; text-align: left;" =
+role=3D"presentation"><tr><td style=3D"padding: 0;"><table style=3D"width:1=
+00%; border: 1px solid #dadce0; border-radius: 8px; border-spacing: 0; tabl=
+e-layout:fixed; border-collapse: separate;" role=3D"presentation"><tr><td s=
+tyle=3D"padding: 4.5%;" dir=3D"ltr"><div style=3D"margin-bottom:32px;font-f=
+amily: Google Sans, Roboto, Arial, Helvetica, sans-serif; font-style: norma=
+l; font-size: 28px; line-height: 36px; color: #3c4043;">Nate Herk shared a =
+folder</div><table style=3D"border-collapse: collapse;font-family: Roboto, =
+Arial, Helvetica, sans-serif; font-size:16px; line-height:24px; color:#2021=
+24; letter-spacing:0.1px; table-layout:fixed; width:100%; overflow-wrap: br=
+eak-word;" role=3D"presentation"><tr><td style=3D"padding: 0; vertical-alig=
+n:top; width:50px;"><!--[if mso]><v:oval xmlns:v=3D"urn:schemas-microsoft-c=
+om:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" style=3D"height:5=
+0px;width:50px;" fill=3D"t" stroke=3D"f"><v:fill type=3D"frame" src=3D"http=
+s://lh3.googleusercontent.com/a-/ALV-UjWBwbsttJgC4Ngm6XzdT58ojvGHXq4Gm7UzXR=
+v7C_0YMbzeyRSMPpS-GMlAGcI59d-aqD-m1Bko68Wv4x8GLknB7IQhqihlRgklDXoAbi19NUuiS=
+uijZ_2hrB7YEoawJ46a_SoghycUIdt949DXvkvGzGlw0V3_6ntGw4ehwdkncnn5KHhwxasBOb_D=
+5jzBQiVm8C1EaFK7qTF_2Ao5k9ynkbyTCHSrn4mRnZDLJXwAl6s58cOj81_-xmyzxUslujHl2r3=
+hExrCz5F7RkEaWh5Gp3PLtqVlUVgOMRewXIo-nY69AL52XvUukBA08lH2AaRc4VhhH8HMyrFlhu=
+g6uBpU9G_eFZZerxpFU94cAUVeVbOt0Huuw6ofluR_t-9o1KnQWevzlV9blYoxe1Ce3LkS7sB7Y=
+1YWd93zSoyzH6I7cgtzyYE8QRuMfDhTkL29hybXZztS-lzPDOVrqEuREND39VXKo4P4Cf4oVI9q=
+LkSEUNKDHV9CL8S-gVenp2cpwDnopIWHJXAa_awqYH7fT8hZI6K7Ruy4OR1sY1vOw7cwmAYMhLf=
+Q0neaJ0x7kLtr9NIPtwck7JeeejOG4eFgSipVTcAzFZjHT5Nqn9EnTm4USfpQmlHIQSEScqS_Jq=
+3bbEkBxjZTtZDtNH7zAQ512DtNQfz4EnOTXt68tamflIX1m2qmCnliAAYO0g8YWv4gQB9jb7n-K=
+82UZM0Wt66sG82tJOmJGy3_K96SMf8K67BvIDZJk3PY3AR-jlV1NBRA4Gt1vobmaL0XcjnwA4XQ=
+dINBtILzT56hvRDf7JnC_EAaHSHGUhQCL1zPyS-71tWl1rTsB4kH8vHX9tlwgSnG3hKhaRo-_3y=
+Jnzn8qzwZfu88wYfiSTN33EB8aPtOUFP-Nsj9AbVaZp5Z0HbAw_QUlngoz8Kjo5X9K-T3-dU0TH=
+-oR3UqBnkDvv_8h33nkUtF_c_pmL7pGV6yz0JuBViu6ipZNMIZtDPAWJhjWguQkqIMC_fs6akOA=
+MqvkhInho-MbtjZFHGy821HvIA7ME7R-h3lp9XqV4CdxaO7JrPIzYpFBa2H3VrGMg=3Ds64" al=
+t=3D"Header profile photo" style=3D"height:50px;width:50px;"/></v:oval><![e=
+ndif]--><div style=3D"mso-hide:all;"><img style=3D"border-radius:50%; displ=
+ay:block;" width=3D"50" height=3D"50" src=3D"https://lh3.googleusercontent.=
+com/a-/ALV-UjWBwbsttJgC4Ngm6XzdT58ojvGHXq4Gm7UzXRv7C_0YMbzeyRSMPpS-GMlAGcI5=
+9d-aqD-m1Bko68Wv4x8GLknB7IQhqihlRgklDXoAbi19NUuiSuijZ_2hrB7YEoawJ46a_Soghyc=
+UIdt949DXvkvGzGlw0V3_6ntGw4ehwdkncnn5KHhwxasBOb_D5jzBQiVm8C1EaFK7qTF_2Ao5k9=
+ynkbyTCHSrn4mRnZDLJXwAl6s58cOj81_-xmyzxUslujHl2r3hExrCz5F7RkEaWh5Gp3PLtqVlU=
+VgOMRewXIo-nY69AL52XvUukBA08lH2AaRc4VhhH8HMyrFlhug6uBpU9G_eFZZerxpFU94cAUVe=
+VbOt0Huuw6ofluR_t-9o1KnQWevzlV9blYoxe1Ce3LkS7sB7Y1YWd93zSoyzH6I7cgtzyYE8QRu=
+MfDhTkL29hybXZztS-lzPDOVrqEuREND39VXKo4P4Cf4oVI9qLkSEUNKDHV9CL8S-gVenp2cpwD=
+nopIWHJXAa_awqYH7fT8hZI6K7Ruy4OR1sY1vOw7cwmAYMhLfQ0neaJ0x7kLtr9NIPtwck7Jeee=
+jOG4eFgSipVTcAzFZjHT5Nqn9EnTm4USfpQmlHIQSEScqS_Jq3bbEkBxjZTtZDtNH7zAQ512DtN=
+Qfz4EnOTXt68tamflIX1m2qmCnliAAYO0g8YWv4gQB9jb7n-K82UZM0Wt66sG82tJOmJGy3_K96=
+SMf8K67BvIDZJk3PY3AR-jlV1NBRA4Gt1vobmaL0XcjnwA4XQdINBtILzT56hvRDf7JnC_EAaHS=
+HGUhQCL1zPyS-71tWl1rTsB4kH8vHX9tlwgSnG3hKhaRo-_3yJnzn8qzwZfu88wYfiSTN33EB8a=
+PtOUFP-Nsj9AbVaZp5Z0HbAw_QUlngoz8Kjo5X9K-T3-dU0TH-oR3UqBnkDvv_8h33nkUtF_c_p=
+mL7pGV6yz0JuBViu6ipZNMIZtDPAWJhjWguQkqIMC_fs6akOAMqvkhInho-MbtjZFHGy821HvIA=
+7ME7R-h3lp9XqV4CdxaO7JrPIzYpFBa2H3VrGMg=3Ds64" alt=3D"Header profile photo"=
+></div></td><td style=3D"padding: 0; vertical-align:top; padding-left:12px;=
+"><div style=3D"padding-top:12px;">Nate Herk (<a href=3D"mailto:nate@uppita=
+i.com" style=3D"color:inherit;text-decoration:none">nate@uppitai.com</a>) h=
+as invited you to <b>contribute to</b> the following shared folder:</div></=
+td></tr></table><table style=3D"border-spacing:0 4px; table-layout:fixed; w=
+idth:100%; overflow-wrap: break-word;" role=3D"presentation"><tr style=3D"h=
+eight:28px;"></tr><tr><td style=3D"padding: 0;"><a href=3D"https://drive.go=
+ogle.com/drive/folders/1nZ98-OR9fa-mQiPycoiknKbiIx4XERyP?usp=3Dsharing_eil&=
+amp;ts=3D69a05cf5" target=3D"_blank" style=3D"color: #3c4043; display: inli=
+ne-block; max-width: 100%; text-decoration: none; vertical-align: top;borde=
+r: 1px solid #DADCE0; border-radius: 16px; white-space: nowrap;"><div style=
+=3D"line-height: 18px; overflow: hidden; text-overflow: ellipsis;padding: 6=
+px 12px;"><span style=3D"display: inline-block; vertical-align: middle; min=
+-width: 26px; width: 26px;"><img src=3D"https://ssl.gstatic.com/docs/docume=
+nts/share/images/services/folder-3.png" width=3D"18" height=3D"18" style=3D=
+"vertical-align: top;" role=3D"presentation"></span><span style=3D"font: 50=
+0 14px/18px Google Sans, Roboto, Arial, Helvetica, sans-serif; display: inl=
+ine; letter-spacing: 0.2px; vertical-align: middle;">$10 Clawdbot</span></d=
+iv></a></td></tr></table><table style=3D"border-collapse: collapse;" role=
+=3D"presentation"><tr style=3D"height: 24px"><td></td></tr></table><div sty=
+le=3D"background: #fef7e0; border-radius: 4px; padding:12px 16px;"><div sty=
+le=3D"display: table-cell; vertical-align: middle;"><img src=3D"https://ssl=
+.gstatic.com/docs/documents/share/images/warning_callout_outline_yellow.png=
+" width=3D"24px" height=3D"24px" style=3D"margin-left: 7px; margin-right: 1=
+9px; vertical-align: middle;"></div><div style=3D"color: #3c4043; display: =
+table-cell; font-size: 14px; line-height: 20px; vertical-align: middle;"><a=
+ href=3D"mailto:nate@uppitai.com" style=3D"color:inherit;text-decoration:no=
+ne">Nate Herk</a> is outside your organization.</div></div><table style=3D"=
+border-collapse: collapse;" role=3D"presentation"><tr style=3D"height: 32px=
+"><td></td></tr></table><div><!--[if mso]><v:roundrect xmlns:v=3D"urn:schem=
+as-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" hre=
+f=3D"https://drive.google.com/drive/folders/1nZ98-OR9fa-mQiPycoiknKbiIx4XER=
+yP?usp=3Dsharing_eip&amp;ts=3D69a05cf5" style=3D"height:36px; width:100px; =
+v-text-anchor:middle;" arcsize=3D"50%" stroke=3D"f" fillcolor=3D"#1a73e8"><=
+w:anchorlock/><center style=3D"color:#ffffff;font-family:Arial,Helvetica,sa=
+ns-serif;font-weight:500;font-size:14px;">Open </center></v:roundrect><![en=
+dif]--><a href=3D"https://drive.google.com/drive/folders/1nZ98-OR9fa-mQiPyc=
+oiknKbiIx4XERyP?usp=3Dsharing_eip&amp;ts=3D69a05cf5" class=3D"material-butt=
+on material-button-filled" target=3D"_blank" tabindex=3D"0" role=3D"link" s=
+tyle=3D"mso-hide:all;padding: 0 24px;font: 500 14px/36px Google Sans, Robot=
+o, Arial, Helvetica, sans-serif; border: none; border-radius: 18px; box-siz=
+ing: border-box; display: inline-block; letter-spacing: .25px; min-height: =
+36px; text-align: center; text-decoration: none;background-color: #0B57D0; =
+color: #fff; cursor: pointer;">Open</a></div></td></tr></table><table style=
+=3D"border-collapse: collapse; width: 100%;" role=3D"presentation"><tr><td =
+style=3D"padding: 24px 4.5%"><table style=3D"border-collapse: collapse; wid=
+th: 100%;" dir=3D"ltr"><tr><td style=3D"padding: 0;font-family: Roboto, Ari=
+al, Helvetica, sans-serif; color: #5F6368; width: 100%; font-size: 12px; li=
+ne-height: 16px; min-height: 40px; letter-spacing: .3px;"><div>Does this it=
+em look suspicious? <a href=3D"https://drive.google.com/drive/blockuser?blo=
+ckerEmail=3Dsamin@aianswer.us&amp;blockeeEmail=3Dnate@uppitai.com&amp;usp=
+=3Dsharing_eib" target=3D"_blank" style=3D"color: #0B57D0; text-decoration:=
+ underline;;">Block sender</a></div> <br/>Google LLC, 1600 Amphitheatre Par=
+kway, Mountain View, CA 94043, USA<br/> You have received this email becaus=
+e <a href=3D"mailto:nate@uppitai.com" style=3D"color:inherit;text-decoratio=
+n:none">nate@uppitai.com</a> shared a file or folder located in Google Driv=
+e with you.</td><td style=3D"padding: 0;padding-left: 20px; min-width: 96px=
+"><a href=3D"https://workspace.google.com/" target=3D"_blank" style=3D"text=
+-decoration: none"><img src=3D"https://www.gstatic.com/docs/documents/share=
+/images/googleworkspace_logo_192x80.png" width=3D"96" height=3D"40" alt=3D"=
+Google" style=3D"font-size:16px;font-weight:500;color:#5F6368"></a></td></t=
+r></table></td></tr></table></td></tr></table></td></tr></table></body></ht=
+ml>
+--0000000000006cd220064bbb321f--

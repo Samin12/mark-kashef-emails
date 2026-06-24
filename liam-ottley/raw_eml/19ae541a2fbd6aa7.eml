@@ -1,0 +1,757 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:a0f:b0:2ed:89a0:eadd with SMTP id t15csp277879gel;
+        Wed, 3 Dec 2025 09:27:55 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGCsT/D7FsIImSLuCi/b3krk2LdFDD88ygQbQ0tnfwFiZQbZePZmnvEfgjnbTNj0qspq/kj
+X-Received: by 2002:a05:6214:27c6:b0:880:461d:2e19 with SMTP id 6a1803df08f44-888248a525cmr626426d6.42.1764782875302;
+        Wed, 03 Dec 2025 09:27:55 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1764782875; cv=none;
+        d=google.com; s=arc-20240605;
+        b=h5fBieAFC7U55SXqEnjXQAZnTdpQM90BzHIJ+PfVHB7qxXhH6opHIH6dhbtZ/BU+bT
+         1Dr5b2mIncGdwBvB2FVSUTiqE4b1QsEDVryo0oDmmdjE2XeAF0VQ6IuBg9g8cyNd4MKp
+         fR1CAAqgUoB13oIVotc7iQ7DrRBYnAbmrrE6CV4J/rmWOtRaeE8Rm3pKbHtrIp+/JGkl
+         +c6NWtT3cIqdYy9uoREL/XFX1bI8gbQxtqXxjUScCWTO9x6BXSj6Nv1vhOx2s8B08Gix
+         koWjjpFGn4M3HvJ+E3XGwE62oNY0jr79nZCCenJl+U+oW5Stghh6nUrIGAt83kfHeu6t
+         5/OA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=FYBFkv8c2m/wyZ46YYVDPjxjdcYsc+aKGZiED5+fcZ8=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=Ttw5+wn+yK/atAAcx4z/7UmCeoz85OXTIb688l4IXUhRIuc7ErZEWLbLBA5vh5LqMa
+         TphejTS3ghEt3tVzuqqMajq9BeGqZ3uYxJ5+XPHBfwotkc3qpX69KNLzAdl5ISiTZAQf
+         Woa8f4mWThIuthUMdQ0HYfCZjH17wK3mTWTBMuYxzzjAxhfO44xgoIR2XuTklucUkPMh
+         QTri3uZAqICGqsJdqrtdEIfwNP4qt25YuJCibGZUiaczAeeWJZUPcW9HajZL1yr+lAOc
+         vVkrDVi3Vt+PzBUx1FiSNNtAxGc9/wOX8rZyiEGxRYiQY1ddvJWkyAWVXlnjhYeePm3I
+         8Log==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=KUy46OLn;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.39.237 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o38.ck.n.convertkit.com (o38.ck.n.convertkit.com. [149.72.39.237])
+        by mx.google.com with ESMTPS id 6a1803df08f44-886524af362si87295076d6.332.2025.12.03.09.27.54
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 03 Dec 2025 09:27:55 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.39.237 as permitted sender) client-ip=149.72.39.237;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=KUy46OLn;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.39.237 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; bh=FYBFkv8c2m/wyZ46YYVDPjxjdcYsc+aKGZiED5+fcZ8=;
+	b=KUy46OLnIjH1kqvo8dtFz3e133qiUJVtm1Ywyvxtm7o8iuDcLRZT42rp6u2TNXpTcnCn
+	UGZdYV8IQY3PzT0pXvPwGvGddaQpnZ5Am7Q4RsaY1LmXuNvB8yQ56fV8UXgixfyv+QjTR2
+	JHVMxiB+jbsWhg3vHIqYiDZnkTRSZJbx0=
+Received: by recvd-5db8d6f6b9-r2kvx with SMTP id recvd-5db8d6f6b9-r2kvx-1-69307319-46
+	2025-12-03 17:27:53.352706152 +0000 UTC m=+1369592.042921718
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-20 (SG) with HTTP
+	id 8pp_D1GNQqGDclwrwfjb4g
+	Wed, 03 Dec 2025 17:27:53.317 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=cee1a089aeeb667da841b228d1f8140e3d825a90bda205ca25bca4deec4b
+Date: Wed, 03 Dec 2025 17:27:53 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w@convertkit-mail2.com>
+Subject: let me break things down for you
+Feedback-ID: 9213667:2088243:emailtemplate:CK
+List-Unsubscribe: 
+ <mailto:unsub+4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w@convertkit-mail.com>,
+ <https://unsubscribe.kit.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCT=2FwjPkpoEjl?=
+ =?us-ascii?Q?G1=2FwunWtgkGjwFzfurQRRh8Wu3Cv5G0RSolob4y?=
+ =?us-ascii?Q?zKbnUwsPcus5m6vioLXJBUguMbOEMznxX3veAYt?=
+ =?us-ascii?Q?WWuCT9IR2srcbl9e9=2FEvNvAyUAQiLMVvT3qZYWv?=
+ =?us-ascii?Q?I9TVcPGCawmwVC3weheChM=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZ=2FSgQeAtOOeWCekVhnjwHY7TubmhAVteF?=
+ =?us-ascii?Q?AJisX5J+lwaiXUb=2FT=2FERorgnE4bKnBHTHEV5STi?=
+ =?us-ascii?Q?GYeTib9ArHciUDwG1O0VpMQcC7nstiuOSO3f82+?=
+ =?us-ascii?Q?kqGBFHyTOJgX3Q3S1Kseug4u5ULXpPH+L2fVqSC?=
+ =?us-ascii?Q?uVgyDPQG78lNtrq+KtEVbWTsxRTtEto790SiP5l?=
+ =?us-ascii?Q?Q7zytXF2Xsb7UP+2XVbb2rke5XOthmdv8YCRCie?=
+ =?us-ascii?Q?WHWaIvg8Akfxbcr3HunFyG+m0daS5qM1327lCTm?=
+ =?us-ascii?Q?4Ounbz7GRSPi0uwRjNMSmQlNb7gQUGiVIK4m+6=2F?=
+ =?us-ascii?Q?1uYsWY9aWsp1adq?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--cee1a089aeeb667da841b228d1f8140e3d825a90bda205ca25bca4deec4b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Hey Samin =E2=80=94 Liam here again.
+
+I know the AI space can feel overwhelming right now.
+
+Every day there=E2=80=99s a new tool, a new model, or a new headline
+telling you what you should focus on.
+
+So today, I want to cut through the noise and show you the best
+AI opportunity for beginners.
+
+Here=E2=80=99s why I=E2=80=99m so confident about it:
+
+* It=E2=80=99s the exact approach I used to build AI companies that
+passed $10M in total revenue in three years.
+* It follows a repeatable pattern behind every major tech wealth
+wave.
+
+If you=E2=80=99re serious about using AI to build a life with more
+freedom,
+more control, more choice,
+less dependence on a 9=E2=80=935.
+
+Give me two minutes. This could shift how you see everything.
+
+Every major tech revolution follows the same pattern
+----------------------------------------------------
+
+If you zoom out, technology moves in predictable waves:
+
+* The 70s had the microprocessor
+* The 80s brought personal computers
+* The 90s unleashed the internet
+* The 2000s gave us smartphones
+* The 2010s created the social media boom
+
+And now, the 2020s belong to AI.
+
+But here=E2=80=99s the part most people miss:
+
+The biggest wins go to the people who help businesses adopt this
+new technology.
+
+Every wave has its =E2=80=9Ctranslators=E2=80=9D =E2=80=94 and they make ba=
+nk
+-----------------------------------------------------
+
+When the web exploded, development agencies built websites for
+businesses.
+
+When social media took off, digital marketing agencies helped
+brands capture attention online.
+
+AI is no different.
+
+Right now, businesses know they need AI, but they have no idea:
+
+* What tools to use
+* Where to start
+* What=E2=80=99s worth investing in
+* How to implement it without breaking things
+
+That confusion is the gap.
+
+And filling that gap =E2=80=94 helping businesses actually adopt AI =E2=80=
+=94 is
+exactly what led me to create the AI Automation Agency (AAA)
+model.
+
+It=E2=80=99s a simple, beginner-friendly system built around fast,
+no-code tools that solve real business problems.
+
+And the results speak for themselves. In my community, there are:
+
+* 9,479 members are earning $1K=E2=80=93$10K/month
+* 2,515 members are crossing $10K+ per month
+
+Why this moment is bigger than everything before
+------------------------------------------------
+
+According to McKinsey, AI could automate half of current work by
+2030.
+
+And to make that possible, Bain & Company projects businesses
+will invest $8 trillion into AI transformation.
+
+=E2=80=8B
+Most of that money won=E2=80=99t go to researchers or engineers=E2=80=A6
+
+It=E2=80=99ll go to people who can help companies:
+
+* Understand AI and identify high-impact use cases
+* Implement simple no-code systems and integrate AI into the
+tools they already use
+* Train their teams and cut costs by improving efficiency
+
+In other words, there=E2=80=99s trillions of dollars up for grabs for
+people able to help companies through this massive transition.
+
+People like you.
+
+And here=E2=80=99s the best part
+------------------------
+
+You don=E2=80=99t need to be technical.
+
+Modern no-code tools let you build AI systems without writing a
+single line of code =E2=80=94 and many of the most in-demand services
+don=E2=80=99t even require coding at all, like:
+
+* AI education & workshops
+* AI consulting & audits
+
+So=E2=80=A6 are you ready to grab a slice of it?
+----------------------------------------
+
+To show you what seizing this opportunity looks like, I put
+together my list for the 10 tools that you can use to make your
+first million with AI =E2=80=8B
+=F0=9F=91=89 [CLICK HERE] (
+https://click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/8g=
+hqhoho996l6khk/aHR0cHM6Ly9iaXQubHkva2l0LXNrb29sLTEwLXRvb2xzLTFt
+)=F0=9F=92=B0
+
+It breaks down exactly how you can tap into this massive
+money-making wave.
+
+Don=E2=80=99t sleep on it,
+
+Liam =F0=9F=92=AA
+
+P.S. Two years ago, I was exactly where you are. This toolkit is
+what I wish I had when I started.
+
+=E2=80=8B (
+https://click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/vq=
+h3hrhogg9p9mug/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/l2=
+hehmhlrrm3meb6/aHR0cHM6Ly94LmNvbS9saWFtb3R0bGV5Xw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/m2=
+h7h5h3ee6865sm/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/dp=
+heh0he55909nbm/aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv
+)
+=E2=80=8B
+
+=E2=80=8BUpdate your email preferences (
+https://preferences.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64=
+m0w
+) or unsubscribe here (
+https://unsubscribe.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64=
+m0w
+)=E2=80=8B
+
+=C2=A9 2025 Morningside Ventures LLC
+
+1 Albert Street, Auckland, CBD 1010
+
+=E2=80=8BUnsubscribe (
+https://unsubscribe.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64=
+m0w
+) | Update your profile (
+https://preferences.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64=
+m0w
+) | 1 Albert Street, Auckland, CBD 1010
+--cee1a089aeeb667da841b228d1f8140e3d825a90bda205ca25bca4deec4b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-padding-left-none { padding-=
+left:0px !important; } .ck-padding-right-none { padding-right:0px !importan=
+t; } .ck-padding-left-mobile-friendly { padding-left:18px !important; } .ck=
+-padding-right-mobile-friendly { padding-right:18px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div class=3D"email" style=3D"margin-left:18px;margin-right:18px;background=
+:#fff !important">
+<table cellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#fff" style=3D"border=
+-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;mar=
+gin:0 auto;background-color:#fff"><tbody><tr><td style=3D"vertical-align:to=
+p">
+<div class=3D"ck-section" style=3D"margin:0px auto 36px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto;max-wi=
+dth:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"vertical-align:top"></td>
+<td width=3D"640" style=3D"vertical-align:top;background-color:#ffffff;bord=
+er-radius:6px 6px 6px 6px;box-sizing:border-box;mso-padding-alt:36px 36px 3=
+6px 36px" bgcolor=3D"#ffffff"><div class=3D"ck-inner-section ck-padding-lef=
+t-mobile-friendly ck-padding-right-mobile-friendly" style=3D"padding:36px 3=
+6px 36px 36px"><div style=3D"margin-left:auto;margin-right:auto;max-width:6=
+40px">
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Hey Samin =E2=80=94 Liam here again.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">I know the AI space can feel overwhelming right now.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Every day there=E2=80=99s a new tool, a new model, or a n=
+ew headline telling you what you <em>should</em> focus on.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">So today, I want to cut through the noise and show you th=
+e <strong>best AI opportunity for beginners.</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Here=E2=80=99s why I=E2=80=99m so confident about it:</p>
+<ol class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-San=
+s,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color:#2d2d2f;font-size:16px=
+;line-height:1.5;list-style-position:outside !important;font-family:-apple-=
+system, BlinkMacSystemFont, sans-serif;font-size:18px;color:#000;font-weigh=
+t:400;line-height:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>It=E2=80=99s the exact approach I used to build AI companies that p=
+assed <strong>$10M in total revenue</strong> in three years.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>It follows a <strong>repeatable pattern</strong> behind every major=
+ tech wealth wave.</span></li>
+</ol>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">If you=E2=80=99re serious about using AI to build a life =
+with more freedom, <br>more control, more choice, <br>less dependence on a =
+9=E2=80=935. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Give me two minutes. This could shift how you see everyth=
+ing.</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Seg=
+oe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;colo=
+r:#000000;line-height:1.5;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:28px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>Every major tech revolution follows the same pattern</strong=
+></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">If you zoom out, technology moves in predictable waves:</=
+p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-San=
+s,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color:#2d2d2f;font-size:16px=
+;line-height:1.5;list-style-position:outside !important;font-family:-apple-=
+system, BlinkMacSystemFont, sans-serif;font-size:18px;color:#000;font-weigh=
+t:400;line-height:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 70s had the microprocessor</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 80s brought personal computers</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 90s unleashed the internet</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 2000s gave us smartphones</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 2010s created the social media boom</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">And now, the <strong>2020s belong to AI</strong>.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">But here=E2=80=99s the part most people miss:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">The biggest wins go to the people who help businesses <em=
+>adopt</em> this new technology.</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Seg=
+oe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;colo=
+r:#000000;line-height:1.5;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:28px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>Every wave has its =E2=80=9Ctranslators=E2=80=9D =E2=80=94 a=
+nd they make bank</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">When the web exploded, <strong>development agencies built=
+ websites</strong> for businesses.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">When social media took off, <strong>digital marketing age=
+ncies helped brands</strong> capture attention online.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">AI is no different.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Right now, businesses know they need AI, but they have <s=
+trong>no idea</strong>:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-San=
+s,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color:#2d2d2f;font-size:16px=
+;line-height:1.5;list-style-position:outside !important;font-family:-apple-=
+system, BlinkMacSystemFont, sans-serif;font-size:18px;color:#000;font-weigh=
+t:400;line-height:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>What tools to use</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Where to start</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>What=E2=80=99s worth investing in</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>How to implement it without breaking things</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">That confusion is the gap.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">And filling that gap =E2=80=94 helping businesses actuall=
+y adopt AI =E2=80=94 is exactly what led me to create the <strong>AI Automa=
+tion Agency (AAA)</strong> model.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">It=E2=80=99s a simple, beginner-friendly system built aro=
+und fast, no-code tools that solve real business problems.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">And the results speak for themselves. In my community, th=
+ere are:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-San=
+s,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color:#2d2d2f;font-size:16px=
+;line-height:1.5;list-style-position:outside !important;font-family:-apple-=
+system, BlinkMacSystemFont, sans-serif;font-size:18px;color:#000;font-weigh=
+t:400;line-height:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>9,479 members are earning <strong>$1K=E2=80=93$10K/month</strong></=
+span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>2,515 members are crossing <strong>$10K+ per month</strong></span><=
+/li>
+</ul>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Seg=
+oe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;colo=
+r:#000000;line-height:1.5;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:28px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>Why this moment is bigger than everything before</strong></h=
+3>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">According to <strong>McKinsey</strong>, AI could automate=
+ <strong>half of current work</strong> by 2030.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">And to make that possible, <strong>Bain &amp; Company</st=
+rong> projects businesses will invest <strong>$8 trillion</strong> into AI =
+transformation.</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:800px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/8Mmhz6obbQ2LJyLVtvNNpA/email"=
+ width=3D"800" height=3D"auto" style=3D"border:0 none;display:block;height:=
+auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-decora=
+tion:none;max-width:100%;border-radius:4px 4px 4px 4px;width:800px;height:a=
+uto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Most of that money won=E2=80=99t go to researchers or eng=
+ineers=E2=80=A6</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">It=E2=80=99ll go to people who can help companies:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-San=
+s,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color:#2d2d2f;font-size:16px=
+;line-height:1.5;list-style-position:outside !important;font-family:-apple-=
+system, BlinkMacSystemFont, sans-serif;font-size:18px;color:#000;font-weigh=
+t:400;line-height:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Understand AI and identify high-impact use cases</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Implement simple no-code systems and integrate AI into the tools th=
+ey already use</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Train their teams and cut costs by improving efficiency</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">In other words, there=E2=80=99s trillions of dollars up f=
+or grabs for people able to help companies through this massive transition.=
+</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D""><strong>People like you.</strong></p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Seg=
+oe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;colo=
+r:#000000;line-height:1.5;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:28px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>And here=E2=80=99s the best part</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">You <strong>don=E2=80=99t</strong> need to be technical.<=
+/p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Modern no-code tools let you build AI systems without wri=
+ting a single line of code =E2=80=94 and many of the most in-demand service=
+s don=E2=80=99t even require coding at all, like:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-San=
+s,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color:#2d2d2f;font-size:16px=
+;line-height:1.5;list-style-position:outside !important;font-family:-apple-=
+system, BlinkMacSystemFont, sans-serif;font-size:18px;color:#000;font-weigh=
+t:400;line-height:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>AI education &amp; workshops</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>AI consulting &amp; audits</span></li>
+</ul>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Seg=
+oe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;colo=
+r:#000000;line-height:1.5;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:28px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>So=E2=80=A6 are you ready to grab a slice of it?</strong></h=
+3>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">To show you what seizing this opportunity looks like, I p=
+ut together my list for the 10 tools that you can use to make your first mi=
+llion with AI <strong>=E2=80=8B<br>=F0=9F=91=89 </strong><a href=3D"https:/=
+/click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/8ghqhoho9=
+96l6khk/aHR0cHM6Ly9iaXQubHkva2l0LXNrb29sLTEwLXRvb2xzLTFt" target=3D"_blank"=
+ class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"color:#0875c1;color=
+:#0000ff" url-id=3D"1811419068"><strong>[CLICK HERE]</strong></a><strong>=
+=F0=9F=92=B0</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">It breaks down exactly how you can tap into this massive =
+money-making wave.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Don=E2=80=99t sleep on it,</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">Liam =F0=9F=92=AA</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heigh=
+t:1.5" class=3D"">P.S. Two years ago, I was exactly where you are. This too=
+lkit is what I <em>wish</em> I had when I started.</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+<div class=3D"ck-section" style=3D"margin:0px auto 0px auto"><center><table=
+ cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-=
+table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto;max-width:64=
+0px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"vertical-align:top"></td>
+<td width=3D"640" style=3D"vertical-align:top;background-color:#ffffff;bord=
+er-radius:6px 6px 6px 6px;box-sizing:border-box;mso-padding-alt:36px 36px 3=
+6px 36px" bgcolor=3D"#ffffff"><div class=3D"ck-inner-section ck-padding-lef=
+t-mobile-friendly ck-padding-right-mobile-friendly" style=3D"padding:36px 3=
+6px 36px 36px"><div style=3D"margin-left:auto;margin-right:auto;max-width:6=
+40px"><div>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbod=
+y><tr><td style=3D"vertical-align:top"><div style=3D"text-align:center;marg=
+in-top:16px;margin-bottom:16px">
+<a href=3D"https://click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77=
+f5h64m0w/vqh3hrhogg9p9mug/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=
+=3D" style=3D"color:#0875c1;display:inline-block;padding-right:8px;border:n=
+one;text-decoration:none" url-id=3D"1811419069"><img src=3D"https://functio=
+ns-js.convertkit.com/icons?icon=3Dyoutube&amp;foreground=3D000&amp;backgrou=
+nd=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" alt=3D"youtube" width=3D"32" h=
+eight=3D"32" style=3D"display:block;height:auto;line-height:100%;outline:no=
+ne;-webkit-text-decoration:none;text-decoration:none;max-width:100%;border:=
+0 none;width:32px;height:32px;display:inline-block"><!--[if mso]>=C2=A0<![e=
+ndif]-->=E2=80=8B</a><a href=3D"https://click.convertkit-mail2.com/4zuwnqvw=
+e7t7u59dg34axh6kznv77f5h64m0w/l2hehmhlrrm3meb6/aHR0cHM6Ly94LmNvbS9saWFtb3R0=
+bGV5Xw=3D=3D" style=3D"color:#0875c1;display:inline-block;padding-right:8px=
+;border:none;text-decoration:none" url-id=3D"1811419070"><img src=3D"https:=
+//functions-js.convertkit.com/icons?icon=3Dx-twitter&amp;foreground=3D000&a=
+mp;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" alt=3D"x-twitter" w=
+idth=3D"32" height=3D"32" style=3D"display:block;height:auto;line-height:10=
+0%;outline:none;-webkit-text-decoration:none;text-decoration:none;max-width=
+:100%;border:0 none;width:32px;height:32px;display:inline-block"><!--[if ms=
+o]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.convertkit-mail2=
+.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/m2h7h5h3ee6865sm/aHR0cHM6Ly93d3c=
+uaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D" style=3D"color:#0875c1;display:i=
+nline-block;padding-right:8px;border:none;text-decoration:none" url-id=3D"1=
+811419071"><img src=3D"https://functions-js.convertkit.com/icons?icon=3Dins=
+tagram&amp;foreground=3D000&amp;background=3D44b1ff&amp;shape=3Dicon-only&a=
+mp;v=3D3" alt=3D"instagram" width=3D"32" height=3D"32" style=3D"display:blo=
+ck;height:auto;line-height:100%;outline:none;-webkit-text-decoration:none;t=
+ext-decoration:none;max-width:100%;border:0 none;width:32px;height:32px;dis=
+play:inline-block"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"h=
+ttps://click.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w/dph=
+eh0he55909nbm/aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv" style=
+=3D"color:#0875c1;display:inline-block;padding-right:8px;border:none;text-d=
+ecoration:none" url-id=3D"1811419072"><img src=3D"https://functions-js.conv=
+ertkit.com/icons?icon=3Dlinkedin&amp;foreground=3D000&amp;background=3D44b1=
+ff&amp;shape=3Dicon-only&amp;v=3D3" alt=3D"linkedin" width=3D"32" height=3D=
+"32" style=3D"display:block;height:auto;line-height:100%;outline:none;-webk=
+it-text-decoration:none;text-decoration:none;max-width:100%;border:0 none;w=
+idth:32px;height:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-->=
+=E2=80=8B</a>
+</div></td></tr></tbody></table>=E2=80=8B</div></div></div></td>
+<td contenteditable=3D"false" style=3D"vertical-align:top"></td>
+</tr></tbody></table></center></div>
+<div class=3D"ck-section ck-hide-in-public-posts" style=3D"margin:0px auto =
+24px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto;max-wi=
+dth:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"vertical-align:top"></td>
+<td width=3D"640" style=3D"vertical-align:top;border-radius:0px;box-sizing:=
+border-box;mso-padding-alt:0px 0px 0px 0px"><div class=3D"ck-inner-section =
+ck-padding-left-none ck-padding-right-none" style=3D"padding:0px 0px 0px 0p=
+x"><div style=3D"margin-left:auto;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:14px;color:#000;font-weight:400;line-heigh=
+t:1.5;text-align:center" class=3D"">=E2=80=8B<a href=3D"https://preferences=
+.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w" target=3D"_bla=
+nk" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"color:#0875c1;co=
+lor:#000">Update your email preferences</a> or unsubscribe <a href=3D"https=
+://unsubscribe.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w" =
+target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"co=
+lor:#0875c1;color:#000">here</a>=E2=80=8B</p>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:14px;color:#000;font-weight:400;line-heigh=
+t:1.5;text-align:center" class=3D"">=C2=A9 2025 Morningside Ventures LLC</p=
+>
+<p style=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Sego=
+e UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color=
+:#2d2d2f;font-size:16px;line-height:1.5;font-family:-apple-system, BlinkMac=
+SystemFont, sans-serif;font-size:14px;color:#000;font-weight:400;line-heigh=
+t:1.5;text-align:center" class=3D"">1 Albert Street, Auckland, CBD 1010</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+</td></tr></tbody></table>
+<div class=3D"email-footer"><table cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;wid=
+th:100%;margin:0 auto"><tbody><tr><td style=3D"vertical-align:top"><p style=
+=3D"margin:1em 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Ro=
+boto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-serif;color:#2d2d2f=
+;font-size:16px;line-height:1.5;text-align:left" class=3D"">=E2=80=8B<a hre=
+f=3D"https://unsubscribe.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77=
+f5h64m0w" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" s=
+tyle=3D"color:#0875c1"><span style=3D"font-size:12">Unsubscribe</span></a><=
+span style=3D"font-size:12"> | </span><a href=3D"https://preferences.conver=
+tkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77f5h64m0w" target=3D"_blank" cla=
+ss=3D"ck-link" rel=3D"noopener noreferrer" style=3D"color:#0875c1"><span st=
+yle=3D"font-size:12">Update your profile</span></a><span style=3D"font-size=
+:12"> | 1 Albert Street, Auckland, CBD 1010</span></p></td></tr></tbody></t=
+able></div>
+</div>
+<!-- -->
+<img src=3D"https://open.convertkit-mail2.com/4zuwnqvwe7t7u59dg34axh6kznv77=
+f5h64m0w" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-he=
+ight:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;ma=
+x-width:100%">
+</body>
+</html>
+
+--cee1a089aeeb667da841b228d1f8140e3d825a90bda205ca25bca4deec4b--

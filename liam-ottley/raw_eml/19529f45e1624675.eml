@@ -1,0 +1,962 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:2719:b0:25c:9142:3b81 with SMTP id ds25csp475545geb;
+        Fri, 21 Feb 2025 11:20:36 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGPbDY2mmzdNhDpnMbmeqVR/0oiRoYQ1HudIfr0y38yYB8Y8gNXABHlwTlwKm8i/uoKN+K5
+X-Received: by 2002:a05:6871:d104:b0:29e:5c94:5b10 with SMTP id 586e51a60fabf-2bd50fa5b9cmr3850247fac.34.1740165636051;
+        Fri, 21 Feb 2025 11:20:36 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1740165636; cv=none;
+        d=google.com; s=arc-20240605;
+        b=HXqmHrl6549JT3xDuaoZbds9nQGykSYrRmfoAX6PC3kLToSROLN7adajp6zV8tFZhl
+         JfLxoLpsDwcmmNNeNt7o95OysxFGltT+d0iLbnwtnjjDdpUOdLE2RKi5a442EaayspH9
+         cOSWw3CwPusU7jvO+pG/ZFS8dS2reQw5E/lFKYFEt2p2D109yHT44c0a1BEU8guhvQtD
+         ZOlMwabRbt4trxuXhsC7rwFgpJXS33S/XeSvTY9a27oGSdAb4TC91J8Bn7PCWXNHqVzL
+         zzQ67OQ/MGq1JLeu8e0nCXGTGdkGgniFd/NNbeE2BmFv5KlCYiQUd2Y+rKPkbNGMz0R3
+         Yuwg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=uSfpgR5XEUyFnyCGuwRjkj41tgBK9MTdLFudQYjMqnM=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=Ce/P71H8GPVQT47XAbtMB20SEMt2oSnWarB/ONsP+oKvAFbF6KYPPYGFEbTuaZeKjG
+         CwwmtJm2FMGAOh/Wr3baI6wFr0/qrX4L6ouwJjJvyv5uSPevUZqjy299i0Hzz9OxF1OL
+         U+7hTYgkygJyvBoW4NODJoZBeluBEHnamm3f8stEMs+R43yQSBkGvGfpnegL4IZTD329
+         sT7v0MeTmStCHJU3T7QtYWV5YpgoBjRHJjdgWm++c4HjWCXycp2+hZ4rqIiectWNl7fs
+         w3g8aNIP/itl8DwWOIlZKCjC5kywMtwqqap7C212SH9c0u58QgpyLp1YNZB637/KDhJf
+         JpQg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=kxUpNPjg;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com>
+Received: from o46.ck.n.convertkit.com (o46.ck.n.convertkit.com. [149.72.61.159])
+        by mx.google.com with ESMTPS id 46e09a7af769-7272c3909f1si10436602a34.139.2025.02.21.11.20.35
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 21 Feb 2025 11:20:36 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 149.72.61.159 as permitted sender) client-ip=149.72.61.159;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=kxUpNPjg;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=n.convertkit.com;
+	h=content-type:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:from:subject:to;
+	s=s1; bh=uSfpgR5XEUyFnyCGuwRjkj41tgBK9MTdLFudQYjMqnM=;
+	b=kxUpNPjgedFcVuH25pd/xD/tbO2lI3Ib8YSRdUkDWORK7KBOeNl5/GQlGol7ZGxOxcUB
+	yIKDe32A6BF3m938yL/3qITSxlzLvvsH5tjJuUTgB1N8vyn2xT1qcdWh2eq9Zv4J/DaGG9
+	DiZZGeMIThK+snXjQcaJ+VeCLmIeJEaR7F9Ln0vYpPVQObG+5cKLBKZiikabAXwSCQMHQ+
+	/K8bpOHQGJOEHfcp4tKNKD/CUk9qoGUfPkW3UST59LfftDfoTNYOArkzOl3KPnFo+v45Ci
+	0q8mNFejM7jxlSCcZq8NWejFT/uZT1k01K2EAiv9HfzE51o6H4tKWPhApUQo9bLQ==
+Received: by recvd-d8b45558-472xt with SMTP id recvd-d8b45558-472xt-1-67B8D201-22
+	2025-02-21 19:20:33.18076206 +0000 UTC m=+8546160.455106003
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-18 (SG) with HTTP
+	id kp6Kqbo4TcaBYm0vFyYafg
+	Fri, 21 Feb 2025 19:20:33.119 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=3af2f106529ec9c1b49db9ebfd417868442a4bc4f6ed2b14f6141cdbd042
+Date: Fri, 21 Feb 2025 19:20:33 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <e5unk8pnl3a0up92wp3f8h8r5g222tl@convertkit-mail2.com>
+Subject: the starting line...
+Feedback-ID: 8034090:2088243:emailtemplate:CK
+List-Unsubscribe: 
+ <mailto:unsub+e5unk8pnl3a0up92wp3f8h8r5g222tl@convertkit-mail.com>,
+ <https://unsubscribe.kit.com/e5unk8pnl3a0up92wp3f8h8r5g222tl>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@convertkit.com>
+X-Report-Spam: <abuse@convertkit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCSI4HVb5EdDP?=
+ =?us-ascii?Q?v6WBP41igpTEhsoL7BR3eOJiZ275hCZPxXeDjt4?=
+ =?us-ascii?Q?GJgyr=2FWxGLBvqiMhUB6Sajb62ye4hetZQoPr4=2FU?=
+ =?us-ascii?Q?88arpLaPQpiaWS5nnbAB1tqKyoEtOJXLVKWMzcR?=
+ =?us-ascii?Q?fzzA7exvdfFDunXJK06EN8=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZe3tVBZF223q+97DyWV0SnHL2ZFpDgXXI?=
+ =?us-ascii?Q?NYH+TCbK5ARnW2rGylSTFLsMDqsDtcoE+EUbm8M?=
+ =?us-ascii?Q?vLScd00OUz4ixU814qdO2xqSHAyJ7dG+RumAAc2?=
+ =?us-ascii?Q?TFIf4w5F6S2hzf8nvd4OOxvJ2ANDk=2FZlEN+b2hf?=
+ =?us-ascii?Q?m6cVLGVFIvTdbKgdt3tZn0q2gheql9UFzn6062e?=
+ =?us-ascii?Q?jK6xfIMdEu=2FgZnJzim+p0fHB3wcImChVEh6db8z?=
+ =?us-ascii?Q?vAl1peqVrMAQ1bOiixdoWVm9zTToLGXjdrc7G9d?=
+ =?us-ascii?Q?jXi4HmZkB2WEerS2fEj0BCQbEJsAEQlLQ=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--3af2f106529ec9c1b49db9ebfd417868442a4bc4f6ed2b14f6141cdbd042
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Hi there - Liam here.
+
+Yesterday, you joined my Skool community, the AI Automation
+Agency Hub (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/9qhzhnhp=
+766lvxs9/aHR0cHM6Ly93d3cuc2tvb2wuY29tL2xlYXJuLWFp
+). Again - stoked to have you on.
+
+Today I want to share with you the best AI business opportunity
+for beginners right now.
+-----------------------------------------------------------------
+
+I know, that's a big promise.
+
+But I'm so certain of its potential because:
+
+* I've used this exact opportunity to build my $5M+ AI companies
+from scratch in 2 years
+* It follows a predictable pattern that's created wealth in every
+technological revolution
+
+If you=E2=80=99re serious about using the AI boom to build the life of
+your dreams, give me 2 minutes to break it down=E2=80=A6
+
+(honestly, if you don't even have two minutes to learn about
+this, you're probably not the right person for this anyway...)
+
+We're at the start of the biggest technological revolution of the
+21st century.
+-----------------------------------------------------------------
+
+If you look back through recent history, every decade has its own
+world-changing technology:
+
+* The 70s had the microprocessor
+* The 80s had the pc
+* The 90s had the web
+* The 2000s had smartphones
+* The 2010s had social media
+
+If you haven=E2=80=99t figured it out yet, the 2020s will be all about
+AI.
+
+Whenever such a revolution happens, those positioned well make
+ridiculous amounts of money.
+
+Intel with their microprocessor.
+
+Microsoft with PCs.
+
+Apple with the iPhone.
+
+But it=E2=80=99s not just the tech giants who get rich in these cycles=E2=
+=80=A6
+---------------------------------------------------------------
+
+Without fail, a smart group of entrepreneurs appear to =E2=80=98sell
+shovels=E2=80=99 during the gold rush to get their fair share of the
+wealth up for grabs:
+
+* Web development agencies sold websites
+* App development companies sold apps
+* Social media marketing agencies sold digital marketing services
+
+Think of it like this:
+
+If you launched a social media marketing agency in 2010, you
+didn't need to be the best to make money - you just needed to
+exist. Every business knew they needed social media, but few knew
+how to do it.
+
+That same opportunity exists right now with AI for those willing
+to grab it.
+
+Companies already know they need AI. The only question left is:
+"Who's going to help them?" - and that's where you come in.
+-----------------------------------------------------------------
+
+The numbers don=E2=80=99t lie:
+
+=E2=80=8BMcKinsey (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/3ohphkh7=
+w22n59cr/aHR0cHM6Ly9nYXBlci5pby8xNS1qb2JzLXdpbGwtYWktcmVwbGFjZS1ieS0yMDMwLy=
+M6fjp0ZXh0PUFjY29yZGluZyUyMHRvJTIwYSUyMHJlcG9ydCUyMGZyb20lMjBNY0tpbnNleSUyM=
+Edsb2JhbCUyMEluc3RpdHV0ZSUyQyUyMDUwJTI1JTIwb2YsaW52b2x2ZSUyMG1hbnVhbCUyMGFu=
+ZCUyMGFkbWluaXN0cmF0aXZlJTIwd29yay4=3D
+) predicts AI systems will automate 50% of current work by 2030.
+This wave of automation is only possible through a wave of
+investment from businesses into which Bain (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/n2hohvh3=
+dxxk9kc6/aHR0cHM6Ly93d3cuYmFpbi5jb20vY29udGVudGFzc2V0cy9mYTg5ODI2NTQ0OTM0ZT=
+QyOWY3YjY0NDFkNmE1YzU0Mi9iYWluX3JlcG9ydF9sYWJvcl8yMDMwLnBkZg=3D=3D
+) predicts will be worth $8 trillion over the next 10 years.
+
+Basically, businesses are about to throw money at AI and
+Automation to make this transition =E2=80=93 all you need to do is grab a
+bucket and stand in the right place.
+
+Now, if you=E2=80=99re not a developer, I know what you=E2=80=99re thinking=
+=E2=80=A6
+
+"How can I build and sell AI systems=E2=80=A6I don't even know how to
+code?"
+
+Why you don't need to code to build and sell AI systems
+-------------------------------------------------------
+
+Here's the truth:
+
+Sure, coding skills are a huge help. But they aren=E2=80=99t necessary to
+get started these days...
+
+Modern no-code platforms now let you build sophisticated AI
+systems - with little to no coding required.
+
+Think about it -
+
+Your clients are hiring you because they're not technical enough
+to do this themselves. So being less technical yourself means
+you'll explain things in ways they actually understand.
+
+In fact, coding LESS helped my agency scale to $100,000 a month
+---------------------------------------------------------------
+
+In early 2023, I started my first AI business =E2=80=93 Morningside AI.
+
+To be honest with you, I had no idea what the f**k I was doing.
+
+I started to provide AI development services from my spare
+bedroom after just two months of playing with generative AI and
+making YouTube videos. Not knowing any better, we did it the hard
+way at first - custom coding everything, hiring expensive
+developers etc=E2=80=A6
+
+Then in May 2023, we discovered something game-changing:
+
+We started experimenting with using no-code chatbot-building
+platforms in our projects instead of building things from
+scratch. To my surprise, our clients didn=E2=80=99t care at all!
+
+In fact, they loved it because they got the same results (like AI
+chatbots for WhatsApp), but we could build them in a fraction of
+the time and pass the savings on to them, allowing us to scale
+faster than ever.
+
+This approach helped us scale to our first $100,000 month.
+
+The birth of the AI Automation Agency business model (the best AI
+opportunity right now)
+-----------------------------------------------------------------
+
+That's when I realized we'd uncovered something massive. Think
+about it:
+
+* Every business on the planet will need AI integration this
+decade
+* With no-code and low-code AI automation platforms, anyone can
+get started building AI systems
+* The market is virtually untapped, with endless opportunity
+
+We=E2=80=99d discovered an entirely new business model for the AI age,
+and we called it the "AI Automation Agency" (or AAA, pronounced
+=E2=80=9Ctriple-a=E2=80=9D) model.
+
+When I shared my discovery on YouTube (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/48hvhehr=
+oppnd2sx/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dD0xNTJzJnY9Y2JZNy1JU0o1dG=
+M=3D
+), it spread like wildfire. Now, a little over 18 months later,
+the AI Automation Agency model has solidified itself as the #1
+online business opportunity for 2025 and beyond.
+
+And for good reason.
+
+Thousands of others are seeing success like we've seen at
+Morningside AI. In our 100,000-person community:
+
+* Over 9,000 people are making $1,000 - $10,000 monthly
+* 1,023 members have crossed $10,000+ monthly
+
+(btw, this data is from the membership qs all who enter the
+community must fill out)
+
+These numbers prove what's possible by getting in early at the
+start of a technological revolution. And if you think you=E2=80=99ve
+missed the boat, the data says otherwise:
+
+According to the Census Bureau, 96.2% of U.S. companies haven't
+even started implementing AI yet.
+
+That leaves... $7.7 of the $8 trillion. Not too bad.
+
+A storm is coming - all you need to do is grab a bucket and stand
+in the right spot.
+
+To get started on your own AI Automation Agency journey today,
+you can access my free 6 month roadmap here: [CLICK HERE] (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/wnh2hghw=
+zkk32ru7/aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xa2lJY2VSd09ZLTdIWn=
+pGRVlBTUNfVVBQZ2Uyc0RiVHVGdU5kZ2lQMXc2OC9lZGl0P3RhYj10LjAjaGVhZGluZz1oLndmN=
+WJrdGtlbG9wZQ=3D=3D
+)=E2=80=8B
+
+Are you ready to get your slice of the pie?
+
+Talk soon,
+
+Liam =F0=9F=92=AA
+
+P.S. Two years ago, I was exactly where you are now. The
+blueprint I'm sharing is everything I wish I had when I started.
+Don't waste it!!
+
+=E2=80=8B (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/reh8hoh0=
+833el0i2/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/08hwh9hd=
+899k62ul/aHR0cHM6Ly94LmNvbS9saWFtb3R0bGV5Xw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/8ghqhohl=
+422x6quk/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/vqh3hrhp=
+5vvd9gcg/aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv
+)
+=E2=80=8B
+
+=E2=80=8BUpdate your email preferences (
+https://preferences.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl
+) or unsubscribe here (
+https://unsubscribe.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl
+)=E2=80=8B
+
+=C2=A9 2025 Morningside Ventures LLC
+
+1 Albert Street, Auckland, CBD 1010
+--3af2f106529ec9c1b49db9ebfd417868442a4bc4f6ed2b14f6141cdbd042
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html style=3D"line-height:1.5">
+<head>
+<style>@media only screen{body,table,td,a{-webkit-text-size-adjust:100%;-ms=
+-text-size-adjust:100%;}}
+@media only screen{*{-webkit-font-smoothing:antialiased;-moz-osx-font-smoot=
+hing:grayscale;}}
+@media only screen and (max-width:600px){.email-container{padding:0 !import=
+ant;}}
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-padding-left-none { padding-=
+left:0px !important; } .ck-padding-right-none { padding-right:0px !importan=
+t; } .ck-padding-left-mobile-friendly { padding-left:18px !important; } .ck=
+-padding-right-mobile-friendly { padding-right:18px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%;line-height:1.5">
+<div id=3D"preview-text">
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            the best AI business opportunity for beginners right now
+          </span>
+
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            =E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD
+          </span>
+        </div>
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;background:#=
+fff !important;width:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+<div class=3D"email-container normal" style=3D"padding-top:0;padding-left:0=
+;padding-bottom:30px;padding-right:0;margin:0 auto;max-width:100%"><table c=
+ellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#fff" style=3D"border-collaps=
+e:separate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:=
+100%;margin:0 auto;background-color:#fff"><tbody><tr><td style=3D"mso-table=
+-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">
+<div class=3D"ck-section" style=3D"margin:0px auto 36px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Hi there - Liam here.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Yesterday, you joined my Skool community, the <a href=3D"https://click.c=
+onvertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/9qhzhnhp766lvxs9/aHR0cH=
+M6Ly93d3cuc2tvb2wuY29tL2xlYXJuLWFp" target=3D"_blank" rel=3D"noopener noref=
+errer" style=3D"color:#0000ff" url-id=3D"1712658675"><strong>AI Automation =
+Agency Hub</strong></a>. Again - stoked to have you on.</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>Today I want to share with you the best AI business opportun=
+ity for beginners right now.</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">I know, that's a big promise.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But I'm so certain of its potential because:</p>
+<ol class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>I've used this exact opportunity to build my <strong>$5M+</strong> =
+AI companies from scratch in 2 years</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>It follows a <strong>predictable pattern</strong> that's created we=
+alth in every technological revolution</span></li>
+</ol>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you=E2=80=99re serious about using the AI boom to build the life of y=
+our dreams, give me <strong><u>2 minutes</u></strong> to break it down=E2=
+=80=A6</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">(honestly, if you don't even have two minutes to learn about this, you'r=
+e probably not the right person for this anyway...)</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>We're at the start of the biggest technological revolution o=
+f the 21st century.</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you look back through recent history, every decade has its own world-=
+changing technology:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 70s had the microprocessor</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 80s had the pc</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 90s had the web</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 2000s had smartphones</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The 2010s had social media</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you haven=E2=80=99t figured it out yet, the 2020s will be all about A=
+I.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Whenever such a revolution happens, those positioned well make ridiculou=
+s amounts of money. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Intel with their microprocessor. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Microsoft with PCs. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Apple with the iPhone.</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D"">
+<strong>But</strong><strong><em> </em></strong><strong>it=E2=80=99s not jus=
+t the tech giants who get rich in these cycles=E2=80=A6</strong>
+</h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Without fail, a smart group of entrepreneurs appear to <strong>=E2=80=98=
+sell shovels=E2=80=99</strong> during the gold rush to get their <strong>fa=
+ir share</strong> of the wealth up for grabs: </p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Web development agencies sold websites</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>App development companies sold apps</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Social media marketing agencies sold digital marketing services</sp=
+an></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Think of it like this: </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you launched a social media marketing agency in 2010, you didn't need=
+ to be the <u>best</u> to make money - you just needed to <em><strong>exist=
+</strong></em>. Every business knew they needed social media, but few knew =
+how to do it. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">That same opportunity exists right now with AI for those willing to grab=
+ it. </p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D"">
+<strong>Companies already know they need AI. The only question left is: "Wh=
+o's going to help them?" -  and that's where </strong><u><strong>you</stron=
+g></u><strong> come in.</strong>
+</h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The numbers don=E2=80=99t lie: </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/e5unk8pnl3a0up92w=
+p3f8h8r5g222tl/3ohphkh7w22n59cr/aHR0cHM6Ly9nYXBlci5pby8xNS1qb2JzLXdpbGwtYWk=
+tcmVwbGFjZS1ieS0yMDMwLyM6fjp0ZXh0PUFjY29yZGluZyUyMHRvJTIwYSUyMHJlcG9ydCUyMG=
+Zyb20lMjBNY0tpbnNleSUyMEdsb2JhbCUyMEluc3RpdHV0ZSUyQyUyMDUwJTI1JTIwb2YsaW52b=
+2x2ZSUyMG1hbnVhbCUyMGFuZCUyMGFkbWluaXN0cmF0aXZlJTIwd29yay4=3D" target=3D"_b=
+lank" rel=3D"noopener noreferrer" style=3D"color:#0000ff" url-id=3D"1712658=
+676"><strong>McKinsey</strong></a><strong> </strong>predicts AI systems wil=
+l automate <strong>50%</strong> of current work by 2030. This wave of autom=
+ation is only possible through a wave of investment from businesses into wh=
+ich <a href=3D"https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5=
+g222tl/n2hohvh3dxxk9kc6/aHR0cHM6Ly93d3cuYmFpbi5jb20vY29udGVudGFzc2V0cy9mYTg=
+5ODI2NTQ0OTM0ZTQyOWY3YjY0NDFkNmE1YzU0Mi9iYWluX3JlcG9ydF9sYWJvcl8yMDMwLnBkZg=
+=3D=3D" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"color:#0000f=
+f" url-id=3D"1712658677"><strong>Bain</strong></a> predicts will be worth <=
+strong>$8 trillion</strong> over the next 10 years.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Basically, businesses are about to <strong>throw money</strong> at AI an=
+d Automation to make this transition =E2=80=93 <em>all you need to do is </=
+em><strong><em>grab a bucket </em></strong><em>and </em><strong><em>stand i=
+n the right place. </em></strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Now, if you=E2=80=99re not a developer, I know what you=E2=80=99re think=
+ing=E2=80=A6</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><em>"How can I build and sell AI systems=E2=80=A6I don't even know how t=
+o code?"</em></p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>Why you don't need to code to build and sell AI systems</str=
+ong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Here's the truth: </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Sure, coding skills are a huge help. But they aren=E2=80=99t<strong><em>=
+ necessary</em></strong> to get started these days...</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Modern no-code platforms now let you build sophisticated AI systems - wi=
+th little to no coding required. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Think about it - </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Your clients are hiring you because they're not technical enough to do t=
+his themselves. So being <strong>less technical </strong>yourself means you=
+'ll explain things in ways they <strong>actually understand</strong>.</p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>In fact, coding LESS helped my agency scale to $100,000 a mo=
+nth</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">In early 2023, I started my first AI business =E2=80=93 Morningside AI.<=
+/p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">To be honest with you, I had no idea what the f**k I was doing.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">I started to provide AI development services from my spare bedroom after=
+ just <strong>two months</strong> of playing with generative AI and making =
+YouTube videos. Not knowing any better, we did it the hard way at first - c=
+ustom coding everything, hiring expensive developers etc=E2=80=A6</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Then in May 2023, we discovered something game-changing:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">We started experimenting with using <strong>no-code</strong> <strong>cha=
+tbot-building platforms</strong> in our projects instead of building things=
+ from scratch. To my surprise, our clients didn=E2=80=99t care <strong><em>=
+at all! </em></strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">In fact, they loved it because they got the same results (like AI chatbo=
+ts for WhatsApp), but we could build them in a <strong>fraction</strong> of=
+ the time and pass the savings on to them, allowing us to <strong>scale fas=
+ter than ever.</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">This approach helped us scale to our first <strong><u>$100,000 month</u>=
+</strong><u>.</u></p>
+<h3 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.17em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, sa=
+ns-serif;font-size:24px;color:#1e1e1e;font-weight:400;line-height:1.5" clas=
+s=3D""><strong>The birth of the AI Automation Agency business model (the be=
+st AI opportunity right now)</strong></h3>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">That's when I realized we'd uncovered something massive. Think about it:=
+</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span><strong><em>Every</em></strong> business on the planet will need AI=
+ integration this decade</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>With no-code and low-code AI automation platforms, <strong><em>anyo=
+ne</em></strong> can get started building AI systems</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The market is virtually <strong><em>untapped</em></strong>, with en=
+dless opportunity</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">We=E2=80=99d discovered an <u>entirely new business model for the AI age=
+</u>, and we called it the <strong>"AI Automation Agency"</strong> (or AAA,=
+ pronounced =E2=80=9Ctriple-a=E2=80=9D) model. </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">When I <a href=3D"https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3=
+f8h8r5g222tl/48hvhehroppnd2sx/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dD0xN=
+TJzJnY9Y2JZNy1JU0o1dGM=3D" target=3D"_blank" rel=3D"noopener noreferrer" st=
+yle=3D"color:#0000ff" url-id=3D"1712658678"><strong>shared my discovery on =
+YouTube</strong></a>, it spread like wildfire. Now, a little over 18 months=
+ later, the AI Automation Agency model has solidified itself as the <strong=
+>#1 online business opportunity for 2025 and beyond.</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">And for good reason.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Thousands of others are seeing success like we've seen at Morningside AI=
+. In our 100,000-person community:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Over 9,000 people are making <strong>$1,000 - $10,000</strong> mont=
+hly</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>1,023 members have crossed <strong>$10,000+</strong> monthly</span>=
+</li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">(btw, this data is from the membership qs all who enter the community mu=
+st fill out)</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">These numbers prove what's possible by getting in <strong>early</strong>=
+ at the start of a technological revolution. And if you think you=E2=80=99v=
+e missed the boat, the data says otherwise:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">According to the Census Bureau, <strong>96.2%</strong> of U.S. companies=
+ haven't even started implementing AI yet.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>That leaves... $7.7 of the $8 trillion. Not too bad. </strong></=
+p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">A storm is coming - <em>all you need to do is grab a bucket and stand in=
+ the right spot.</em></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">To get started on your own AI Automation Agency journey today, you can a=
+ccess my free 6 month roadmap here: <a href=3D"https://click.convertkit-mai=
+l2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/wnh2hghwzkk32ru7/aHR0cHM6Ly9kb2NzLmd=
+vb2dsZS5jb20vZG9jdW1lbnQvZC8xa2lJY2VSd09ZLTdIWnpGRVlBTUNfVVBQZ2Uyc0RiVHVGdU=
+5kZ2lQMXc2OC9lZGl0P3RhYj10LjAjaGVhZGluZz1oLndmNWJrdGtlbG9wZQ=3D=3D" target=
+=3D"_blank" rel=3D"noopener noreferrer" style=3D"color:#0000ff" url-id=3D"1=
+712658679"><strong>[CLICK HERE]</strong></a>=E2=80=8B</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Are you ready to get <strong><em>your</em></strong> slice of the pie?</p=
+>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Talk soon, </p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Liam =F0=9F=92=AA</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">P.S. Two years ago, I was exactly where you are now. The blueprint I'm s=
+haring is everything I wish I had when I started. Don't waste it!!</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+<div class=3D"ck-section" style=3D"margin:0px auto 0px auto"><center><table=
+ cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;line=
+-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 a=
+uto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px"><div>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto"><tbody><tr><td style=3D"mso-table-lspace:0pt;mso-table-rspace:0p=
+t;vertical-align:top"><div style=3D"text-align:center;margin-top:16px;margi=
+n-bottom:16px">
+<a href=3D"https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222=
+tl/reh8hoh0833el0i2/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D" sty=
+le=3D"display:inline-block;padding-right:8px;border:none;text-decoration:no=
+ne" url-id=3D"1712658680"><img src=3D"https://functions-js.convertkit.com/i=
+cons?icon=3Dyoutube&amp;foreground=3D000&amp;background=3D44b1ff&amp;shape=
+=3Dicon-only&amp;v=3D3" alt=3D"youtube" width=3D"32" height=3D"32" style=3D=
+"display:block;border:0;height:auto;line-height:100%;outline:none;-webkit-t=
+ext-decoration:none;text-decoration:none;-ms-interpolation-mode:bicubic;max=
+-width:100%;border:0 none;width:32px;height:32px;display:inline-block"><!--=
+[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.convertkit=
+-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/08hwh9hd899k62ul/aHR0cHM6Ly94LmN=
+vbS9saWFtb3R0bGV5Xw=3D=3D" style=3D"display:inline-block;padding-right:8px;=
+border:none;text-decoration:none" url-id=3D"1712658681"><img src=3D"https:/=
+/functions-js.convertkit.com/icons?icon=3Dx-twitter&amp;foreground=3D000&am=
+p;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" alt=3D"x-twitter" wi=
+dth=3D"32" height=3D"32" style=3D"display:block;border:0;height:auto;line-h=
+eight:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;-=
+ms-interpolation-mode:bicubic;max-width:100%;border:0 none;width:32px;heigh=
+t:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a=
+ href=3D"https://click.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl=
+/8ghqhohl422x6quk/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D"=
+ style=3D"display:inline-block;padding-right:8px;border:none;text-decoratio=
+n:none" url-id=3D"1712658682"><img src=3D"https://functions-js.convertkit.c=
+om/icons?icon=3Dinstagram&amp;foreground=3D000&amp;background=3D44b1ff&amp;=
+shape=3Dicon-only&amp;v=3D3" alt=3D"instagram" width=3D"32" height=3D"32" s=
+tyle=3D"display:block;border:0;height:auto;line-height:100%;outline:none;-w=
+ebkit-text-decoration:none;text-decoration:none;-ms-interpolation-mode:bicu=
+bic;max-width:100%;border:0 none;width:32px;height:32px;display:inline-bloc=
+k"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.con=
+vertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl/vqh3hrhp5vvd9gcg/aHR0cHM6=
+Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv" style=3D"display:inline-block=
+;padding-right:8px;border:none;text-decoration:none" url-id=3D"1712658683">=
+<img src=3D"https://functions-js.convertkit.com/icons?icon=3Dlinkedin&amp;f=
+oreground=3D000&amp;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" al=
+t=3D"linkedin" width=3D"32" height=3D"32" style=3D"display:block;border:0;h=
+eight:auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-=
+decoration:none;-ms-interpolation-mode:bicubic;max-width:100%;border:0 none=
+;width:32px;height:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-=
+->=E2=80=8B</a>
+</div></td></tr></tbody></table>=E2=80=8B</div></div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table></center></div>
+<div class=3D"ck-section ck-hide-in-public-posts" style=3D"margin:0px auto =
+24px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;border-radius:0px;box-sizing:border-box;mso-padding-alt:0px 0p=
+x 0px 0px"><div class=3D"ck-inner-section ck-padding-left-none ck-padding-r=
+ight-none" style=3D"padding:0px 0px 0px 0px"><div style=3D"margin-left:auto=
+;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=E2=80=8B<a href=3D"https://preferences.convertkit-mai=
+l2.com/e5unk8pnl3a0up92wp3f8h8r5g222tl" target=3D"_blank" rel=3D"noopener n=
+oreferrer" style=3D"color:#000">Update your email preferences</a> or unsubs=
+cribe <a href=3D"https://unsubscribe.convertkit-mail2.com/e5unk8pnl3a0up92w=
+p3f8h8r5g222tl" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"colo=
+r:#000">here</a>=E2=80=8B</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=C2=A9 2025 Morningside Ventures LLC</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">1 Albert Street, Auckland, CBD 1010</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+</td></tr></tbody></table></div></td>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+</td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://open.convertkit-mail2.com/e5unk8pnl3a0up92wp3f8h8r5g222=
+tl" alt=3D"" style=3D"border:0 none;display:block;border:0;height:auto;line=
+-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none=
+;-ms-interpolation-mode:bicubic;max-width:100%">
+</body>
+</html>
+
+--3af2f106529ec9c1b49db9ebfd417868442a4bc4f6ed2b14f6141cdbd042--

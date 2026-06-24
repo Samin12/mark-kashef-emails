@@ -1,0 +1,739 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:a0f:b0:2ed:89a0:eadd with SMTP id t15csp555363gel;
+        Thu, 27 Nov 2025 22:05:01 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IF878tvG2UVVYlN7CZ75cCTrGEypf9O+R3iIUoNNm9+Ofj19VUKphxL8Ox0qa3kBfPnhqyD
+X-Received: by 2002:a17:903:1904:b0:262:f975:fcba with SMTP id d9443c01a7336-29b6bf0ffb2mr269652815ad.9.1764309901169;
+        Thu, 27 Nov 2025 22:05:01 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1764309901; cv=none;
+        d=google.com; s=arc-20240605;
+        b=V0PdLHE9bNcva9Yk0asqNe0kPmcQDsYrz90VqafYfKanq7wVLEcwe2uElYaPQMQB+0
+         6IMcGfYGaYBstjS0M1BI2zbrjnd59BrB+OWiBE12jGzSspn8xlrvWuH+cRixkIGslcFM
+         ZSrz1tzyHytHW9TisSB2wQMrSaOdSDb0tkhgh88LUPtsKhvDO18DyqCFus0bBgrEwxqH
+         FlwFG71XAdl5Srh407m3peQqhLWfbk8D4aXIFGEv1EirgMEtA1fx32jqofSFhYxsPVsq
+         j10PmZ8aTTp7yHQ4MQYg1mUXg1SaXtAUS6O2kJiTs5KwsqYBqPqvTG8ZadkGLoVLlNpx
+         mfTQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:list-unsubscribe-post:list-unsubscribe:subject:message-id
+         :mime-version:from:date:dkim-signature;
+        bh=ELIwOdjyUc9W0zkbEAtCoFdIUqHJb59rvGvBHm7Z/Sk=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=ZQRKk/u24a//2uPuQ1oyDIgpQFoFH/c3g1fcCyjQaHXno6lDvCjP9za+aKAR3Pcrgi
+         DPHFeqnUVUCb9HKTEpJcdBiDPTxkNbeJiyMYyhHIc4biekq8RdR0eAckArAJkJQXeHFr
+         zkpoKGR9OM0ztz3Quvs+IqgQFimfn0PlsACSwC/PvLMCszZdUoq0UVS2nsGCshAEHxUw
+         yOzjntUxXDZjRssR/GZwh3A5tYzkT0eS2Yp11g6DHFGwrHR6nmkHnp+UiEbl1aBgq+mn
+         VBnqfqHeb8cpCicMYLeGQZeW1WH5Fk46qXlFYwxeSmk3HjwGfLnrPQzkR44YTfPwCyTA
+         PB3g==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=Z2EgBd6l;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.28.80 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+Return-Path: <bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com>
+Received: from o15.sg.m.dripemail2.com (o15.sg.m.dripemail2.com. [168.245.28.80])
+        by mx.google.com with ESMTPS id d9443c01a7336-29bce441a48si16707415ad.119.2025.11.27.22.05.00
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 27 Nov 2025 22:05:01 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.28.80 as permitted sender) client-ip=168.245.28.80;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b=Z2EgBd6l;
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.28.80 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=earlyaidopterscommunity.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=s1; bh=ELIwOdjyUc9W0zkbEAtCoFdIUqHJb59rvGvBHm7Z/Sk=;
+	b=Z2EgBd6l8sIVOI2yGaDlEPBJlBs2GTjZO6sN2Hwm1A64BerPL7W6lLsj2CgrQ3oW6Xf4
+	uQtb9moPLLHSY5+nKvEOGqx3rJGOYIHS2a5H6EkhaJz6qG4dvNm7yyE0qGWKDc6Afp0Htx
+	e4PuYJtiDFddd7iS21xRg/wJfYRvyjPvLElbYB5MZQjcyGM5WarXd2YfHJV8b6NMprp36s
+	Gh2nw/7+lce5COSiojM49I07QsKTZZDhXTa7fqWfxQuw9TNjJ+tlmOteTIkjG6RIMU+in+
+	AGDbXPPcQKfuRfaq1rZRIauZrVEVxq1aBNGSZvTwdmdlLTYdxYx7iIZgJKOFmKVA==
+Received: by recvd-57f7747776-rrd4x with SMTP id recvd-57f7747776-rrd4x-1-69293B8B-50
+	2025-11-28 06:04:59.633354828 +0000 UTC m=+15255062.106867985
+Received: from NTQ0OTM2MzI (unknown)
+	by geopod-ismtpd-canary-0 (SG)
+	with HTTP
+	id fisq3VyMTkSwc2eIJR9fXg
+	Fri, 28 Nov 2025 06:04:59.576 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=89f4b1d23eb90266b9171e9614be4f85e151c66dbb726aedb48ad5506875
+Date: Fri, 28 Nov 2025 06:01:30 +0000 (UTC)
+From: Mark Kashef <Mark@earlyaidopterscommunity.com>
+Mime-Version: 1.0
+Message-ID: <fisq3VyMTkSwc2eIJR9fXg@geopod-ismtpd-canary-0>
+Subject: Doors are open
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3Aunsubscribe=40unsubscribe=2Edripemail3=2Ecom=3Fsubject=3DeyJhbGc?=
+ =?us-ascii?Q?iOiJIUzI1NiJ9=2EeyJhdWQiOiJtYWlsdG9fdW5zd?=
+ =?us-ascii?Q?WJzY3JpYmVfbGFtYmRhIiwiaXNzIjoibW9ub2xp?=
+ =?us-ascii?Q?dGgiLCJzdWIiOiJsaXN0X3Vuc3Vic2NyaWJlIiw?=
+ =?us-ascii?Q?iaWF0IjoxNzY0MzA5NjkwLCJuYmYiOjE3NjQzMD?=
+ =?us-ascii?Q?k2OTAsImFjY291bnRfcHVibGljX2lkIjoyNTkwO?=
+ =?us-ascii?Q?Dg0LCJzdWJzY3JpYmVyX3Rva2VuIjoiaW4yeHQx?=
+ =?us-ascii?Q?MXY2OWZ6ZnhwZjZodzciLCJkZWxpdmVyeV90b2t?=
+ =?us-ascii?Q?lbiI6Inowbm0wd3NwNXltb285cW52NjFnIn0=2EO9?=
+ =?us-ascii?Q?FnSYAEbP8TTiSPrLFqkV9kKiLnYTUwO0kX2EmEq?=
+ =?us-ascii?Q?9A=3E=2C=3Chttps=3A=2F=2Funsubscribe=2Edripemail3=2Ecom?=
+ =?us-ascii?Q?=3Fsubject=3DeyJhbGciOiJIUzI1NiJ9=2EeyJhdWQiO?=
+ =?us-ascii?Q?iJtYWlsdG9fdW5zdWJzY3JpYmVfbGFtYmRhIiwi?=
+ =?us-ascii?Q?aXNzIjoibW9ub2xpdGgiLCJzdWIiOiJsaXN0X3V?=
+ =?us-ascii?Q?uc3Vic2NyaWJlIiwiaWF0IjoxNzY0MzA5NjkwLC?=
+ =?us-ascii?Q?JuYmYiOjE3NjQzMDk2OTAsImFjY291bnRfcHVib?=
+ =?us-ascii?Q?GljX2lkIjoyNTkwODg0LCJzdWJzY3JpYmVyX3Rv?=
+ =?us-ascii?Q?a2VuIjoiaW4yeHQxMXY2OWZ6ZnhwZjZodzciLCJ?=
+ =?us-ascii?Q?kZWxpdmVyeV90b2tlbiI6Inowbm0wd3NwNXltb2?=
+ =?us-ascii?Q?85cW52NjFnIn0=2EO9FnSYAEbP8TTiSPrLFqkV9kK?=
+ =?us-ascii?Q?iLnYTUwO0kX2EmEq9A=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Drip-SendingAccount: 2590884
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E6eBaPdxcfApVZPcAjiWHCtYY32+8GNb65B8Fs8nHquErO6NVFDA5xwBFC?=
+ =?us-ascii?Q?7s80Exk26gGvOHWkqW0TokIdneEAoyGTS=2Fa70fT?=
+ =?us-ascii?Q?eSbh=2Fr22T3T+yYvnwGo1S0XKYsgGEh35PiF8cdM?=
+ =?us-ascii?Q?Diwy6V44mZZ0Neo+J+0qVK5Tkc+WhZAS=2FpACHIB?=
+ =?us-ascii?Q?U7=2Fh+VBAxSyPDXcc8Q2Az7B5j7PHID2tUJhHZfX?=
+ =?us-ascii?Q?qDdDo2JpCL6Xh3kCaMa0WvbO7tj6736RS0AyCKo?= =?us-ascii?Q?lJ6b?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCAf2TSkkcsbWsXt?=
+ =?us-ascii?Q?+6pnbIhLKjo01NLcsC9mAsu49gp18pvticXUWU6?=
+ =?us-ascii?Q?VndfluKXUHhOZz4+eQTyYCtXrO2xPwmcuzWQq1a?=
+ =?us-ascii?Q?ld0Xwj3n7UvFHjXxqD2SMgLTda5cr2XdUjm2KYW?=
+ =?us-ascii?Q?2qmzcKTuSalXE2BKW1y3tcahQkzokQGZ69yW5rE?=
+ =?us-ascii?Q?7NgLqA8uUlyfyVBadHKFL+f8ucP23UwGAykuRco?=
+ =?us-ascii?Q?X+VpOv+hGOcGJoEu3NfOvpADJVs2lLJRdMPaxYe?=
+ =?us-ascii?Q?RbZMURL0ass5MjFdqp8EaX0B1WPWKKsvjC7ue8l?=
+ =?us-ascii?Q?5k8cat9Jm3SU05A3nIYTiTgLsojKlfZRQ1XINwh?=
+ =?us-ascii?Q?VPFbskb+OhdNgUBTfNLCv22ezmYjm+ZuqW+rSTC?=
+ =?us-ascii?Q?pWVz=2FcOnHZoAgplL5BqEaRUTSX=2F4ee8cXQXYO=2F6?=
+ =?us-ascii?Q?6kqEeAtadvMxpQ9TLc11CV95Vr1L4=2Fnzs7aM=2FWE?=
+ =?us-ascii?Q?QCNqb3zXSib+aCHT7h7ietuYVCYMT2bTpvjftRu?=
+ =?us-ascii?Q?4wF0CDl=2FGR9Tb1dLN0rskA97uHHeg6PZOjn+IWq?=
+ =?us-ascii?Q?Be6r5XxTg0ucGDq6hXmxccrrlT1w26vTU5GwhiM?=
+ =?us-ascii?Q?EC9+osru=2FyaRvkmCUvINxTRPHBoKVAfy+=2FTbaNY?=
+ =?us-ascii?Q?3H7HNMUZJ=2FJOt=2FfjudONCC=2FbLy5CfEb+sEAcMys?=
+ =?us-ascii?Q?yLBsKjm8TAcT62=2FHMI8EiJyA=2FSKqsKecLp05twD?=
+ =?us-ascii?Q?gbC2zg=3D=3D?=
+To: samin@aianswer.us
+X-Entity-ID: u001.1+i5zutebWrt+J7XS/YReg==
+
+--89f4b1d23eb90266b9171e9614be4f85e151c66dbb726aedb48ad5506875
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=us-ascii
+Mime-Version: 1.0
+
+Hey there,
+
+Remember those three courses I mentioned?
+
+Here's how to get them:
+
+Join Early AI-Dopters annual for $350=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk5LCJuYmYi=
+OjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MG5tMHd=
+zcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZW5kX2F0Ij=
+oxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.EAgqVrAPonI=
+Dfyev9VWWM-kEmYgmC-VYD9e1X5DazDw )
+
+They're included. All three. Complete and ready to use right now.
+
+Go here and get your annual membership for just $350.=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk5LCJuYmYi=
+OjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MG5tMHd=
+zcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZW5kX2F0Ij=
+oxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.EAgqVrAPonI=
+Dfyev9VWWM-kEmYgmC-VYD9e1X5DazDw )
+
+That's insanely inexpensive...especially considering:
+
+* Regular price is $708.00 per year. So you're saving $358.
+* The three courses alone are worth $1,600+ (and they're not
+available anywhere else for ANY price).
+* You're also getting two exclusive bonuses that aren't available
+to monthly members.
+
+Aside from the price, here's why else you should do this:
+
+A. THE COURSES.
+
+You're getting three complete courses I spent months building:
+
+* AI Consulting Playbook - How to sell, price, package, and close
+AI deals. Based on my 1,600+ consultations and $850,000+ in
+client work. Including that $50K chatbot system I sold earlier
+this year.
+* Claude Creations Course - Build and deploy AI solutions without
+needing to be a machine learning PhD.
+* Machine Learning Mini Course - The ML fundamentals 90% of AI
+creators can't teach because they don't have the background. I
+have a Master's in AI and 500+ delivered projects. This gives you
+knowledge that sets you apart.
+
+These aren't theory courses. They're battle-tested strategies
+from real client work.
+
+B. THE COMMUNITY.
+
+You're also getting full access to everything in Early
+AI-Dopters: ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZ=
+XRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5=
+ODk5LCJuYmYiOjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQ=
+iOiJ6MG5tMHdzcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLC=
+JzZW5kX2F0IjoxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlI=
+joiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczov=
+L3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0=
+.EAgqVrAPonIDfyev9VWWM-kEmYgmC-VYD9e1X5DazDw )
+
+* Daily live coaching sessions (Tuesday builders meeting,
+Wednesday money-making AMA, Wednesday vibe coding, Thursday
+coffee hangout, Friday voice agents, Friday n8n coaching,
+Saturday my personal AMA)
+* Ready-to-sell AI solutions you can deploy for clients
+immediately
+* AI Expert Network (priority access for annual members =3D quality
+client leads)
+* Hackathons with $1,500+ in cash prizes
+* $1,000+ in AI software savings (community has saved $3M+ so
+far)
+* 3,500+ AI enquiry database, automation templates, all my
+YouTube resources, personalized Loom responses
+* 700+ active members who actually help each other (not another
+lurker community)
+
+C. THE BONUSES.
+
+You're getting two exclusive bonuses that monthly members don't
+get:
+
+* Mastermind Session - "From Private Jets to Walking Away: A
+Million Dollar Story" (December 2025). This alone is easily worth
+$500+.
+* Priority Access to AI Expert Network. Annual members get first
+access to quality leads looking to hire AI experts.
+
+D. YOU CAN MAKE MONEY ON YOUR MEMBERSHIP.
+
+Through hackathons, software savings, client leads, and
+ready-to-sell solutions, members are covering their annual cost
+and then some.
+
+Here's the deal:
+
+Total Value: $8,600+
+Black Friday Price: $350
+What You Save: $358.00 (plus everything else you're getting)
+
+This is the lowest price I've ever offered since the community
+launched.
+
+If you're not a member yet, this is your one-time opportunity to
+lock in this rate.
+
+Go here and get your annual membership now.=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk5LCJuYmYi=
+OjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MG5tMHd=
+zcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZW5kX2F0Ij=
+oxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hd=
+GlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL3d3dy5za29v=
+bC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3In0.EAgqVrAPonI=
+Dfyev9VWWM-kEmYgmC-VYD9e1X5DazDw )
+
+Talk soon,
+Mark
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want o=
+ut of the
+loop? https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiL=
+CJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk5LCJu=
+YmYiOjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MG5=
+tMHdzcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZW5kX2=
+F0IjoxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoiQXV0b=
+21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL3d3dy5n=
+ZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_ZD16MG5=
+tMHdzcDV5bW9vOXFudjYxZyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ4cGY2aH=
+c3In0._icv-P-Q3gAAN0Zb9FH8MyCD2eHw1ejfKuCVYutnAuU.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+--89f4b1d23eb90266b9171e9614be4f85e151c66dbb726aedb48ad5506875
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=iso-8859-1
+Mime-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+
+<style>img {
+max-width: 100%; margin-bottom: 14px;
+}
+body {
+background-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-ad=
+just: none; width: 100% !important; height: 100%; line-height: 1.6;
+}
+.ExternalClass {
+width: 100%;
+}
+.ExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+a:visited {
+color: purple !important;
+}
+a:hover {
+color: #e2911a !important;
+}
+a:active {
+color: #0d3d62 !important;
+}
+.cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+</style></head>
+<body style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.6; ba=
+ckground-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: none; width: 100% !important; height: 100%;' bgcolor=3D"#ffffff">
+<!--[if mso 16]>
+    <style type=3D"text/css">
+        a{
+            text-decoration:none !important;
+        }
+    </style>
+<![endif]-->
+
+<table class=3D"body-wrap" style=3D'font-family: "Helvetica Neue", "Helveti=
+ca", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px;=
+ line-height: 1.5; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background=
+-color: #ffffff; width: 100%;' bgcolor=3D"#ffffff">
+  <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+    <td class=3D"container" style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; vertical-align: top; display: block !important; max-wid=
+th: 600px !important; overflow: visible; clear: both !important; margin: 0;=
+' valign=3D"top">
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table class=3D"main" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"main-content" style=3D"font-family: 'Helvetica Neu=
+e', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5; vertical-align: top; color: #222222; padding: 25px;" =
+valign=3D"top">
+              Hey there,<br style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica=
+", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; l=
+ine-height: 1.5;'>Remember those three courses I mentioned?<br style=3D'fon=
+t-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-=
+sizing: border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-f=
+amily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-siz=
+ing: border-box; font-size: 14px; line-height: 1.5;'>Here's how to get them=
+:<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial,=
+ sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><b=
+r style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sa=
+ns-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><a hr=
+ef=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiL=
+CJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk5LCJu=
+YmYiOjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MG5=
+tMHdzcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZW5kX2=
+F0IjoxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoiQXV0b=
+21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL3d3dy5z=
+a29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3V=
+yY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Eb29ycythcmUrb3BlbiJ9.H=
+7IgnFe8euBF95FZ6L2-y0MVmvgwxuEI1IQXZtUJIzU" target=3D"_blank" style=3D'font=
+-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-s=
+izing: border-box; font-size: 14px; line-height: 1.5; color: #4477bd; text-=
+decoration: underline;'><strong style=3D'font-family: "Helvetica Neue", "He=
+lvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; font-weight: bold;'>Join Early AI-Dopters annual fo=
+r $350</strong></a><br style=3D'font-family: "Helvetica Neue", "Helvetica",=
+ Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; lin=
+e-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", He=
+lvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-h=
+eight: 1.5;'>They're included. All three. Complete and ready to use right n=
+ow.<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>=
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><a =
+href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXI=
+iLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk5LC=
+JuYmYiOjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6M=
+G5tMHdzcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZW5k=
+X2F0IjoxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoiQXV=
+0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL3d3dy=
+5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb=
+3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1Eb29ycythcmUrb3BlbiJ9=
+.H7IgnFe8euBF95FZ6L2-y0MVmvgwxuEI1IQXZtUJIzU" target=3D"_blank" style=3D'fo=
+nt-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box=
+-sizing: border-box; font-size: 14px; line-height: 1.5; color: #4477bd; tex=
+t-decoration: underline;'><strong style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5; font-weight: bold;'>Go here and get your annual m=
+embership for just $350.</strong></a><br style=3D'font-family: "Helvetica N=
+eue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; fo=
+nt-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue=
+", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-=
+size: 14px; line-height: 1.5;'>That's insanely inexpensive...especially con=
+sidering:<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica=
+, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: =
+1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, A=
+rial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5=
+;'><ol style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; m=
+argin-bottom: 14px; font-weight: normal; margin-left: 20px; margin-right: 0=
+; padding-left: 0; padding-right: 0; list-style-type: decimal;'><li style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5; margin-left: =
+0; margin-right: 0; padding-left: 0; padding-right: 0; list-style-type: dec=
+imal;'>Regular price is $708.00 per year. So you're saving $358.</li><li st=
+yle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-s=
+erif; box-sizing: border-box; font-size: 14px; line-height: 1.5; margin-lef=
+t: 0; margin-right: 0; padding-left: 0; padding-right: 0; list-style-type: =
+decimal;'>The three courses alone are worth $1,600+ (and they're not availa=
+ble anywhere else for ANY price).</li><li style=3D'font-family: "Helvetica =
+Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; f=
+ont-size: 14px; line-height: 1.5; margin-left: 0; margin-right: 0; padding-=
+left: 0; padding-right: 0; list-style-type: decimal;'>You're also getting t=
+wo exclusive bonuses that aren't available to monthly members.</li></ol><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Aside =
+from the price, here's why else you should do this:<br style=3D'font-family=
+: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: =
+border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "=
+Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bor=
+der-box; font-size: 14px; line-height: 1.5;'><strong style=3D'font-family: =
+"Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bo=
+rder-box; font-size: 14px; line-height: 1.5; font-weight: bold;'>A. THE COU=
+RSES.<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Ar=
+ial, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;=
+'></strong><br style=3D'font-family: "Helvetica Neue", "Helvetica", Helveti=
+ca, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height=
+: 1.5;'>You're getting three complete courses I spent months building:<br s=
+tyle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-=
+serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br styl=
+e=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-ser=
+if; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><ul style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5; margin-bottom=
+: 14px; font-weight: normal; margin-left: 20px; margin-right: 0; padding-le=
+ft: 0; padding-right: 0;'><li style=3D'font-family: "Helvetica Neue", "Helv=
+etica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5; margin-left: 0; margin-right: 0; padding-left: 0; pad=
+ding-right: 0;'><strong style=3D'font-family: "Helvetica Neue", "Helvetica"=
+, Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; li=
+ne-height: 1.5; font-weight: bold;'>AI Consulting Playbook=A0</strong>- How=
+ to sell, price, package, and close AI deals. Based on my 1,600+ consultati=
+ons and $850,000+ in client work. Including that $50K chatbot system I sold=
+ earlier this year.</li><li style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; margin-left: 0; margin-right: 0; padding-left: 0; paddi=
+ng-right: 0;'><strong style=3D'font-family: "Helvetica Neue", "Helvetica", =
+Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line=
+-height: 1.5; font-weight: bold;'>Claude Creations Course</strong> - Build =
+and deploy AI solutions without needing to be a machine learning PhD.</li><=
+li style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, s=
+ans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; margi=
+n-left: 0; margin-right: 0; padding-left: 0; padding-right: 0;'><strong sty=
+le=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-se=
+rif; box-sizing: border-box; font-size: 14px; line-height: 1.5; font-weight=
+: bold;'>Machine Learning Mini Course=A0</strong>- The ML fundamentals 90% =
+of AI creators can't teach because they don't have the background. I have a=
+ Master's in AI and 500+ delivered projects. This gives you knowledge that =
+sets you apart.</li></ul><br style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5;'>These aren't theory courses. They're battle-tested st=
+rategies from real client work.<br style=3D'font-family: "Helvetica Neue", =
+"Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-siz=
+e: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "He=
+lvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5;'><strong style=3D'font-family: "Helvetica Neue", "H=
+elvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size:=
+ 14px; line-height: 1.5; font-weight: bold;'>B. THE COMMUNITY.</strong><br =
+style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans=
+-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br sty=
+le=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-se=
+rif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>You're als=
+o getting full access to=A0<a href=3D"https://t.dripemail2.com/c/eyJhbGciOi=
+JIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9s=
+aW5rIiwiaWF0IjoxNzY0MzA5ODk5LCJuYmYiOjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTk=
+wODg0IiwiZGVsaXZlcnlfaWQiOiJ6MG5tMHdzcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubT=
+B3c3A1eW1vbzlxbnY2MWciLCJzZW5kX2F0IjoxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2M=
+zgsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYx=
+OTEzLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcnM_X19zPWluMnh=
+0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW=
+1wYWlnbj1Eb29ycythcmUrb3BlbiJ9.H7IgnFe8euBF95FZ6L2-y0MVmvgwxuEI1IQXZtUJIzU"=
+ target=3D"_blank" style=3D'font-family: "Helvetica Neue", "Helvetica", Hel=
+vetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-he=
+ight: 1.5; color: #4477bd; text-decoration: underline;'><strong style=3D'fo=
+nt-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box=
+-sizing: border-box; font-size: 14px; line-height: 1.5; font-weight: bold;'=
+>everything in Early AI-Dopters:</strong></a><br style=3D'font-family: "Hel=
+vetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border=
+-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvet=
+ica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-bo=
+x; font-size: 14px; line-height: 1.5;'><ul style=3D'font-family: "Helvetica=
+ Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; =
+font-size: 14px; line-height: 1.5; margin-bottom: 14px; font-weight: normal=
+; margin-left: 20px; margin-right: 0; padding-left: 0; padding-right: 0;'><=
+li style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, s=
+ans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; margi=
+n-left: 0; margin-right: 0; padding-left: 0; padding-right: 0;'>Daily live =
+coaching sessions (Tuesday builders meeting, Wednesday money-making AMA, We=
+dnesday vibe coding, Thursday coffee hangout, Friday voice agents, Friday n=
+8n coaching, Saturday my personal AMA)</li><li style=3D'font-family: "Helve=
+tica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-b=
+ox; font-size: 14px; line-height: 1.5; margin-left: 0; margin-right: 0; pad=
+ding-left: 0; padding-right: 0;'>Ready-to-sell AI solutions you can deploy =
+for clients immediately</li><li style=3D'font-family: "Helvetica Neue", "He=
+lvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; margin-left: 0; margin-right: 0; padding-left: 0; p=
+adding-right: 0;'>AI Expert Network (priority access for annual members =3D=
+ quality client leads)</li><li style=3D'font-family: "Helvetica Neue", "Hel=
+vetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 1=
+4px; line-height: 1.5; margin-left: 0; margin-right: 0; padding-left: 0; pa=
+dding-right: 0;'>Hackathons with $1,500+ in cash prizes</li><li style=3D'fo=
+nt-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box=
+-sizing: border-box; font-size: 14px; line-height: 1.5; margin-left: 0; mar=
+gin-right: 0; padding-left: 0; padding-right: 0;'>$1,000+ in AI software sa=
+vings (community has saved $3M+ so far)</li><li style=3D'font-family: "Helv=
+etica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-=
+box; font-size: 14px; line-height: 1.5; margin-left: 0; margin-right: 0; pa=
+dding-left: 0; padding-right: 0;'>3,500+ AI enquiry database, automation te=
+mplates, all my YouTube resources, personalized Loom responses</li><li styl=
+e=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-ser=
+if; box-sizing: border-box; font-size: 14px; line-height: 1.5; margin-left:=
+ 0; margin-right: 0; padding-left: 0; padding-right: 0;'>700+ active member=
+s who actually help each other (not another lurker community)</li></ul><br =
+style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans=
+-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><strong=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; font-we=
+ight: bold;'>C. THE BONUSES.<br style=3D'font-family: "Helvetica Neue", "He=
+lvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5;'></strong><br style=3D'font-family: "Helvetica Neue=
+", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-=
+size: 14px; line-height: 1.5;'>You're getting two exclusive bonuses that mo=
+nthly members don't get:<br style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica=
+", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; l=
+ine-height: 1.5;'><ol style=3D'font-family: "Helvetica Neue", "Helvetica", =
+Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line=
+-height: 1.5; margin-bottom: 14px; font-weight: normal; margin-left: 20px; =
+margin-right: 0; padding-left: 0; padding-right: 0; list-style-type: decima=
+l;'><li style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Ari=
+al, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; =
+margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; list-st=
+yle-type: decimal;'><strong style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; font-weight: bold;'>Mastermind Session=A0</strong>- "Fr=
+om Private Jets to Walking Away: A Million Dollar Story" (December 2025). T=
+his alone is easily worth $500+.</li><li style=3D'font-family: "Helvetica N=
+eue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; fo=
+nt-size: 14px; line-height: 1.5; margin-left: 0; margin-right: 0; padding-l=
+eft: 0; padding-right: 0; list-style-type: decimal;'><strong style=3D'font-=
+family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-si=
+zing: border-box; font-size: 14px; line-height: 1.5; font-weight: bold;'>Pr=
+iority Access to AI Expert Network</strong>. Annual members get first acces=
+s to quality leads looking to hire AI experts.</li></ol><br style=3D'font-f=
+amily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-siz=
+ing: border-box; font-size: 14px; line-height: 1.5;'><strong style=3D'font-=
+family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-si=
+zing: border-box; font-size: 14px; line-height: 1.5; font-weight: bold;'>D.=
+ YOU CAN MAKE MONEY ON YOUR MEMBERSHIP.</strong><br style=3D'font-family: "=
+Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bor=
+der-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Hel=
+vetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border=
+-box; font-size: 14px; line-height: 1.5;'>Through hackathons, software savi=
+ngs, client leads, and ready-to-sell solutions, members are covering their =
+annual cost and then some.<br style=3D'font-family: "Helvetica Neue", "Helv=
+etica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helveti=
+ca", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px;=
+ line-height: 1.5;'>Here's the deal:<br style=3D'font-family: "Helvetica Ne=
+ue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; fon=
+t-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5;'>Total Value: $8,600+<br style=3D'font-family:=
+ "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: b=
+order-box; font-size: 14px; line-height: 1.5;'>Black Friday Price: $350<br =
+style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans=
+-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>What Yo=
+u Save: $358.00 (plus everything else you're getting)<br style=3D'font-fami=
+ly: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing=
+: border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family:=
+ "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: b=
+order-box; font-size: 14px; line-height: 1.5;'>This is the lowest price I'v=
+e ever offered since the community launched.<br style=3D'font-family: "Helv=
+etica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-=
+box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>If you're not a member yet, this is y=
+our one-time opportunity to lock in this rate.<br style=3D'font-family: "He=
+lvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: borde=
+r-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helve=
+tica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-b=
+ox; font-size: 14px; line-height: 1.5;'><a href=3D"https://t.dripemail2.com=
+/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI=
+6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk5LCJuYmYiOjE3NjQzMDk4OTksImFjY291bn=
+RfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MG5tMHdzcDV5bW9vOXFudjYxZyIsInRva=
+2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZW5kX2F0IjoxNzY0MzA5NjkwLCJlbWFpbF9p=
+ZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmx=
+lX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL3d3dy5za29vbC5jb20vZWFybHlhaWRvcHRlcn=
+M_X19zPWluMnh0MTF2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtY=
+WlsJnV0bV9jYW1wYWlnbj1Eb29ycythcmUrb3BlbiJ9.H7IgnFe8euBF95FZ6L2-y0MVmvgwxuE=
+I1IQXZtUJIzU" target=3D"_blank" style=3D'font-family: "Helvetica Neue", "He=
+lvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; color: #4477bd; text-decoration: underline;'><stron=
+g style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sa=
+ns-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; font-w=
+eight: bold;'>Go here and get your annual membership now.</strong></a><br s=
+tyle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-=
+serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br styl=
+e=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-ser=
+if; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Talk soon,<=
+br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, s=
+ans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Mark=
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D'=
+font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; b=
+ox-sizing: border-box; font-size: 14px; line-height: 1.5; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"footer-content" style=3D"font-family: 'Helvetica N=
+eue', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; vertical-align: top; width: 100%; clear: both; colo=
+r: #777; border-top-width: 1px; border-top-color: #d0d0d0; border-top-style=
+: solid; padding: 25px;" valign=3D"top">
+              To make sure you keep getting these emails, please add Mark@e=
+arlyaidopterscommunity.com to your address book or allow list. Want out of =
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zY0MzA5ODk5LCJuYmYiOjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiJ6MG5tMHdzcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY=
+2MWciLCJzZW5kX2F0IjoxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV=
+90eXBlIjoiQXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJod=
+HRwczovL3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90=
+b3BpY3M_ZD16MG5tMHdzcDV5bW9vOXFudjYxZyZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF=
+2NjlmemZ4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYW=
+lnbj1Eb29ycythcmUrb3BlbiJ9.5KeQPwHjno7WPUt3ogiNApKrGyNjU3mTxlyfIu5rACA" sty=
+le=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-se=
+rif; box-sizing: border-box; font-size: 14px; line-height: 1.5; color: #447=
+7bd; text-decoration: underline;'>Unsubscribe</a>.
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+    </td>
+  </tr>
+</table>
+<a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRv=
+dXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzY0MzA5ODk=
+5LCJuYmYiOjE3NjQzMDk4OTksImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOi=
+J6MG5tMHdzcDV5bW9vOXFudjYxZyIsInRva2VuIjoiejBubTB3c3A1eW1vbzlxbnY2MWciLCJzZ=
+W5kX2F0IjoxNzY0MzA5NjkwLCJlbWFpbF9pZCI6MTEyNTI2MzgsImVtYWlsYWJsZV90eXBlIjoi=
+QXV0b21hdGlvbkVtYWlsIiwiZW1haWxhYmxlX2lkIjo0MzYxOTEzLCJ1cmwiOiJodHRwczovL2d=
+ldGRyaXAuY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.D5leBkaO5CicdqTAWYjDnI-=
+YRxnqvGulUNf9eoRBut8" style=3D'display: none; font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5; color: #4477bd; text-decoration: underline;' a=
+ria-hidden=3D"true">Click Me</a><img src=3D"https://u54493632.ct.sendgrid.n=
+et/wf/open?upn=3Du001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa=
+5eZyvu-2Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaW=
+atveh0BrNKDYWEzKtv9IQUDHeiJgsMMAke7EsrMm2L-2FHBtFcWX-2BiIs5SW5HKp6WP7aW7qMu=
+AedThqXSm2k853CqyTwBQOAoln5x-2BFfcYUnZdTLz4nnQEFVc1p7HCMrf425Adgc-2BGcnJbRH=
+TbGHi-2BKbtyKARgJiKdDFtwuHqVTLn6mKRlws-2BLJDBM6bJhrBC5nA4Nf-2BOuymK8NEb-2BY=
+RR7-2BraZ-2FqZ5VvK8m-2Bv8bBbMQvhY6Zw-2BzTqhF2I-2BMQUmwbF0j6tMLD5cPqaPKiABAh=
+vrKL-2BmDPHmO2aw6QbnSk4pUErjLxwqOSN6p4nFcRyd15ett63if4G4XLuKjkquNyOyazY-2Fl=
+uNX6v3BOHNEOI0o4HvIv8Pwug63wRYB4NjX4qYtIfCEYS5SmCs-2BVwzLizf1AfVByr6-2FPAc-=
+2Fv1cEhBdUuv6sW9ICrkkl3eNU6cRWWkMJg98fZwhlIZWPe3bGeEtaxpTVy9MGB1PblcKRuW29N=
+-2FZ85E9wRls4IIQXs9IEsRzuHENcBQIknNnjEVeozDL72L60EIlAd5vTGoZkhwxuFs0rwEYj2R=
+qe35E4BxMXiKA2WqPpYmGOU0E1p94QGtHqEmEiWBHx-2FrR62ajj34y8Md5a0i67bSW-2B0VhcH=
+uxxGSoTt3FWcVFI6IK0s52Z6WvF6xM5jrzid3tbqPiffJDJpFjglTpQdZ0c5ut03JY8iPybYZm5=
+ygT1PP-2Fdmm7ACuA0DwNBWToECIeibDqPSPIi1I-2B7cpSdiiLynS3GaYDzRfm34I6LTpq9-2B=
+O" alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !impo=
+rtant;width:1px !important;border-width:0 !important;margin-top:0 !importan=
+t;margin-bottom:0 !important;margin-right:0 !important;margin-left:0 !impor=
+tant;padding-top:0 !important;padding-bottom:0 !important;padding-right:0 !=
+important;padding-left:0 !important;"/></body>
+</html>
+
+--89f4b1d23eb90266b9171e9614be4f85e151c66dbb726aedb48ad5506875--

@@ -1,0 +1,409 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:154f:b0:2fe:1049:c598 with SMTP id cy15csp1180936geb;
+        Thu, 19 Mar 2026 11:01:42 -0700 (PDT)
+X-Received: by 2002:a05:620a:2547:b0:8cd:6175:9b17 with SMTP id af79cd13be357-8cfc7b6702amr33480385a.3.1773943302502;
+        Thu, 19 Mar 2026 11:01:42 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1773943302; cv=none;
+        d=google.com; s=arc-20240605;
+        b=IgNedObHuZAdCyBiiLYv/UJs17wBEAICjL//ue6jCpZb6I8QQwZydLjt9i5eym26j1
+         lzhbc5goIYMfQBK7kPai0iZSr2dlRRAPXjx73X5xJx8JfX7T3oCllvmplDFebgTq3M7F
+         TBeLKBKRyDknvHarBpn17bwvaSvQYkN6cmN/Qm945H2e0waYzmVt6rmC3rI0aHgbgsQF
+         ZcVSLwmKHclCKxLjVVcTe9RgokVJL5rsHx2BnAX9qNt4pw8XmTKdfUOrLuiPbblJMUcT
+         gLMgdVe7R24O/x/Z56JvvXwwSMXi2z1uZO1+3aqYt82TTVJoV25uz1Y8GwxETuFtnJE4
+         phdA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=q0cRZSncnwEt+S+TWd7AahvDW4/1OUlYTde9QNCvmdE=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=avIgK7I4yFDBZ9wnOv6Vb2KtOYq32YvQ2RMugO3dPV+Oxo37NiRXF28ccuyuxdMSzA
+         FkQyqRGyYGU8vyz4RcrjGPhXDSQz4FSo8GHRvs/WCGVeBdQiukSbbzLkOtOPwy5FKvyQ
+         Z7L6Svlq4TZuQVs+8fV4rOsphviewRoKEABvV33bVIAZVbBd2rOgeV+RqqHc5QG9pgiJ
+         T6QuwFJWOq2HAHE3x7/c/0gAi6i86ch6mBXPG4q/aUUSSyMvyAve8LINYq1mlxwp8j9K
+         ZaMAvDmMRI8iIts5uisjXUg/V+Y2w46n9k4/1nNmAdFAwqaAgt8nHq0UYQ08/ArDM8uP
+         dXRw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=TlkEdht8;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.39.237 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o38.ck.n.convertkit.com (o38.ck.n.convertkit.com. [149.72.39.237])
+        by mx.google.com with ESMTPS id af79cd13be357-8cfad29124dsi932935985a.314.2026.03.19.11.01.42
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 19 Mar 2026 11:01:42 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.39.237 as permitted sender) client-ip=149.72.39.237;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=TlkEdht8;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.39.237 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; t=1773943301; bh=q0cRZSncnwEt+S+TWd7AahvDW4/1OUlYTde9QNCvmdE=;
+	b=TlkEdht8+8Tw91xDNSjaiJkhWt699OXyl4EySBZzVvB3LqvOovSNzQQsZDGa75iCG+4w
+	Z3kBM2wSQcMBW2BRoKLiQFoh6kHQJMccaW+Fo5CY4eBR8KlKLfDEU87GncrLrBzMdSX2/t
+	mioyZvzjfIrk/WcyYUuJ2/lwuki9esFqo=
+Received: by recvd-6b595bcf97-7zxkj with SMTP id recvd-6b595bcf97-7zxkj-1-69BC3A04-15D
+	2026-03-19 18:01:40.767796914 +0000 UTC m=+859577.631924507
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-24 (SG) with HTTP
+	id rk70xA52SeqvyvEbqkm_lQ
+	Thu, 19 Mar 2026 18:01:40.739 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=d0a0a3b084aebd7004fea8f51761a951c7780448d821bd0b4a8e2311a074
+Date: Thu, 19 Mar 2026 18:01:41 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <v8uq9o3qmdtrhv0mm9otghv08d6g2t9hp0kxr@kit-mail3.com>
+Subject: the NEW way to run an agency
+Feedback-ID: 21089529:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+v8uq9o3qmdtrhv0mm9otghv08d6g2t9hp0kxr@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Ekit-mail3=2Ecom=2Fv8uq9o3qmdtrhv0mm9?=
+ =?us-ascii?Q?otghv08d6g2t9hp0kxr=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCTkjS6mOVvaJ?=
+ =?us-ascii?Q?MuL1twYVYnh2vSS9RAuUBn7mhOcXN1YzDddaKCq?=
+ =?us-ascii?Q?6sE7HHdby+SiJcpRWQPCcWHytgrWriKg+IFClDp?=
+ =?us-ascii?Q?noOD1VLsVp7dgPIO9Ss8bOkkeu=2FfhRutxFMqBYF?=
+ =?us-ascii?Q?L2zaz+4zGi2V9pBhFTAJidRcPKiCilNbc8HaOFj?= =?us-ascii?Q?gbDa?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZF13uWUnthjscHJpWYaPLTqZuKhPR1CRV?=
+ =?us-ascii?Q?plBPjsIr88C7M5M9biihoaFt+tmObZfLf66BwPc?=
+ =?us-ascii?Q?K7DiYgicV8q1VI0XTuBZNHreHW0qnMxjfWesE5p?=
+ =?us-ascii?Q?u6oRV6xXjWzbIryvGdp8fcLzRE3QeF77aYdYdrT?=
+ =?us-ascii?Q?N22U1galm+lpK2DGiAYOpu7cEsl6akWFQeRjzYi?=
+ =?us-ascii?Q?1DOxIPZumxWGfnSgdfdCZUWCcvchWx=2FrUknobaQ?=
+ =?us-ascii?Q?AIIBTk4Cfl2hueaRVzpuoXe5CB1bnYM=2FwUMLsf7?=
+ =?us-ascii?Q?kZuttFjPZfuRvv3cLbSfD7uQPNZsBIXC9y=2FWxxi?=
+ =?us-ascii?Q?66t9YlT=2F4YvYTcL?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--d0a0a3b084aebd7004fea8f51761a951c7780448d821bd0b4a8e2311a074
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Writing my AI success story.
+Helping others write theirs.
+
+Hey Samin, Liam here.
+
+Last week, the Morningside AI team was in Sydney meeting with a
+few partners.
+
+And honestly, one thing surprised us.
+
+I already knew tools like Claude Code and utilising the AI
+operating systems I=E2=80=99ve spoken about were powerful.
+
+But I didn=E2=80=99t realise just how many of the best AI agencies are
+now using them as a core part of how they actually deliver client
+work.
+
+Not as a gimmick.
+
+Not as something =E2=80=9Ccool to test.=E2=80=9D
+
+As real infrastructure inside the business.
+
+The team spoke to one partner who currently has 18 live
+consulting engagements with no employees.
+
+It=E2=80=99s just him and his wife.
+
+That=E2=80=99s it.
+
+They=E2=80=99re going into medium to large businesses, identifying AI
+opportunities internally, and then using tools like Claude Code
+to run transcripts, pull out patterns, identify opportunities,
+and speed up the consulting process dramatically.
+
+That is where this is all heading.
+
+We=E2=80=99ve seen the exact same thing ourselves at Morningside AI.
+
+Our first consulting engagement took us around 8 weeks.
+
+Our most recent one took us 9 days.
+
+Same type of work.
+
+Completely different speed of execution.
+
+Why?
+
+Because the teams that are winning right now are not just selling
+AI.
+
+They are using AI deeply inside their own operations to become
+faster, leaner, and more effective.
+
+So, if you are running an AI agency right now, or honestly, any
+services business, you seriously need to be looking at how tools
+like Claude can improve your efficiency.
+
+Because the gap is opening up.
+
+There will be businesses that use these systems to move 5x
+faster.
+
+And there will be businesses that do nothing.
+
+The difference between the two over the next 12 months is going
+to be massive.
+
+If you haven=E2=80=99t already, I encourage you to check out my recent
+videos on YouTube discussing how we=E2=80=99re using Claude to build
+these automated systems inside our agency.
+
+Talk soon,
+
+Liam.
+
+=E2=80=8B
+=E2=80=8B
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.kit-mail3.com/v8uq9o3qmdtrhv0mm9otghv08d6g2t9h=
+p0kxr
+) | Update your profile (
+https://preferences.kit-mail3.com/v8uq9o3qmdtrhv0mm9otghv08d6g2t9hp0kxr
+) | 1 Albert Street, Auckland, CBD 1010
+--d0a0a3b084aebd7004fea8f51761a951c7780448d821bd0b4a8e2311a074
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#F3F2EB;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/6BYWU=
+DMifToxNtRuXiY14D/email" width=3D"197" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Writing </em><strong><em>my</em></strong><em> AI success st=
+ory. <br>Helping </em><strong><em>others</em></strong><em> write theirs.</e=
+m></figcaption></figure></td></tr></tbody></table></td></tr></tbody></table=
+></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#F3F2EB;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Hey Samin, Liam here. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Last week, the Morningside AI team was in Sydney meeting with a f=
+ew partners.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">And honestly, one thing surprised us.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I already knew tools like Claude Code and utilising the AI operat=
+ing systems I=E2=80=99ve spoken about were powerful.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">But I didn=E2=80=99t realise just how many of the best AI agencie=
+s are now using them as a core part of how they actually deliver client wor=
+k.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Not as a gimmick.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Not as something =E2=80=9Ccool to test.=E2=80=9D</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">As real infrastructure inside the business.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">The team spoke to one partner who currently has <strong>18 live c=
+onsulting engagements with no employees.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">It=E2=80=99s just him and his wife.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s it.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">They=E2=80=99re going into medium to large businesses, identifyin=
+g AI opportunities internally, and then using tools like Claude Code to run=
+ transcripts, pull out patterns, identify opportunities, and speed up the c=
+onsulting process dramatically.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That is where this is all heading.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">We=E2=80=99ve seen the exact same thing ourselves at Morningside =
+AI.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Our first consulting engagement <strong>took us around 8 weeks.</=
+strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Our most recent <strong>one took us 9 days.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Same type of work.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Completely different speed of execution.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Why?</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Because the teams that are winning right now are not just selling=
+ AI.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">They are using AI deeply inside their own operations to become fa=
+ster, leaner, and more effective.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">So, if you are running an AI agency right now, or honestly, any s=
+ervices business, you seriously need to be looking at how tools like Claude=
+ can improve your efficiency.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Because the gap is opening up.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">There will be businesses that use these systems to move 5x faster=
+.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">And there will be businesses that do nothing.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">The difference between the two over the next 12 months is going t=
+o be massive.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">If you haven=E2=80=99t already, I encourage you to check out my r=
+ecent videos on YouTube discussing how we=E2=80=99re using Claude to build =
+these automated systems inside our agency.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Talk soon,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Liam. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<br>=E2=80=8B</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.kit-mail3.com/v8uq9o3qmdtrhv0mm9otghv08d6g=
+2t9hp0kxr" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" =
+style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">Unsubscr=
+ibe</a> | <a href=3D"https://preferences.kit-mail3.com/v8uq9o3qmdtrhv0mm9ot=
+ghv08d6g2t9hp0kxr" target=3D"_blank" class=3D"ck-link" rel=3D"noopener nore=
+ferrer" style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">=
+Update your profile</a>  | 1 Albert Street, Auckland, CBD 1010</p></td></tr=
+></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.kit-mail3.com/v8uq9o3qmdtrhv0mm9otghv08d6=
+g2t9hp0kxr" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-=
+height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;=
+max-width:100%">
+</body>
+</html>
+
+--d0a0a3b084aebd7004fea8f51761a951c7780448d821bd0b4a8e2311a074--

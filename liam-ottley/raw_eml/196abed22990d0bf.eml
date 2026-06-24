@@ -1,0 +1,1218 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:b128:b0:266:99c3:ff7d with SMTP id br40csp815122geb;
+        Wed, 7 May 2025 11:06:07 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEV6va+T7Gse7dO3lohKnEAu/5RRBWDpsPeTqhODkGg+Nb608ny+nk6uBNYyT0bvznU5V9G
+X-Received: by 2002:a05:6a20:3d92:b0:1f5:8072:d7f3 with SMTP id adf61e73a8af0-2159b04ebd7mr260063637.30.1746641167345;
+        Wed, 07 May 2025 11:06:07 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1746641167; cv=none;
+        d=google.com; s=arc-20240605;
+        b=TlqYdwyirgH8iSl7SmEKmvYqKHIaqroBp1hD1J60Q5cRSxhD70JD/t4rP7nA2cLs/j
+         skPVaFnHnMo5b1Ai1Lde7T9YoVTtHGzdvDQPOaWOhV81aIbvewpWMIbWwPRO2X/o8xug
+         hcqx2vAP9yn015h0MhICvVCiKa5Q9Ymzwo0rOBMvnIHtPN3uhx6PkT1eL3ZxR4k+87uF
+         0FPRO4fm0fESQtwu/O6ae4CzaospqGEG3dYLRxOQM7n5jNo2diTnlQITeeUFj5GxhPvg
+         zm/z1Y9X7/8AftMRyxoynV4BsIJLa71vLoB0QdC7zi1fbJPA/bRNbmQ/OidXJhiRMTL4
+         BmAQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=xBumOB/4m+BtRHbqIUGgB/tMzCEmUTO5+ljzazgTGCQ=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=X0H/mHEfSmNYsG5KpVXK+RLWODt8oNJyPM9DvqXkoGCVEjSjnFSAlUax6c/sz53j9x
+         NS7H9UM47uEAFWTnBtbXuocg4OCu7Te0SSAQ6Z/+ysdaPnnOooBZO5p4whP7Kjvtzj2k
+         CFpqlhM4LbLc2nmwViNacbOpiK4zMy3BGq7h29tj3Mnb+QymlKZeSqgk8bQAZQmtFAHJ
+         8IvvwdlhGIBYFN5fjcfTqtPVgH6vio3WlFyVeruviT42vERNCqYCa774SEDe2YP7a0wW
+         c1q/g0mHuC2M367dCqY9KkdU4yuLZX+rtBRUlB27Igi4NWT0vDmYdfePjurFnowZiUwH
+         YrEA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=IUtsLZDo;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o46.ck.n.convertkit.com (o46.ck.n.convertkit.com. [149.72.61.159])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-b1fb3c44ee1si15185570a12.492.2025.05.07.11.06.06
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 07 May 2025 11:06:07 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) client-ip=149.72.61.159;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=IUtsLZDo;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:from:subject:to;
+	s=cka; bh=xBumOB/4m+BtRHbqIUGgB/tMzCEmUTO5+ljzazgTGCQ=;
+	b=IUtsLZDoUQT51ppEUtFeu7z3VcfNaDaiEId6znWM0jFeCz+UjPK9fft3d8oh8nighwZ5
+	swiKZkAnEu/eWBjHLzqzbIWVso+M2Cje/W56aGrCMDPZB+hyACQyb1z8FQha/lt3DfT772
+	BbqEfpABBpfqft7TptxTDOEpfBhMX0WQk=
+Received: by recvd-7f9d899867-kgcqz with SMTP id recvd-7f9d899867-kgcqz-1-681BA10E-36
+	2025-05-07 18:06:06.229864765 +0000 UTC m=+2491052.228221978
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-17 (SG) with HTTP
+	id WliBCNKdTVCi9PoaCFYqxg
+	Wed, 07 May 2025 18:06:06.155 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=eaac3f9e613b0d70e8a626ff11aaddcc60be3cffcc86da9093472bca1ec6
+Date: Wed, 07 May 2025 18:06:06 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <xmuwodpwl7t6hpdqxgqh5h27dkdllhn@convertkit-mail2.com>
+Subject: do THIS to make your first $1000 with ai
+Feedback-ID: 17536316:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+xmuwodpwl7t6hpdqxgqh5h27dkdllhn@convertkit-mail.com>,
+ <https://unsubscribe.kit.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@convertkit.com>
+X-Report-Spam: <abuse@convertkit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCewTyXHcIG3R?=
+ =?us-ascii?Q?1cr1iSONl5Cu95y4vCajF4JvcQEa4Os6eOTmtbY?=
+ =?us-ascii?Q?V5hEA4xirAOuG=2FoZv8uLYEr3GQLvUnJP3qZbwAE?=
+ =?us-ascii?Q?1m3+M4vnyLI1kSRRPqc=2FYxvtKzCFUL6BavXhi9c?=
+ =?us-ascii?Q?h00u3=2FedH3wNrZ7Bq31dDE=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZyzyTuWh1cFgyC3pNqjrKVajqRChgqb=2FQ?=
+ =?us-ascii?Q?LcWVULcN1YtV0gqZ1+yYO3d9vIXRty+f85iNrAd?=
+ =?us-ascii?Q?WTGLgVDRYa3gPo+3NK2oFmKMlR0uwtUKERkNBZu?=
+ =?us-ascii?Q?0MFAae=2FFma0wjnLHG0AQC4yRsUN6gWxGtT76BAU?=
+ =?us-ascii?Q?dPA0OOQeE1l1b8ZXRriX4ohrnJ7e6gWL5GY9Orm?=
+ =?us-ascii?Q?9iT85ukN7X9Q4+b4YKvbh1hjMBzjYsc0V1mk=2F=2Fj?=
+ =?us-ascii?Q?08lVlmcbKLreJqOdHQVV7b8biiymPyV8V8uy8fl?=
+ =?us-ascii?Q?COa3yT4q70fxlmtxtMBCnm6fRC6EcvzKnm9rX80?=
+ =?us-ascii?Q?w0Q9OrWyVtNFaGd?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--eaac3f9e613b0d70e8a626ff11aaddcc60be3cffcc86da9093472bca1ec6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+May 7th 2025
+
+Auckland, New Zealand
+
+=E2=80=8B
+Hey Samin - Liam here.
+
+One of the most common questions I get from my free SKOOL
+community members is:
+
+"Liam, how do I create my first AI service offer?" =E2=80=9CWhat should I
+sell? And how should I sell it?=E2=80=9D
+
+Your first offer is the hardest one you=E2=80=99ll create. And it=E2=80=99s
+because of your own mindset.
+
+You=E2=80=99ve been led to believe that you need:
+
+* Expert knowledge
+* Coding experience
+* Some secret sauce
+
+But the truth is, you need none of that.
+
+In this newsletter, I have one simple promise to you:
+
+By the end of these 1,504 words, you will have everything you
+need to know to create your first offer and land your first AI
+client in the next 30 days - even if you're starting from
+scratch.
+
+(Read till the end for free resources including an AI tools
+database and a Notion outreach system)
+
+How can I say this with confidence?
+
+I used the same offer when I started my AI Automation Agency
+journey and ended up making $4200 dollars in 30 day period after
+just 3 months in the AI space:
+
+My Calendly bookings from March-April 2023.
+But first, I need to address something:
+
+You don=E2=80=99t need to be an expert to create your first offer and
+land a client.
+
+Two years ago, I was sitting in my bedroom.
+
+Hands shaking slightly as I waited for my first-ever AI
+consulting client to join the Zoom call.
+
+My prep notes were scattered everywhere.
+
+I remember thinking: =E2=80=9CMan, these people are going to see through
+me and call me out on my bullshit.=E2=80=9D
+
+After all, I was only 2 months into using generative AI at that
+point.
+
+My solution?
+
+I slapped a 100% money-back guarantee on my booking page.
+
+That single line did two things:
+
+* It increased my bookings (lower risk for clients)
+* It calmed my nerves (lower pressure on me)
+
+Additionally, I would also ask them to share what they=E2=80=99re looking
+for so I could prep before the call.
+
+My "AI Tools Audit" Calendly Booking page from 2023.
+And guess what? I never had to issue a single refund. Not once.
+
+Not for that client. Not for any of the dozens that followed.
+
+By my third month of offering AI consulting, I'd made $4,200 from
+these calls.
+
+* Without a team
+* Without a website
+* Without an agency (this was just before I launched Morningside
+AI)
+* Without generative AI experience
+* Without being an "expert" by any stretch of the imagination.
+
+---------------------------------------
+The knowledge gap that makes you money.
+---------------------------------------
+
+The real secret to making money in AI (or any service industry)
+comes down to understanding the Knowledge Gap.
+
+On a continuum of AI knowledge from 0 to 100:
+
+* The average business owner sits around 15 on this scale.
+* The best AI agencies in the world (like Morningside AI) might
+be at 100.
+* Good agencies hover around 65.
+
+These agencies make money by selling the difference between what
+they know (65) and what the business knows (10).
+
+But here's where everyone gets stuck...
+
+Most beginners think they need to jump all the way to 65 to start
+making money.
+
+Wrong.
+
+You just need to know more than your clients. If they're at a 10
+and you're at a 25, you can monetize that 15-point gap.
+
+The secret to success isn't knowing everything, it's simply
+knowing more than the person who's paying you.
+
+=E2=80=8B
+"But Liam, how can I package an offer with this small knowledge
+gap?
+
+---------------------------------------------------
+Let me introduce you to the =E2=80=9CAI Tools Audit=E2=80=9D offer.
+---------------------------------------------------
+
+It=E2=80=99s the simplest service offer to get your foot in the door.
+
+Instead of trying to build complex custom AI solutions, you
+become the person who helps business owners identify the best
+ready-made AI tools for their existing processes.
+
+* No coding needed.
+* No complex implementation.
+* No development team required.
+
+Like an AI doctor, you=E2=80=99re just diagnosing their problems and
+prescribing them the solution. E.g. Fireflies for meeting
+recordings and analysis.
+
+Businesses will gladly work with you because they're absolutely
+drowning in options.
+
+There are hundreds of new AI tools launching every week, and they
+have no idea which ones are worth their time.
+
+Here's how these AI Tools Audits work:
+
+1. Consultation call: Hop on a brief consult where you ask about
+their business, different departments, and what problems they're
+facing.
+
+2. Tools matching: After the call, match tools from your database
+(more on this below) to their needs. Also find industry-specific
+tools using sites like "There's an AI for That" (
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/e0hph7h7=
+epm2rwt8/aHR0cHM6Ly90aGVyZXNhbmFpZm9ydGhhdC5jb20v
+) or "Future Tools." (
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/7qh7h8h9=
+8kdmnmiz/aHR0cHM6Ly93d3cuZnV0dXJldG9vbHMuaW8v
+)=E2=80=8B
+
+3. Deliver a report Create a report with your recommendations.
+You can use a Canva template or just a simple Google Doc. Hop on
+another call to walk them through the report and answer
+questions.
+
+That's it.
+
+That's the entire service.
+
+-----------------------------------------------------------------
+"But Liam, I don't know enough about AI tools to recommend
+anything!"
+-----------------------------------------------------------------
+
+I get it.
+
+You're where I was two years ago.
+
+But here's the exact 3-step process I followed to bridge my
+knowledge gap over a single weekend:
+
+1. Find tools through YouTube videos Watch videos about "I tried
+a bajillion AI tools and these are the best ones" like this (
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/owhkhqhw=
+nkx7q8av/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_cHA9eWdVVmFTQjBjbWxsWkNBeE=
+1EQXdJR0ZwSUhSdmIyeHomdj11cERPbHR4TlJxUQ=3D=3D
+). These creators have done the hard work for you.
+
+2. Create a tools database Put these on a Google Sheet with
+links, names, and categorisation. Sort them into categories like
+creative tools, image generators, video generators, writing
+tools, etc.
+
+(
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/z2hghnhe=
+7458losp/aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vc3ByZWFkc2hlZXRzL2QvMVhZTGlXNDNqMT=
+VWMm8zMUg0bzYxX3k3V3BVV0lncC1VRnluWTlnVVl6S0EvY29weQ=3D=3D
+)=E2=80=8B
+=E2=80=8B>>> Access your AI Tools Database here. (
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/p8heh9h4=
+d3rlqziq/aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vc3ByZWFkc2hlZXRzL2QvMVhZTGlXNDNqMT=
+VWMm8zMUg0bzYxX3k3V3BVV0lncC1VRnluWTlnVVl6S0EvZWRpdD91c3A9c2hhcmluZw=3D=3D
+)=E2=80=8B
+
+We've started it for you with our top recommendations, but you'll
+need to customise it for your specific clients.
+
+3. Deep dive on the best ones Make a shortlist of the best tools
+in each category. Try them yourself to get familiar.
+
+With this method, you'd move from 0 to at least 25 on our
+knowledge continuum.
+
+And that's enough to start providing real value to businesses.
+
+-----------------------------------------------------------------
+"Great, Liam! But how do I actually get clients with this
+knowledge?"
+-----------------------------------------------------------------
+
+I landed my first client through YouTube, but to be honest, it=E2=80=99s
+a long-term game.
+
+The fastest path to landing your first client is through warm
+outreach.
+
+The people who already know, like, and trust you are infinitely
+more likely to hire you (or refer you to someone who will) than a
+cold stranger on the internet.
+
+When you're first starting out, you don't need 100 clients.
+
+You just need one. And that first client is probably already
+inside your existing network.
+
+To help you find them, I've created a free resource for you:
+
+(
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/x0hph6he=
+zrklqeb5/aHR0cHM6Ly93ZWlyZC1oYXJlLm5vdGlvbi5zaXRlL1dhcm0tT3V0cmVhY2gtU3RyYX=
+RlZ3ktMWViZmYzYzc5M2ZmODA1N2I0ZTVlMzU2OGQ4Nzg0ODk=3D
+)=E2=80=8B
+=E2=80=8B>>> Access your Warm Outreach Notion Template (
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/x0hph6he=
+zrklqeb5/aHR0cHM6Ly93ZWlyZC1oYXJlLm5vdGlvbi5zaXRlL1dhcm0tT3V0cmVhY2gtU3RyYX=
+RlZ3ktMWViZmYzYzc5M2ZmODA1N2I0ZTVlMzU2OGQ4Nzg0ODk=3D
+)=E2=80=8B
+
+This template includes everything you need to land your first
+client:
+
+* A simple system to identify your best 50 warm contacts
+* Ready-to-use outreach templates that actually get responses
+* A step-by-step process for turning introductions into paying
+clients
+
+-----------------------------------------------------------------
+"Okay awesome Liam, I can do this but how do I actually make
+money from this offer?"
+-----------------------------------------------------------------
+
+Start with free calls to build confidence. But you don't need to
+stay there forever.
+
+Here=E2=80=99s how you can monetize AI Tools Audit:
+
+1. Free to Paid Consultations I already had some momentum on
+YouTube so I started with $200... then $300... then $500...
+eventually $997. By my second month, I'd made $4,300 just from
+consultation fees. If you=E2=80=99re just starting out, offer 3-5 free
+consultations to build confidence and collect testimonials. Then
+introduce a modest fee of $50 and gradually keep increasing. The
+key is to set a clear timeline for moving from free to paid work,
+don't undervalue yourself for too long.
+
+2. Affiliate Commissions Almost every AI tool has an affiliate
+program paying 15-20%. When clients sign up through your links,
+you earn passive income for as long as they stay subscribed.
+
+3. Implementation Referrals Some clients will need custom
+solutions beyond just tools. Partner with AI agencies (you=E2=80=99ll
+find them on my free SKOOL community (
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/dpheh0he=
+k4dmp8hm/aHR0cHM6Ly93d3cuc2tvb2wuY29tL2xlYXJuLWFp
+)) and take 10-20% of each deal you refer. These deals can be
+$5,000-10,000 projects, so your cut is substantial.
+
+This three-pronged approach creates both immediate income and
+long-term passive revenue.
+
+-----------------------------------------------------------------
+Once you have momentum with consulting, you can scale into
+implementation.
+-----------------------------------------------------------------
+
+My first transition was with a sports betting client who booked a
+consultation to discuss using AI to analyse betting data.
+
+I pitched him on building a custom chatbot that could answer
+complex queries about sports betting data. The project was worth
+$10,000.
+
+Was I an expert AI developer? No, so I hired one from Upwork to
+help me build it:
+
+=E2=80=8B
+Was the project perfect? Not really, we ran into a few problems.
+
+But it was a great learning experience for me.
+
+That's exactly what this AI Tools Audit service can be for you,
+training wheels to help you build momentum while you learn.
+
+If, at any point, you want to work 1-on-1 with me to get your AAA
+results faster with:
+
+* Weekly group coaching calls with me
+* Unlimited 1-on-1 coaching for coding, your offer, outreach, and
+more
+* The exact roadmap + templates to build and scale your agency
+* Behind the scenes of how we're building Morningside AI
+
+I can help you with that in my program, the AAA Accelerator.
+
+=E2=80=8B
+=E2=80=8B=E2=80=8B>> Book a Discovery Call with one of our AAA Consultants =
+to see
+if you=E2=80=99re a fit (
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/e0hph7h7=
+epm2r4i8/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2VsZXJhdG9yL3VwZGF0ZWQtYWNjZW=
+xlcmF0b3ItY2FsbC1jbG9uZT9tb250aD0yMDI1LTA1
+)=E2=80=8B
+
+Keep going,
+
+Liam =F0=9F=92=AA
+
+=E2=80=8BUnsubscribe (
+https://unsubscribe.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn
+) | Update your profile (
+https://preferences.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn
+) | 1 Albert Street, Auckland, CBD 1010
+--eaac3f9e613b0d70e8a626ff11aaddcc60be3cffcc86da9093472bca1ec6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#ffffff;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:170px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/53n7r=
+rQj2e8Hej3GLrKQzp" width=3D"170" height=3D"auto" style=3D"border:0 none;dis=
+play:block;height:auto;line-height:100%;outline:none;-webkit-text-decoratio=
+n:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px 4px;wi=
+dth:170px;height:auto;object-fit:contain"></div></figure></td></tr></tbody>=
+</table></td></tr></tbody></table></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#ffffff;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><em>May 7th 2025</em></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><em>Auckland, New Zealand</em></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<br>Hey Samin - Liam here.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">One of the most common questions I get from my free SKOOL communi=
+ty members is:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#ffe5cb;border-radius:3px">"Liam, how do I create my first AI service=
+ offer?" =E2=80=9CWhat should I sell? And how should I sell it?=E2=80=9D</s=
+pan></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Your first offer is the hardest one you=E2=80=99ll create. And it=
+=E2=80=99s because of your own mindset.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">You=E2=80=99ve been led to believe that you need:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Expert knowledge</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Coding experience</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Some secret sauce</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But the truth is, you need none of that.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">In this newsletter, I have one simple promise to you:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>By the end of these 1,504 words, you will have everything=
+ you need to know to create your first offer and land your first AI client =
+in the next 30 days - even if you're starting from scratch. </strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">(Read till the end for <strong>free resources</strong> including =
+an AI tools database and a Notion outreach system)</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">How can I say this with confidence?</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I used the same offer when I started my AI Automation Agency jour=
+ney and ended up making $4200 dollars in 30 day period after just 3 months =
+in the AI space:</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:720px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXfxBGoQSXA0Oy3b_bKmKxpFrao92ZYeFtyk=
+FeZOAxtF3AYUjOIDhl3jEbIUEdZyGh3pruE6nIrcqJ3-yJ-UcwsE7Pd5tUR2qKvCtO2emsqbWli=
+GPbdaMHtxLPBV5khm92KWePCN?key=3Duy9ppVxRmVNkUszw2n3LTvTS" alt=3D"" width=3D=
+"720" height=3D"auto" style=3D"border:0 none;display:block;height:auto;line=
+-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none=
+;max-width:100%;border-radius:4px 4px 4px 4px;width:720px;height:auto;objec=
+t-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>My Calendly bookings from March-April 2023.</em></figcaptio=
+n></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But first, I need to address something:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#ffe5cb;border-radius:3px">You don=E2=80=99t need to be an expert to =
+create your first offer and land a client.</span></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Two years ago, I was sitting in my bedroom.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Hands shaking slightly as I waited for my first-ever AI consultin=
+g client to join the Zoom call.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">My prep notes were scattered everywhere.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>I remember thinking: =E2=80=9CMan, these people are going=
+ to see through me and call me out on my bullshit.=E2=80=9D </strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">After all, I was only 2 months into using generative AI at that p=
+oint.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">My solution? </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I slapped a <strong>100% money-back guarantee</strong> on my book=
+ing page.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">That single line did two things:</p>
+<ol class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>It increased my bookings (lower risk for clients)</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>It calmed my nerves (lower pressure on me)</span></li>
+</ol>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Additionally, I would also ask them to share what they=E2=80=99re=
+ looking for so I could prep before the call.</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:358px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXf0h-i31NOHawzCKtDcBiuFMVPep3Krzz2J=
+_o8fBa4U0xJhJ-kAWmbtk1RhOUoReHC8a2WS-jIzL5smXf6TeDRRatU6BtC_c6l9tJfM2jNSaVe=
+AxBCa2cQEk7qhb2F-7R2yBSmBFw?key=3Duy9ppVxRmVNkUszw2n3LTvTS" alt=3D"" width=
+=3D"358" height=3D"auto" style=3D"border:0 none;display:block;height:auto;l=
+ine-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:n=
+one;max-width:100%;border-radius:4px 4px 4px 4px;width:358px;height:auto;ob=
+ject-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>My "AI Tools Audit" Calendly Booking page from 2023.</em></=
+figcaption></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>And guess what? I never had to issue a single refund. Not=
+ once.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Not for that client. Not for any of the dozens that followed.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">By my third month of offering AI consulting, I'd made $4,200 from=
+ these calls.</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Without a team</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Without a website</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Without an agency (this was just before I launched Morningside AI)<=
+/span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Without generative AI experience</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Without being an "expert" by any stretch of the imagination.</span>=
+</li>
+</ul>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#000000;line-height:1.5"><strong>The knowledge gap that makes y=
+ou money.</strong></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#ffe5cb;border-radius:3px">The real secret to making money in AI (or =
+any service industry) comes down to understanding the Knowledge Gap.</span>=
+</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:800px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXflZm4bZEDsAfX0L0WK-uDmSf2YMFoVZFw-=
+X4JlIQsIWBaYhmPCrOayCBh52qVfRYK3P04eoa8miWoy2x6KO_EpIJKiZF_70eUBepMlk8E8ybH=
+THJu2_ruNWGuNcV4P6ldna3-J9Q?key=3Duy9ppVxRmVNkUszw2n3LTvTS" alt=3D"" height=
+=3D"auto" style=3D"border:0 none;display:block;height:auto;line-height:100%=
+;outline:none;-webkit-text-decoration:none;text-decoration:none;max-width:1=
+00%;border-radius:4px 4px 4px 4px;height:auto;object-fit:contain"></div></f=
+igure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">On a continuum of AI knowledge from 0 to 100:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The average business owner sits around 15 on this scale.</span></li=
+>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The best AI agencies in the world (like Morningside AI) might be at=
+ 100.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Good agencies hover around 65.</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">These agencies make money by selling the difference between what =
+they know (65) and what the business knows (10).</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>But here's where everyone gets stuck...</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Most beginners think they need to jump all the way to 65 to start=
+ making money.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Wrong.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#ffe5cb;border-radius:3px">You just need to know more than your clien=
+ts. If they're at a 10 and you're at a 25, you can monetize that 15-point g=
+ap.</span></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">The secret to success isn't knowing everything, it's simply knowi=
+ng <strong>more</strong> than the person who's paying you.</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:500px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXeeU0Y05bbY8FyTdwPn2UjlWHjloqkNF8jp=
+RHEWNqeZ96g4YYi8oDU0ZqKq3IlwwiL7hUlPUBr12XFCrdLuN4fOYB66669kAukcvXn1upYOUdM=
+LeNExEQUDWCm56P3a1ZXedhVA6A?key=3Duy9ppVxRmVNkUszw2n3LTvTS" alt=3D"" width=
+=3D"500" height=3D"auto" style=3D"border:0 none;display:block;height:auto;l=
+ine-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:n=
+one;max-width:100%;border-radius:4px 4px 4px 4px;width:500px;height:auto;ob=
+ject-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"But Liam, how can I package an offer with this small knowledge g=
+ap?</p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#000000;line-height:1.5"><strong>Let me introduce you to the =
+=E2=80=9CAI Tools Audit=E2=80=9D offer.</strong></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">It=E2=80=99s the simplest service offer to get your foot in the d=
+oor.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Instead of trying to <strong>build</strong> complex custom AI sol=
+utions, you become the person who helps business owners <strong>identify</s=
+trong> the best ready-made AI tools for their existing processes.</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>No coding needed.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>No complex implementation.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>No development team required.</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Like an AI doctor, you=E2=80=99re just diagnosing their problems =
+and prescribing them the solution. E.g. Fireflies for meeting recordings an=
+d analysis.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Businesses will gladly work with you because they're absolutely d=
+rowning in options. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">There are hundreds of new AI tools launching every week, and they=
+ have no idea which ones are worth their time.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>Here's how these AI Tools Audits work:</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>1. Consultation call:</strong> Hop on a brief consult whe=
+re you ask about their business, different departments, and what problems t=
+hey're facing.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>2. Tools matching:</strong> After the call, match tools f=
+rom your database (more on this below) to their needs. Also find industry-s=
+pecific tools using sites like <a href=3D"https://click.convertkit-mail2.co=
+m/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/e0hph7h7epm2rwt8/aHR0cHM6Ly90aGVyZXNhbmFp=
+Zm9ydGhhdC5jb20v" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noref=
+errer" style=3D"color:#642e93" url-id=3D"1744329508"><strong>"There's an AI=
+ for That"</strong></a> or <a href=3D"https://click.convertkit-mail2.com/xm=
+uwodpwl7t6hpdqxgqh5h27dkdllhn/7qh7h8h98kdmnmiz/aHR0cHM6Ly93d3cuZnV0dXJldG9v=
+bHMuaW8v" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" s=
+tyle=3D"color:#642e93" url-id=3D"1744329509"><strong>"Future Tools."</stron=
+g></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>3. Deliver a report</strong> Create a report with your re=
+commendations. You can use a Canva template or just a simple Google Doc. Ho=
+p on another call to walk them through the report and answer questions.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">That's it. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">That's the entire service.</p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#000000;line-height:1.5"><strong>"But Liam, I don't know enough=
+ about AI tools to recommend anything!"</strong></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I get it. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">You're where I was two years ago. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But here's the exact 3-step process I followed to bridge my knowl=
+edge gap over a single weekend:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>1. Find tools through YouTube videos</strong> Watch video=
+s about "I tried a bajillion AI tools and these are the best ones" like <a =
+href=3D"https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/=
+owhkhqhwnkx7q8av/aHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_cHA9eWdVVmFTQjBjbW=
+xsWkNBeE1EQXdJR0ZwSUhSdmIyeHomdj11cERPbHR4TlJxUQ=3D=3D" target=3D"_blank" c=
+lass=3D"ck-link" rel=3D"noopener noreferrer" style=3D"color:#642e93" url-id=
+=3D"1744329510"><strong>this</strong></a><strong>.</strong> These creators =
+have done the hard work for you.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>2. Create a tools database </strong>Put these on a Google=
+ Sheet with links, names, and categorisation. Sort them into categories lik=
+e creative tools, image generators, video generators, writing tools, etc. <=
+/p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:646px;width:100%"><a style=3D"color:#642e93;display:block" href=3D"=
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/z2hghnhe=
+7458losp/aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vc3ByZWFkc2hlZXRzL2QvMVhZTGlXNDNqMT=
+VWMm8zMUg0bzYxX3k3V3BVV0lncC1VRnluWTlnVVl6S0EvY29weQ=3D=3D" target=3D"_blan=
+k" rel=3D"noopener noreferrer" class=3D"kit-image-link" url-id=3D"174432951=
+1"><img src=3D"https://lh7-rt.googleusercontent.com/docsz/AD_4nXebBjYpvvcBI=
+Vl87c98cogENYl2B9b8ceXkb5NJLcd4svsTjHfDhFzQxnYTdq7bJXZRjP3C7UKGvXtGv_R8zJpG=
+eWgluoXON98DjzdTEl-ImlWcEVlCAWe2C9ht7T0CtvNluCMs0A?key=3Duy9ppVxRmVNkUszw2n=
+3LTvTS" alt=3D"" width=3D"646" height=3D"auto" style=3D"display:block;heigh=
+t:auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-deco=
+ration:none;max-width:100%;border:0 none;border-radius:4px 4px 4px 4px;widt=
+h:646px;height:auto;object-fit:contain"></a><figcaption style=3D"margin-top=
+:0.4em;font-size:0.8em;text-align:center;display:none">=E2=80=8B</figcaptio=
+n></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/xmuwodpwl7=
+t6hpdqxgqh5h27dkdllhn/p8heh9h4d3rlqziq/aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vc3By=
+ZWFkc2hlZXRzL2QvMVhZTGlXNDNqMTVWMm8zMUg0bzYxX3k3V3BVV0lncC1VRnluWTlnVVl6S0E=
+vZWRpdD91c3A9c2hhcmluZw=3D=3D" target=3D"_blank" class=3D"ck-link" rel=3D"n=
+oopener noreferrer" style=3D"color:#642e93" url-id=3D"1744329512"><strong>&=
+gt;&gt;&gt; Access your AI Tools Database here.</strong></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">We've started it for you with our top recommendations, but you'll=
+ need to customise it for your specific clients.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>3. Deep dive on the best ones</strong> Make a shortlist o=
+f the best tools in each category. Try them yourself to get familiar.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">With this method, you'd move from 0 to at least 25 on our knowled=
+ge continuum.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">And that's enough to start providing real value to businesses.</p=
+>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#000000;line-height:1.5"><strong>"Great, Liam! But how do I act=
+ually get clients with this knowledge?"</strong></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I landed my first client through YouTube, but to be honest, it=E2=
+=80=99s a long-term game.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">The fastest path to landing your first client is through <strong>=
+warm outreach.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">The people who already know, like, and trust you are infinitely m=
+ore likely to hire you (or refer you to someone who will) than a cold stran=
+ger on the internet.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">When you're first starting out, you don't need 100 clients. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">You just need one. And that first client is probably already insi=
+de your existing network.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>To help you find them, I've created a free resource for y=
+ou:</strong></p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:800px;width:100%"><a style=3D"color:#642e93;display:block" href=3D"=
+https://click.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllhn/x0hph6he=
+zrklqeb5/aHR0cHM6Ly93ZWlyZC1oYXJlLm5vdGlvbi5zaXRlL1dhcm0tT3V0cmVhY2gtU3RyYX=
+RlZ3ktMWViZmYzYzc5M2ZmODA1N2I0ZTVlMzU2OGQ4Nzg0ODk=3D" target=3D"_blank" rel=
+=3D"noopener noreferrer" class=3D"kit-image-link" url-id=3D"1744329513"><im=
+g src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/XJspunnt7njr=
+LQCK1Qj8Q/email" width=3D"800" height=3D"auto" style=3D"display:block;heigh=
+t:auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-deco=
+ration:none;max-width:100%;border:0 none;border-radius:4px 4px 4px 4px;widt=
+h:800px;height:auto;object-fit:contain"></a><figcaption style=3D"margin-top=
+:0.4em;font-size:0.8em;text-align:center;display:none">=E2=80=8B</figcaptio=
+n></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/xmuwodpwl7=
+t6hpdqxgqh5h27dkdllhn/x0hph6hezrklqeb5/aHR0cHM6Ly93ZWlyZC1oYXJlLm5vdGlvbi5z=
+aXRlL1dhcm0tT3V0cmVhY2gtU3RyYXRlZ3ktMWViZmYzYzc5M2ZmODA1N2I0ZTVlMzU2OGQ4Nzg=
+0ODk=3D" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" st=
+yle=3D"color:#642e93" url-id=3D"1744329513"><strong>&gt;&gt;&gt; Access you=
+r Warm Outreach Notion Template </strong></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">This template includes everything you need to land your first cli=
+ent:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>A simple system to identify your best 50 warm contacts</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Ready-to-use outreach templates that actually get responses</span><=
+/li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>A step-by-step process for turning introductions into paying client=
+s</span></li>
+</ul>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#000000;line-height:1.5"><strong>"Okay awesome Liam, I can do t=
+his but how do I actually make money from this offer?"</strong></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Start with free calls to build confidence. But you don't need to =
+stay there forever. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Here=E2=80=99s how you can monetize AI Tools Audit:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>1. Free to Paid Consultations</strong> I already had some=
+ momentum on YouTube so I started with $200... then $300... then $500... ev=
+entually $997. By my second month, I'd made $4,300 just from consultation f=
+ees. If you=E2=80=99re just starting out, offer 3-5 free consultations to b=
+uild confidence and collect testimonials. Then introduce a modest fee of $5=
+0 and gradually keep increasing. The key is to set a clear timeline for mov=
+ing from free to paid work, don't undervalue yourself for too long.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>2. Affiliate Commissions</strong> Almost every AI tool ha=
+s an affiliate program paying 15-20%. When clients sign up through your lin=
+ks, you earn passive income for as long as they stay subscribed.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>3. Implementation Referrals</strong> Some clients will ne=
+ed custom solutions beyond just tools. Partner with AI agencies (you=E2=80=
+=99ll find them on my <a href=3D"https://click.convertkit-mail2.com/xmuwodp=
+wl7t6hpdqxgqh5h27dkdllhn/dpheh0hek4dmp8hm/aHR0cHM6Ly93d3cuc2tvb2wuY29tL2xlY=
+XJuLWFp" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" st=
+yle=3D"color:#642e93" url-id=3D"1744329514"><strong>free SKOOL community</s=
+trong></a>) and take 10-20% of each deal you refer. These deals can be $5,0=
+00-10,000 projects, so your cut is substantial.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">This three-pronged approach creates both immediate income and lon=
+g-term passive revenue.</p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#000000;line-height:1.5"><strong>Once you have momentum with co=
+nsulting, you can scale into implementation.</strong></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">My first transition was with a sports betting client who booked a=
+ consultation to discuss using AI to analyse betting data.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I pitched him on building a custom chatbot that could answer comp=
+lex queries about sports betting data. The project was worth $10,000.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Was I an expert AI developer? No, so I hired one from Upwork to h=
+elp me build it:</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:720px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXf55fVXshpurCRp5TGWRy_-UNT2tXrSTP0e=
+A8L-suBiyfDE1YHpE90NARSyo554IYF2r9mrpjpyehoH1Y-ACaP7CZWnETnj4hRENrxoZA9Aev2=
+8LqH0rEFdf-HsZLcjm4Nyq6ay-Q?key=3Duy9ppVxRmVNkUszw2n3LTvTS" alt=3D"" width=
+=3D"720" height=3D"auto" style=3D"border:0 none;display:block;height:auto;l=
+ine-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:n=
+one;max-width:100%;border-radius:4px 4px 4px 4px;width:720px;height:auto;ob=
+ject-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Was the project perfect? Not really, we ran into a few problems.<=
+/p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But it was a great learning experience for me.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#ffe5cb;border-radius:3px">That's exactly what this AI Tools Audit se=
+rvice can be for you, training wheels to help you build momentum while you =
+learn.</span></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>If, at any point, you want to work 1-on-1 with me to get =
+your AAA results faster with:</strong></p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Weekly group coaching calls with me</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Unlimited 1-on-1 coaching for coding, your offer, outreach, and mor=
+e</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The exact roadmap + templates to build and scale your agency</span>=
+</li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Behind the scenes of how we're building Morningside AI</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I can help you with that in my program, the AAA Accelerator.</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:686px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXeUM0NG9wmkwuFOuhfVb7hbzv0aDR2h2v-A=
+hAmTrQCQ4QBDv-tUlOj1tVS6sWm7DpSi0Q2tWkQRfMWrxGZA8Opu3DKhXxfatAN3AYd-w8uBb7K=
+aWVx0QLmxTk-N_d5dJh_n6iUosw?key=3Duy9ppVxRmVNkUszw2n3LTvTS" alt=3D"" width=
+=3D"686" height=3D"auto" style=3D"border:0 none;display:block;height:auto;l=
+ine-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:n=
+one;max-width:100%;border-radius:4px 4px 4px 4px;width:686px;height:auto;ob=
+ject-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<a href=3D"https://click.convertkit-mail2.com/xmuwodpwl7=
+t6hpdqxgqh5h27dkdllhn/e0hph7h7epm2r4i8/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFj=
+Y2VsZXJhdG9yL3VwZGF0ZWQtYWNjZWxlcmF0b3ItY2FsbC1jbG9uZT9tb250aD0yMDI1LTA1" t=
+arget=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"col=
+or:#642e93" url-id=3D"1744329515"><strong>=E2=80=8B&gt;&gt; Book a Discover=
+y Call with one of our AAA Consultants to see if you=E2=80=99re a fit</stro=
+ng></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Keep going,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Liam =F0=9F=92=AA</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://unsubscribe.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdllh=
+n" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D=
+"color:#642e93;color:#000000;color:#0000EE;font-size:14px">Unsubscribe</a> =
+| <a href=3D"https://preferences.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5=
+h27dkdllhn" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer"=
+ style=3D"color:#642e93;color:#000000;color:#0000EE;font-size:14px">Update =
+your profile</a>  | 1 Albert Street, Auckland, CBD 1010</p></td></tr></tbod=
+y></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://open.convertkit-mail2.com/xmuwodpwl7t6hpdqxgqh5h27dkdll=
+hn" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-height:1=
+00%;outline:none;-webkit-text-decoration:none;text-decoration:none;max-widt=
+h:100%">
+</body>
+</html>
+
+--eaac3f9e613b0d70e8a626ff11aaddcc60be3cffcc86da9093472bca1ec6--

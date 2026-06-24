@@ -1,0 +1,571 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:b052:b0:2fa:63e3:898e with SMTP id g18csp3973988ged;
+        Thu, 5 Feb 2026 12:51:28 -0800 (PST)
+X-Received: by 2002:a05:620a:3714:b0:8b0:f2bd:4762 with SMTP id af79cd13be357-8caf17e7513mr63617285a.75.1770324688151;
+        Thu, 05 Feb 2026 12:51:28 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1770324688; cv=none;
+        d=google.com; s=arc-20240605;
+        b=eAudU68kSoOJ3X4OQqIIItp0xt1kLCiWZHrAyiwortEjWma/QvUEWVFxNaGO9yQy4z
+         uTOOLXU5K5/YuX4rFx1I5JOQfVG4uNaOTBdPrzeyIdTzjSmeA9WwucwAvoGyh1zOV1gx
+         8x4Kq8AFAtf8khIh28ylx7ILq9MH3tkG97P+rul+hTPkLep+x2uWYsgtP+t88hKN7NQy
+         /r1okrJeg1TCuJ9Reb7UFC5ohDV+2DuopgA0Ro7aWhtBqEqly6PkhhfB6DZvB62Oaa4g
+         BCKaiT9J2YfRNru35uFtNJ9bM0ttVdBRQ1f+A4/eCQAhxiX2Ovh+EncispsfdPl33I6h
+         16DQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=XQsFGSJZrVXCeDgCR6H0/RiSjnYYAiKVpdDy87cFWeI=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=JHgMA9zIU6ZCQAZ8QEQkEMoFLfoZ1VoyeS/ZO9h0iEoR5lXVvKnGI/AxBVHF7XfUk4
+         MEzp4LSycW2SrdK4N4btys/ZdRJbaE7chvMCpq9EnUqC+F2b7/ZFP0L8Pg99TQufaEZ7
+         pGpumgmGCPkhfNjzhiCemOxC3dZkZvIUTdKcTWjxc8o1+c6GGrDKFHAnwOH9Dook968p
+         fMfUe8CdASw4OGjj6ohCmQT8jdtBRe8bnYomO8G5RcXsF1HFm7i1G3oftXgUbhIHS9lM
+         iL1l/vGFRxgdL8lWDCvUoPEPLqOYC8y5VwOnB4Bsefvq9D/7xekZ53pgwwV5pehQ9qYu
+         c0fg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=qxDdaMLF;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.158.9 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o27.ck.m.convertkit.com (o27.ck.m.convertkit.com. [149.72.158.9])
+        by mx.google.com with ESMTPS id af79cd13be357-8cafaa9e8fcsi21000185a.566.2026.02.05.12.51.27
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 05 Feb 2026 12:51:28 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.158.9 as permitted sender) client-ip=149.72.158.9;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=qxDdaMLF;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.158.9 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; bh=XQsFGSJZrVXCeDgCR6H0/RiSjnYYAiKVpdDy87cFWeI=;
+	b=qxDdaMLFU6bET85GMIrXRV4JePx9+NlxZIoaGPQCKJlK/AylJHW4EgfRFYH65gPOZhRU
+	MyWhmULS+bvfZaWWEKnBkASNN76HPMx+kvOeTvRleljTXNMbY+yDx4xR8cmOJAfLf8Codt
+	XhtyqyV27MBmG8g4rtS0BzOFKM6+BL+GI=
+Received: by recvd-f4c7d868-7g64g with SMTP id recvd-f4c7d868-7g64g-1-698502CF-32
+	2026-02-05 20:51:27.455944862 +0000 UTC m=+4315056.544658917
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-5 (SG) with HTTP
+	id YexArvwNShGeuTAKBjmRYg
+	Thu, 05 Feb 2026 20:51:27.427 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=dd4b1f689cefb0f15ee72a567882510ce153f809f45dabbfa1aecad866dc
+Date: Thu, 05 Feb 2026 20:51:27 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <8ku7onq7p8foh2z3mx3skhkggqg99c3hokm9z@convertkit-mail2.com>
+Subject: the secrets to scaling morningside
+Feedback-ID: 20622651:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+8ku7onq7p8foh2z3mx3skhkggqg99c3hokm9z@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Econvertkit-mail2=2Ecom=2F8ku7onq7p8f?=
+ =?us-ascii?Q?oh2z3mx3skhkggqg99c3hokm9z=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCdCuSKFaagWO?=
+ =?us-ascii?Q?0uxrNq6PiVCD230Klyzl3j1H9aclr0wTONArW1o?=
+ =?us-ascii?Q?K184U0MLx15hxiPbOWF0e8Bn5C7pUcnVWhq9VC=2F?=
+ =?us-ascii?Q?F1HlCmPF6Pa8Amt=2FMn=2Fy=2F6vLA01oQeGmmLunAy=2F?=
+ =?us-ascii?Q?8+G=2FF1OR6dGD6vvbgrZUXk=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZqqF7WGgp5MPWYBv7LxVLGdTIAHhT63Hm?=
+ =?us-ascii?Q?Jg8teQoC43AjaYpUXBO+UaZ9wZK7uwAb9yKO8U8?=
+ =?us-ascii?Q?vyQQ5Qj3L4gllwMGm+SFM386=2FENC0vYRR+DK4YC?=
+ =?us-ascii?Q?iV5RrP69C+9AHkUZZobKEzSkNfWpJghpQ=2FxpcGj?=
+ =?us-ascii?Q?O3Up1PLewemkRzFG7WU0nrYeEZkwpxl3VCKDnsG?=
+ =?us-ascii?Q?jLlivFBOimoNGM=2FeliLutQcS09r9cRFvAQeTYYd?=
+ =?us-ascii?Q?dqzxxaMhB=2FnB3pe9YZi3U5IgwRBLYpb9KCN0Gmp?=
+ =?us-ascii?Q?kCgUgFk6u2dq9obcnhu5UD1PL+P2M+XvU3t4o0k?=
+ =?us-ascii?Q?Pobaq4NzjRF3xNA?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--dd4b1f689cefb0f15ee72a567882510ce153f809f45dabbfa1aecad866dc
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Writing my AI success story.
+Helping others write theirs.
+
+Hey Samin,
+
+I=E2=80=99m writing this from Cape Town, South Africa, where I=E2=80=99m sp=
+eaking
+at an AI Agency conference.
+
+There=E2=80=99s one question that keeps coming up over and over here=E2=80=
+=A6
+
+How did Morningside scale from ~$10k/month to $100k+ per month?
+
+So as I=E2=80=99m seeing more of you starting to hit that first
+$10=E2=80=9320k/month mark, I wanted to share exactly how we made that
+jump.
+
+From $10k =E2=86=92 $100k/month
+-----------------------
+
+For us, getting from $10k to $100k/month was actually fairly
+straightforward once we changed what we were selling.
+
+We stopped chasing volume.
+
+Instead of signing lots of $5=E2=80=9310k chatbot builds, we deliberately
+pulled back and focused on 3 clients who wanted to build real
+software with AI embedded into their core workflows.
+
+In other words, we crossed AI services with proper software
+development (service stacked).
+
+That one change dramatically increased our perceived value.
+
+I still remember the first time we sent a $34k invoice in 2023
+and realised: we don=E2=80=99t just sell chatbots anymore, we sell
+outcomes.
+=E2=80=8B
+
+=E2=80=8B
+=E2=80=8B
+That alone pushed us past $100k/month.
+
+From $100k/month =E2=86=92 $1M+/month: the second shift
+-----------------------------------------------
+
+A few years later, we realised something even more important.
+
+95% of businesses don=E2=80=99t just need help building AI.
+They need help figuring out what to build in the first place.
+
+So we built a consulting layer on top of development.
+
+My business partner Josh set up a dedicated consulting division
+at Morningside, hiring Nick, Eva, and Tara - consultants coming
+from the big 4 (Deloitte, EY ect.) in late 2024.
+
+That=E2=80=99s when we developed what we now call the AI Transformation
+Model.
+
+How the AI Transformation Model works
+-------------------------------------
+
+We=E2=80=99ll go into a company - such as Asmuss (case study here (
+https://70f9e634.click.convertkit-mail2.com/8ku7onq7p8foh2z3mx3skhkggqg99c3=
+hokm9z/08hwh9h2nl5rk3bl/aHR0cHM6Ly93d3cubW9ybmluZ3NpZGUuYWkvY2FzZS1zdHVkeS9=
+idWlsZGluZy1uZXctemVhbGFuZHMtZmlyc3QtYWktZW5hYmxlZC1pbmR1c3RyaWFsLWRpc3RyaW=
+J1dG9y
+)) - and charge $30k=E2=80=93$70k purely for identification work.
+
+That includes:
+
+* Stakeholder interviews
+* Workflow and process analysis
+* Executive workshops
+* A final report outlining high-impact AI use cases
+
+The key part?
+
+In that report, we:
+
+* Prioritise the use cases
+* Estimate cost and ROI
+* Recommend whether Morningside should build them
+* Or hand them off to one of our Accelerator members as a client
+
+For example, recently we identified 6 AI use cases that would
+save the client ~$722k per year, with an estimated $420k build
+cost as you can see below.
+
+=E2=80=8B
+
+The takeaway for you
+--------------------
+
+So, if you=E2=80=99re at that $10k - 20k per month mark=E2=80=A6
+
+Stop positioning yourself as just a developer.
+Start positioning yourself as a full-service AI transformation
+partner.
+
+That=E2=80=99s where the real money is.
+
+And if this feels overwhelming - don=E2=80=99t overthink it.
+
+Start small:
+
+* Offer a $1k audit
+* Identify a few strong use cases
+* Deliver clear recommendations
+* Scale from there
+
+Another interesting point: Accelerator members now have an
+average deal size of $28,000 - proof that it isn't just us and
+these AOVs are achievable with the right framework.
+
+If you want to explore that path, you can book a discovery call
+for the Accelerator [HERE] (
+https://70f9e634.click.convertkit-mail2.com/8ku7onq7p8foh2z3mx3skhkggqg99c3=
+hokm9z/8ghqhohowrvnxrck/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2VsZXJhdG9yL2F=
+hYS1hY2NlbGVyYXRvci1hbGlnbm1lbnQtZW1haWw=3D
+)=E2=80=8B
+
+I hope this was helpful.
+
+Have a great weekend,
+Liam.
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.convertkit-mail2.com/8ku7onq7p8foh2z3mx3skhkgg=
+qg99c3hokm9z
+) | Update your profile (
+https://preferences.convertkit-mail2.com/8ku7onq7p8foh2z3mx3skhkggqg99c3hok=
+m9z
+) | 1 Albert Street, Auckland, CBD 1010
+--dd4b1f689cefb0f15ee72a567882510ce153f809f45dabbfa1aecad866dc
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#F3F2EB;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/6BYWU=
+DMifToxNtRuXiY14D/email" width=3D"197" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Writing </em><strong><em>my</em></strong><em> AI success st=
+ory. <br>Helping </em><strong><em>others</em></strong><em> write theirs.</e=
+m></figcaption></figure></td></tr></tbody></table></td></tr></tbody></table=
+></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#F3F2EB;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Hey Samin,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I=E2=80=99m writing this from Cape Town, South Africa, where I=E2=
+=80=99m speaking at an AI Agency conference.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">There=E2=80=99s one question that keeps coming up over and over h=
+ere=E2=80=A6</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5"><strong>How did Morningside scale from ~$10k/month to $100k+ per =
+month?</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">So as I=E2=80=99m seeing more of you starting to hit that first $=
+10=E2=80=9320k/month mark, I wanted to share exactly how we made that jump.=
+</p>
+<h3 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSyst=
+emFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans=
+-serif;color:#1D1D1D;line-height:1.5"><strong>From $10k =E2=86=92 $100k/mon=
+th</strong></h3>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">For us, getting from $10k to $100k/month was actually fairly stra=
+ightforward once we changed <em>what</em> we were selling.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">We stopped chasing volume.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Instead of signing lots of $5=E2=80=9310k chatbot builds, we deli=
+berately pulled back and focused on 3 clients who wanted to build <em>real =
+software</em> with AI embedded into their core workflows.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">In other words, we crossed AI services with proper software devel=
+opment (service stacked).</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That one change dramatically increased our perceived value.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I still remember the first time we sent a <strong>$34k invoice in=
+ 2023</strong> and realised: <em>we don=E2=80=99t just sell chatbots anymor=
+e, we sell outcomes.<br>=E2=80=8B</em></p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:800px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/cXRkPse7wt2VWC3ekeGw2s/email"=
+ width=3D"800" height=3D"auto" style=3D"border:0 none;display:block;height:=
+auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-decora=
+tion:none;max-width:100%;border-radius:4px 4px 4px 4px;width:800px;height:a=
+uto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<br>That alone pushed us past $100k/month.</p>
+<h3 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSyst=
+emFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans=
+-serif;color:#1D1D1D;line-height:1.5"><strong>From $100k/month =E2=86=92 $1=
+M+/month: the second shift</strong></h3>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">A few years later, we realised something even more important.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">95% of businesses don=E2=80=99t just need help building AI.<br>Th=
+ey need help figuring out <em>what</em> to build in the first place.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">So we built a consulting layer on top of development.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">My business partner Josh set up a dedicated consulting division a=
+t Morningside, hiring Nick, Eva, and Tara - consultants coming from the big=
+ 4 (Deloitte, EY ect.) in late 2024.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s when we developed what we now call the AI Transfor=
+mation Model.</p>
+<h3 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSyst=
+emFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans=
+-serif;color:#1D1D1D;line-height:1.5"><strong>How the AI Transformation Mod=
+el works</strong></h3>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">We=E2=80=99ll go into a company - such as Asmuss <strong>(</stron=
+g><a href=3D"https://70f9e634.click.convertkit-mail2.com/8ku7onq7p8foh2z3mx=
+3skhkggqg99c3hokm9z/08hwh9h2nl5rk3bl/aHR0cHM6Ly93d3cubW9ybmluZ3NpZGUuYWkvY2=
+FzZS1zdHVkeS9idWlsZGluZy1uZXctemVhbGFuZHMtZmlyc3QtYWktZW5hYmxlZC1pbmR1c3Rya=
+WFsLWRpc3RyaWJ1dG9y" target=3D"_blank" class=3D"ck-link" rel=3D"noopener no=
+referrer" style=3D"color:#E4781C" url-id=3D"1830320779"><span style=3D"colo=
+r:#1210f6"><strong>case study here</strong></span></a><strong>)</strong> - =
+and charge $30k=E2=80=93$70k purely for identification work.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That includes:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#1D1D1D;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Stakeholder interviews</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Workflow and process analysis</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Executive workshops</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>A final report outlining high-impact AI use cases</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">The key part?</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">In that report, we:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#1D1D1D;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Prioritise the use cases</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Estimate cost and ROI</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Recommend whether Morningside should build them</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Or hand them off to one of our Accelerator members as a client</spa=
+n></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">For example, recently we identified <strong>6 AI use cases</stron=
+g> that would save the client <strong>~$722k per year</strong>, with an est=
+imated <strong>$420k build cost </strong>as you can see below.</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:800px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/anQC1VwmgAB1VsJgKsc5Xk/email"=
+ width=3D"800" height=3D"auto" style=3D"border:0 none;display:block;height:=
+auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-decora=
+tion:none;max-width:100%;border-radius:4px 4px 4px 4px;width:800px;height:a=
+uto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<h3 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.17em;margin:1em 0;font-family:-apple-system,BlinkMacSyst=
+emFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans=
+-serif;color:#1D1D1D;line-height:1.5"><strong>The takeaway for you</strong>=
+</h3>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">So, if you=E2=80=99re at that $10k - 20k per month mark=E2=80=A6<=
+/p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Stop positioning yourself as <em>just</em> a developer.<br>Start =
+positioning yourself as a <strong>full-service AI transformation partner</s=
+trong>.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s where the real money is.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">And if this feels overwhelming - don=E2=80=99t overthink it.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Start small:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#1D1D1D;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Offer a $1k audit</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Identify a few strong use cases</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Deliver clear recommendations</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Scale from there</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5"><strong>Another interesting point:</strong> Accelerator members n=
+ow have an <strong>average deal size of $28,000</strong> - proof that it is=
+n't just us and these AOVs are achievable with the right framework.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">If you want to explore that path, you can book a discovery call f=
+or the Accelerator <a href=3D"https://70f9e634.click.convertkit-mail2.com/8=
+ku7onq7p8foh2z3mx3skhkggqg99c3hokm9z/8ghqhohowrvnxrck/aHR0cHM6Ly9jYWxlbmRse=
+S5jb20vYWFhLWFjY2VsZXJhdG9yL2FhYS1hY2NlbGVyYXRvci1hbGlnbm1lbnQtZW1haWw=3D" =
+target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"co=
+lor:#E4781C" url-id=3D"1830320780"><strong><span style=3D"color:#1210f6">[H=
+ERE]</span></strong></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I hope this was helpful.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Have a great weekend,<br>Liam.</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.convertkit-mail2.com/8ku7onq7p8foh2z3mx3sk=
+hkggqg99c3hokm9z" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noref=
+errer" style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">U=
+nsubscribe</a> | <a href=3D"https://preferences.convertkit-mail2.com/8ku7on=
+q7p8foh2z3mx3skhkggqg99c3hokm9z" target=3D"_blank" class=3D"ck-link" rel=3D=
+"noopener noreferrer" style=3D"color:#E4781C;color:#000000;color:#465939;fo=
+nt-size:14px">Update your profile</a>  | 1 Albert Street, Auckland, CBD 101=
+0</p></td></tr></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.convertkit-mail2.com/8ku7onq7p8foh2z3mx3s=
+khkggqg99c3hokm9z" alt=3D"" style=3D"border:0 none;display:block;height:aut=
+o;line-height:100%;outline:none;-webkit-text-decoration:none;text-decoratio=
+n:none;max-width:100%">
+</body>
+</html>
+
+--dd4b1f689cefb0f15ee72a567882510ce153f809f45dabbfa1aecad866dc--

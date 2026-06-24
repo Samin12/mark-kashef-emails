@@ -1,0 +1,536 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:b052:b0:2fa:63e3:898e with SMTP id g18csp1883355ged;
+        Mon, 2 Feb 2026 09:15:31 -0800 (PST)
+X-Received: by 2002:a05:620a:394b:b0:8c6:9fc2:9f91 with SMTP id af79cd13be357-8c9eb263e3bmr1521529885a.30.1770052531117;
+        Mon, 02 Feb 2026 09:15:31 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1770052531; cv=none;
+        d=google.com; s=arc-20240605;
+        b=dBrd2IXmUW4e2IEEkZ5n40qns00KCfJSCJq1WeXlmlo38kMrXQIwLVPKddpsqr4Cfm
+         UJcPx4D0s0WOcIRvlXhpiK5kPp2V7DGdjYq4+hYOzeqOxd593srKmu6kIX0VdGVs3uoe
+         dhLvS0v7SAGY3/aErfmRKDKfJarp/U78J4tFsyFnsxEcRiq6NSqBYmJQApliDDWGDQOX
+         7wgT7d1/D6NincaYY+D6GXyNrR8k1o7gg0VHIuXFc06To7pxlREeuEz+ayvHhlGLwsi4
+         Bs1xUNMLLq6U9+S1vW/35CQJhNd4ucaZ1DDWMFpxbpysYPiU+aHGiCEnTwnH/KpgCJ84
+         V4wg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:list-unsubscribe-post:list-unsubscribe:subject:message-id
+         :mime-version:from:date:dkim-signature;
+        bh=hGtJxk/78JskBwNNSgUD7fCqZG3PMXQHc8tkd5LLH+c=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=cFtsVQJvGXNNSI12ePDj1l0wmkiunMziJ4S4vN56jamJeiehCFU6yY+i6ol5DW1HhW
+         nu5U3LtN1B6SMb7XkQ9qZ8I/ty0O6v0W9hJyuT0a4hrU14mWr4/itZReR/5WP2UjEofO
+         QmgcaC5FO/Ai1twrSMmfvLVdQY6pA5VObfw/mdkrOJmVOoETgpt1CIHcT7TqL/uLTUyq
+         V1cJTkNsg3z/StksuGhwl5gGuq5WfDGO9E49RT+EpoCNxus4hLEzz3V2ld4xii6RipWE
+         XcXme5Dc/hlehgBH4pIErYYZNQhBeSFbaI0PlnJhMbY7Aam99Kz5KbCCWki8yVgcoF85
+         c2wQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b="LNi27M/C";
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.99.76 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+Return-Path: <bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com>
+Received: from o33.sg.m.dripemail2.com (o33.sg.m.dripemail2.com. [168.245.99.76])
+        by mx.google.com with ESMTPS id 6a1803df08f44-894d386113dsi206421426d6.687.2026.02.02.09.15.30
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 02 Feb 2026 09:15:31 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.99.76 as permitted sender) client-ip=168.245.99.76;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@earlyaidopterscommunity.com header.s=s1 header.b="LNi27M/C";
+       spf=pass (google.com: domain of bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com designates 168.245.99.76 as permitted sender) smtp.mailfrom="bounces+54493632-db03-samin=aianswer.us@drip.earlyaidopterscommunity.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=earlyaidopterscommunity.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=earlyaidopterscommunity.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=s1; bh=hGtJxk/78JskBwNNSgUD7fCqZG3PMXQHc8tkd5LLH+c=;
+	b=LNi27M/CgZhl0Nd1cxYZq25ki0Ze3xzcMECuUreU948RsUnoZTImUzCnG9aeI2rgU/3p
+	uLk1K2oH+qlrSeW0QICryr5+CGjzZWRZIPUl5+ye3ggrRheE+yoZomKFzCJB1KlXsm3aaB
+	4XPzK4rGr/vBVe6ZlEFcHnSfofJK4HGocOUZ9bWrH0FatxuL6bY18WB76U2qidURym7HNM
+	soheZHsAPtdp+2WYq2xAGfRr9C4zDtYllRCjJkb72IJwTfkf43U/wTd52Dmc5vUy7lemRZ
+	NHU2zozTtLvRYf4lmZaGCN9tEN29A9V2E6yCVkQofPnLWQKFbqsa5nj+/V+XTDLg==
+Received: by recvd-7d67db866d-4nvql with SMTP id recvd-7d67db866d-4nvql-1-6980DBB2-FC
+	2026-02-02 17:15:30.59149352 +0000 UTC m=+4042899.561805969
+Received: from NTQ0OTM2MzI (unknown)
+	by geopod-ismtpd-41 (SG) with HTTP
+	id KiKtv23OQdatl0_NX-vwpg
+	Mon, 02 Feb 2026 17:15:30.578 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=67aae301ea409c149c0394ae6a29d63542d4ed00fbd1a2d3026ffc63c71a
+Date: Mon, 02 Feb 2026 17:12:04 +0000 (UTC)
+From: Mark Kashef <Mark@earlyaidopterscommunity.com>
+Mime-Version: 1.0
+Message-ID: <KiKtv23OQdatl0_NX-vwpg@geopod-ismtpd-41>
+Subject: These plugins do what I paid $80K/year for
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3Aunsubscribe=40unsubscribe=2Edripemail3=2Ecom=3Fsubject=3DeyJhbGc?=
+ =?us-ascii?Q?iOiJIUzI1NiJ9=2EeyJhdWQiOiJtYWlsdG9fdW5zd?=
+ =?us-ascii?Q?WJzY3JpYmVfbGFtYmRhIiwiaXNzIjoibW9ub2xp?=
+ =?us-ascii?Q?dGgiLCJzdWIiOiJsaXN0X3Vuc3Vic2NyaWJlIiw?=
+ =?us-ascii?Q?iaWF0IjoxNzcwMDUyMzI0LCJuYmYiOjE3NzAwNT?=
+ =?us-ascii?Q?IzMjQsImFjY291bnRfcHVibGljX2lkIjoyNTkwO?=
+ =?us-ascii?Q?Dg0LCJzdWJzY3JpYmVyX3Rva2VuIjoiaW4yeHQx?=
+ =?us-ascii?Q?MXY2OWZ6ZnhwZjZodzciLCJkZWxpdmVyeV90b2t?=
+ =?us-ascii?Q?lbiI6InowYTRxZm9uNDBncmUxN2d6YjBtIn0=2ElX?=
+ =?us-ascii?Q?TYFzDHvMKkpqjGJuXXhttZ=5FdLphAdhmA=5FhmNxRu?=
+ =?us-ascii?Q?Z0=3E=2C=3Chttps=3A=2F=2Funsubscribe=2Edripemail3=2Ecom?=
+ =?us-ascii?Q?=3Fsubject=3DeyJhbGciOiJIUzI1NiJ9=2EeyJhdWQiO?=
+ =?us-ascii?Q?iJtYWlsdG9fdW5zdWJzY3JpYmVfbGFtYmRhIiwi?=
+ =?us-ascii?Q?aXNzIjoibW9ub2xpdGgiLCJzdWIiOiJsaXN0X3V?=
+ =?us-ascii?Q?uc3Vic2NyaWJlIiwiaWF0IjoxNzcwMDUyMzI0LC?=
+ =?us-ascii?Q?JuYmYiOjE3NzAwNTIzMjQsImFjY291bnRfcHVib?=
+ =?us-ascii?Q?GljX2lkIjoyNTkwODg0LCJzdWJzY3JpYmVyX3Rv?=
+ =?us-ascii?Q?a2VuIjoiaW4yeHQxMXY2OWZ6ZnhwZjZodzciLCJ?=
+ =?us-ascii?Q?kZWxpdmVyeV90b2tlbiI6InowYTRxZm9uNDBncm?=
+ =?us-ascii?Q?UxN2d6YjBtIn0=2ElXTYFzDHvMKkpqjGJuXXhttZ=5F?=
+ =?us-ascii?Q?dLphAdhmA=5FhmNxRuZ0=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Drip-SendingAccount: 2590884
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E6eBaPdxcfApVZPcAjiWHCtYY32+8GNb65B8Fs8nHquErO6NVFDA5xwBFC?=
+ =?us-ascii?Q?7s80Exk26gGvOHWkqW0TokIdneEAoyGTS=2Fa70fT?=
+ =?us-ascii?Q?eSbh=2Fr22T3QA0V+A+xOFXonVEiEQJ3HKOR=2F80Ay?=
+ =?us-ascii?Q?ns0z3aq229iAs+r10dIT6qSg2=2FV5DPHX3OpDCkz?=
+ =?us-ascii?Q?oFq3u2xV1xkqX0vflWyy485Q5C8TnHRuwid3Ngd?=
+ =?us-ascii?Q?TtsHsKIxGiPpmwHaQs5kQmay2vNwqN9xvkybRWc?= =?us-ascii?Q?LDkQ?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprCAf2TSkkcsbWsXt?=
+ =?us-ascii?Q?+6pnbIhLKjo01NLcsC9mAsu49gp18pvticXUWU6?=
+ =?us-ascii?Q?VndfluKXUHhOZz4+eQTyYCtXrO2xPwmcT1NP71+?=
+ =?us-ascii?Q?gWW3ugnWZ2GLwxmOB6hDrVgghaz9oeGTcr6zM5G?=
+ =?us-ascii?Q?9LE2kiRPbjGiz1jfyOSR0DhU80hU67bIoGQAe19?=
+ =?us-ascii?Q?K6eGB=2Fz5F3sJ7La1=2FRwEUlnVgmQJ4YM3cW9mshE?=
+ =?us-ascii?Q?THlAtOAssG5eQW3n6oc7DO4sE3Av0gjXRS6Ds=2F1?=
+ =?us-ascii?Q?VAHIBvyJbcR8WNUnuhA8+UAIpalDcg2nRK29Py3?=
+ =?us-ascii?Q?5lwD43ArVUljGeoH9CWNUoqDOa95bGO80Qtlrkr?=
+ =?us-ascii?Q?uvJZmaGpYSEfuIJ+oFum6A+ZIgzeg2xo0mmLSJ+?=
+ =?us-ascii?Q?iHNCEcf0CAJWHh=2Fd7YJT8OUaXdxjGfK7KBqmptO?=
+ =?us-ascii?Q?fqel1EZ2iMaYYM4giZAEoCMyeansZwSuFiDKFCY?=
+ =?us-ascii?Q?pPDxUQ1kmqUq7Rqg0UQvblM5C4vU8Xyvx54P2LM?=
+ =?us-ascii?Q?PV9F8ZF9U18FYb3fKeR9IqfcNhytmlP0Q0ZTeyS?=
+ =?us-ascii?Q?4uodz4QPexji1Os=2FaDoRU66Q=2FnnBVAldi7hwjvH?=
+ =?us-ascii?Q?AuWaya=2FvrVleHKu6NVut9YaWKMsmjJRjOOrGVMB?=
+ =?us-ascii?Q?ChokD+tJkXcz2HhOIETuyhaMtSC7iqPbeBHQn3q?=
+ =?us-ascii?Q?Lv=2F4Pi1pfKls2wy35xQglUa?=
+To: samin@aianswer.us
+X-Entity-ID: u001.1+i5zutebWrt+J7XS/YReg==
+
+--67aae301ea409c149c0394ae6a29d63542d4ed00fbd1a2d3026ffc63c71a
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=us-ascii
+Mime-Version: 1.0
+
+Hey there,
+
+I spent 5 years as a data scientist.
+Learned PowerBI, Tableau, Snowflake, BigQuery. Made good money
+doing it.
+
+Claude Code just released plugins that do that entire job in
+minutes. ( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRv=
+dXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwMDUyNTM=
+wLCJuYmYiOjE3NzAwNTI1MzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOi=
+J6MGE0cWZvbjQwZ3JlMTdnemIwbSIsInRva2VuIjoiejBhNHFmb240MGdyZTE3Z3piMG0iLCJzZ=
+W5kX2F0IjoxNzcwMDUyMzI0LCJlbWFpbF9pZCI6MTE0ODM1NjAsImVtYWlsYWJsZV90eXBlIjoi=
+QnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjA2Mzk2LCJ1cmwiOiJodHRwczovL3d3dy55b3V=
+0dWJlLmNvbS93YXRjaD92PWVUXzZ1YUhObGs4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.G=
+JZ14QIHI8aQC9IMjjL209AJYOu5AIbbRGN3Z3yCxs0 )
+
+Not "kind of" do it. Actually do it.
+
+Query data warehouses. Analyze results. Create visualizations.
+Generate reports.
+
+The whole workflow. Packaged. Ready to go.
+
+And that's just ONE plugin.
+
+Here's what else dropped:
+
+* Legal plugin - I uploaded a vendor contract yesterday. It
+flagged every risk, highlighted good clauses, and told me exactly
+where to push back. (This alone is worth thousands per contract
+review)
+* Sales plugin - Prospecting to closing, the entire pipeline.
+Outreach drafting, competitive intelligence, deal management.
+* Finance plugin - Reconciliations, financial statements,
+variance analysis, journal entries. Your entire accounting
+workflow.
+* Marketing plugin - Campaign planning, content drafting, SEO
+optimization, performance tracking.
+* Meta plugin - This one creates OTHER plugins. You describe your
+workflow, it builds you a custom plugin.
+These aren't ChatGPT plugins. These are domain-specific AI
+employees you can import in 30 seconds.
+
+One plugin per business function. All file-based. No coding
+required.
+
+Think about how much you're paying for roles these plugins can
+handle. Then think about what you could do with that budget freed
+up.
+
+I broke down every plugin, showed you how they work, and walked
+through how to build your own.
+
+Watch the breakdown here=20
+( https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc=
+3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwMDUyNTMwLCJuYmYi=
+OjE3NzAwNTI1MzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MGE0cWZ=
+vbjQwZ3JlMTdnemIwbSIsInRva2VuIjoiejBhNHFmb240MGdyZTE3Z3piMG0iLCJzZW5kX2F0Ij=
+oxNzcwMDUyMzI0LCJlbWFpbF9pZCI6MTE0ODM1NjAsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjY=
+XN0IiwiZW1haWxhYmxlX2lkIjo0NjA2Mzk2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNv=
+bS93YXRjaD92PWVUXzZ1YUhObGs4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyJ9.GJZ14QIHI8=
+aQC9IMjjL209AJYOu5AIbbRGN3Z3yCxs0 )
+
+Best,
+Mark
+
+P.S. The legal plugin alone has already paid for itself. Twice.
+And I only installed it yesterday.
+
+---------------------
+To make sure you keep getting these emails, please add
+Mark@earlyaidopterscommunity.com to your address book or allow list. Want o=
+ut of
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zcwMDUyNTMwLCJuYmYiOjE3NzAwNTI1MzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiJ6MGE0cWZvbjQwZ3JlMTdnemIwbSIsInRva2VuIjoiejBhNHFmb240MGdyZTE3Z3p=
+iMG0iLCJzZW5kX2F0IjoxNzcwMDUyMzI0LCJlbWFpbF9pZCI6MTE0ODM1NjAsImVtYWlsYWJsZV=
+90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjA2Mzk2LCJ1cmwiOiJodHRwczovL=
+3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_=
+ZD16MGE0cWZvbjQwZ3JlMTdnemIwbSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ=
+4cGY2aHc3In0.Cz8VenbQxC0RWCRTZTv77RJHMEpvq8jrUltGnszS3N0">Unsubscribe</a>.
+
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+
+--67aae301ea409c149c0394ae6a29d63542d4ed00fbd1a2d3026ffc63c71a
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Mime-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D'font-family: "Helveti=
+ca Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box=
+; font-size: 14px; line-height: 1.5;'>
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+
+<style>img {
+max-width: 100%; margin-bottom: 14px;
+}
+body {
+background-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-ad=
+just: none; width: 100% !important; height: 100%; line-height: 1.6;
+}
+.ExternalClass {
+width: 100%;
+}
+.ExternalClass {
+line-height: 100%;
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+a:visited {
+color: purple !important;
+}
+a:hover {
+color: #e2911a !important;
+}
+a:active {
+color: #0d3d62 !important;
+}
+.cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:hover {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:visited {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+.cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[owa] .cta-button:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+[class=3D"cta-button"]:active {
+color: #ffffff; background-color: #B67A0D; text-decoration: none; border-co=
+lor: #B67A0D; border: 12px solid #B67A0D;
+}
+</style></head>
+<body style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.6; ba=
+ckground-color: #ffffff; -ms-text-size-adjust: 100%; -webkit-text-size-adju=
+st: none; width: 100% !important; height: 100%;' bgcolor=3D"#ffffff">
+<!--[if mso 16]>
+    <style type=3D"text/css">
+        a{
+            text-decoration:none !important;
+        }
+    </style>
+<![endif]-->
+
+<table class=3D"body-wrap" style=3D'font-family: "Helvetica Neue", "Helveti=
+ca", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px;=
+ line-height: 1.5; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background=
+-color: #ffffff; width: 100%;' bgcolor=3D"#ffffff">
+  <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+    <td class=3D"container" style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5; vertical-align: top; display: block !important; max-wid=
+th: 600px !important; overflow: visible; clear: both !important; margin: 0;=
+' valign=3D"top">
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table class=3D"main" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Aria=
+l, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; m=
+so-table-lspace: 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"main-content" style=3D"font-family: 'Helvetica Neu=
+e', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5; vertical-align: top; color: #222222; padding: 25px;" =
+valign=3D"top">
+              Hey there,<br style=3D'font-family: "Helvetica Neue", "Helvet=
+ica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "Helvetica=
+", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; l=
+ine-height: 1.5;'>I spent 5 years as a data scientist.<br style=3D'font-fam=
+ily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizin=
+g: border-box; font-size: 14px; line-height: 1.5;'><br data-pasted=3D"true"=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Learne=
+d PowerBI, Tableau, Snowflake, BigQuery. Made good money doing it.<br style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br style=3D=
+'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; =
+box-sizing: border-box; font-size: 14px; line-height: 1.5;'><a href=3D"http=
+s://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJ=
+tb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwMDUyNTMwLCJuYmYiOjE3Nz=
+AwNTI1MzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MGE0cWZvbjQwZ=
+3JlMTdnemIwbSIsInRva2VuIjoiejBhNHFmb240MGdyZTE3Z3piMG0iLCJzZW5kX2F0IjoxNzcw=
+MDUyMzI0LCJlbWFpbF9pZCI6MTE0ODM1NjAsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0Iiw=
+iZW1haWxhYmxlX2lkIjo0NjA2Mzk2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YX=
+RjaD92PWVUXzZ1YUhObGs4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRya=
+XAmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249VGhlc2UrcGx1Z2lucytkbyt3aGF0K0kr=
+cGFpZCslMjQ4MEslMkZ5ZWFyK2ZvcisifQ.WCHYEBN23oqbXGXXZ1gael1L-L-JpAjyXSCsGyuh=
+_vE" target=3D"_blank" style=3D'font-family: "Helvetica Neue", "Helvetica",=
+ Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; lin=
+e-height: 1.5; color: #4477bd; text-decoration: underline;'><strong style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5; font-weight: =
+bold;'>Claude Code just released plugins that do that entire job in minutes=
+.</strong></a><strong style=3D'font-family: "Helvetica Neue", "Helvetica", =
+Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line=
+-height: 1.5; font-weight: bold;'></strong><br style=3D'font-family: "Helve=
+tica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-b=
+ox; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetic=
+a Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box;=
+ font-size: 14px; line-height: 1.5;'>Not "kind of" do it. Actually do it.<b=
+r style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sa=
+ns-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br s=
+tyle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-=
+serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>Query da=
+ta warehouses. Analyze results. Create visualizations. Generate reports.<br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br st=
+yle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-s=
+erif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>The whole=
+ workflow. Packaged. Ready to go.<br style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5;'>And that's just ONE plugin.<br style=3D'font-fam=
+ily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizin=
+g: border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family=
+: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: =
+border-box; font-size: 14px; line-height: 1.5;'>Here's what else dropped:<b=
+r style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sa=
+ns-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br s=
+tyle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-=
+serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><ul styl=
+e=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-ser=
+if; box-sizing: border-box; font-size: 14px; line-height: 1.5; margin-botto=
+m: 14px; font-weight: normal; margin-left: 20px; margin-right: 0; padding-l=
+eft: 0; padding-right: 0;'><li style=3D'font-family: "Helvetica Neue", "Hel=
+vetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 1=
+4px; line-height: 1.5; margin-left: 0; margin-right: 0; padding-left: 0; pa=
+dding-right: 0;'>Legal plugin - I uploaded a vendor contract yesterday. It =
+flagged every risk, highlighted good clauses, and told me exactly where to =
+push back. (This alone is worth thousands per contract review)</li><li styl=
+e=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-ser=
+if; box-sizing: border-box; font-size: 14px; line-height: 1.5; margin-left:=
+ 0; margin-right: 0; padding-left: 0; padding-right: 0;'>Sales plugin - Pro=
+specting to closing, the entire pipeline. Outreach drafting, competitive in=
+telligence, deal management.</li><li style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5; margin-left: 0; margin-right: 0; padding-left:=
+ 0; padding-right: 0;'>Finance plugin - Reconciliations, financial statemen=
+ts, variance analysis, journal entries. Your entire accounting workflow.</l=
+i><li style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial=
+, sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; ma=
+rgin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0;'>Marketin=
+g plugin - Campaign planning, content drafting, SEO optimization, performan=
+ce tracking.</li><li style=3D'font-family: "Helvetica Neue", "Helvetica", H=
+elvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-=
+height: 1.5; margin-left: 0; margin-right: 0; padding-left: 0; padding-righ=
+t: 0;'>Meta plugin - This one creates OTHER plugins. You describe your work=
+flow, it builds you a custom plugin.</li></ul>These aren't ChatGPT plugins.=
+ These are domain-specific AI employees you can import in 30 seconds.<br st=
+yle=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-s=
+erif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br style=
+=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-seri=
+f; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>One plugin p=
+er business function. All file-based. No coding required.<br style=3D'font-=
+family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-si=
+zing: border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-fam=
+ily: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizin=
+g: border-box; font-size: 14px; line-height: 1.5;'>Think about how much you=
+'re paying for roles these plugins can handle. Then think about what you co=
+uld do with that budget freed up.<br style=3D'font-family: "Helvetica Neue"=
+, "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-s=
+ize: 14px; line-height: 1.5;'><br style=3D'font-family: "Helvetica Neue", "=
+Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size=
+: 14px; line-height: 1.5;'>I broke down every plugin, showed you how they w=
+ork, and walked through how to build your own.<br style=3D'font-family: "He=
+lvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: borde=
+r-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "Helve=
+tica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-b=
+ox; font-size: 14px; line-height: 1.5;'><a href=3D"https://t.dripemail2.com=
+/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI=
+6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwMDUyNTMwLCJuYmYiOjE3NzAwNTI1MzAsImFjY291bn=
+RfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOiJ6MGE0cWZvbjQwZ3JlMTdnemIwbSIsInRva=
+2VuIjoiejBhNHFmb240MGdyZTE3Z3piMG0iLCJzZW5kX2F0IjoxNzcwMDUyMzI0LCJlbWFpbF9p=
+ZCI6MTE0ODM1NjAsImVtYWlsYWJsZV90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo=
+0NjA2Mzk2LCJ1cmwiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PWVUXzZ1YUhObG=
+s4Jl9fcz1pbjJ4dDExdjY5ZnpmeHBmNmh3NyZ1dG1fc291cmNlPWRyaXAmdXRtX21lZGl1bT1lb=
+WFpbCZ1dG1fY2FtcGFpZ249VGhlc2UrcGx1Z2lucytkbyt3aGF0K0krcGFpZCslMjQ4MEslMkZ5=
+ZWFyK2ZvcisifQ.WCHYEBN23oqbXGXXZ1gael1L-L-JpAjyXSCsGyuh_vE" target=3D"_blan=
+k" style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, s=
+ans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5; color=
+: #4477bd; text-decoration: underline;'><strong style=3D'font-family: "Helv=
+etica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: border-=
+box; font-size: 14px; line-height: 1.5; font-weight: bold;'>Watch the break=
+down here</strong></a><strong style=3D'font-family: "Helvetica Neue", "Helv=
+etica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14=
+px; line-height: 1.5; font-weight: bold;'></strong><br style=3D'font-family=
+: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: =
+border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "=
+Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bor=
+der-box; font-size: 14px; line-height: 1.5;'>Best,<br style=3D'font-family:=
+ "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: b=
+order-box; font-size: 14px; line-height: 1.5;'>Mark<br style=3D'font-family=
+: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: =
+border-box; font-size: 14px; line-height: 1.5;'><br style=3D'font-family: "=
+Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; box-sizing: bor=
+der-box; font-size: 14px; line-height: 1.5;'>P.S. The legal plugin alone ha=
+s already paid for itself. Twice. And I only installed it yesterday.
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+      <div class=3D"content" style=3D'font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; max-width: 600px; overflow: visible; display: block; m=
+argin: 0;'>
+        <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D'=
+font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, sans-serif; b=
+ox-sizing: border-box; font-size: 14px; line-height: 1.5; mso-table-lspace:=
+ 0pt; mso-table-rspace: 0pt;'>
+          <tr style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetic=
+a, Arial, sans-serif; box-sizing: border-box; font-size: 14px; line-height:=
+ 1.5;'>
+            <td class=3D"footer-content" style=3D"font-family: 'Helvetica N=
+eue', 'Helvetica', 'Arial', sans-serif; box-sizing: border-box; font-size: =
+14px; line-height: 1.5; vertical-align: top; width: 100%; clear: both; colo=
+r: #777; border-top-width: 1px; border-top-color: #d0d0d0; border-top-style=
+: solid; padding: 25px;" valign=3D"top">
+              To make sure you keep getting these emails, please add Mark@e=
+arlyaidopterscommunity.com to your address book or allow list. Want out of =
+the loop? <a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdW=
+QiOiJkZXRvdXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxN=
+zcwMDUyNTMwLCJuYmYiOjE3NzAwNTI1MzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZl=
+cnlfaWQiOiJ6MGE0cWZvbjQwZ3JlMTdnemIwbSIsInRva2VuIjoiejBhNHFmb240MGdyZTE3Z3p=
+iMG0iLCJzZW5kX2F0IjoxNzcwMDUyMzI0LCJlbWFpbF9pZCI6MTE0ODM1NjAsImVtYWlsYWJsZV=
+90eXBlIjoiQnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjA2Mzk2LCJ1cmwiOiJodHRwczovL=
+3d3dy5nZXRkcmlwLmNvbS9zdWJzY3JpYmVycy9pbjJ4dDExdjY5ZnpmeHBmNmh3Ny90b3BpY3M_=
+ZD16MGE0cWZvbjQwZ3JlMTdnemIwbSZleGNsdWRlX2NsaWNrPTEmX19zPWluMnh0MTF2NjlmemZ=
+4cGY2aHc3JnV0bV9zb3VyY2U9ZHJpcCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj1UaG=
+VzZStwbHVnaW5zK2RvK3doYXQrSStwYWlkKyUyNDgwSyUyRnllYXIrZm9yKyJ9.pVydi02WIW0T=
+ZBPvrH6qSqIEFrq7Z6C7pKx3wCbwDKg" style=3D'font-family: "Helvetica Neue", "H=
+elvetica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size:=
+ 14px; line-height: 1.5; color: #4477bd; text-decoration: underline;'>Unsub=
+scribe</a>.
+<br style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, =
+sans-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'><br=
+ style=3D'font-family: "Helvetica Neue", "Helvetica", Helvetica, Arial, san=
+s-serif; box-sizing: border-box; font-size: 14px; line-height: 1.5;'>
+Our postal address: 511 Lacolle Way, Ottawa, ON K4A 5B6
+
+            </td>
+          </tr>
+        </table>
+      </div>
+     =20
+    </td>
+  </tr>
+</table>
+<a href=3D"https://t.dripemail2.com/c/eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZXRv=
+dXIiLCJpc3MiOiJtb25vbGl0aCIsInN1YiI6ImRldG91cl9saW5rIiwiaWF0IjoxNzcwMDUyNTM=
+wLCJuYmYiOjE3NzAwNTI1MzAsImFjY291bnRfaWQiOiIyNTkwODg0IiwiZGVsaXZlcnlfaWQiOi=
+J6MGE0cWZvbjQwZ3JlMTdnemIwbSIsInRva2VuIjoiejBhNHFmb240MGdyZTE3Z3piMG0iLCJzZ=
+W5kX2F0IjoxNzcwMDUyMzI0LCJlbWFpbF9pZCI6MTE0ODM1NjAsImVtYWlsYWJsZV90eXBlIjoi=
+QnJvYWRjYXN0IiwiZW1haWxhYmxlX2lkIjo0NjA2Mzk2LCJ1cmwiOiJodHRwczovL2dldGRyaXA=
+uY29tP2V4Y2x1ZGVfY2xpY2s9MSZoX2NsaWNrPTEifQ.rrdCSk1q00mInF57_N1pzVDM6IV_mxi=
+H8BEdHWxmaHI" style=3D'display: none; font-family: "Helvetica Neue", "Helve=
+tica", Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14p=
+x; line-height: 1.5; color: #4477bd; text-decoration: underline;' aria-hidd=
+en=3D"true">Click Me</a><img src=3D"https://u54493632.ct.sendgrid.net/wf/op=
+en?upn=3Du001.NIEJUwd-2FCS-2Be8tawYIunePCH-2FXdomqWdbKbtZgM7aB3pSOa5eZyvu-2=
+Fy0YP6Vr8nzZg4X8by3wBro6OKQg5Kboo7aA4UclWi-2FB6keSkLY6GlBxYAXPkxLaWatveh0Br=
+NKzfIDQNsArr926VqDboXFJXJFIBin0tcF1LIDQ8WUCUOqsC4bmxohapP0rVdqEN6z8qi4AaDYs=
+dgPhkrxNzFhwBYyfHaQhtEkG-2FOlM2sc895VOPOBrojCYNE6ZLpFmtTvJHv2dv3IwuGzfOCDXY=
+M-2FhJ-2F4vWI-2BTAtPkW5vpeWz3HVRWsBPlDjBYt3bb6trL46U8SGxxxuobDCct-2F7DC-2FY=
+N6HcqAezbnO3j2vVjnc35IQFCjwMHV-2BTGfCSEYDkEP8NQGaV22AXP29zBvMde8pc8ApyehdFH=
+Qq9-2B-2BaozORcEAPeite6JD1NBySKC9EmKfNYLSIkMSXvxQ6g2KDQVMDtce2EKpJFgrLxVoOn=
+ZPtidR9VjpzIjoKSYAPQ0w4-2BHHNHm155b0fsmXelANXTjJi2WRqJCCvrWlYCoiqCisrbSzqR-=
+2FQQvOtUtBA4gMWdXN2XuFK8RsFJujyzmyP9or51RK-2B82WJUqqRG7-2F9dOz42-2BNOErqQ-2=
+Bu8CfdLh0OWePbmNHA8wABWjBj8H1p0u7UfBMZIbMrkkVp4e5pRJTRAp1ZcZFDzk72D8A9551YT=
+oH2wiab7m7E1fBHgLBTag45AzsGR7btNuTBnXoDCDQ-2F5CaMhyP7H0i7z8Ru5GIONnuhuK0ynS=
+WzlOAYLpRPbG1WpMghOD1Nz8quVfjea0BuYcpxQKCGA-2BkK5HcslZQ38I2DGSLnHXrU3Lu91ho=
+RFSdOEfsp6t7-2FTM5B44hR73MZ-2FdEwtFgw-3D" alt=3D"" width=3D"1" height=3D"1"=
+ border=3D"0" style=3D"height:1px !important;width:1px !important;border-wi=
+dth:0 !important;margin-top:0 !important;margin-bottom:0 !important;margin-=
+right:0 !important;margin-left:0 !important;padding-top:0 !important;paddin=
+g-bottom:0 !important;padding-right:0 !important;padding-left:0 !important;=
+"/></body>
+</html>
+
+--67aae301ea409c149c0394ae6a29d63542d4ed00fbd1a2d3026ffc63c71a--

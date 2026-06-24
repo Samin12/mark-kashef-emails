@@ -1,0 +1,723 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:6791:b0:2fa:63e3:898e with SMTP id ce17csp330521geb;
+        Thu, 22 Jan 2026 13:15:45 -0800 (PST)
+X-Received: by 2002:a05:620a:2946:b0:8c5:3256:2f3b with SMTP id af79cd13be357-8c6e2e14277mr114958285a.50.1769116545099;
+        Thu, 22 Jan 2026 13:15:45 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1769116545; cv=none;
+        d=google.com; s=arc-20240605;
+        b=MoE6W0TZpMBwKkDmctx7p4tL5lniPM0DtlbQF/PtIU6nGRsPmVD/8LTZgAOsfux8tD
+         PNP+WKrMdiY7Ph5ZMyCQ2HsRN4uJqeYxhEBmD0xlOuo5H1FvI8q0Yism09nS2HkYH5TY
+         YkdSFZsE6BdzmC9kn7k9Ap2RhyYqJpe+HGjh6C+AVQNQH2udWkrKv2cqtT2zOkoRkLLl
+         1CA2J/46DMyVt0CcFIJRxF1FkhEH4CtaUoesZkNqGSH6kuBnLFjDZpRwXASZRyfqVynh
+         p990hQjYLQ8RJYXKAgZJLuaHpsXKmc1yQUmfVgoBXbBeYzDvhYLXUxoGw02Ofzjl4PG6
+         xd2Q==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=JL3iYrscTlbLSvBRvAWNnGzkKfd0z8lCGebfK30909I=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=ScWrgvfj+qliChhPkxbza/NQDN6NvHxIBjx1J6Fp5lCQ1tOuxQKm3f2Fgk3CrH3dWm
+         ni35Z1e1PfDmzZ1t1fKQ3JlOhV9NU0pM6ECaCjxn30vAUO7Okr87L750Y969mC169X24
+         8m7rVXoQDVQGTL0/TyK+FU/aAXsk+vTiLe9xs/DpwORV/61uyQXeCjrf2RteiEaYApqn
+         FOmrSfUW8zPlH1fQ/JEgEX0+cX9lYN78NId91IPVRS+8rd5Cl3JXxd9V9KsTPH/zWoZS
+         ekGg5xMcbq2Jt9mV6LII0CQk97vojfGyLxvLFYD3GEeXP1gDjJHKVi8O/cCXGmhfg/g5
+         U6WQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b="crrY/opr";
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.193.89 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o48.ck.n.convertkit.com (o48.ck.n.convertkit.com. [149.72.193.89])
+        by mx.google.com with ESMTPS id af79cd13be357-8c6e38401desi40453185a.242.2026.01.22.13.15.44
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 22 Jan 2026 13:15:45 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.193.89 as permitted sender) client-ip=149.72.193.89;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b="crrY/opr";
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.193.89 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; bh=JL3iYrscTlbLSvBRvAWNnGzkKfd0z8lCGebfK30909I=;
+	b=crrY/opr4rUGkRTdYlK5kXlfpQRacWOOi0KZUKHJXa04JtSRxHynLBteHS+wMof7YsqT
+	a3YIkhQy7TYGHI39uEJ89NVJPlQK3Dp32ou2yTyz2rRfQNjOTkATG5jv7LilMVcPbxk1pX
+	5m0wh76F7IB/K+8pFfQHolN1fmraNOeM0=
+Received: by recvd-cc7dcf685-dqrmm with SMTP id recvd-cc7dcf685-dqrmm-1-6972937E-99
+	2026-01-22 21:15:42.851396016 +0000 UTC m=+3107236.593170661
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-23 (SG) with HTTP
+	id 3FNI_fl0R7qrbd3ZBj7PKQ
+	Thu, 22 Jan 2026 21:15:42.824 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=86d500b8e0e087279c98e9a1ce1279ad0030d648c4c91eb06e034e12cc3a
+Date: Thu, 22 Jan 2026 21:15:43 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <qdu3kl83g0s7h4ep2v6clh82pvrkki4h8k4vl@convertkit-mail2.com>
+Subject: how we scoped a $500k project
+Feedback-ID: 20461902:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+qdu3kl83g0s7h4ep2v6clh82pvrkki4h8k4vl@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Econvertkit-mail2=2Ecom=2Fqdu3kl83g0s?=
+ =?us-ascii?Q?7h4ep2v6clh82pvrkki4h8k4vl=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCcjUhr5fyFKj?=
+ =?us-ascii?Q?loWxmCAT3+KXQRGVNlVfat0UABpoaNhXYSDdJvW?=
+ =?us-ascii?Q?ltQI=2Fq3ctXuNmpQrWAZS0MqWHpvyG5LoqaoY1oQ?=
+ =?us-ascii?Q?CeHVk+wpudcNf1l2XCYrI=2Fs=2FeB0=2FK9nI=2Fk8x0wb?=
+ =?us-ascii?Q?RjRD5CdEdHWZca1i7DVDzA=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZdNuTBx8Isz0hayGHfmY2FAyXR4B0fnkN?=
+ =?us-ascii?Q?x+jVMedd+cUmpfvjbjXtVaoujdLr6GPyqSPrg4W?=
+ =?us-ascii?Q?iJYcpJOeujcM+SJuCrtdNFKeRd=2FhcX0aKXbfMF4?=
+ =?us-ascii?Q?=2FJrXhVe+Ap8LbMbPwcznrNyIlsRoSD5mP6+AQiv?=
+ =?us-ascii?Q?hS8kg8Tg1BcFbCyrtvYXg1E0cO0ixgF=2FwF+WcEs?=
+ =?us-ascii?Q?TYvJqVIj5N6ttwkPSQxzKvMs8uSaKR84kMR7ubC?=
+ =?us-ascii?Q?k=2Fr1noOt7R29sotS3cTL8gH7k6jMPzmiaGOcRRH?=
+ =?us-ascii?Q?2M60Sh2LPAVQ=2FvyC9wB=2F3CGwpGN0tBx=2FkXk89Jc?=
+ =?us-ascii?Q?PogOFeLT1qH13Uz?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--86d500b8e0e087279c98e9a1ce1279ad0030d648c4c91eb06e034e12cc3a
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=8B
+
+Hey Samin,
+=E2=80=8B
+Over the Christmas break, we closed the start of a project that
+will likely turn into a ~$500k engagement.
+
+And I want to give you some insight into how we did it.
+
+My business partner Josh scoped the entire project =E2=80=94
+architecture, phases, timelines, risks, and staffing =E2=80=94 without
+writing a single line of code.
+
+Josh hasn=E2=80=99t written a line of code in his life.
+He has next to no technical background.
+
+I=E2=80=99m calling that out for a reason.
+=E2=80=8B
+Cause I hear people say:
+=E2=80=9CI=E2=80=99m not technical.=E2=80=9D
+=E2=80=9CI don=E2=80=99t have an engineering team.=E2=80=9D
+=E2=80=9CI wouldn=E2=80=99t even know where to start.=E2=80=9D
+
+So how did Josh do it?
+
+Normally, a project like this goes straight to our engineers.
+This time, that wasn=E2=80=99t an option. The team was offline, the
+client needed budget approval fast, and the window to move was
+small.
+
+So Josh leaned into the same tooling and operating process we now
+use across Morningside, specifically Claude Code. Loaded with
+real context from Morningside: prior projects, engineering
+standards, delivery decisions, and internal documentation.
+
+Here=E2=80=99s the part that=E2=80=99s changed the game for us =E2=80=94 an=
+d why I=E2=80=99m
+sharing this.
+
+You no longer need to be technical, or have a full team of
+developers, to scope serious projects.
+
+Tools like Claude Code make it possible to take real business
+context, real constraints, real goals and turn that into a clear,
+structured scope that you can actually move forward with.
+
+That=E2=80=99s exactly what Josh did here.
+
+Recently, Josh and Nick ran a full session inside my Accelerator
+walking through this exact setup and process end-to-end.
+The key point is this:
+
+Large AI projects are won or lost before a single line of code is
+written.
+
+In this case, Josh worked from a small set of inputs: a recorded
+workflow walkthrough, example documents, and a short brief
+outlining success. From that, the scope was mapped clearly enough
+to move forward with confidence.
+
+When our engineers came back online and scoped the project
+independently, their assessment matched roughly 85=E2=80=9390% of what
+had already been laid out.
+
+That=E2=80=99s not about cutting corners.
+It=E2=80=99s about removing unnecessary bottlenecks.
+
+The last piece =E2=80=94 and this one matters more than most people think
+=E2=80=94 is speed.
+
+Because we moved quickly, the client was able to secure budget
+approval before year-end and move straight into the POC.
+
+Most people assume the bottleneck in this space is capability.
+
+In reality, it=E2=80=99s hesitation.
+
+Companies are moving. They=E2=80=99re under pressure. And they=E2=80=99re n=
+ot
+waiting around for teams who need months to feel =E2=80=9Cready.=E2=80=9D
+
+I wanted to share this because a lot of people assume there=E2=80=99s a
+massive technical gap between where they are now and how agencies
+actually operate.
+
+Most of the time, that gap is smaller than you think.
+
+That=E2=80=99s not theory.
+It=E2=80=99s what I=E2=80=99m seeing firsthand.
+
+If you haven=E2=80=99t already, I=E2=80=99d strongly recommend at least get=
+ting
+familiar with Claude Code. (
+https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4=
+h8k4vl/25h2hoh3l3r6e7u3/aHR0cHM6Ly9jbGF1ZGUuY29tL3Byb2R1Y3QvY2xhdWRlLWNvZGU=
+=3D
+) It=E2=80=99s an incredibly powerful tool, and we=E2=80=99ll be sharing mo=
+re
+content on exactly how we=E2=80=99re using it very soon.
+
+Liam.
+
+What did you think of this email edition?
+
+-->
+(
+https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4=
+h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM3NjM1P29wdGlvbl9pZD0=
+xMzU0NTcmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2tpNGg4azR2bA=3D=3D
+)
+=F0=9F=94=A5 Super useful =E2=80=94 want more like this! (
+https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4=
+h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM3NjM1P29wdGlvbl9pZD0=
+xMzU0NTcmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2tpNGg4azR2bA=3D=3D
+)
+
+-->
+(
+https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4=
+h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM3NjM1P29wdGlvbl9pZD0=
+xMzU0NTgmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2tpNGg4azR2bA=3D=3D
+)
+=F0=9F=91=8D Solid insights (
+https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4=
+h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM3NjM1P29wdGlvbl9pZD0=
+xMzU0NTgmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2tpNGg4azR2bA=3D=3D
+)
+
+-->
+(
+https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4=
+h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM3NjM1P29wdGlvbl9pZD0=
+xMzU0NTkmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2tpNGg4azR2bA=3D=3D
+)
+=F0=9F=A4=94 Not really my thing (
+https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4=
+h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM3NjM1P29wdGlvbl9pZD0=
+xMzU0NTkmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2tpNGg4azR2bA=3D=3D
+)
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82p=
+vrkki4h8k4vl
+) | Update your profile (
+https://preferences.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4h8k=
+4vl
+) | 1 Albert Street, Auckland, CBD 1010
+--86d500b8e0e087279c98e9a1ce1279ad0030d648c4c91eb06e034e12cc3a
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml">
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+<style>.ck-poll-381 tr.ck-poll-option:hover{background-color:#1e1e1e10}</st=
+yle>
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div id=3D"preview-text">
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            without writing a line of code
+          </span>
+
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            =E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD
+          </span>
+        </div>
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#f5f4ef;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:156px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/dvJEb=
+Bo4VWQF2XYM8KJZ2g/email" width=3D"156" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:156px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table></td></=
+tr></tbody></table></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#f5f4ef;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Hey Samin, <br>=E2=80=8B<br>Over the Christmas break, we closed t=
+he start of a project that will likely turn into a ~<strong>$500k engagemen=
+t.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">And I want to give you some <strong>insight into how we did it.</=
+strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">My business partner Josh scoped the entire project =E2=80=94 arch=
+itecture, phases, timelines, risks, and staffing =E2=80=94 <strong>without =
+writing a single line of code</strong>.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Josh <strong>hasn=E2=80=99t written a line of code</strong> in hi=
+s life.<br>He has next to <strong>no technical background.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I=E2=80=99m calling that out for a reason.<br>=E2=80=8B<br>Cause =
+I hear people say:<br>=E2=80=9CI=E2=80=99m not technical.=E2=80=9D<br>=E2=
+=80=9CI don=E2=80=99t have an engineering team.=E2=80=9D<br>=E2=80=9CI woul=
+dn=E2=80=99t even know where to start.=E2=80=9D</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">So how did Josh do it?</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Normally, a project like this goes straight to our engineers. Thi=
+s time, that wasn=E2=80=99t an option. The team was offline, the client<str=
+ong> needed budget approval fast</strong>, and the window to move was small=
+.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">So Josh leaned into the same tooling and operating process we now=
+ use across Morningside, specifically <strong>Claude Code.</strong> Loaded =
+with real context from Morningside: prior projects, engineering standards, =
+delivery decisions, and internal documentation.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Here=E2=80=99s the part that=E2=80=99s changed the game for us =
+=E2=80=94 and why I=E2=80=99m sharing this.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong><em>You no longer need to be technical, or have a full te=
+am of developers, to scope serious projects.</em></strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Tools like Claude Code make it possible to take real business con=
+text, real constraints, real goals and turn that into a clear, structured s=
+cope that you can actually move forward with.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s exactly what Josh did here.</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:800px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/uNbV99jt6cxLpukZ22fgjP/email"=
+ width=3D"800" height=3D"auto" style=3D"border:0 none;display:block;height:=
+auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-decora=
+tion:none;max-width:100%;border-radius:4px 4px 4px 4px;width:800px;height:a=
+uto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Recently, Josh and Nick ran a full session inside my Accele=
+rator walking through this exact setup and process end-to-end.</em></figcap=
+tion></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">The key point is this:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Large AI projects are won or lost <strong>before</strong> a singl=
+e line of code is written.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">In this case, Josh worked from a small set of inputs: a recorded =
+workflow walkthrough, example documents, and a short brief outlining succes=
+s. From that, the scope was mapped clearly enough to move forward with conf=
+idence.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">When our engineers came back online and scoped the project indepe=
+ndently, their assessment matched roughly <strong>85=E2=80=9390%</strong> o=
+f what had already been laid out.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s not about cutting corners.<br>It=E2=80=99s about <=
+strong>removing unnecessary bottlenecks.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">The last piece =E2=80=94 and this one matters more than most peop=
+le think =E2=80=94 is speed.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Because <strong>we moved quickly</strong>, the client was able to=
+ secure budget approval before year-end and move straight into the POC.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Most people assume the bottleneck in this space is capability.</p=
+>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">In reality, it=E2=80=99s hesitation.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Companies are moving. They=E2=80=99re under pressure. And <strong=
+>they=E2=80=99re not waiting around for teams who need months to feel =E2=
+=80=9Cready.=E2=80=9D</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I wanted to share this because a lot of people assume there=E2=80=
+=99s a massive technical gap between where they are now and how agencies ac=
+tually operate.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Most of the time, that gap is smaller than you think.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s not theory. <br>It=E2=80=99s <strong>what I=E2=80=
+=99m seeing firsthand.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">If you haven=E2=80=99t already, I=E2=80=99d strongly recommend at=
+ least getting familiar with <a href=3D"https://70f9e634.click.convertkit-m=
+ail2.com/qdu3kl83g0s7h4ep2v6clh82pvrkki4h8k4vl/25h2hoh3l3r6e7u3/aHR0cHM6Ly9=
+jbGF1ZGUuY29tL3Byb2R1Y3QvY2xhdWRlLWNvZGU=3D" target=3D"_blank" class=3D"ck-=
+link" rel=3D"noopener noreferrer" style=3D"color:#642e93" url-id=3D"1826435=
+071"><span style=3D"color:#1210f6"><strong>Claude Code.</strong></span></a>=
+ It=E2=80=99s an incredibly powerful tool, and we=E2=80=99ll be sharing mor=
+e content on exactly how we=E2=80=99re using it very soon.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Liam.</p>
+<table role=3D"presentation" class=3D"ck-poll ck-poll-381" border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"border-collapse:se=
+parate;mso-table-lspace:0pt;mso-table-rspace:0pt;padding-top:24px;padding-b=
+ottom:24px;width:100%"><tr><td align=3D"center" style=3D"vertical-align:top=
+"><table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rsp=
+ace:0pt;background-color:#FFFFFF;border:solid 1px #e3e3e3;border-radius:8px=
+;width:100%;padding:24px;max-width:480px"><tbody>
+<tr><td style=3D"vertical-align:top;padding-bottom:8px"><span style=3D"colo=
+r:#1e1e1e;font-family:-apple-system, BlinkMacSystemFont, sans-serif;font-we=
+ight:600;font-size:24px;margin:0">What did you think of this email edition?=
+ </span></td></tr>
+<tr><td style=3D"vertical-align:top;padding-top:16px"><table role=3D"presen=
+tation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"border-co=
+llapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;border:solid 1px =
+#e3e3e3;border-radius:4px"><tbody><tr class=3D"ck-poll-option">
+<td valign=3D"middle" style=3D"vertical-align:top;padding:8px;vertical-alig=
+n:middle"><a href=3D"https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0=
+s7h4ep2v6clh82pvrkki4h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLz=
+M3NjM1P29wdGlvbl9pZD0xMzU0NTcmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya=
+2tpNGg4azR2bA=3D=3D" style=3D"color:#642e93" url-id=3D"1826435072"><!--[if =
+mso]><v:oval style=3D"width:16px;height:16px" strokecolor=3D"#e3e3e3" fillc=
+olor=3D"#FFFFFF"></v:oval><![endif]--><!--[if !mso]>--><div style=3D"width:=
+16px;height:16px;border-radius:100%;border:solid 1px #e3e3e3;background:#ff=
+ffff;padding:0"></div>
+<!--<![endif]--></a></td>
+<td valign=3D"middle" style=3D"vertical-align:top;vertical-align:middle;wid=
+th:100%"><a href=3D"https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s=
+7h4ep2v6clh82pvrkki4h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM=
+3NjM1P29wdGlvbl9pZD0xMzU0NTcmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2=
+tpNGg4azR2bA=3D=3D" style=3D"color:#642e93;display:block;color:#1e1e1e;font=
+-family:-apple-system, BlinkMacSystemFont, sans-serif;font-weight:400;font-=
+size:16px;text-decoration:none;border-bottom:0" url-id=3D"1826435072">=F0=
+=9F=94=A5 Super useful =E2=80=94 want more like this!</a></td>
+</tr></tbody></table></td></tr>
+<tr><td style=3D"vertical-align:top;padding-top:16px"><table role=3D"presen=
+tation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"border-co=
+llapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;border:solid 1px =
+#e3e3e3;border-radius:4px"><tbody><tr class=3D"ck-poll-option">
+<td valign=3D"middle" style=3D"vertical-align:top;padding:8px;vertical-alig=
+n:middle"><a href=3D"https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0=
+s7h4ep2v6clh82pvrkki4h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLz=
+M3NjM1P29wdGlvbl9pZD0xMzU0NTgmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya=
+2tpNGg4azR2bA=3D=3D" style=3D"color:#642e93" url-id=3D"1826435072"><!--[if =
+mso]><v:oval style=3D"width:16px;height:16px" strokecolor=3D"#e3e3e3" fillc=
+olor=3D"#FFFFFF"></v:oval><![endif]--><!--[if !mso]>--><div style=3D"width:=
+16px;height:16px;border-radius:100%;border:solid 1px #e3e3e3;background:#ff=
+ffff;padding:0"></div>
+<!--<![endif]--></a></td>
+<td valign=3D"middle" style=3D"vertical-align:top;vertical-align:middle;wid=
+th:100%"><a href=3D"https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s=
+7h4ep2v6clh82pvrkki4h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM=
+3NjM1P29wdGlvbl9pZD0xMzU0NTgmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2=
+tpNGg4azR2bA=3D=3D" style=3D"color:#642e93;display:block;color:#1e1e1e;font=
+-family:-apple-system, BlinkMacSystemFont, sans-serif;font-weight:400;font-=
+size:16px;text-decoration:none;border-bottom:0" url-id=3D"1826435072">=F0=
+=9F=91=8D Solid insights</a></td>
+</tr></tbody></table></td></tr>
+<tr><td style=3D"vertical-align:top;padding-top:16px"><table role=3D"presen=
+tation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"border-co=
+llapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;border:solid 1px =
+#e3e3e3;border-radius:4px"><tbody><tr class=3D"ck-poll-option">
+<td valign=3D"middle" style=3D"vertical-align:top;padding:8px;vertical-alig=
+n:middle"><a href=3D"https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0=
+s7h4ep2v6clh82pvrkki4h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLz=
+M3NjM1P29wdGlvbl9pZD0xMzU0NTkmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya=
+2tpNGg4azR2bA=3D=3D" style=3D"color:#642e93" url-id=3D"1826435072"><!--[if =
+mso]><v:oval style=3D"width:16px;height:16px" strokecolor=3D"#e3e3e3" fillc=
+olor=3D"#FFFFFF"></v:oval><![endif]--><!--[if !mso]>--><div style=3D"width:=
+16px;height:16px;border-radius:100%;border:solid 1px #e3e3e3;background:#ff=
+ffff;padding:0"></div>
+<!--<![endif]--></a></td>
+<td valign=3D"middle" style=3D"vertical-align:top;vertical-align:middle;wid=
+th:100%"><a href=3D"https://70f9e634.click.convertkit-mail2.com/qdu3kl83g0s=
+7h4ep2v6clh82pvrkki4h8k4vl/qvh8h7hdedgz0rbl/aHR0cHM6Ly9wb2xscy5raXQuY29tLzM=
+3NjM1P29wdGlvbl9pZD0xMzU0NTkmdG9rZW49cWR1M2tsODNnMHM3aDRlcDJ2NmNsaDgycHZya2=
+tpNGg4azR2bA=3D=3D" style=3D"color:#642e93;display:block;color:#1e1e1e;font=
+-family:-apple-system, BlinkMacSystemFont, sans-serif;font-weight:400;font-=
+size:16px;text-decoration:none;border-bottom:0" url-id=3D"1826435072">=F0=
+=9F=A4=94 Not really my thing</a></td>
+</tr></tbody></table></td></tr>
+</tbody></table></td></tr></table>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6cl=
+h82pvrkki4h8k4vl" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noref=
+errer" style=3D"color:#642e93;color:#000000;color:#0000EE;font-size:14px">U=
+nsubscribe</a> | <a href=3D"https://preferences.convertkit-mail2.com/qdu3kl=
+83g0s7h4ep2v6clh82pvrkki4h8k4vl" target=3D"_blank" class=3D"ck-link" rel=3D=
+"noopener noreferrer" style=3D"color:#642e93;color:#000000;color:#0000EE;fo=
+nt-size:14px">Update your profile</a>  | 1 Albert Street, Auckland, CBD 101=
+0</p></td></tr></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.convertkit-mail2.com/qdu3kl83g0s7h4ep2v6c=
+lh82pvrkki4h8k4vl" alt=3D"" style=3D"border:0 none;display:block;height:aut=
+o;line-height:100%;outline:none;-webkit-text-decoration:none;text-decoratio=
+n:none;max-width:100%">
+</body>
+</html>
+
+--86d500b8e0e087279c98e9a1ce1279ad0030d648c4c91eb06e034e12cc3a--

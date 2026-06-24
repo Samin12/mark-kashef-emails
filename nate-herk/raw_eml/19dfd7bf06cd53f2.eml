@@ -1,0 +1,630 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:bc3:b0:300:f046:23cc with SMTP id da3csp3046452geb;
+        Wed, 6 May 2026 06:30:51 -0700 (PDT)
+X-Received: by 2002:a17:90b:5744:b0:35d:9da0:4947 with SMTP id 98e67ed59e1d1-365abcdd54emr3480565a91.11.1778074251580;
+        Wed, 06 May 2026 06:30:51 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1778074251; cv=none;
+        d=google.com; s=arc-20240605;
+        b=USFShEAZM9rHC85WjtYWZlr/NrjYkwkc80cMSEv9HrDIKkh6nnSUlZAy/NamtqsrFo
+         NVItnwrFh+WXvJOQOcx0R5d5OxnVmuJpSYZusb6cQ1VKigBcPOJUSspsF4lwpi78JsHg
+         wFulWxhsmNmlmd6AZTt2tOSQIoFBeT27cZruVpGcd6BzAhSP3dSU6xjhtBOr6V0oNxGL
+         JMOZDQfBsew56GB187knvTg83dg6VN5GkrnA2Nhn5tKymAkyuMxnGvAxEAJmB8nudvDS
+         MeFx9Y3cAtRoWtrDXMoy0yBl6EYll+w9Cqu8vij6dkdArSzU/6WE1XuRdUonMU1et3+I
+         tKTg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=k8d6c19vdMecjQ1w3kSBkSHXHLRVf/tJM3KTIfQf07w=;
+        fh=1F8r4tw3GoseHSMh9UU9b8baTSFfwknri2TjNdMQ1go=;
+        b=ByC5Uaami4PO6FnXKgBVaBR1U1/3FEWt7kZgUHa7LAzD2WUDYREIZ2DRmSkbxEw0ng
+         JqNprpz3TuUMDiXDLuU8FPWGLyHEm7dy/NWcDcpakUeDmxDsRfh0m2rIO8kt7XpTbZ1Q
+         xxfLz/Cm7taRq1XeqFgpR7ZvKZRciNCo5Rj/S3/QMLYQq3WqkntKasK6wFcPu3ElCkrv
+         3sy0WI7j/j5BVLXIhZkvax9xOdjFs/EKY/xlbs7soOuTRCXZVcxQ7sTeiKPglVcek9Vy
+         iH8bmczs4l/shv4ogdpUOwHO9Onb7zy1Y1IhfnJzWUxImTxoDtk3T42vigsbqIN0B/Tk
+         KrKw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b="Jn6Ib/Xv";
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.123.205 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=QUARANTINE sp=NONE dis=NONE) header.from=aiautomationsociety.ai
+Return-Path: <bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai>
+Received: from o1.mail.beehiiv.com (o1.mail.beehiiv.com. [149.72.123.205])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-c8242d1a290si3642616a12.262.2026.05.06.06.30.51
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 06 May 2026 06:30:51 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.123.205 as permitted sender) client-ip=149.72.123.205;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b="Jn6Ib/Xv";
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.123.205 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=QUARANTINE sp=NONE dis=NONE) header.from=aiautomationsociety.ai
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=aiautomationsociety.ai;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=203; t=1778074250;
+	bh=k8d6c19vdMecjQ1w3kSBkSHXHLRVf/tJM3KTIfQf07w=;
+	b=Jn6Ib/XvGK6lbqfISez9NL5OodpUdH4g+afbTq4xN/tvkVnBfNrF7Ozouz6oHD4/DcNZ
+	M7eCW3uzydoNkCjZRiPYtEtyJYqk79s+a+fWC5Pj/NdbGk4dSR9A4HHd5RyR1pxjxuERSq
+	CmdHQnrCS3LxftX7LqLjo7c9G7xgEoA3rUdpwuHhCiJ/mfTp+lU58Mm2pTOoxSuR5+Tx4X
+	bYpLZKwV1eb2dAYgcr+7m4p/Fl97qDn5bmN45K2kO+Bul7wIJ9y/JQ9IMSaDzxmpmqcQ0Q
+	AQ6NunHnixokmXWcTr1xxWXh7Y1IpJMacpsgXcxqjyLAWMicEnPiB/ceswo87IXA==
+Received: by recvd-9cbb868cb-bpmff with SMTP id recvd-9cbb868cb-bpmff-1-69FB427A-EF
+	2026-05-06 13:30:34.368720055 +0000 UTC m=+661983.138905654
+Received: from NTgzNTE1MjA (unknown)
+	by geopod-ismtpd-69 (SG) with HTTP
+	id 6xBHtSicS32i8vMITXWbDg
+	Wed, 06 May 2026 13:30:34.333 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=c71748d950e282bdac0c83e064411292b5217a76261360561b80adcb693e
+Date: Wed, 06 May 2026 13:30:50 +0000 (UTC)
+From: Nate Herk <nate@aiautomationsociety.ai>
+Mime-Version: 1.0
+Message-ID: <6xBHtSicS32i8vMITXWbDg@geopod-ismtpd-69>
+Subject: Building Realistic Voice Agents Has Never Been Easier
+Reply-To: Nate Herk <nate@aiautomationsociety.ai>
+Feedback-ID: 
+ =?us-ascii?Q?def84ac4-9ea7-4f96-9f09-3c42396b03c8=3Anewsletter=3A27395fb3-4555-?=
+ =?us-ascii?Q?45c9-bbe9-536407bef680=3Aa6be79ad12e198b?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A27395fb3-4555-45c9-bbe9-536407bef680+ebd98d65-4d16-420?=
+ =?us-ascii?Q?3-8af5-5de2cca7918e+def84ac4-9ea7-4f96-?=
+ =?us-ascii?Q?9f09-3c42396b03c8=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2Funsubscribe=2FeyJ0eXA?=
+ =?us-ascii?Q?iOiJKV1QiLCJhbGciOiJIUzI1NiJ9=2EeyJzdWJzY?=
+ =?us-ascii?Q?3JpYmVyX2lkIjoiZWJkOThkNjUtNGQxNi00MjAz?=
+ =?us-ascii?Q?LThhZjUtNWRlMmNjYTc5MThlIiwicG9zdF9pZCI?=
+ =?us-ascii?Q?6ImRlZjg0YWM0LTllYTctNGY5Ni05ZjA5LTNjND?=
+ =?us-ascii?Q?IzOTZiMDNjOCIsImxhc3RfcmVzb3VyY2VfZ3VpZ?=
+ =?us-ascii?Q?CI6IlBvc3Q6ZGVmODRhYzQtOWVhNy00Zjk2LTlm?=
+ =?us-ascii?Q?MDktM2M0MjM5NmIwM2M4In0=2EG45q20osg5AbFuN?=
+ =?us-ascii?Q?LVrGtO7bo3uVEp5pPWjpyQ-UVHGk=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 27395fb3-4555-45c9-bbe9-536407bef680
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2F=22=2C=22?=
+ =?us-ascii?Q?campaign=5Fid=22=3A=22def84ac4-9ea7-4f96-9f09-3?=
+ =?us-ascii?Q?c42396b03c8=22=2C=22category=22=3A=22newsletter=22=2C=22e?=
+ =?us-ascii?Q?mail=5Fgenerated=5Fat=22=3A1778074234=2C=22user=5Fid=22?=
+ =?us-ascii?Q?=3A=2227395fb3-4555-45c9-bbe9-536407bef680=22?=
+ =?us-ascii?Q?}?=
+x-beehiiv-type: newsletter
+x-list-id: 27395fb3-4555-45c9-bbe9-536407bef680
+x-list-owner: <mailto:nate@aiautomationsociety.ai>
+x-newsletter: https://newsletter.aiautomationsociety.ai/p/new-post-cb1c
+x-newsletter-id: https://newsletter.aiautomationsociety.ai/
+x-newsletter-signup: https://newsletter.aiautomationsociety.ai/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E18jU5NDkSEilFADDS4AUl8gbdAFl5dTngsMeBLwEAMUbfZ1dWlVRBzoZy?=
+ =?us-ascii?Q?BQAe8khTnj2TkusalWJajERZHD=2FtF0Uijc7RRjH?=
+ =?us-ascii?Q?HU9TxSn3eYwFZofeAgB6n7pqlppV=2FsnkIbq7flA?=
+ =?us-ascii?Q?jtN8ZgxzEZeI4upPSUPdLgyzL5a9xHQf=2FMAbO4A?=
+ =?us-ascii?Q?Pl2yuOaprYdiFwH9I5+teGY8l7GB=2FHk4Y+S+xsy?=
+ =?us-ascii?Q?Bk7=2FLdsV1+SqaDkpMBJfjklzeCu7PFsjhrWYyRP?= =?us-ascii?Q?wXvj?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc0chAhb+Ogo0tE2amMLhy8yYmE3ibelyF?=
+ =?us-ascii?Q?M6cy3p9MfOnDaAKVD8VYOVlLxKdZFDbTnQ8tPWm?=
+ =?us-ascii?Q?lTcfM8HjyQDlr+wRk5fQaw8YsnhwaF0AmTc1i0p?=
+ =?us-ascii?Q?SKhe7piX0CpoQGyxLHHR0o58W1XRF34TE41auzg?=
+ =?us-ascii?Q?kU1GVsjMCYO62k=2F2AUhYz2B1El2AG+FQbew2xBA?=
+ =?us-ascii?Q?Rzu=2FxfnWwiHqN3EWwRhV1zreShDAagG3AS53SC4?=
+ =?us-ascii?Q?nHy8XRfZLFx2oQ98LbMXQVkU3RiyLl7B4DiEQah?=
+ =?us-ascii?Q?zI3PEHN4j0IP2pkUjrx8dSP0ioXEF=2FZRyBkCeP1?=
+ =?us-ascii?Q?Srl7HrEEnNgYhIbKakeRB4abHMtgOdPRBZCm541?=
+ =?us-ascii?Q?9pXlpmV2vE5DwYqrPPiDF07f+dXarW2DzATHPs7?=
+ =?us-ascii?Q?EF8gltw9GLJ9lMJk8=2FGFGWQ=3D=3D?=
+To: "samin@aianswer.us" <samin@aianswer.us>
+X-Entity-ID: u001.A4iBUOcaZEPUdrDzga8L9A==
+
+--c71748d950e282bdac0c83e064411292b5217a76261360561b80adcb693e
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://newsletter.aiautomationsociety.ai/p/new-post-cb1c
+
+--c71748d950e282bdac0c83e064411292b5217a76261360561b80adcb693e
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>Building Realistic Voice Agents Has Never Been Easier</title><!--[if mso]=
+><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsP=
+erInch></o:OfficeDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#030712; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#EAEBEC; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h2 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h3 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h4 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h5 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h6 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:1.75;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:1.5;padding-bottom:4px;pa=
+dding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:1.25;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:1.125;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:1;padding-bottom:4px;padd=
+ing-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:0.875;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:16px;line-height:1.5;padding-bottom:12px;padding-top:12px;mso-m=
+argin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0C4A6E !important;text-decoration:underline;text-decoration-color:#0C4A6E;f=
+ont-style:italic; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-size=
+:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-siz=
+e:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.8;font-siz=
+e:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#0C4A6E !important; }
+  .h2 p a { color:#0C4A6E !important; }
+  .h3 p a { color:#0C4A6E !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #030712; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #0C4A6E;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#0C4A6E;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:1.5;font-weight:400;color:#000000;font-style:italic;padding:0px; }
+  .v { border-radius:8px;border:solid 0px #030712;background-color:#030712;=
+font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style-ty=
+pe:disc !important;font-size:16px; }
+  ul ul { list-style-type:circle !important; }
+  ul ul ul { list-style-type:square !important; }
+  ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul { list-style-type:square !important; }
+  ul ul ul ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul ul ul ul { list-style-type:square !important; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .poll-choices > li { margin: 4px 0px 0px 0px !important; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  li > p, li p { font-family:'Helvetica',Arial,sans-serif;font-size:16px;fo=
+nt-weight:normal;line-height:24px;padding:0px; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"en" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> Voice=
+ agents in 15 minutes, a postcard automation win, and OpenAI&#39;s new GPT-=
+5.5 Instant &#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204; </div><table=
+ role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" align=3D"cente=
+r" cellpadding=3D"0" class=3D"gg"><tr><td align=3D"center" valign=3D"top"><=
+table role=3D"none" width=3D"670" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" class=3D"aa" style=3D"width:670px;table-layout:fixed;"><tr><td clas=
+s=3D"bodyWrapper" align=3D"center" valign=3D"top" style=3D"padding:10px 5px=
+ 10px 5px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"t=
+op" style=3D"border-width:0px 0px 0px 0px;border-style: solid; border-color=
+: #FFFFFF;border-radius:10px 10px 0px 0px;background-color:#FFFFFF;" class=
+=3D"c"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" align=3D"center"><tr id=3D"header"><td style=3D"padding:15=
+px 15px 0px 15px;"><div style=3D"padding-top:0px;padding-right:0px;padding-=
+bottom:20px;padding-left:0px;"><table role=3D"none" width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td class=
+=3D"f" align=3D"right" valign=3D"top"><p> May 06, 2026 </p></td></tr><tr><t=
+d class=3D"dd" align=3D"center" valign=3D"top" style=3D"padding:15px 0;"><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top"><h1 style=
+=3D"text-align:left;font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-=
+serif;font-weight:Bold;font-size:32px;color:#2A2A2A;padding:2px 0;line-heig=
+ht:38px;"> Building Realistic Voice Agents Has Never Been Easier </h1><p st=
+yle=3D"text-align:left;font-family:'Helvetica',Arial,sans-serif;font-weight=
+:normal;font-size:20px;color:#3E3E3E;padding:5px 0;line-height:24px;"> Voic=
+e agents in 15 minutes, a postcard automation win, and OpenAI&#39;s new GPT=
+-5.5 Instant </p></td></tr></table></td></tr><tr><td style=3D"line-height:0=
+;"><div data-open-tracking=3D"true"> <img src=3D"https://elinkb0c.aiautomat=
+ionsociety.ai/ss/o/u001.jtfl9GLPjtrGHr0IMmdRtw/4qe/By6ES7wbR72fQUoBISCATg/h=
+o.gif" alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !=
+important;width:1px !important;border-width:0 !important;margin-top:0 !impo=
+rtant;margin-bottom:0 !important;margin-right:0 !important;margin-left:0 !i=
+mportant;padding-top:0 !important;padding-bottom:0 !important;padding-right=
+:0 !important;padding-left:0 !important;"/> </div></td></tr></table></div><=
+/td></tr><tr id=3D"content-blocks"><td class=3D"email-card-body" align=3D"c=
+enter" valign=3D"top" style=3D"padding-bottom:15px;"><table role=3D"none" w=
+idth=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cen=
+ter"><tr><td style=3D"padding:4px 15px"><table width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" style=3D"max-width: 600px; margin: 0 =
+auto; font-family: Arial, sans-serif; color: #1a1a1a;"><tbody><tr><td style=
+=3D"padding: 24px 0;"><h2 style=3D"margin: 0 0 12px 0; font-size: 18px; col=
+or: #1a1a1a;">In This Issue</h2><ul style=3D"margin: 0; padding: 0 0 0 20px=
+; font-size: 15px; line-height: 1.6; color: #333333;"><li style=3D"margin-b=
+ottom: 6px;">Build a working voice agent in 15 minutes using Claude Code an=
+d plain English</li><li style=3D"margin-bottom: 6px;">1,000+ postcards auto=
+mated per month for a Walmart store (no coding background)</li><li style=3D=
+"margin-bottom: 6px;">OpenAI just released GPT-5.5 Instant, the new default=
+ model with 52% fewer hallucinations</li></ul></td></tr><tr><td style=3D"pa=
+dding: 0;"><hr style=3D"border: none; border-top: 1px solid #eeeeee; margin=
+: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"><p style=3D"margin: 0 0 =
+4px 0; font-size: 13px; font-weight: bold; color: #888888; text-transform: =
+uppercase; letter-spacing: 1px;">New Video:</p><h2 style=3D"margin: 0 0 16p=
+x 0; font-size: 22px; color: #1a1a1a;">Building Realistic Voice Agents Has =
+Never Been Easier</h2><a href=3D"https://elinkb0c.aiautomationsociety.ai/ss=
+/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMQFBbep756_neAJdgOwHQDkVy1=
+r2VNZepNmVT009JGmoSc8r6mWQhYtukweanmGX82UCet0CoOVEQOZVhFcqIMYJqeyg7mQcM6MrC=
+a5g6wIu5BDXnijjIKoDUD2enUtfJki1VVWED44-BhErmAz3GhcYnYdq1ID7dgbONEih6vU7aSX2=
+RzAICgjd1NIisiN4R4CaoTqTXgGwgdlkDCQBf9ewfiCaABTeH2SYwFAbLgW3NEo-TqgLckf1o4O=
+Qo9xx75eQ2STwHiq7jPgPAInoUNp/4qe/By6ES7wbR72fQUoBISCATg/h0/h001.rhzyE6dA7Gm=
+l68PMCcobky8yxXoNmtVvbWk2zPqx2WY" style=3D"display: block; margin: 0 0 16px=
+ 0;"><img src=3D"https://img.youtube.com/vi/-cdexJWN8YA/maxresdefault.jpg" =
+alt=3D"Building Realistic Voice Agents Has Never Been Easier" style=3D"widt=
+h: 100%; max-width: 600px; height: auto; border-radius: 6px; display: block=
+;"></a><p style=3D"margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; c=
+olor: #333333;">Watch Nate build a voice agent from scratch using Claude Co=
+de and ElevenLabs in about 15 minutes. He described the idea in plain Engli=
+sh, and Claude Code figured out how to pull the transcripts, connect to Ele=
+venLabs, and deploy it to a live website. No manual configuration required.=
+</p><p style=3D"margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; colo=
+r: #333333;"><strong>The mistake most people make:</strong> Most people ass=
+ume building a voice agent means manually configuring prompts, wrestling wi=
+th API docs, and writing integration code from scratch. That assumption sto=
+ps them before they even start. The hard part isn't the code anymore, it's =
+knowing what you want to build.</p><p style=3D"margin: 0 0 24px 0; font-siz=
+e: 15px; line-height: 1.6; color: #333333;"><strong>How this helps you:</st=
+rong> Once you see how fast the prompt-to-deployment workflow actually is, =
+voice agents become a billable service you can offer immediately. This is o=
+ne of the highest-converting demos you can show a potential client.</p><tab=
+le cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tbody><tr><td style=3D=
+"background-color: #007bff; border-radius: 6px;"><a href=3D"https://elinkb0=
+c.aiautomationsociety.ai/ss/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOn=
+PMQFBbep756_neAJdgOwHQDkVy1r2VNZepNmVT009JGmoSc8r6mWQhYtukweanmGX82UCet0CoO=
+VEQOZVhFcqIMYJqeyg7mQcM6MrCa5g6wIu5BDXnijjIKoDUD2enUtfJki1VVWED44-BhErmAz3G=
+hcYnYdq1ID7dgbONEih6vU7aSX2RzAICgjd1NIisiN4R44oyi684f7xu-FjXkQIOQm8JemNegPW=
+1Luhzo0MYpF8rRB4H7WGShlvAr7TrQPYLzhrRyico8sOyf5SFD90Nk3/4qe/By6ES7wbR72fQUo=
+BISCATg/h1/h001.D9fnDQ5VrqnyVV_YIaO0hsL_Bz_h43N8hT70tQy4N5I" style=3D"displ=
+ay: inline-block; padding: 12px 24px; font-family: Arial, sans-serif; font-=
+size: 15px; font-weight: bold; color: #ffffff; text-decoration: none;">Watc=
+h and Discuss</a></td></tr></tbody></table></td></tr><tr><td style=3D"paddi=
+ng: 0;"><hr style=3D"border: none; border-top: 1px solid #eeeeee; margin: 0=
+;"></td></tr><tr><td style=3D"padding: 24px 0;"><p style=3D"margin: 0 0 4px=
+ 0; font-size: 13px; font-weight: bold; color: #888888; text-transform: upp=
+ercase; letter-spacing: 1px;">Winning Is All We Do</p><h2 style=3D"margin: =
+0 0 16px 0; font-size: 22px; color: #1a1a1a;">1,000+ postcards a month, ful=
+ly automated (no coding background)</h2><img src=3D"https://assets.cdn.file=
+safe.space/AM97WfF2K5U8X9FFjp3Q/media/69fa3fffecdc5eb699c67561.png" alt=3D"=
+Student win screenshot" style=3D"width: 100%; max-width: 600px; height: aut=
+o; border-radius: 6px; display: block; margin: 0 0 16px 0;"><p style=3D"mar=
+gin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;"><stron=
+g>What happened:</strong> Jevgenija runs a pet treats store on Walmart Mark=
+etplace and sends handwritten-style thank-you postcards to customers after =
+every purchase. The process was eating her week: downloading purchase order=
+s, cleaning data, removing duplicates, splitting by SKU, and uploading to t=
+hanks.io manually. She asked Claude to build her a web app. Now the whole t=
+hing takes one hour, handles 1,000+ orders per month, and her team is compl=
+etely removed from the process.</p><p style=3D"margin: 0 0 24px 0; font-siz=
+e: 15px; line-height: 1.6; color: #333333;"><strong>The opportunity for you=
+:</strong> E-commerce brands on Walmart and Amazon are sitting on repetitiv=
+e back-office workflows nobody has automated yet. If you can take a process=
+ that eats three days and collapse it to one hour, that is a straightforwar=
+d sale and a retainer waiting to happen.</p><p style=3D"margin: 0 0 24px 0;=
+ font-size: 13px; line-height: 1.5; color: #555555; font-style: italic;">Th=
+is is one of many success stories from AI Automation Society Plus. If you'r=
+e not a member, you're missing out.</p><table cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tbody><tr><td style=3D"background-color: #007bff; bord=
+er-radius: 6px;"><a href=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/u0=
+01.sUMBhgQeRd9Qnhv4nbgBFzMOQQ8QVEsqhqtd_5TB8UqmpZv-n0v97IvP73VQj3nS0vJkAiw4=
+-xW9XasYLpq76t-NylJoDnO8KnziSeij3ZXIPAKpKHh0SvzKSmTSWkOG86up6fBwdKpjfJvUrTy=
+z_wAleTC4JE-qKsBTKbBV4ssNPQOyWw0WH2TX5hWuF9wzz_sr4Xq6q-bxAalDD8QiCc0iNlwA4J=
+0ZcVz15Le8Vw-HvkiD0AGKDYF1Qu-E1JJli3rymYNghYzrK1s6MKLfviviVwBVGEnBrzp0RBDeC=
+tX7H1pe-ViOBhO7j8UaTjEg/4qe/By6ES7wbR72fQUoBISCATg/h2/h001.gO3aMmGp4hF-uAvx=
+hHmW94Wv0Wi2Z8FfTLHfTZ_j8I4" style=3D"display: inline-block; padding: 12px =
+24px; font-family: Arial, sans-serif; font-size: 15px; font-weight: bold; c=
+olor: #ffffff; text-decoration: none;">Join the Fun</a></td></tr></tbody></=
+table></td></tr><tr><td style=3D"padding: 0;"><hr style=3D"border: none; bo=
+rder-top: 1px solid #eeeeee; margin: 0;"></td></tr><tr><td style=3D"padding=
+: 24px 0;"><p style=3D"margin: 0 0 4px 0; font-size: 13px; font-weight: bol=
+d; color: #888888; text-transform: uppercase; letter-spacing: 1px;">In the =
+News</p><h2 style=3D"margin: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">=
+OpenAI just made GPT-5.5 Instant the new ChatGPT default</h2><p style=3D"ma=
+rgin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;"><stro=
+ng>The news:</strong> OpenAI released GPT-5.5 Instant today as the new defa=
+ult model for all ChatGPT users. It produces 52.5% fewer hallucinated claim=
+s than the previous default on high-stakes topics like medicine, law, and f=
+inance. Responses are more concise and better calibrated. Plus and Pro user=
+s on the web get a new personalization layer where GPT-5.5 Instant can pull=
+ from past conversations, connected files, and Gmail to tailor answers to y=
+ou specifically.</p><p style=3D"margin: 0 0 24px 0; font-size: 15px; line-h=
+eight: 1.6; color: #333333;"><strong>How it affects automation:</strong> Ev=
+ery automation you've built on top of ChatGPT just got more reliable withou=
+t you doing anything. Fewer hallucinated facts means fewer bad outputs slip=
+ping through your workflows unchecked. If you've been sticking with Claude =
+for reliability and using GPT only for speed, that gap just got smaller. An=
+d if a client asks why their existing ChatGPT workflows feel sharper this w=
+eek, now you know why.</p></td></tr></tbody></table></td></tr></table></td>=
+</tr></table></td></tr><tr><td align=3D"center" valign=3D"top"><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" a=
+lign=3D"center"><tr><td><tr><td class=3D"b" align=3D"center" valign=3D"top"=
+ bgcolor=3D"#030712" style=3D"padding:0px 0px 0px 0px;border-style:solid;bo=
+rder-width: 0px 0px 0px 0px;border-color: #FFFFFF;border-bottom-left-radius=
+:10px;border-bottom-right-radius:10px;"><table role=3D"none" width=3D"100%"=
+ border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td =
+height=3D"10" style=3D"line-height:1px;font-size:1px;height:10px;"> &nbsp; =
+</td></tr><tr><td class=3D"w" align=3D"center" valign=3D"top" style=3D"padd=
+ing:15px 15px 15px 15px;"><table role=3D"none" width=3D"100%" border=3D"0" =
+cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"cente=
+r" valign=3D"top"><p style=3D"font-family:'Verdana',Geneva,sans-serif;color=
+:#FFFFFF!important;"> Update your <a href=3D'https://elinkb0c.aiautomations=
+ociety.ai/ss/c/u001.jK05ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-N=
+yk9XPKh771oUvkJQL_1u_nb19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejl2y=
+5mMQQZDZ8PJnrhviDIWsUG5lVkByBSNFTyYfHu07YCSmsDQoXtkCiYpoOhPcnBw9CEnT-xLLABj=
+3drQfltp1jzsZOmn9XHq9j6hye6E2pzE28sXhaodAfK4j-R-iASIrDROhZOM6nXcTID3R9X-kL8=
+yraCqDz4lTc37wg9zi-UpcunPk8i1VuEwUtL6FBFwXeKr7sonoVOBfl6VPmEYrTYkaMiPWErcgh=
+X6K6FPQOofMx7H0YmHTbnPwr2SrcT4UqbaQ04ut60yHs24Y4ijnTU5zXu9B7DiqYBZt513MlL1-=
+X-L3gEOUjTEQI6OHPfB4CtYcyFS-5zx-vLBCkmH8AtghRPoZN83JcfKL3l_egQ-aozsrfjoA-qR=
+_TQpxnMMLQzD-auxu5BuvYtTkLbXmYbBZ3M7GbgR4Xx7_MXPQ0kCGb1Z1_NaibOaX8_9p8j7_wA=
+ie6T88y2SA4BVDDyCoJ7pCpdDCf77h-soUbvgUig_pAJSoFntM4CfxFxCEyeahcXDHBD-XywqMG=
+C0cxt8IEw8TYKq0KZ5mbYJj1Gv4l-fCL1AgDmBd7p8OSWUFrJEDVwxcFEMueTpHwlKFPbGQ0uVA=
+O8mi8Ngpfmd0JS0DkHvRA4sNKmxLZYCNIlkEDo6lpz8mtoYGRSN3N5MncycA/4qe/By6ES7wbR7=
+2fQUoBISCATg/h3/h001.keJLsCusSo3ISZ7GpKn0I-if1bWQfhe6RQEN-6VFbqw' style=3D'=
+text-decoration:underline;text-decoration-color:#FFFFFF!important;color:#FF=
+FFFF!important;'>email preferences</a> or unsubscribe <a class=3D"link" hre=
+f=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/u001.jK05ZaKEMVPaw15AMw4_=
+ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPKh771oUvkJQL_1u_nb19WnwLng34Rq1F1Wm=
+pyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejlXx8wOTGE5FGqQNnJYmbIWXsPFxdgzL7ecwBdIiKIhT=
+ikV8FgYUq1kGHkANNJpSrp1_0kNAW9kcM6amHZmZunW_hwjx1k_ArPPJSmSpivkzgHtKqlgrCdR=
+5oUqcvBR5qlWm0W_Ru2LYDiQbUKW2kLAGyPNpSPlv_-2XE8UxGhJFoVyFdJwwrccR-rN_hMmFXR=
+PTUQOa1zeDCvxHcBuNQWFnEnNDgEIT0n37cV3qepEnyECKI7qzVwfa7V5EuijcxAHOqj9e7KbqW=
+R-33B8xQ324eow_2XQJW4PojcK-aJntZRy__zZ8yc5gqILkzoFZrkS8894zKMaVfkOA0VzfkWbq=
+Wtxav7-3Nh747CYS1eRsC5ZwPfD-bw7bkiblZxQn6G2459yA9MQF5d9WobdwDvpIMIodTaaXbLn=
+bkHph7aKeqOIsAxBNj_wzliSTA1dJ5EipdcRbqNi6L_WTx1f-kilkluoDfI_Klwdf2SbXxIaFw2=
+r4ciu3TgDwuSIgWVUPHUb7hiHKpIsGQak3mRUH9oxJt9_Y2OyraCkkKpJNpGKae36JFsdkuWHqi=
+JO7vbeLyu_3qGnWFg9jvz-BtSXRVD-TC1-w27gmOhpc1DyKMQYC3dvAAjsg6G1sIMVFovn-DA5t=
+F1xRrSfSjJc48NPpHvu7x90R1rSrggnypNWrVRjuljd36Y8tt6qQ7wBYO7EhUow2fNojwrTFYWX=
+_OdyDvjlzJObzMosy706ORvVqwgLJEnBlS-NhEaNHnoOShxnONMS88bshZwNRRNAIb9wnYOYaZb=
+imnKHQPZC7Ufb_kRT6nTGp7d5YFPwrBxlw27LuPCIMNQhEw2BVDbTV3QohVHm2oj1z-_OAaTzT5=
+T1VLuKPMNcQnqcfizuw8Lh6hmiVZKYBxpWfIALjTQ7Vk56XThxzm-ELBmcQCaVJTIyX3sr_aCe0=
+ewjD0jPGh65jqaISYuzuecswYwEKnNNA9ShwPr5Q/4qe/By6ES7wbR72fQUoBISCATg/h4/h001=
+.e8v52AjmWSyYSXT3nb9QkiLjKJ4E3KhhrC8Ja8Q7hbA" style=3D"text-decoration:unde=
+rline;text-decoration-color:#FFFFFF!important;color:#FFFFFF!important;"> he=
+re</a></p><p class=3D"copyright" style=3D"font-family:'Verdana',Geneva,sans=
+-serif;color:#FFFFFF!important;"> &copy; 2026 AI Automation Society </p><p =
+style=3D"font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;">=
+ 228 Park Ave S, #29976, New York, New York 10003, United States </p></td><=
+/tr><tr style=3D"display: table-row !important;"><td align=3D"center" valig=
+n=3D"top" style=3D"padding-top:20px;" style=3D"display:table-cell !importan=
+t;"><table role=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" a=
+lign=3D"center" style=3D"display:table !important;"><tr style=3D"display:ta=
+ble-row !important;"><td class=3D"u" align=3D"center" valign=3D"middle" hei=
+ght=3D"32" style=3D"height:32px;display:table-cell !important; max-height: =
+32px !important;margin:0px !important; background-color: #ffffff !important=
+;"><a style=3D"line-height:32px !important;text-decoration:none;display:blo=
+ck !important;" href=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/u001.V=
+kheyC2iT8s9YixUfVE0FB77aKylHJ4DWweOpvRIECjPICOk-wsStLoNNzDHVumITCUioqkLEJ2e=
+wDvc2E--7XOXKmX4sorjiFnFBUKcJfvAGHsflabctw4O52-jkFC721FMAZn_OhRUeO0tqnsfUO3=
+QA5trYpDZj3iv9b-JPZlXvz6SSIMNl2lOdajB_l7OzuRRn5E4zdHHRgmkO9rVMNM6P-PvUmIQca=
+hmRyeLxnyipXvC5bVtcnDynzd7ROh9/4qe/By6ES7wbR72fQUoBISCATg/h5/h001.S4GWbgsXJ=
+yvFg___T4oFlTFdro8G_YsS4hUIrkf1v2k"><img src=3D"https://media.beehiiv.com/o=
+utput-onlinepngtools.png" width=3D"16" alt=3D"beehiiv logo" style=3D"displa=
+y:inline-block !important;max-width:16px !important; vertical-align:-3px !i=
+mportant;width: 16px !important;" border=3D"0"/><span style=3D"padding-left=
+:11px !important;display: inline-block !important;">Powered by beehiiv</spa=
+n></a></td></tr></table></td></tr><tr><td align=3D"left" valign=3D"top" hei=
+ght=3D"2" style=3D"height:2px;"><a href=3D'https://elinkb0c.aiautomationsoc=
+iety.ai/ss/c/u001.l7vKFDNKCZxgwvWTJY80nZr2TcO7fzPJUXICCgBVZEhlAMRiJydIersrP=
+Gt5B5u_S6G7PaHzd63YANXLh19_bokiHaDgWfuydf9KjmP7Mw0/4qe/By6ES7wbR72fQUoBISCA=
+Tg/h6/h001.9-z3S2DOFScA8ZmFYPLQr3-A2cg4EcmG-3gwlWXMAu0' style=3D"color: #03=
+0712 !important; cursor: default; font-size: 1px; text-decoration: none;"> =
+Terms of Service </a></td></tr><tr><td align=3D"left" valign=3D"top" height=
+=3D"2" style=3D"height:2px;"><a href=3D'https://email.beehiivstatus.com/5fc=
+97c787fb104a6f1033a0c7f8adcbfa7777b66/hclick' clicktracking=3D"off" style=
+=3D"color: #030712 !important; cursor: default; font-size: 1px; text-decora=
+tion: none;"></a></td></tr></table></td></tr></table></td></tr></td></tr></=
+table></td></tr></table></td></tr></table></td></tr></table></div></body></=
+html>
+--c71748d950e282bdac0c83e064411292b5217a76261360561b80adcb693e--

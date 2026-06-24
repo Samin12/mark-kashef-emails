@@ -1,0 +1,426 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:671d:b0:266:99c3:ff7d with SMTP id bi29csp544794geb;
+        Thu, 8 May 2025 08:51:13 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IE5IuZjNrox/tFs/wFNFZTzR+tLndIRB1akqvcMxRULn3RujOWCfWnotXGtjkyuMthFT0mB
+X-Received: by 2002:a05:6902:4909:b0:e75:6432:4b26 with SMTP id 3f1490d57ef6-e7880f8bffcmr11621854276.13.1746719473609;
+        Thu, 08 May 2025 08:51:13 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1746719473; cv=none;
+        d=google.com; s=arc-20240605;
+        b=YvZyksT5RRY2ID8d0iEbW6dZjwvq53TpxiThhAMbH3FLDVqf5UAyebJGkWe/efhQGA
+         Xwqr5nKgRlDcj6m77QPGyCVV9+ud7hG2pTf9jeqbYdXmdZdqICwDrSXjDzdHV31P/Wxt
+         +vixumdACNOW/cGsJgx8aZMIDhvZ9awbqPweAXvS5SGxgdzV0ADDm/kW3fX+mB0mWUEK
+         uztvE3SlpHmAtlciK0DCoac07dwzIQeOZYsUa+ZMxlsv/pshMKuDAwmfjT1i09Aqhp0B
+         sFy0axvogcxie4W7yaSpEesT8IqOLmOpoTxCM/AcV8+yM1i6l8mf445DBoTDqmLn5cH6
+         gZWw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:mime-version:from:date:dkim-signature;
+        bh=gz06qSsyEJKd5sp0zGnqRRK8AmNJoUMBCRKnLGTR08A=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=WS/SSXUE2jZqIq8RMBvxBChtimjmrx69nC4InCtRmFUtQFdhqT/gFsjAZQxGaOjUed
+         5SbOmN2NAvRSaKHjKmAYccVWpJx5q5nVZ6F/vVsVMr9RX5RV6dxP8D69CY5l+f3YN4mT
+         hiRGkclO04aSTwYkMTIkQ3Tb1O9dRq0v4rQqxL7xNjBlWxNMxgOnshkdLTFr/J5pZ2jV
+         ir7XA8zU8TQEB0UVVNWDx4p6gsxsSkJfxGxVrVe6SKkBahAtJeXoYINQMV2jv04Lfzs9
+         dGDTPiEWR2JqmfdpTzEqg+8RHuE2mtrC3V+p4g5tuixZMN2MD33has2ql9MOj9QxwpDs
+         pIjA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@skool.com header.s=m1 header.b=ejOu9mtj;
+       spf=pass (google.com: domain of bounces+51791150-1763-samin=aianswer.us@mail.skool.com designates 149.72.44.169 as permitted sender) smtp.mailfrom="bounces+51791150-1763-samin=aianswer.us@mail.skool.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=skool.com
+Return-Path: <bounces+51791150-1763-samin=aianswer.us@mail.skool.com>
+Received: from o1.ptr7400.skool.com (o1.ptr7400.skool.com. [149.72.44.169])
+        by mx.google.com with ESMTPS id 3f1490d57ef6-e78fd5bbc70si25725276.15.2025.05.08.08.51.13
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 08 May 2025 08:51:13 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+51791150-1763-samin=aianswer.us@mail.skool.com designates 149.72.44.169 as permitted sender) client-ip=149.72.44.169;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@skool.com header.s=m1 header.b=ejOu9mtj;
+       spf=pass (google.com: domain of bounces+51791150-1763-samin=aianswer.us@mail.skool.com designates 149.72.44.169 as permitted sender) smtp.mailfrom="bounces+51791150-1763-samin=aianswer.us@mail.skool.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=skool.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=skool.com;
+	h=content-type:from:mime-version:subject:to:cc:content-type:from:
+	subject:to;
+	s=m1; bh=gz06qSsyEJKd5sp0zGnqRRK8AmNJoUMBCRKnLGTR08A=;
+	b=ejOu9mtj0UvaJHpwRp/7N7RxLC/fKjYRZkRbNwwQ7auJ3nWzNXpBrYkZc6pX7ryic9/a
+	W3OqffTOOwwlgwyXBNQyAIdpov59etA+Txg6AQVbHFMf8v17py0qG3TMVi2i4XNXigUHkq
+	JzOGY7h1SM7j22l4n0DWGnh14Xb6lwDCo=
+Received: by recvd-b5c47cbd5-w29jd with SMTP id recvd-b5c47cbd5-w29jd-1-681CD2EF-27
+	2025-05-08 15:51:11.911549962 +0000 UTC m=+2501115.513371099
+Received: from NTE3OTExNTA (unknown)
+	by geopod-ismtpd-2 (SG) with HTTP
+	id Tkj4FMNoSUyBL-ZFM1if5w
+	Thu, 08 May 2025 15:51:11.883 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=eb634a17d94e69da3ca9bbec06fb6c03211e3123d3c5bc83531f1f87a40e
+Date: Thu, 08 May 2025 15:51:11 +0000 (UTC)
+From: Nate Herk <noreply@skool.com>
+Mime-Version: 1.0
+Message-ID: <Tkj4FMNoSUyBL-ZFM1if5w@geopod-ismtpd-2>
+Subject: Nate Herk invited you to join AI Automation Society Plus
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E18jU5NDkSEilFADDS4AUl+RHXtVIk0=2FJ9HtJpPwn4mPAxDtrDAlqv957+?=
+ =?us-ascii?Q?cMY1e=2Fk2QGmbtQQYMk0OMXGHX5Uc8BZZdadosCL?=
+ =?us-ascii?Q?2fAR4H1HgR28TDIC97m1o+U=2FJMBj2OgNjIrJ7+f?=
+ =?us-ascii?Q?IFknyj=2FOhvb4FMtkGXT+YZbNFgDr6rP0ewJQbXU?=
+ =?us-ascii?Q?V4CZvR47i0y4jpeZCUHS7KtvUChVMMVe5gOBn9c?=
+ =?us-ascii?Q?GJ62Y6HJeMVghkd6ls5W48=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BoiLaE6xqfbZLmunRXx9kLzhMT2C79CDlYgYv?=
+ =?us-ascii?Q?hDNJqVD29le24vTPg+qqI6bZiPwBW5magitiXrd?=
+ =?us-ascii?Q?n7mtumufOnSOw2dTgLcJFlMrvGPPtC8M7JkSoCP?=
+ =?us-ascii?Q?PobMFoUY3=2FD1xeLATqnkfJftXiD2Zkyp1jK=2FJMC?=
+ =?us-ascii?Q?oVeMLCHHfMbALcEvHRgeJvgNku1LeArNiVqFg3u?=
+ =?us-ascii?Q?0XjrTR60YcgoARj5VEbCzex4m8y+N3A7dPWe53s?=
+ =?us-ascii?Q?GG2fpf=2FIbuPkF96zjKqiq3IVy2a5Hibrz+cJzxd?=
+ =?us-ascii?Q?E7qAih4QkzMd0ejS3BYcxBuEjcaOEuA5tQrTTio?=
+ =?us-ascii?Q?QtDZYPJKr0sBZLik82D2LIdfvD4AMPoUbDRiiRE?=
+ =?us-ascii?Q?ZER6OhUXURRL=2FDK?=
+To: samin@aianswer.us
+X-Entity-ID: u001.YyfUs6GcaMiTWcD8cP6Peg==
+
+--eb634a17d94e69da3ca9bbec06fb6c03211e3123d3c5bc83531f1f87a40e
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+
+AI Automation Society Plus
+
+**************************************************
+Nate Herk invited you to join AI Automation Society Plus
+**************************************************
+
+Nate Herk invited you to join the AI Automation Society Plus community on S=
+kool. Join now to start collaborating!
+
+
+Join Now
+( https://link.skool.com/ls/click?upn=3Du001.wK6x93jhdVos-2F3TofGJCJiV0Exb-=
+2FxIwYWvb9fivXsA0S6tWSRfpfwtIdwNi6YGOozfRbQ8jyYLLqZMj8cZLk43H8p9EYR99-2FhEP=
+WL9fIHRJdnEYax7fxf0g6Xom04OyK0-2FCKbx0BwPuu2-2BEl5tvPMA-3D-3DASK0_tbRPP9vNM=
+4a2-2BZsap145VxNIW3YtBO2X6O0-2FjmC0ZOLp7FLIB-2FuxTbAAccx7w022-2FNcbtKP3-2Fi=
+E28gZmMyVND8RjUmU6r-2F97X4QLGRM1nXXnVDoFj0kIM8TYkj4bVrn9Jrb-2FwTQ-2Fx0VKLhN=
+bCQ0VWNeDiXQ6i-2F9Z-2BvyjQKmDK3Cfy5JKuD81qYZYed-2F0kyE3MSdUXokjRi8AMax5D3ms=
+vDsOCVZ61PwPntG9aRmDmfuBIbmorvfidtZo01FnbBzYaw97S8QpsGao3x1UhWjlEJPshKCsiF6=
+kQEEWFwGTpzvn-2FnPtieZAc3pBOIfGYRC9EbVvb54Be7r86FO5jHUI-2BuXWTh6Bgl6QbU7BTk=
+O0HHNj50-2FK33nSxEPXtmyctFxZY5YT2yiYgJXNQWHV-2FNbBWfjSJHvyhiupOOKwScsMWZRAw=
+9oFV-2FhaCAWy7AmFlv-2FuWrN1XsyEoJAiFV2-2F0DXLPrAVd6N9bt63yuk1v6g3FbpkDAO0N3=
+YbIi8fxNoyWsHW4B-2FC-2FmjcwiOtOL5XApveNQghubVdA3XrNaLhdhrtGco-3D )
+
+What is Skool?
+Skool is a community platform that=E2=80=99s optimized for learning. No ads=
+, distractions, or noise. A clean, well-organized place to learn things, ma=
+ke friends, and have fun.
+--eb634a17d94e69da3ca9bbec06fb6c03211e3123d3c5bc83531f1f87a40e
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org=
+/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang=3D"en" data-editor-version=3D"2" class=3D"sg-campaigns" xmlns=3D=
+"http://www.w3.org/1999/xhtml" style=3D"font-family: Roboto, sans-serif;box=
+-sizing: border-box;margin: 0px;padding: 0px;">
+
+<head style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;margi=
+n: 0px;padding: 0px;">
+	<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8" s=
+tyle=3D"font-family: Roboto, sans-serif;box-sizing: border-box;margin: 0px;=
+padding: 0px;">
+	<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1=
+" style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;margin: 0=
+px;padding: 0px;">
+	<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3DEdge" style=3D"font-f=
+amily: Roboto, sans-serif;box-sizing: border-box;margin: 0px;padding: 0px;"=
+>
+	<link href=3D"https://fonts.googleapis.com/css?family=3DRoboto:400,500,600=
+" rel=3D"stylesheet" type=3D"text/css" style=3D"font-family: Roboto, sans-s=
+erif;box-sizing: border-box;margin: 0px;padding: 0px;">
+	<style type=3D"text/css" style=3D"font-family: Roboto, sans-serif;box-sizi=
+ng: border-box;margin: 0px;padding: 0px;">
+	* {
+		font-family: Roboto, sans-serif;
+		box-sizing: border-box;
+		Margin: 0px;
+		padding: 0px;
+	}
+=09
+	body {
+		color: #202124;
+	}
+=09
+	table {
+		border-spacing: 0px;
+	}
+=09
+	a {
+		text-decoration: none;
+	}
+	</style>
+</head>
+
+<body style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;margi=
+n: 0px;padding: 0px;color: #202124;">
+	<div style=3D"width: 100%;table-layout: fixed;background-color: #F8F7F5;pa=
+dding: 32px 0px 100px 0px;font-family: Roboto, sans-serif;box-sizing: borde=
+r-box;margin: 0px;">
+		<div style=3D"max-width: 659px;width: 100%;margin: auto;font-family: Robo=
+to, sans-serif;box-sizing: border-box;padding: 0px;">
+			<table role=3D"presentation" style=3D"width: 100%;margin: auto 0;max-wid=
+th: 659px;border-spacing: 0px;padding: 0px 8px;font-family: Roboto, sans-se=
+rif;box-sizing: border-box;" align=3D"center">
+				<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;mar=
+gin: 0px;padding: 0px;">
+					<td style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;ma=
+rgin: 0px;padding: 0px;">
+						<table role=3D"presentation" width=3D"100%" style=3D"border-spacing: =
+0px;font-family: Roboto, sans-serif;box-sizing: border-box;margin: 0px;padd=
+ing: 0px;">
+							<!-- header -->
+							<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;=
+margin: 0px;padding: 0px;">
+								<td style=3D"font-family: Roboto, sans-serif;box-sizing: border-box=
+;margin: 0px;padding: 0px;">
+									<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;border-spacing: 0px;">
+										<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-b=
+ox;margin: 0px;padding: 0px;">
+											<td align=3D"left" style=3D"font-family: Roboto, sans-serif;box-=
+sizing: border-box;margin: 0px;padding: 0px;">
+												<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"font-family: Roboto, sans-serif;box-sizing: border-=
+box;margin: 0px;padding: 0px;border-spacing: 0px;">
+													<tr style=3D"font-family: Roboto, sans-serif;box-sizing: borde=
+r-box;margin: 0px;padding: 0px;">
+														<td style=3D"font-family: Roboto, sans-serif;box-sizing: bord=
+er-box;margin: 0px;padding: 0px;">=20
+															<div style=3D"font-family: Roboto, sans-serif;box-sizing: bo=
+rder-box;margin: 0px;padding: 0px;">
+																																					<!--[if mso]>
+  <v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:sch=
+emas-microsoft-com:office:word" style=3D"height:24px;v-text-anchor:middle;w=
+idth:24px;" arcsize=3D"20.8%" stroke=3D"f" fill=3D"t">
+    <v:fill type=3D"frame" src=3D"https://assets.skool.com/f/a40512a2e64f4c=
+00b5fd6c4f3a6fb7fa/c09cf54bafa04e5bbb62218f696069dd9702b0e9005f4b8684676097=
+13311e80" color=3D"#556270" />
+    <w:anchorlock/>
+    <center style=3D"color:rgba(0,0,0,0);font-family:sans-serif;font-size:1=
+3px;font-weight:bold;"></center>
+  </v:roundrect>
+<![endif]-->
+<!--[if !mso]><!-->
+<img alt=3D"group image" src=3D"https://assets.skool.com/f/a40512a2e64f4c00=
+b5fd6c4f3a6fb7fa/c09cf54bafa04e5bbb62218f696069dd9702b0e9005f4b868467609713=
+311e80" height=3D"24" width=3D"24" style=3D"border-radius: 5px;color: rgba(=
+0,0,0,0);display: block;font-family: sans-serif;font-size: 13px;font-weight=
+: bold;line-height: 24px;text-align: center;text-decoration: none;width: 24=
+px;-webkit-text-size-adjust: none;mso-hide: all;box-sizing: border-box;marg=
+in: 0px;padding: 0px; object-fit: cover;">
+<!--<![endif]-->
+															</div>  </td>
+														<td style=3D"padding: 0px 0px 0px 6px;font-family: Roboto, sa=
+ns-serif;box-sizing: border-box;margin: 0px;">
+															<div style=3D"font-weight: 500;font-size: 16px;line-height: =
+100%;font-family: Roboto, sans-serif;box-sizing: border-box;margin: 0px;pad=
+ding: 0px;">AI Automation Society Plus</div>
+														</td>
+													</tr>
+												</table>
+											</td>
+											<td align=3D"right" style=3D"font-family: Roboto, sans-serif;box=
+-sizing: border-box;margin: 0px;padding: 0px;"> <img width=3D"70" height=3D=
+"24" src=3D"https://www.skool.com/images/skool_logo.png" alt=3D"skool logo"=
+ style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;margin: 0p=
+x;padding: 0px;"> </td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+							<tr height=3D"40" style=3D"font-family: Roboto, sans-serif;box-sizin=
+g: border-box;margin: 0px;padding: 0px;"></tr>
+							<!-- title -->
+							<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;=
+margin: 0px;padding: 0px;">
+								<td style=3D"font-family: Roboto, sans-serif;box-sizing: border-box=
+;margin: 0px;padding: 0px;">
+									<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;border-spacing: 0px;">
+										<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-b=
+ox;margin: 0px;padding: 0px;">
+											<h1 style=3D"color: #202124;font-weight: 500;font-size: 18px;fon=
+t-family: Roboto, sans-serif;box-sizing: border-box;margin: 0px;padding: 0p=
+x;">Nate Herk invited you to join AI Automation Society Plus</h1> </tr>
+									</table>
+								</td>
+							</tr>
+							<tr height=3D"32" style=3D"font-family: Roboto, sans-serif;box-sizin=
+g: border-box;margin: 0px;padding: 0px;"></tr>
+							<!-- card -->
+							<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;=
+margin: 0px;padding: 0px;">
+								<td style=3D"font-family: Roboto, sans-serif;box-sizing: border-box=
+;margin: 0px;padding: 0px;">
+									<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;border-spacing: 0px;">
+										<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-b=
+ox;margin: 0px;padding: 0px;">
+											<td width=3D"100%" style=3D"-webkit-border-radius: 10px;-moz-bor=
+der-radius: 10px;border-radius: 10px;padding: 16px;border: 1px solid #E4E4E=
+4;background: white;font-size: 15px;line-height: 22px;font-family: Roboto, =
+sans-serif;box-sizing: border-box;margin: 0px;">
+												<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" width=3D"100%" style=3D"font-family: Roboto, sans-serif;box-=
+sizing: border-box;margin: 0px;padding: 0px;border-spacing: 0px;">
+													<tr style=3D"font-family: Roboto, sans-serif;box-sizing: borde=
+r-box;margin: 0px;padding: 0px;">
+														<td style=3D"font-family: Roboto, sans-serif;box-sizing: bord=
+er-box;margin: 0px;padding: 0px;
+                                  vertical-align: baseline;">
+															<div style=3D"font-family: Roboto, sans-serif;box-sizing: bo=
+rder-box;margin: 0px;padding: 0px;">
+																<!--[if mso]>
+                                  <v:roundrect xmlns:v=3D"urn:schemas-micro=
+soft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" style=3D"he=
+ight:64px;v-text-anchor:middle;width:64px;" arcsize=3D"50%" stroke=3D"f" fi=
+ll=3D"t">
+                                    <v:fill type=3D"frame" src=3D"https://a=
+ssets.skool.com/f/fcb8f1ac74644b298f8268197d647ad4/bbf3a9350d3a4a94bb7ba8d9=
+8148fb4cc7769209439d4245948953035effda04" color=3D"#556270" />
+                                    <w:anchorlock/>
+                                    <center style=3D"color:rgba(0,0,0,0);fo=
+nt-family:sans-serif;font-size:13px;font-weight:bold;"></center>
+                                  </v:roundrect>
+																<![endif]-->
+																<!--[if !mso]><!-->
+																<img alt=3D"group image" src=3D"https://assets.skool.com/f/=
+fcb8f1ac74644b298f8268197d647ad4/bbf3a9350d3a4a94bb7ba8d98148fb4cc776920943=
+9d4245948953035effda04" height=3D"64" width=3D"64" style=3D"border-radius: =
+50%;color: rgba(0,0,0,0);display: block;font-family: sans-serif;font-size: =
+13px;font-weight: bold;line-height: 64px;text-align: center;text-decoration=
+: none;width: 64px;-webkit-text-size-adjust: none;mso-hide: all;box-sizing:=
+ border-box;margin: 0px;padding: 0px; object-fit: cover;">
+																<!--<![endif]-->
+															</div>
+														</td>
+														<td style=3D"padding: 0px 0px 0px 16px;font-family: Roboto, s=
+ans-serif;box-sizing: border-box;margin: 0px;">
+															<p style=3D"font-family: Roboto, sans-serif;box-sizing: bord=
+er-box;margin: 0px;padding: 0px;"><span style=3D"font-weight: 500;font-fami=
+ly: Roboto, sans-serif;box-sizing: border-box;margin: 0px;padding: 0px;">Na=
+te Herk</span> invited you to join the <span style=3D"font-weight: 500;font=
+-family: Roboto, sans-serif;box-sizing: border-box;margin: 0px;padding: 0px=
+;">AI Automation Society Plus</span> community on Skool. Join now to start =
+collaborating!</p>
+														</td>
+													</tr>
+												</table>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+							<tr height=3D"32" style=3D"font-family: Roboto, sans-serif;box-sizin=
+g: border-box;margin: 0px;padding: 0px;"></tr>
+							<!-- button -->
+							<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;=
+margin: 0px;padding: 0px;">
+								<td style=3D"font-family: Roboto, sans-serif;box-sizing: border-box=
+;margin: 0px;padding: 0px;">
+									<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;border-spacing: 0px;">
+										<tr border=3D"0" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;">
+											<td border=3D"0" style=3D"font-family: Roboto, sans-serif;box-si=
+zing: border-box;margin: 0px;padding: 0px;">
+												<div style=3D"font-family: Roboto, sans-serif;box-sizing: borde=
+r-box;margin: 0px;padding: 0px;">
+													<!--[if mso]>
+                            <v:roundrect xmlns:v=3D"urn:schemas-microsoft-c=
+om:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"https://w=
+ww.skool.com/ai-automation-society-plus?invite=3Dffc43efa34e54752bc1fd9225e=
+038f1f" style=3D"height:34px;v-text-anchor:middle;width:142px;" arcsize=3D"=
+12%"  fillcolor=3D"#f8D481">
+                              <w:anchorlock/>
+                              <center style=3D"color:#202124;font-family:sa=
+ns-serif;font-size:15px;font-weight:600;">JOIN NOW</center>
+                            </v:roundrect>
+													<![endif]-->
+													<a href=3D"https://link.skool.com/ls/click?upn=3Du001.wK6x93jh=
+dVos-2F3TofGJCJiV0Exb-2FxIwYWvb9fivXsA0S6tWSRfpfwtIdwNi6YGOozfRbQ8jyYLLqZMj=
+8cZLk43H8p9EYR99-2FhEPWL9fIHRJdnEYax7fxf0g6Xom04OyK0-2FCKbx0BwPuu2-2BEl5tvP=
+MA-3D-3DFt7B_tbRPP9vNM4a2-2BZsap145VxNIW3YtBO2X6O0-2FjmC0ZOLp7FLIB-2FuxTbAA=
+ccx7w022-2FNcbtKP3-2FiE28gZmMyVND8RjUmU6r-2F97X4QLGRM1nXXnVDoFj0kIM8TYkj4bV=
+rn9Jrb-2FwTQ-2Fx0VKLhNbCQ0VWNeDiXQ6i-2F9Z-2BvyjQKmDK3Cfy5JKuD81qYZYed-2F0ky=
+E3MSdUXokjRi8AMax5D3msvDsOCVZ61PwPntG9aRmDmfuBIbmorvfidtZo01FnbBzYaw97S8Qps=
+Gao3x1UhWjlEJPshKCsiF6kQEEWFwGTpzvn-2FnPtieZAc3pBOIfGYRC9EbVvb54Be7r86FO5jH=
+UI-2BuXWTh6Bgl6QbU7BTkO0HHNj50-2FK33nSxEPXtmyctFxZ4g46XN0Yj1aYG-2BEICxQdpYU=
+sqbF8ZQyIEnIujLvSANoMpiineH2WFp7Gx0L3POO9RH3OswinZqQ9niXwHJgs2h1T4qdsvmK-2F=
+jJ7XaA3ElnN7DtkapGykCgdpTubS-2FaOtpERURPDnKh-2FXFqQHq7hBQbj9FT0nQYl67Fif5EE=
+57tM-3D" target=3D"_blank" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;text-decoration: none;">
+														<div style=3D"width: 142px;padding: 15px 0px;color: #202124;b=
+ackground-color: #f8D481;border-radius: 4px;font-size: 15px;letter-spacing:=
+ 0.5px;font-weight: 600;text-transform: uppercase;text-align: center;mso-hi=
+de: all;font-family: Roboto, sans-serif;box-sizing: border-box;margin: 0px;=
+">Join Now</div>
+													</a>
+												</div>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+							<!-- footer -->
+							<tr height=3D"40" style=3D"font-family: Roboto, sans-serif;box-sizin=
+g: border-box;margin: 0px;padding: 0px;"></tr>
+							<tr style=3D"font-family: Roboto, sans-serif;box-sizing: border-box;=
+margin: 0px;padding: 0px;">
+								<td style=3D"font-family: Roboto, sans-serif;box-sizing: border-box=
+;margin: 0px;padding: 0px;">
+									<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;border-spacing: 0px;">
+										<tr border=3D"0" style=3D"font-family: Roboto, sans-serif;box-siz=
+ing: border-box;margin: 0px;padding: 0px;">
+											<td border=3D"0" style=3D"font-family: Roboto, sans-serif;box-si=
+zing: border-box;margin: 0px;padding: 0px;">
+												<p style=3D"font-size: 14px;line-height: 21px;color: #767676;fo=
+nt-family: Roboto, sans-serif;box-sizing: border-box;margin: 0px;padding: 0=
+px;">What is Skool?
+													<br style=3D"font-family: Roboto, sans-serif;box-sizing: borde=
+r-box;margin: 0px;padding: 0px;"> Skool is a community platform that=E2=80=
+=99s optimized for learning. No ads, distractions, or noise. A clean, well-=
+organized place to learn things, make friends, and have fun.</p>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</div>
+<img src=3D"https://link.skool.com/wf/open?upn=3Du001.NIEJUwd-2FCS-2Be8tawY=
+IunePCH-2FXdomqWdbKbtZgM7aB3-2B29TYHEz3ZkMwbVKGzShKDp-2BYf988JJ6H1xoECQbRYB=
+N3gAhSJqmd5s6GIK34Chc6cCzR9D1DqsKcPUSuaK3r16-2B0XiAIQ9fKXigqr9OjskgCgKH-2Fb=
+omcVMTw7HU80cBXks8PAXXMz5as8ynXqbLoBVNPvNi0WHFLqSCe82oiGdZMaJk-2BL5apKQRP9w=
+QWSVWpbE5DhwmpgalOSAibQe7HQj9d8zLC4iB0KKLOTBP6VsKsWI-2BJaiQTHFVFQPk5dljaMMx=
+0-2FWgWYZJ4-2BiXQGErxfi4B2-2BObCQRRzhdO8S3kjBIy3Rzy4lzd9q5xkpMHV-2BFbCc7e6E=
+GiU0f6ozlFCbMp8iAA93O15LdJBSWjRKGW25-2BemxFofMz6JwQbVi6ydBNSSFU1K6Yy3WHimkh=
+IJK2cdJdzyjKLegs-2FIW3Or-2FtTixBsukKrHOySbGNa6V-2BiRt6aVCsFlcseGO-2Bx9FyL9x=
+f-2F2aP03ZBzTklbCKiF0MgC4t5R1cz13ISaK77HH94cOhlfQIos-2B9t3xxYO93WTMS4r" alt=
+=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !important;=
+width:1px !important;border-width:0 !important;margin-top:0 !important;marg=
+in-bottom:0 !important;margin-right:0 !important;margin-left:0 !important;p=
+adding-top:0 !important;padding-bottom:0 !important;padding-right:0 !import=
+ant;padding-left:0 !important;"/></body>
+
+</html>
+
+--eb634a17d94e69da3ca9bbec06fb6c03211e3123d3c5bc83531f1f87a40e--

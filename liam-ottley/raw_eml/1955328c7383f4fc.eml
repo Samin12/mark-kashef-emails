@@ -1,0 +1,985 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:154d:b0:25f:36cc:d0f3 with SMTP id cy13csp44829geb;
+        Sat, 1 Mar 2025 11:22:16 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IE9QQKwn/1UzudPPg5wfCOxq4mn+taB2XVUVxPjZ/DPGXcnmCPusBDvuuKrV57Qxzyb+SjV
+X-Received: by 2002:a05:6402:5214:b0:5e0:348a:e33b with SMTP id 4fb4d7f45d1cf-5e4d6af10d0mr9773093a12.12.1740856936381;
+        Sat, 01 Mar 2025 11:22:16 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1740856936; cv=none;
+        d=google.com; s=arc-20240605;
+        b=YXxa3E7yHUQHD5yJesGx8yuxA998R/T6Gx2bY/5iizrf+TOCCVDSHvPG2q23bRGO0N
+         5YVadQ7n+YoVnr7Lms5ZK4Q4JjCIx9EIqBqhWPy2OSc4RnJP4v/iCdksZ7tnFKeiF/eC
+         B4uWceTQBFIo0qCqOlOGYdOv9wQSsp8s92mInkYj5LoZdboGv8xeQ9K5S203GBcv+TzV
+         +m4lzrZm6QB60sZRFfdvYqnRQoZUv7CIlEwyPBs5G+6jzOjuE1F9LbuudRt/NpagCFOE
+         j/iCcCzzbqdj2sNrPwvyqg81bvdmsZjvlw+Jd6/N4Jt05VdM8U2MNGI9OHpineS9JSk/
+         ZwLg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=ClsiOMj2nzm6Ed16GTKOKRHuf0lxQZud9jWshDhie4g=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=k/M7ziZf7rryUzJkak1bGs4zg6oA12VdUSq33WYohkvaBH4FgCuzUtGtODFI1XlhoT
+         yyR6b/pouwk0m0FDuUfuudJ0Rrb8QIa4eUu/YUAZmdrcmeuKuyLaBRQ979t9XEDhwAfF
+         D06nxnfSOTsMWvd2LmXOjmoINw/f/vuBY/wxYFLnj/0YZtYVbnRvKHjQqQt+BjC8Yd6j
+         w2tdlSDlBMmj320QWfsPAfvHeJX9qYWX11UAikjjep4sXq2CJlViLT578bV6L4VffXrP
+         XexNkKkhf5xfgy2yS0Ts+Er3Vj/KrNYcrxBzX0oMYHwo5h0e5fdZmbjrBcqdi0K1RMtO
+         /uIw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=S4mkYyTO;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 192.254.115.187 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com>
+Received: from o42.ck.n.convertkit.com (o42.ck.n.convertkit.com. [192.254.115.187])
+        by mx.google.com with ESMTPS id 4fb4d7f45d1cf-5e4c3b9dc64si6146746a12.180.2025.03.01.11.22.15
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 01 Mar 2025 11:22:16 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 192.254.115.187 as permitted sender) client-ip=192.254.115.187;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=S4mkYyTO;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 192.254.115.187 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=n.convertkit.com;
+	h=content-type:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:from:subject:to;
+	s=s1; bh=ClsiOMj2nzm6Ed16GTKOKRHuf0lxQZud9jWshDhie4g=;
+	b=S4mkYyTOAQ8gr5pG9J0osGhDS09IiJdi631R5vF/cncxzzCYW8JDof0LsKtbvv5dxPix
+	VrQYvIYYmZzg6pA53B3JL7CWBS5yasatIXpwFMe2/t2ig9PHKxugCsMsJbyY0cKBQu78zx
+	ohr1AYV9pzjJIWEaMw4Wip1qBMxS+IMrl3LgYzn06ZTXjAQbwSHJW7ABZCOdo5N5hdx2AJ
+	Dei19pwmgFIMi+LgG6jbU/8Dou3n+0Co4vrcczS9Bviq7oKlF4dAVC6kCAPSX6683tMQLn
+	lmsKpRLLWTc7pTvG6SCQD7/dzJejz66oIQ++es0yXnwOa5y/COADhqXRFRfilccQ==
+Received: by recvd-766dd68955-8lrdn with SMTP id recvd-766dd68955-8lrdn-1-67C35E65-3A
+	2025-03-01 19:22:13.728725737 +0000 UTC m=+9237572.803421555
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-15 (SG) with HTTP
+	id r8d-ekFXTUiuQc7YU-rQ3g
+	Sat, 01 Mar 2025 19:22:13.657 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=884d5a0690884d2e963dcb1782f070ece7c875e27b0b4fbe007d0deb9fa5
+Date: Sat, 01 Mar 2025 19:22:14 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <mvugzk7gewt6ugkwe0wimhr86oqqqt3@convertkit-mail2.com>
+Subject: how to land your first AI client in 30 days (without being an expert)
+Feedback-ID: 8134956:2088243:emailtemplate:CK
+List-Unsubscribe: 
+ <mailto:unsub+mvugzk7gewt6ugkwe0wimhr86oqqqt3@convertkit-mail.com>,
+ <https://unsubscribe.kit.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@convertkit.com>
+X-Report-Spam: <abuse@convertkit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCYJTMa5di7JC?=
+ =?us-ascii?Q?LJsEhCIxEHCuwVe1AiaJukXrTKETDDBQZIK1Vzf?=
+ =?us-ascii?Q?8NyL=2FmBDco1NJVAC1UkCMUeR9eQ0nj2A8KJlVYe?=
+ =?us-ascii?Q?VYhkoSdutm0GDKFFU72OItdyjvFtjfq+Zj4+qKy?=
+ =?us-ascii?Q?jVFoU=2FjkAjzFq+k5vxf6lg=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZWJpu3YZd1PTxSSylFkBKWKDzh4Or607P?=
+ =?us-ascii?Q?XAyHgEqe64u29pQ7Uz5N3I9leD6Xk0PIYIkQ0wA?=
+ =?us-ascii?Q?=2FGFdbHdykAZvp1Cn2omzct2X6aOyywgF9Gw2qlD?=
+ =?us-ascii?Q?BTGvDJFkVcJKlYvE07k7m+DfpVDUagJBSegXPHL?=
+ =?us-ascii?Q?rNqgKYlwdmPV0f9IGPOwjK2GevYww=2Fj9e8KHa0y?=
+ =?us-ascii?Q?iw=2FU0FqCbBkCen8AKdSrHHo47LW+xA5oVQq0mJf?=
+ =?us-ascii?Q?hVghj1Qj+kwlMllz+WYaRD8+2FrGWj2kleDWpqO?=
+ =?us-ascii?Q?Ss0bCq0GLsDdpsGJhkzF4pnc=2Fi+R4J8W1t8tucT?=
+ =?us-ascii?Q?l6H6q1DpSDU1GysWIsQXbo7SdC+dxylrymH66sm?=
+ =?us-ascii?Q?=2F7BNE5niOLMWhXvGdwU=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--884d5a0690884d2e963dcb1782f070ece7c875e27b0b4fbe007d0deb9fa5
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+**********************************************************
+How to land your first AI client (without being an expert)
+**********************************************************
+
+Hey there =E2=80=95 Liam here.
+
+If you're trying to land your first AI Automation Agency client
+but have thoughts such as:
+
+* "Who am I to sell AI services"
+* "I don't know how to find my first client"
+* "I'm not expert enough to charge money for this"
+* "I don't feel confident in the value of my services"
+* "What if I can't deliver the results I want to for my client"
+
+...then, I wrote this email for you.
+
+I'll show you the exact process you can use to close your first
+client in the next 30 days even if you're a total beginner.
+
+But first, I need to address something:
+
+-----------------------------------------------------------------
+Why AAA founders are better off eliminating the word "expert"
+from their vocabulary
+-----------------------------------------------------------------
+
+The term "expert" is probably the biggest roadblock preventing
+talented people from getting started with AI services.
+
+Here's why:
+
+The AI field moves so fast that nobody can truly be an "expert"
+in everything. Even the most successful people in our community
+tell me they feel "constantly behind" on the latest updates.
+
+But here's the secret:
+
+You don't need to be an expert in AI.
+
+You just need to be more familiar with AI than your clients so
+you can solve problems they can't.
+
+And the bar is surprisingly low:
+
+* Most people only know basic ChatGPT prompting
+* Many still don't use AI on a daily basis
+* Even fewer know how to automate AI
+
+With 5-10 hours of learning, you're ahead of 99% of people in AI
+automation.
+
+------------------------------------
+Why you're feeling imposter syndrome
+------------------------------------
+
+If you're feeling like an impostor, you're not alone.
+
+Our survey of 1,908 community members showed that imposter
+syndrome is one of the top concerns.
+
+But here's what's interesting:
+
+The people making the most money in our community aren't
+necessarily the most technically skilled. They're the ones who
+are best at:
+
+* Understanding business problems
+* Communicating solutions clearly
+* Delivering consistent results
+
+The "chicken and egg" paradox with impostor syndrome is this:
+
+You feel like you need to be confident in your services to get
+clients. But, at the same time, you think you need to have
+clients to be confident in your services.
+
+Can you see how that belief can trap you? It's a closed loop.
+
+A more helpful re-frame would be:
+
+"I don't feel confident in my services, so I will do work at a
+cheap (or free) price to get clients so that I become confident"
+
+-----------------------------------------------------------------
+How to overcome feelings of insecurity and find your first client
+in 30 days
+-----------------------------------------------------------------
+
+Here's exactly what I would do if I started with 0 confidence:
+
+Step 1: Start with warm outreach
+
+Make a list of 50 people you know who:
+
+* Own a business
+* Work in a decision-making role
+* Know other business owners
+
+Step 2: Position yourself as a problem-solver
+
+* Instead of saying "I'm an AI expert," say "I help businesses
+save time and reduce costs using AI automation."
+
+video preview (
+https://api.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/go1CdfbhB6RyEm6PtEE9Jq/=
+player
+)-->
+video preview-->
+(
+https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/z2hghnhe=
+9r0q45tp/aHR0cHM6Ly9hcGkuZmlsZWtpdGNkbi5jb20vZS92VHRKOVZIU01pQkxMZnB2YVFWbW=
+5OL2dvMUNkZmJoQjZSeUVtNlB0RUU5SnEvcGxheWVy
+)
+
+=E2=80=8B
+I asked Alex Hormozi how he would sell an AI solution, and he
+said:
+=E2=80=8B
+=E2=80=8B=E2=80=9CI would not communicate it using techno jargon with the p=
+erson
+that you=E2=80=99re ultimately trying to sell, just tell them what life=E2=
+=80=99s
+going to be like once this thing is done and ask them if they
+want that.=E2=80=9D
+
+Selling your AI automation solution is a classic case of =E2=80=9Csell
+the vacation, not the plane ticket=E2=80=9D -
+
+Nobody cares about how you do it - they care about the outcome it
+creates for them.
+
+Step 3: Offer a free AI tools audit
+
+This gives you:
+
+* Real-world experience
+* Confidence in your abilities
+* Potential paying clients
+
+By giving them free value upfront, you'll build trust with them.
+But more importantly, you'll also build confidence in yourself.
+
+Step 3: Focus on results, not credentials
+
+Your first clients don't care about your AI expertise. They care
+about:
+
+* Will this save me time?
+* Will this make me money?
+* Will this solve my problem?
+
+As long as you can prove these 3 things, they'll hire you.
+
+----------------------------------------
+What if I can't deliver what I promised?
+----------------------------------------
+
+If a plumber came to your house to fix your pipe, and he didn't
+fix it after trying for 3 hours, would you be disappointed in
+him?
+
+I wouldn't, AS LONG AS he kept trying.
+
+In fact, the more he's committed to solving the problem, the more
+I would respect him.
+
+The only way you can f*ck up client delivery is if you deliver a
+bad service, take the money, and run away.
+
+All of which are variables within your control.
+
+With your first client, you're getting paid in experience. And if
+you don't deliver what you promised, it means you're not as good
+as you think you are (yet). That, in turn, just means you need to
+put in more reps to MAKE IT WORK.
+
+At Morningside AI, whenever a client didn't see the results we
+promised, we kept working with them for free until we made it
+work.
+
+You can afford to do the same.
+
+-------------------------------------------------------------
+The bottom line is, you don't need to be an "expert" to start
+-------------------------------------------------------------
+
+You don't need to be an expert to start. You just need to be one
+step ahead of your clients and genuinely committed to helping
+them solve their problems.
+
+Ready to land your first client? Follow the process in this
+email.
+
+And if you want 1-on-1 help, you can always apply to join the AAA
+Accelerator. (
+https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/owhr7n73=
+iqhw3l52kptv/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2VsZXJhdG9yL2Rpc2NvdmVyeS=
+1jYWxsLWVtYWls
+) My team helps you figure out your offer, outreach, and service
+delivery.
+
+Keep going,
+
+Liam =F0=9F=92=AA
+
+P.S. Want to find out how we'll secure your first or next 10
+clients in 6 months? Click here to book a call with one of our
+enrollment advisors. (
+https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/z2h2d5dq=
+hnhe9r0q4ncp/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2VsZXJhdG9yL2Rpc2NvdmVyeS=
+1jYWxsLWVtYWls
+)=E2=80=8B
+
+=E2=80=8B (
+https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/x0hph6he=
+8dx5r2s5/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/dpheh0he=
+zwrl4nam/aHR0cHM6Ly94LmNvbS9saWFtb3R0bGV5Xw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/e0hph7h7=
+9w58pgc8/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D
+) =E2=80=8B (
+https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/7qh7h8h9=
+vp3rk2sz/aHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv
+)
+=E2=80=8B
+
+=E2=80=8BUpdate your email preferences (
+https://preferences.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3
+) or unsubscribe here (
+https://unsubscribe.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3
+)=E2=80=8B
+
+=C2=A9 2025 Morningside Ventures LLC
+
+1 Albert Street, Auckland, CBD 1010
+--884d5a0690884d2e963dcb1782f070ece7c875e27b0b4fbe007d0deb9fa5
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html style=3D"line-height:1.5">
+<head>
+<style>@media only screen{body,table,td,a{-webkit-text-size-adjust:100%;-ms=
+-text-size-adjust:100%;}}
+@media only screen{*{-webkit-font-smoothing:antialiased;-moz-osx-font-smoot=
+hing:grayscale;}}
+@media only screen and (max-width:600px){.email-container{padding:0 !import=
+ant;}}
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-padding-left-none { padding-=
+left:0px !important; } .ck-padding-right-none { padding-right:0px !importan=
+t; } .ck-padding-left-mobile-friendly { padding-left:18px !important; } .ck=
+-padding-right-mobile-friendly { padding-right:18px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%;line-height:1.5">
+<div id=3D"preview-text">
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            Alex Hormozi says you should do THIS
+          </span>
+
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            =E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD
+          </span>
+        </div>
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;background:#=
+fff !important;width:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+<div class=3D"email-container normal" style=3D"padding-top:0;padding-left:0=
+;padding-bottom:30px;padding-right:0;margin:0 auto;max-width:100%"><table c=
+ellpadding=3D"0" cellspacing=3D"0" bgcolor=3D"#fff" style=3D"border-collaps=
+e:separate;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:=
+100%;margin:0 auto;background-color:#fff"><tbody><tr><td style=3D"mso-table=
+-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">
+<div class=3D"ck-section" style=3D"margin:0px auto 36px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px">
+<h1 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:2em;font-family:-apple-system, BlinkMacSystemFont, sans-serif;font-si=
+ze:36px;color:#1e1e1e;font-weight:400;line-height:1.5" class=3D""><strong>H=
+ow to land your first AI client (without being an expert)</strong></h1>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Hey there =E2=80=95 Liam here.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you're trying to land your first AI Automation Agency client but have=
+ thoughts such as:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"Who am I to sell AI services"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I don't know how to find my first client"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I'm not expert enough to charge money for this"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"I don't feel confident in the value of my services"</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>"What if I can't deliver the results I want to for my client"</span=
+></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">...then, I wrote this email for you.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>I'll show you the exact process you can use to close your first =
+client in the next 30 days even if you're a total beginner.</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But first, I need to address something:</p>
+<h2 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.5em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:24px;color:#1e1e1e;font-weight:600;line-height:1.5" class=
+=3D""><strong>Why AAA founders are better off eliminating the word "expert"=
+ from their vocabulary</strong></h2>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The term "expert" is probably the biggest roadblock preventing talented =
+people from getting started with AI services.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Here's why:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>The AI field moves so fast that nobody can truly be an "expert" =
+in everything. </strong>Even the most successful people in our community te=
+ll me they feel "constantly behind" on the latest updates.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But here's the secret:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">You don't need to be an expert in AI.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">You just need to be more familiar with AI than your clients so you can s=
+olve problems they can't.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">And the bar is surprisingly low:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Most people only know basic ChatGPT prompting</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Many still don't use AI on a daily basis</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Even fewer know how to automate AI</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">With 5-10 hours of learning, you're ahead of 99% of people in AI automat=
+ion.</p>
+<h2 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.5em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:24px;color:#1e1e1e;font-weight:600;line-height:1.5" class=
+=3D""><strong>Why you're feeling imposter syndrome</strong></h2>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If you're feeling like an impostor, you're not alone.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Our survey of 1,908 community members showed that imposter syndrome is o=
+ne of the top concerns.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">But here's what's interesting:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The people making the most money in our community aren't necessarily the=
+ most technically skilled. They're the ones who are best at:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Understanding business problems</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Communicating solutions clearly</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Delivering consistent results</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">The "chicken and egg" paradox with impostor syndrome is this:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">You feel like you need to be confident in your services to get clients. =
+But, at the same time, you think you need to have clients to be confident i=
+n your services.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Can you see how that belief can trap you? It's a closed loop.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">A more helpful re-frame would be:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">"I don't feel confident in my services, so I will do work at a cheap (or=
+ free) price to get clients so that I become confident"</p>
+<h2 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.5em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:24px;color:#1e1e1e;font-weight:600;line-height:1.5" class=
+=3D""><strong>How to overcome feelings of insecurity and find your first cl=
+ient in 30 days</strong></h2>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Here's exactly what I would do if I started with 0 confidence:</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Step 1: Start with warm outreach</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Make a list of 50 people you know who:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Own a business</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Work in a decision-making role</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Know other business owners</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Step 2: Position yourself as a problem-solver</strong></p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left"><li class=3D"list_item" style=3D"padding:0 0 0 1em;=
+margin:0;margin-left:1em"><span>Instead of saying "I'm an AI expert," say "=
+I help businesses save time and reduce costs using AI automation."</span></=
+li></ul>
+<!--[if mso]><table><tr><td width=3D"800"><![endif]--><div href=3D"https://=
+api.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/go1CdfbhB6RyEm6PtEE9Jq/player" =
+style=3D"display:block;width:100%;max-width:654px;margin:0 auto;border:0;te=
+xt-decoration:none">
+<!--[if mso]><a href=3D"https://api.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN=
+/go1CdfbhB6RyEm6PtEE9Jq/player"><img alt=3D"video preview" src=3D"https://f=
+unctions-js.convertkit.com/playbutton?play=3D%233197e0&accent=3D%23ffffff&s=
+rc=3Dhttps%3A%2F%2Fcdn.convertkit.com%2Fassets%2Fck-video-poster-default.jp=
+g&width=3D654&height=3D367.875" width=3D"654" height=3D"367.875" style=3D"d=
+isplay:block;border-radius:4px;max-width:654px;width:100%;height:auto"/></a=
+><![endif]--><!--[if !mso]>--><div data-video-container=3D"true" style=3D"d=
+isplay:grid;width:100%;max-width:654px;max-height:367.875px;border-radius:4=
+px;overflow:hidden">
+<a href=3D"https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqq=
+t3/z2hghnhe9r0q45tp/aHR0cHM6Ly9hcGkuZmlsZWtpdGNkbi5jb20vZS92VHRKOVZIU01pQkx=
+MZnB2YVFWbW5OL2dvMUNkZmJoQjZSeUVtNlB0RUU5SnEvcGxheWVy" style=3D"grid-area:1=
+/1/3/2;display:flex;align-items:center;flex-direction:column;justify-conten=
+t:center;width:100%;height:100%" url-id=3D"1721430757"><!--[if mso]><img al=
+t=3D"video preview" src=3D"https://functions-js.convertkit.com/playbutton?p=
+lay=3D%233197e0&accent=3D%23ffffff&src=3Dhttps%3A%2F%2Fcdn.convertkit.com%2=
+Fassets%2Fck-video-poster-default.jpg&width=3D654&height=3D367.875" width=
+=3D"654" height=3D"367.875" style=3D"display:block;border-radius:4px;max-wi=
+dth:654px;width:100%;height:auto"/><![endif]--><!--[if !mso]>--><div width=
+=3D"654" height=3D"367.875" style=3D"width:100%;max-width:654px;max-height:=
+367.875px;padding-top:22%;padding-right:0;padding-bottom:25%;padding-left:4=
+3%;padding:22% 0 25% calc(50% - 32px);border-radius:4px;box-sizing:border-b=
+ox;background-image:url(https://api.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN=
+/go1CdfbhB6RyEm6PtEE9Jq/gif?start=3D0);background-size:contain;background-p=
+osition:center;background-color:#222;background-repeat:no-repeat"><div styl=
+e=3D"width:64px;height:64px;box-sizing:border-box;padding:20px 26px;border-=
+radius:50%;background-color:#ffffff;background:linear-gradient(#ffffff, #ff=
+ffff)"><div style=3D"height:0;padding:0;box-sizing:border-box;border:solid =
+12px transparent;border-left:solid 16px #3197e0;border-right:solid 0px tran=
+sparent"></div></div></div>
+<!--<![endif]--></a><video controls=3D"" poster=3D"https://api.filekitcdn.c=
+om/e/vTtJ9VHSMiBLLfpvaQVmnN/go1CdfbhB6RyEm6PtEE9Jq/thumbnail?width=3D480&am=
+p;height=3D270&amp;time=3D10" width=3D"654" height=3D"367.875" style=3D"gri=
+d-area:1/1/3/2;width:100%;max-width:654px;max-height:367.875px;border-radiu=
+s:4px;background:#222;object-fit:contain;object-position:center"><source sr=
+c=3D"https://api.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/go1CdfbhB6RyEm6PtE=
+E9Jq"></source><source src=3D"https://api.filekitcdn.com/e/vTtJ9VHSMiBLLfpv=
+aQVmnN/go1CdfbhB6RyEm6PtEE9Jq?format=3Dmp4" type=3D"video/mp4"></source></v=
+ideo>
+</div>
+<!--<![endif]-->=E2=80=8B</div>
+<!--[if mso]></td></tr></table><![endif]--><p style=3D"margin:1em 0;font-fa=
+mily:-apple-system, BlinkMacSystemFont, sans-serif;font-size:18px;color:#00=
+0;font-weight:400;line-height:1.5" class=3D"">I asked Alex Hormozi how he w=
+ould sell an AI solution, and he said:<br>=E2=80=8B<br>=E2=80=8B<em>=E2=80=
+=9CI would not communicate it using techno jargon with the person that you=
+=E2=80=99re ultimately trying to sell, just tell them what life=E2=80=99s g=
+oing to be like once this thing is done and ask them if they want that.=E2=
+=80=9D</em></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Selling your AI automation solution is a classic case of =E2=80=9Csell t=
+he vacation, not the plane ticket=E2=80=9D -</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Nobody cares about how you do it - they care about the outcome it create=
+s for them.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Step 3: Offer a free AI tools audit</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">This gives you:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Real-world experience</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Confidence in your abilities</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Potential paying clients</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">By giving them free value upfront, you'll build trust with them. But mor=
+e importantly, you'll also build confidence in yourself.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>Step 3: Focus on results, not credentials</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Your first clients don't care about your AI expertise. They care about:<=
+/p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;list-style-position:outside !important;font-family:-apple-system, BlinkMa=
+cSystemFont, sans-serif;font-size:18px;color:#000;font-weight:400;line-heig=
+ht:1.5;text-align:left">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Will this save me time?</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Will this make me money?</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Will this solve my problem?</span></li>
+</ul>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">As long as you can prove these 3 things, they'll hire you.</p>
+<h2 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.5em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:24px;color:#1e1e1e;font-weight:600;line-height:1.5" class=
+=3D""><strong>What if I can't deliver what I promised?</strong></h2>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">If a plumber came to your house to fix your pipe, and he didn't fix it a=
+fter trying for 3 hours, would you be disappointed in him?</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">I wouldn't, AS LONG AS he kept trying.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">In fact, the more he's committed to solving the problem, the more I woul=
+d respect him.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>The only way you can f*ck up client delivery is if you deliver a=
+ bad service, take the money, and run away.</strong></p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">All of which are variables within your control.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+""><strong>With your first client, you're getting paid in experience.</stro=
+ng> And if you don't deliver what you promised, it means you're not as good=
+ as you think you are (yet). That, in turn, just means you need to put in m=
+ore reps to MAKE IT WORK.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">At Morningside AI, whenever a client didn't see the results we promised,=
+ we kept working with them for free until we made it work.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">You can afford to do the same.</p>
+<h2 style=3D"font-weight:bold;font-style:normal;font-size:1em;margin:0;font=
+-size:1.5em;margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:24px;color:#1e1e1e;font-weight:600;line-height:1.5" class=
+=3D""><strong>The bottom line is, you don't need to be an "expert" to start=
+</strong></h2>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">You don't need to be an expert to start. You just need to be one step ah=
+ead of your clients and genuinely committed to helping them solve their pro=
+blems.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Ready to land your first client? Follow the process in this email.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">And if you want 1-on-1 help, you can always <a href=3D"https://click.con=
+vertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/owhr7n73iqhw3l52kptv/aHR0=
+cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2VsZXJhdG9yL2Rpc2NvdmVyeS1jYWxsLWVtYWls" t=
+rigger-id=3D"4974320" target=3D"_blank" rel=3D"noopener noreferrer" style=
+=3D"color:#0000ff" url-id=3D"1721430758"><strong>apply to join the AAA Acce=
+lerator.</strong></a> My team helps you figure out your offer, outreach, an=
+d service delivery.</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Keep going,</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">Liam =F0=9F=92=AA</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:18px;color:#000;font-weight:400;line-height:1.5" class=3D=
+"">P.S. Want to find out how we'll secure your first or next 10 clients in =
+6 months? <a href=3D"https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0w=
+imhr86oqqqt3/z2h2d5dqhnhe9r0q4ncp/aHR0cHM6Ly9jYWxlbmRseS5jb20vYWFhLWFjY2VsZ=
+XJhdG9yL2Rpc2NvdmVyeS1jYWxsLWVtYWls" trigger-id=3D"4974321" target=3D"_blan=
+k" rel=3D"noopener noreferrer" style=3D"color:#0000ff" url-id=3D"1721430758=
+"><strong>Click here to book a call with one of our enrollment advisors.</s=
+trong></a>=E2=80=8B</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+<div class=3D"ck-section" style=3D"margin:0px auto 0px auto"><center><table=
+ cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;line=
+-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;margin:0 a=
+uto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;background-color:#ffffff;border-radius:6px 6px 6px 6px;box-siz=
+ing:border-box;mso-padding-alt:36px 36px 36px 36px" bgcolor=3D"#ffffff"><di=
+v class=3D"ck-inner-section ck-padding-left-mobile-friendly ck-padding-righ=
+t-mobile-friendly" style=3D"padding:36px 36px 36px 36px"><div style=3D"marg=
+in-left:auto;margin-right:auto;max-width:640px"><div>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto"><tbody><tr><td style=3D"mso-table-lspace:0pt;mso-table-rspace:0p=
+t;vertical-align:top"><div style=3D"text-align:center;margin-top:16px;margi=
+n-bottom:16px">
+<a href=3D"https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqq=
+t3/x0hph6he8dx5r2s5/aHR0cHM6Ly93d3cueW91dHViZS5jb20vQExpYW1PdHRsZXk=3D" sty=
+le=3D"display:inline-block;padding-right:8px;border:none;text-decoration:no=
+ne" url-id=3D"1721430759"><img src=3D"https://functions-js.convertkit.com/i=
+cons?icon=3Dyoutube&amp;foreground=3D000&amp;background=3D44b1ff&amp;shape=
+=3Dicon-only&amp;v=3D3" alt=3D"youtube" width=3D"32" height=3D"32" style=3D=
+"display:block;border:0;height:auto;line-height:100%;outline:none;-webkit-t=
+ext-decoration:none;text-decoration:none;-ms-interpolation-mode:bicubic;max=
+-width:100%;border:0 none;width:32px;height:32px;display:inline-block"><!--=
+[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.convertkit=
+-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/dpheh0hezwrl4nam/aHR0cHM6Ly94LmN=
+vbS9saWFtb3R0bGV5Xw=3D=3D" style=3D"display:inline-block;padding-right:8px;=
+border:none;text-decoration:none" url-id=3D"1721430760"><img src=3D"https:/=
+/functions-js.convertkit.com/icons?icon=3Dx-twitter&amp;foreground=3D000&am=
+p;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" alt=3D"x-twitter" wi=
+dth=3D"32" height=3D"32" style=3D"display:block;border:0;height:auto;line-h=
+eight:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;-=
+ms-interpolation-mode:bicubic;max-width:100%;border:0 none;width:32px;heigh=
+t:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a=
+ href=3D"https://click.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3=
+/e0hph7h79w58pgc8/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9saWFtb3R0bGV5Lw=3D=3D"=
+ style=3D"display:inline-block;padding-right:8px;border:none;text-decoratio=
+n:none" url-id=3D"1721430761"><img src=3D"https://functions-js.convertkit.c=
+om/icons?icon=3Dinstagram&amp;foreground=3D000&amp;background=3D44b1ff&amp;=
+shape=3Dicon-only&amp;v=3D3" alt=3D"instagram" width=3D"32" height=3D"32" s=
+tyle=3D"display:block;border:0;height:auto;line-height:100%;outline:none;-w=
+ebkit-text-decoration:none;text-decoration:none;-ms-interpolation-mode:bicu=
+bic;max-width:100%;border:0 none;width:32px;height:32px;display:inline-bloc=
+k"><!--[if mso]>=C2=A0<![endif]-->=E2=80=8B</a><a href=3D"https://click.con=
+vertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3/7qh7h8h9vp3rk2sz/aHR0cHM6=
+Ly93d3cubGlua2VkaW4uY29tL2luL2xpYW1vdHRsZXkv" style=3D"display:inline-block=
+;padding-right:8px;border:none;text-decoration:none" url-id=3D"1721430762">=
+<img src=3D"https://functions-js.convertkit.com/icons?icon=3Dlinkedin&amp;f=
+oreground=3D000&amp;background=3D44b1ff&amp;shape=3Dicon-only&amp;v=3D3" al=
+t=3D"linkedin" width=3D"32" height=3D"32" style=3D"display:block;border:0;h=
+eight:auto;line-height:100%;outline:none;-webkit-text-decoration:none;text-=
+decoration:none;-ms-interpolation-mode:bicubic;max-width:100%;border:0 none=
+;width:32px;height:32px;display:inline-block"><!--[if mso]>=C2=A0<![endif]-=
+->=E2=80=8B</a>
+</div></td></tr></tbody></table>=E2=80=8B</div></div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table></center></div>
+<div class=3D"ck-section ck-hide-in-public-posts" style=3D"margin:0px auto =
+24px auto"><center>
+<table cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:separat=
+e;line-height:1.5;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;marg=
+in:0 auto;max-width:640px"><tbody><tr>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+<td width=3D"640" style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertic=
+al-align:top;border-radius:0px;box-sizing:border-box;mso-padding-alt:0px 0p=
+x 0px 0px"><div class=3D"ck-inner-section ck-padding-left-none ck-padding-r=
+ight-none" style=3D"padding:0px 0px 0px 0px"><div style=3D"margin-left:auto=
+;margin-right:auto;max-width:640px">
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=E2=80=8B<a href=3D"https://preferences.convertkit-mai=
+l2.com/mvugzk7gewt6ugkwe0wimhr86oqqqt3" target=3D"_blank" rel=3D"noopener n=
+oreferrer" style=3D"color:#000">Update your email preferences</a> or unsubs=
+cribe <a href=3D"https://unsubscribe.convertkit-mail2.com/mvugzk7gewt6ugkwe=
+0wimhr86oqqqt3" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"colo=
+r:#000">here</a>=E2=80=8B</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">=C2=A9 2025 Morningside Ventures LLC</p>
+<p style=3D"margin:1em 0;font-family:-apple-system, BlinkMacSystemFont, san=
+s-serif;font-size:14px;color:#000;font-weight:400;line-height:1.5;text-alig=
+n:center" class=3D"">1 Albert Street, Auckland, CBD 1010</p>
+</div></div></td>
+<td contenteditable=3D"false" style=3D"mso-table-lspace:0pt;mso-table-rspac=
+e:0pt;vertical-align:top"></td>
+</tr></tbody></table>
+<div><!--[if mso]><br /><br /><![endif]--></div>
+</center></div>
+</td></tr></tbody></table></div></td>
+<td style=3D"mso-table-lspace:0pt;mso-table-rspace:0pt;vertical-align:top">=
+</td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://open.convertkit-mail2.com/mvugzk7gewt6ugkwe0wimhr86oqqq=
+t3" alt=3D"" style=3D"border:0 none;display:block;border:0;height:auto;line=
+-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none=
+;-ms-interpolation-mode:bicubic;max-width:100%">
+</body>
+</html>
+
+--884d5a0690884d2e963dcb1782f070ece7c875e27b0b4fbe007d0deb9fa5--

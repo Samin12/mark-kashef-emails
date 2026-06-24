@@ -1,0 +1,323 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:3686:b0:2fa:ddfd:c5cd with SMTP id bc6csp758259geb;
+        Tue, 10 Feb 2026 12:01:00 -0800 (PST)
+X-Received: by 2002:a05:620a:172a:b0:8c7:f61:fd77 with SMTP id af79cd13be357-8caf0d3d0e7mr2091235485a.58.1770753660263;
+        Tue, 10 Feb 2026 12:01:00 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1770753660; cv=none;
+        d=google.com; s=arc-20240605;
+        b=SQ69tNeebVb24PtIic8ui54q1ywI9qqci4xDdZtukIcbLMGokY6hiHAt0UojyCEqzf
+         cWMYjDu4rx+tj1SsfTx8KHf/4aOJ0m9Dk1dYpJUc8Mw3xkwrL8P5McpxWhifCK2RdHEk
+         ETkhGs2NFDl5uTYETfwaIjIiigEllNu1t8G/uIi5ZdOwag6F80d4ZkiAIsWPeo3GYtzb
+         bRcNPaD3rr61/tiVpliE+GFGLmsOPGxlFGEYTMY5rmNkTxl3xmCNwtDyAFfoJcOlLg9t
+         1lah7sUXJsr+364KjVMSHiFPLtbVVCkB1I3PzzrNveeann6nY6gTMEsotIYEurAvSKGw
+         pX7g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=/z9devQ/018G2hjAaYSJQg87cxWom7g/Ufs2GmoSYKE=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=KkB7ru6O19B0uiiUk0SklkZWkqWRyua5Fq5uV798BRw/lsHLiZs3+pb4X9Q8ztQDI4
+         Lp3igo6D2I96+naK/iUZ2NOmXprzM4pCXt1XONuaoAO+rDbnu8HfIMMZUp/ru0d71jaC
+         DeX+Uz1Tr82p60yD93S1FJvAyxiWPgyRXMp75x/w74CTG3QReQrYSbs1A02hxBJcYo/o
+         Pq6jHStxydPb6bVVOh2k3MMrS5CYj8nSYo88vwRGVGistFxivjwn2ydsxLTvwOS9UgW4
+         EA3M30svDaGuzPlJDyBbp32qNnoT+aMcUcxO3S8hiZU+jXLKrSjt8up3GKd8xz6wji0O
+         fPMA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=AOUNTPVs;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o46.ck.n.convertkit.com (o46.ck.n.convertkit.com. [149.72.61.159])
+        by mx.google.com with ESMTPS id d75a77b69052e-506393c919fsi148643991cf.424.2026.02.10.12.00.59
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 10 Feb 2026 12:01:00 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) client-ip=149.72.61.159;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=AOUNTPVs;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; bh=/z9devQ/018G2hjAaYSJQg87cxWom7g/Ufs2GmoSYKE=;
+	b=AOUNTPVsQPVQKrVH48c4CW+MjHQ3Ddr/3Lzth5hEWOS0UvtbDQZPzkGxxUSYfILll0MD
+	K/bS8X1NKrJl25mOVHDYteMzddYqlCNUXRZT9X/WexxM/udnKzgSWNNQqojSFjX7DmNQuM
+	NKPwn4dwuocPwrie3h3Jp+GlzKS4NOar0=
+Received: by recvd-844dd9c595-dbkjl with SMTP id recvd-844dd9c595-dbkjl-1-698B8E7A-23C
+	2026-02-10 20:00:58.706636483 +0000 UTC m=+4744342.086159329
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-16 (SG) with HTTP
+	id 9ggZfm13Q1OJ8iT7s_buiw
+	Tue, 10 Feb 2026 20:00:58.696 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=67b977b9f2696f823553ea6a5223627922095b4ed040428564405849684b
+Date: Tue, 10 Feb 2026 20:00:59 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <4zuwnqvwe7tehpv0w4xixh6mmrm77a5h64m0w@convertkit-mail2.com>
+Subject: Claim Your Spot
+Feedback-ID: 20674844:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+4zuwnqvwe7tehpv0w4xixh6mmrm77a5h64m0w@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Econvertkit-mail2=2Ecom=2F4zuwnqvwe7t?=
+ =?us-ascii?Q?ehpv0w4xixh6mmrm77a5h64m0w=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCWcGp=2Fa7hUWJ?=
+ =?us-ascii?Q?qPwcJ9Kx4=2F6rQ0KXdsTIpwtxzuK=2Fl6oaWSipwt3?=
+ =?us-ascii?Q?YiVjbJAOnnHorbIqg2IWJ=2FNZI0oJLN9WaK4Aag0?=
+ =?us-ascii?Q?wTHJ1gKS5l6eWKPRxhZnNYXvkuE0hjkmOdBOH8V?=
+ =?us-ascii?Q?XEJ=2Fxmygw78iCfMY=2FylD=2FuSMbHel2EW=2FC9eEWq1?=
+ =?us-ascii?Q?veoP?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZ=2F9LOyJ7BAzPEaGoyWY43lkj4HJsRXyjv?=
+ =?us-ascii?Q?q20wyIqrgB3WBL61teitpabUHGS6WzWxrK31kAt?=
+ =?us-ascii?Q?lGvJvvTYFZ57lancHcYxkNIWOPhuvpIXvF2fOtw?=
+ =?us-ascii?Q?HbvWkKhCkxWnf7fMYDZJ9NrxceoKnhfYU9yWzut?=
+ =?us-ascii?Q?LycmjK=2Fo4n95mhTfxEtEgr9OBzub23faZdV4yb8?=
+ =?us-ascii?Q?l2MRktYRRR8fxLAdjGy7Nhut0r88eTyU5A62M01?=
+ =?us-ascii?Q?NPopE54hL+X0DiA7e652Ln7VkTlN+LmcGfm+QD7?=
+ =?us-ascii?Q?IWDwUzvNLHr8hfhO7+3p5ri0SUmg7jhZ0=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--67b977b9f2696f823553ea6a5223627922095b4ed040428564405849684b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Writing my AI success story.
+Helping others write theirs.
+
+$2,300,000.
+
+That=E2=80=99s how much we recently helped a client save at Morningside
+AI.
+
+On February 18th at 3pm EST, our team is going live to break down
+exactly how we achieved that result - step by step.
+
+This session is for:
+
+* Business owners looking to understand where AI is actually
+delivering ROI today
+* AI service providers who want to move beyond experiments and
+into measurable outcomes
+
+In this free live session, we=E2=80=99ll cover:
+
+* The specific AI use cases that are driving real ROI across our
+client base
+* How we identify high-impact opportunities inside an
+organisation
+* How we quantify financial impact before anything is built or
+deployed
+
+We=E2=80=99ll also be giving away the exact ROI modelling framework we
+use internally at Morningside.
+
+Over the past three years, we=E2=80=99ve worked with Fortune 500
+companies, NBA teams, NRL teams, and organisations across more
+than 15 industries to implement AI. This is the first time we=E2=80=99re
+publicly sharing what=E2=80=99s actually worked - and what hasn=E2=80=99t.
+
+No fluff.
+No buzzwords.
+Just real numbers and real case studies.
+
+I highly recommend attending. You can reserve your free spot HERE
+=E2=80=8B (
+https://70f9e634.click.convertkit-mail2.com/4zuwnqvwe7tehpv0w4xixh6mmrm77a5=
+h64m0w/qvh8h7hdzgedkncl/aHR0cHM6Ly9iaXQubHkvNGtxdjlkQw=3D=3D
+)=E2=80=8B
+Liam.
+
+=E2=80=8B
+=E2=80=8B
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.convertkit-mail2.com/4zuwnqvwe7tehpv0w4xixh6mm=
+rm77a5h64m0w
+) | Update your profile (
+https://preferences.convertkit-mail2.com/4zuwnqvwe7tehpv0w4xixh6mmrm77a5h64=
+m0w
+) | 1 Albert Street, Auckland, CBD 1010
+--67b977b9f2696f823553ea6a5223627922095b4ed040428564405849684b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#F3F2EB;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/6BYWU=
+DMifToxNtRuXiY14D/email" width=3D"197" height=3D"auto" style=3D"border:0 no=
+ne;display:block;height:auto;line-height:100%;outline:none;-webkit-text-dec=
+oration:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px =
+4px;width:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:block"><em>Writing </em><strong><em>my</em></strong><em> AI success st=
+ory. <br>Helping </em><strong><em>others</em></strong><em> write theirs.</e=
+m></figcaption></figure></td></tr></tbody></table></td></tr></tbody></table=
+></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#F3F2EB;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">$2,300,000.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">That=E2=80=99s how much we recently helped a client save at Morni=
+ngside AI.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">On <strong>February 18th at 3pm EST</strong>, our team is going l=
+ive to break down <em>exactly</em> how we achieved that result - step by st=
+ep.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">This session is for:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#1D1D1D;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Business owners looking to understand where AI is <em>actually</em>=
+ delivering ROI today</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>AI service providers who want to move beyond experiments and into m=
+easurable outcomes</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">In this <strong>free live session</strong>, we=E2=80=99ll cover:<=
+/p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#1D1D1D;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The specific AI use cases that are driving real ROI across our clie=
+nt base</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>How we identify high-impact opportunities inside an organisation</s=
+pan></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>How we quantify financial impact <em>before</em> anything is built =
+or deployed</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">We=E2=80=99ll also be giving away the <strong>exact ROI modelling=
+ framework</strong> we use internally at Morningside.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">Over the past three years, we=E2=80=99ve worked with Fortune 500 =
+companies, NBA teams, NRL teams, and organisations across more than 15 indu=
+stries to implement AI. This is the first time we=E2=80=99re publicly shari=
+ng what=E2=80=99s actually worked - and what hasn=E2=80=99t.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">No fluff.<br>No buzzwords.<br>Just real numbers and real case stu=
+dies.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">I highly recommend attending. You can reserve your free spot<stro=
+ng><span style=3D"color:#1210f6"> </span></strong><a href=3D"https://70f9e6=
+34.click.convertkit-mail2.com/4zuwnqvwe7tehpv0w4xixh6mmrm77a5h64m0w/qvh8h7h=
+dzgedkncl/aHR0cHM6Ly9iaXQubHkvNGtxdjlkQw=3D=3D" target=3D"_blank" class=3D"=
+ck-link" rel=3D"noopener noreferrer" style=3D"color:#E4781C" url-id=3D"1831=
+588907"><strong><span style=3D"color:#1210f6">HERE<br>=E2=80=8B</span></str=
+ong></a>=E2=80=8B<br>Liam. </p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<br>=E2=80=8B</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#1D1D1D;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.convertkit-mail2.com/4zuwnqvwe7tehpv0w4xix=
+h6mmrm77a5h64m0w" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noref=
+errer" style=3D"color:#E4781C;color:#000000;color:#465939;font-size:14px">U=
+nsubscribe</a> | <a href=3D"https://preferences.convertkit-mail2.com/4zuwnq=
+vwe7tehpv0w4xixh6mmrm77a5h64m0w" target=3D"_blank" class=3D"ck-link" rel=3D=
+"noopener noreferrer" style=3D"color:#E4781C;color:#000000;color:#465939;fo=
+nt-size:14px">Update your profile</a>  | 1 Albert Street, Auckland, CBD 101=
+0</p></td></tr></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.convertkit-mail2.com/4zuwnqvwe7tehpv0w4xi=
+xh6mmrm77a5h64m0w" alt=3D"" style=3D"border:0 none;display:block;height:aut=
+o;line-height:100%;outline:none;-webkit-text-decoration:none;text-decoratio=
+n:none;max-width:100%">
+</body>
+</html>
+
+--67b977b9f2696f823553ea6a5223627922095b4ed040428564405849684b--

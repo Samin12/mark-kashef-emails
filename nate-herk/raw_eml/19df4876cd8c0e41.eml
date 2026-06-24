@@ -1,0 +1,633 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:bc3:b0:300:f046:23cc with SMTP id da3csp1925082geb;
+        Mon, 4 May 2026 12:46:49 -0700 (PDT)
+X-Received: by 2002:a17:90b:35cf:b0:35b:e4f8:7b2b with SMTP id 98e67ed59e1d1-3650ce8ef42mr11384661a91.18.1777924009297;
+        Mon, 04 May 2026 12:46:49 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1777924009; cv=none;
+        d=google.com; s=arc-20240605;
+        b=jynw3Een/ipjZMiKvDJwdVvlOyJT1pINZJ84JpKewztUAxe/d5Nqd8SU4KvDmrLRBS
+         MNYLgm0u0r3rikt3q/yeHL8lJLLkqDRla20ehLSAQlT4e+Ea6Q/xFajkwWfcVgqBd8qY
+         Xb3kFlYwq1d7G62A5uiW+EmLRSp44evK6Suh4n4oQHROsUA1D14py/1dGDVhfSbsy39c
+         DcMYBzRsYnH3ZmsPhoo55MIhlXdC6q+JhRObdyAdtlpiAZalsQKYOCRlwSZYS8005fxu
+         j0GfIkseYXzkNIprghLhH/jSSVgDkauf7IdLtHybGJj5zHkCW2QW1r16iZIQbsPhn1xy
+         25KA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=K5DbSJHdoMGC7lrNY9Y+lWuI3GJRliP8uztpZVFm06E=;
+        fh=1F8r4tw3GoseHSMh9UU9b8baTSFfwknri2TjNdMQ1go=;
+        b=TwNspYk6unukB94At9GajwkuAqbdCxDQcUTIeiV44+m7eBQsFkOD6PhNXKiRz6RFo6
+         Mcilf5LG7hKMSNmV8Ch61shzjX6i0fnGChHYyi0aG5k722OYtsR/JAulUNsoCgYvWNGm
+         6nvZNDPmdX7rtIdXAZEGmre2GDWTIc0q4FI/Qhu0i4Sn5/NYdCVfDCMF1RIefiyuYAsx
+         hkd8vBjE1griKoXV3/sk4U+ixumHH7iBDdoCZtEI0kH0Ats5zD4xWpkHOIVt17SOuAiI
+         ImTK39PV6pGZfXhtRAztK+o6iAUpbBHUukfycNf7ENjrzI156gq2weSgOJBNoV0hLnwb
+         J4yg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b="OXvG/Ydd";
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.186.207 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=QUARANTINE sp=NONE dis=NONE) header.from=aiautomationsociety.ai
+Return-Path: <bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai>
+Received: from o32.ptr6346.mail.beehiiv.com (o32.ptr6346.mail.beehiiv.com. [149.72.186.207])
+        by mx.google.com with ESMTPS id 98e67ed59e1d1-364ebecad08si22439293a91.1.2026.05.04.12.46.48
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 04 May 2026 12:46:49 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.186.207 as permitted sender) client-ip=149.72.186.207;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b="OXvG/Ydd";
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.186.207 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=QUARANTINE sp=NONE dis=NONE) header.from=aiautomationsociety.ai
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=aiautomationsociety.ai;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=203; t=1777924007; bh=K5DbSJHdoMGC7lrNY9Y+lWuI3GJRliP8uztpZVFm06E=;
+	b=OXvG/YddyCGsTEej55cO4SelGkQ9GXRQcXOz5riz6asaLpfAblu/GmKGvFpbWI9haNJM
+	NkhOrFQY5D9M3DdkvKlZ5NXJdRAp41ninbx3JeAlzbk6pukQfntE9XrPh3gYaDIFStyLgp
+	MIvGxt2gVrxH39YzrURTWiTWGZDLF6g3gM1/eGio1wDqcSfAQ+vsuXeRQD0vXOvMSTVdKo
+	J6YjraK/eXfQNNHekKhxDRLz6CMVlE9L4CA2+5MPqH3V7AVe9VSX4Z/gPMcydQ0Q/P42wz
+	YZ/80GzOckc1jZyXxPFYK7dLRSiMQJZ6FnDQC6ZKX8eBgkOM3ySREt2azO4dlq9g==
+Received: by recvd-5d6f66c776-sll7k with SMTP id recvd-5d6f66c776-sll7k-1-69F8F7A1-1C
+	2026-05-04 19:46:41.119393774 +0000 UTC m=+511750.201406708
+Received: from NTgzNTE1MjA (unknown)
+	by geopod-ismtpd-43 (SG) with HTTP
+	id gPRi_BR3TKWuDhz6tJxYXw
+	Mon, 04 May 2026 19:46:41.065 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=04ed708973dfb301fde2ca2e7e544f39a2fd6a18e8fae0e8ecfa7883df12
+Date: Mon, 04 May 2026 19:46:47 +0000 (UTC)
+From: Nate Herk <nate@aiautomationsociety.ai>
+Mime-Version: 1.0
+Message-ID: <gPRi_BR3TKWuDhz6tJxYXw@geopod-ismtpd-43>
+Subject: I Tried 100+ Claude Code Skills. These 6 Are The Best
+Reply-To: Nate Herk <nate@aiautomationsociety.ai>
+Feedback-ID: 
+ =?us-ascii?Q?39c80a47-045c-4126-8f00-25a904599d3c=3Anewsletter=3A27395fb3-4555-?=
+ =?us-ascii?Q?45c9-bbe9-536407bef680=3Aa6be79ad12e198b?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A27395fb3-4555-45c9-bbe9-536407bef680+ebd98d65-4d16-420?=
+ =?us-ascii?Q?3-8af5-5de2cca7918e+39c80a47-045c-4126-?=
+ =?us-ascii?Q?8f00-25a904599d3c=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2Funsubscribe=2FeyJ0eXA?=
+ =?us-ascii?Q?iOiJKV1QiLCJhbGciOiJIUzI1NiJ9=2EeyJzdWJzY?=
+ =?us-ascii?Q?3JpYmVyX2lkIjoiZWJkOThkNjUtNGQxNi00MjAz?=
+ =?us-ascii?Q?LThhZjUtNWRlMmNjYTc5MThlIiwicG9zdF9pZCI?=
+ =?us-ascii?Q?6IjM5YzgwYTQ3LTA0NWMtNDEyNi04ZjAwLTI1YT?=
+ =?us-ascii?Q?kwNDU5OWQzYyIsImxhc3RfcmVzb3VyY2VfZ3VpZ?=
+ =?us-ascii?Q?CI6IlBvc3Q6MzljODBhNDctMDQ1Yy00MTI2LThm?=
+ =?us-ascii?Q?MDAtMjVhOTA0NTk5ZDNjIn0=2E6fU1JIp4HSr8C4d?=
+ =?us-ascii?Q?ZpLut3iKVP0rRdXYUGOed1o=5FIADk=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 27395fb3-4555-45c9-bbe9-536407bef680
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2F=22=2C=22?=
+ =?us-ascii?Q?campaign=5Fid=22=3A=2239c80a47-045c-4126-8f00-2?=
+ =?us-ascii?Q?5a904599d3c=22=2C=22category=22=3A=22newsletter=22=2C=22e?=
+ =?us-ascii?Q?mail=5Fgenerated=5Fat=22=3A1777924000=2C=22user=5Fid=22?=
+ =?us-ascii?Q?=3A=2227395fb3-4555-45c9-bbe9-536407bef680=22?=
+ =?us-ascii?Q?}?=
+x-beehiiv-type: newsletter
+x-list-id: 27395fb3-4555-45c9-bbe9-536407bef680
+x-list-owner: <mailto:nate@aiautomationsociety.ai>
+x-newsletter: https://newsletter.aiautomationsociety.ai/p/new-post-ace7
+x-newsletter-id: https://newsletter.aiautomationsociety.ai/
+x-newsletter-signup: https://newsletter.aiautomationsociety.ai/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E18jU5NDkSEilFADDS4AUl8gbdAFl5dTngsMeBLwEAMUbfZ1dWlVRBzoZy?=
+ =?us-ascii?Q?BQAe8khTnj2TkusalWJajERZHD=2FtHjBq92vSt2o?=
+ =?us-ascii?Q?BDfm+pNdbzoab6+5=2FYnouvJFvk9qTBWqHuWMGwR?=
+ =?us-ascii?Q?93zSadA355bzNFXMnBLs+HljGc7iBCBtwXvxSYT?=
+ =?us-ascii?Q?pE2yVEmK1s2R5XeIkDvvNSXswMKUtwD8ZLi0Rj5?=
+ =?us-ascii?Q?Qj6EFAO4ZG8EY5HL+7iZIOZSM8KUR9X5dCVgx16?= =?us-ascii?Q?UeBH?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc0chAhb+Ogo0tE2amMLhy8yYmE3ibelyF?=
+ =?us-ascii?Q?M6cy3p9MfOnDaAKVD8VYOVlLxKdZFDbTnQ8tPWm?=
+ =?us-ascii?Q?lTcfM8HjyQDlr+5745izOyviH4I7J6AQ1eIHiCZ?=
+ =?us-ascii?Q?XZ2HAnG1keb97dXESbRs8xceWnOlJ5z5V8b4OFX?=
+ =?us-ascii?Q?hEkKCWfLGNHT6AAii88tzaDp9xqBwdn4hoV4C05?=
+ =?us-ascii?Q?YgwM+2SdyVSSfz39IQcJT6EmhNbOChQXhtsG+Kk?=
+ =?us-ascii?Q?GzyQXGFFE4jFzlg9UioKxHpm6qfdqXQ40eYQ0wA?=
+ =?us-ascii?Q?rLXB1e0JhKEanTqu79u+Zmu8+axQAAFtfga5jia?=
+ =?us-ascii?Q?D=2FmhDuz5rWKhTF36ei5xkN5mRw6ENzhrvKKx=2FYS?=
+ =?us-ascii?Q?GTXJ9llRZZsMG7KomaXnzadvbE+ktBd7ol9lVMe?=
+ =?us-ascii?Q?27xZ3XS13JbL10KcM45=2F=2FtQ=3D=3D?=
+To: "samin@aianswer.us" <samin@aianswer.us>
+X-Entity-ID: u001.A4iBUOcaZEPUdrDzga8L9A==
+
+--04ed708973dfb301fde2ca2e7e544f39a2fd6a18e8fae0e8ecfa7883df12
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://newsletter.aiautomationsociety.ai/p/new-post-ace7
+
+--04ed708973dfb301fde2ca2e7e544f39a2fd6a18e8fae0e8ecfa7883df12
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>I Tried 100+ Claude Code Skills. These 6 Are The Best</title><!--[if mso]=
+><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsP=
+erInch></o:OfficeDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#030712; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#EAEBEC; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h2 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h3 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h4 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h5 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h6 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:1.75;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:1.5;padding-bottom:4px;pa=
+dding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:1.25;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:1.125;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:1;padding-bottom:4px;padd=
+ing-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:0.875;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:16px;line-height:1.5;padding-bottom:12px;padding-top:12px;mso-m=
+argin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0C4A6E !important;text-decoration:underline;text-decoration-color:#0C4A6E;f=
+ont-style:italic; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-size=
+:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-siz=
+e:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.8;font-siz=
+e:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#0C4A6E !important; }
+  .h2 p a { color:#0C4A6E !important; }
+  .h3 p a { color:#0C4A6E !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #030712; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #0C4A6E;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#0C4A6E;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:1.5;font-weight:400;color:#000000;font-style:italic;padding:0px; }
+  .v { border-radius:8px;border:solid 0px #030712;background-color:#030712;=
+font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style-ty=
+pe:disc !important;font-size:16px; }
+  ul ul { list-style-type:circle !important; }
+  ul ul ul { list-style-type:square !important; }
+  ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul { list-style-type:square !important; }
+  ul ul ul ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul ul ul ul { list-style-type:square !important; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .poll-choices > li { margin: 4px 0px 0px 0px !important; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  li > p, li p { font-family:'Helvetica',Arial,sans-serif;font-size:16px;fo=
+nt-weight:normal;line-height:24px;padding:0px; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"en" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> 400 h=
+ours, 100+ skills, and 6 that businesses actually pay for. &#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204; </div><table role=3D"none" width=3D"100%=
+" border=3D"0" cellspacing=3D"0" align=3D"center" cellpadding=3D"0" class=
+=3D"gg"><tr><td align=3D"center" valign=3D"top"><table role=3D"none" width=
+=3D"670" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"aa" styl=
+e=3D"width:670px;table-layout:fixed;"><tr><td class=3D"bodyWrapper" align=
+=3D"center" valign=3D"top" style=3D"padding:10px 5px 10px 5px;"><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" a=
+lign=3D"center"><tr><td align=3D"center" valign=3D"top" style=3D"border-wid=
+th:0px 0px 0px 0px;border-style: solid; border-color: #FFFFFF;border-radius=
+:10px 10px 0px 0px;background-color:#FFFFFF;" class=3D"c"><table role=3D"no=
+ne" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr id=3D"header"><td style=3D"padding:15px 15px 0px 15px;"><di=
+v style=3D"padding-top:0px;padding-right:0px;padding-bottom:20px;padding-le=
+ft:0px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0"=
+ cellpadding=3D"0" align=3D"center"><tr><td class=3D"f" align=3D"right" val=
+ign=3D"top"><p> May 04, 2026 </p></td></tr><tr><td class=3D"dd" align=3D"ce=
+nter" valign=3D"top" style=3D"padding:15px 0;"><table role=3D"none" width=
+=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"=
+><tr><td align=3D"center" valign=3D"top"><h1 style=3D"text-align:left;font-=
+family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-weight:Bold;fo=
+nt-size:32px;color:#2A2A2A;padding:2px 0;line-height:38px;"> I Tried 100+ C=
+laude Code Skills. These 6 Are The Best </h1></td></tr></table></td></tr><t=
+r><td style=3D"line-height:0;"><div data-open-tracking=3D"true"> <img src=
+=3D"https://elinkb0c.aiautomationsociety.ai/ss/o/u001.jtfl9GLPjtrGHr0IMmdRt=
+w/4qc/wmSxQi_gRMS7-z9agxXZeQ/ho.gif" alt=3D"" width=3D"1" height=3D"1" bord=
+er=3D"0" style=3D"height:1px !important;width:1px !important;border-width:0=
+ !important;margin-top:0 !important;margin-bottom:0 !important;margin-right=
+:0 !important;margin-left:0 !important;padding-top:0 !important;padding-bot=
+tom:0 !important;padding-right:0 !important;padding-left:0 !important;"/> <=
+/div></td></tr></table></div></td></tr><tr id=3D"content-blocks"><td class=
+=3D"email-card-body" align=3D"center" valign=3D"top" style=3D"padding-botto=
+m:15px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0"=
+ cellpadding=3D"0" align=3D"center"><tr><td style=3D"padding:4px 15px"><tab=
+le width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D=
+"max-width: 600px; margin: 0 auto; font-family: Arial, sans-serif; color: #=
+1a1a1a;"><tbody><tr><td style=3D"padding: 24px 0;"><h2 style=3D"margin: 0 0=
+ 12px 0; font-size: 18px; color: #1a1a1a;">In This Issue</h2><ul style=3D"m=
+argin: 0; padding: 0 0 0 20px; font-size: 15px; line-height: 1.6; color: #3=
+33333;"><li style=3D"margin-bottom: 6px;">The 6 Claude Code skills business=
+es actually pay for (after 400 hours and real clients across 5 industries)<=
+/li><li style=3D"margin-bottom: 6px;">Oleg landed his first real client by =
+building a custom AI operating system in Claude Cowork</li><li style=3D"mar=
+gin-bottom: 6px;">OpenAI's new Codex /goal feature lets you set an objectiv=
+e, walk away, and come back to work that got done without you</li></ul></td=
+></tr><tr><td style=3D"padding: 0;"><hr style=3D"border: none; border-top: =
+1px solid #eeeeee; margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"=
+><p style=3D"margin: 0 0 4px 0; font-size: 13px; font-weight: bold; color: =
+#888888; text-transform: uppercase; letter-spacing: 1px;">New Video:</p><h2=
+ style=3D"margin: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">I Tried 100=
++ Claude Code Skills. These 6 Are The Best</h2><a href=3D"https://elinkb0c.=
+aiautomationsociety.ai/ss/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPM=
+SfzOOH7J14lwzLqwWZKx-kIEn9ZbnTPGbNGOXip3ZFW_mf4v3nuB3Z5BBd3eDPYy41sFgqb-ZJW=
+0zzYdKHg5QXzWaSfm9OSwCjkLh12mHy3xEM8wGpYqawGja_U_XdtLy6ZwjQJ3Qndhi-53nsxKMV=
+EzsfpQwX4i_Q-Zdef1_qH_zloVPztlZ7W4gPrf5qQb860Pq8HPTwgBMTVgXRjPbPXyUlSPo45Ib=
+hKRojPys4EvJybfqoRLscoWlty_qSo1-x47z97SMasodnWfkpAHSv/4qc/wmSxQi_gRMS7-z9ag=
+xXZeQ/h0/h001.IAEMsjBja10Ce5Zhdcd6veSG2b87xajTCe6GIp-mqg4" style=3D"display=
+: block; margin: 0 0 16px 0;"><img src=3D"https://img.youtube.com/vi/eRS3Cm=
+vrOvA/maxresdefault.jpg" alt=3D"I Tried 100+ Claude Code Skills. These 6 Ar=
+e The Best" style=3D"width: 100%; max-width: 600px; height: auto; border-ra=
+dius: 6px; display: block;"></a><p style=3D"margin: 0 0 16px 0; font-size: =
+15px; line-height: 1.6; color: #333333;">After 400 hours in Claude Code and=
+ real client work across real estate, HVAC, coaching, and marketing agencie=
+s, 6 skills keep showing up as what businesses actually pay for. Not the fl=
+ashy demos you see on YouTube. The boring ones that save time, save money, =
+or remove mistakes. This video breaks down all 6, why each one sells, and h=
+ow they stack together into a repeatable client-ready workflow.</p><p style=
+=3D"margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;"=
+><strong>The mistake most people make:</strong> They spend months getting g=
+ood at impressive skills nobody is paying for. Businesses across every indu=
+stry face the same problems. They want reliability and results, not a cool =
+demo. If you are picking skills based on what looks interesting instead of =
+what the market is already paying for, you are building the wrong thing.</p=
+><p style=3D"margin: 0 0 24px 0; font-size: 15px; line-height: 1.6; color: =
+#333333;"><strong>How this helps you:</strong> You will know the exact 6-sk=
+ill stack to start with, the order to learn them, and how to frame each one=
+ as an outcome for a client. If you want to sell AI automations in 2026, th=
+is is the shortest path from zero to client-ready.</p><table cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0"><tbody><tr><td style=3D"background-color=
+: #007bff; border-radius: 6px;"><a href=3D"https://elinkb0c.aiautomationsoc=
+iety.ai/ss/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMSfzOOH7J14lwzLq=
+wWZKx-kIEn9ZbnTPGbNGOXip3ZFW_mf4v3nuB3Z5BBd3eDPYy41sFgqb-ZJW0zzYdKHg5QXzWaS=
+fm9OSwCjkLh12mHy3xEM8wGpYqawGja_U_XdtLy6ZwjQJ3Qndhi-53nsxKMVEzsfpQwX4i_Q-Zd=
+ef1_qH_zloVPztlZ7W4gPrf5qQb_Hc_58u1tgsxNg7v1YezF6m1RGW0BQNA2XgYCjE_R8w0PqC7=
+CJ77LsoVe9Dv44boZ6sxaAv8bBBkIg68VLGnF0/4qc/wmSxQi_gRMS7-z9agxXZeQ/h1/h001.O=
+J7XerWuHXYst2EmgY2LCUzXrL_R9YZbivkq5lg300M" style=3D"display: inline-block;=
+ padding: 12px 24px; font-family: Arial, sans-serif; font-size: 15px; font-=
+weight: bold; color: #ffffff; text-decoration: none;">Watch and Discuss</a>=
+</td></tr></tbody></table></td></tr><tr><td style=3D"padding: 0;"><hr style=
+=3D"border: none; border-top: 1px solid #eeeeee; margin: 0;"></td></tr><tr>=
+<td style=3D"padding: 24px 0;"><p style=3D"margin: 0 0 4px 0; font-size: 13=
+px; font-weight: bold; color: #888888; text-transform: uppercase; letter-sp=
+acing: 1px;">Winning Is All We Do</p><h2 style=3D"margin: 0 0 16px 0; font-=
+size: 22px; color: #1a1a1a;">First Real Client, Landed by Building a Custom=
+ AI OS</h2><img src=3D"https://beehiiv-images-production.s3.amazonaws.com/u=
+ploads/asset/file/55250fe5-8d9e-4430-b6c5-2978d8ec104e/Screenshot_at_May_04=
+_13-06-08.png?t=3D1777914543" alt=3D"Student win screenshot" style=3D"width=
+: 100%; max-width: 600px; height: auto; border-radius: 6px; display: block;=
+ margin: 0 0 16px 0;"><p style=3D"margin: 0 0 16px 0; font-size: 15px; line=
+-height: 1.6; color: #333333;"><strong>What happened:</strong> Oleg's clien=
+t Ilana is a mastermind and mentor who needed a central AI system for her s=
+trategy, documents, analytics, content creation, and planning. He ran a dis=
+covery call, sent her a pre-audit form, did two follow-up calls, and then b=
+uilt her a custom environment in Claude Cowork. That included a custom CLAU=
+DE.md file, a Brand Voice document, a simplified operational guide, and all=
+ her business documents, workflows, and connectors installed and configured=
+ for her specific needs. One week of work from her side, and she came back =
+with a warm testimonial and recommendations to her entire business circle.<=
+/p><p style=3D"margin: 0 0 24px 0; font-size: 15px; line-height: 1.6; color=
+: #333333;"><strong>The opportunity for you:</strong> Coaches and mentors w=
+ith active client bases need a central AI system they can actually run thei=
+r business from. Most of them do not know where to start. If you can show u=
+p with a structured onboarding process and a working setup, that is a high-=
+value service they will pay for and refer you from.</p><p style=3D"margin: =
+0 0 24px 0; font-size: 13px; line-height: 1.5; color: #555555; font-style: =
+italic;">This is one of many success stories from AI Automation Society Plu=
+s. If you're not a member, you're missing out.</p><table cellpadding=3D"0" =
+cellspacing=3D"0" border=3D"0"><tbody><tr><td style=3D"background-color: #0=
+07bff; border-radius: 6px;"><a href=3D"https://elinkb0c.aiautomationsociety=
+.ai/ss/c/u001.sUMBhgQeRd9Qnhv4nbgBFzMOQQ8QVEsqhqtd_5TB8UqmpZv-n0v97IvP73VQj=
+3nS0vJkAiw4-xW9XasYLpq76t-NylJoDnO8KnziSeij3ZXIPAKpKHh0SvzKSmTSWkOG86up6fBw=
+dKpjfJvUrTyz_wAleTC4JE-qKsBTKbBV4sspNjGACX3W-Jy2yHFcnkfyH0-1HZRVVdvbSMQGPxs=
+Av3COwqmHlf9hqtcQBxSrXe_VubAYLQGPBYpqgKUuHnocLoxbYAZw3cuX-XVvI3ze9QHZCdmaxM=
+PgQKjkF1yTL8CUYqHR2-GzCqtxLoGMzK0f/4qc/wmSxQi_gRMS7-z9agxXZeQ/h2/h001.Wua2N=
+Pda0nyxCpEQRlJokFqoxi1-G8JujIULZ5pmMF4" style=3D"display: inline-block; pad=
+ding: 12px 24px; font-family: Arial, sans-serif; font-size: 15px; font-weig=
+ht: bold; color: #ffffff; text-decoration: none;">Join the Fun</a></td></tr=
+></tbody></table></td></tr><tr><td style=3D"padding: 0;"><hr style=3D"borde=
+r: none; border-top: 1px solid #eeeeee; margin: 0;"></td></tr><tr><td style=
+=3D"padding: 24px 0;"><p style=3D"margin: 0 0 4px 0; font-size: 13px; font-=
+weight: bold; color: #888888; text-transform: uppercase; letter-spacing: 1p=
+x;">In the News</p><h2 style=3D"margin: 0 0 16px 0; font-size: 22px; color:=
+ #1a1a1a;">OpenAI's New Codex Feature Lets You Set a Goal and Walk Away</h2=
+><p style=3D"margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: =
+#333333;"><strong>The news:</strong> OpenAI just shipped /goal in Codex CLI=
+ 0.128.0. You give the agent a durable objective, and it keeps working towa=
+rd it across turns, interruptions, and even token budget boundaries. One de=
+veloper typed "/goal ship the 18 features in BACKLOG.md before standup," cl=
+osed his laptop for 18 hours, and came back to find 14 of the 18 features s=
+hipped with PRs already opened and self-reviewed. The agent paused itself w=
+hen it hit budget limits, summarized where it left off, and handed back con=
+trol cleanly.</p><p style=3D"margin: 0 0 16px 0; font-size: 15px; line-heig=
+ht: 1.6; color: #333333;"><strong>How it affects automation:</strong> The d=
+ifference between a prompt and a goal is state. A prompt is a one-time inst=
+ruction. A goal is a persistent commitment the agent holds until the work i=
+s actually done. If you are building automations or selling AI services, th=
+is changes what "handing off to an agent" looks like. You can now define an=
+ outcome, not just a next step, and trust the agent to figure out the path.=
+ That is a meaningful shift in how much you can delegate.</p></td></tr></tb=
+ody></table></td></tr></table></td></tr></table></td></tr><tr><td align=3D"=
+center" valign=3D"top"><table role=3D"none" width=3D"100%" border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td><tr><td class=3D"=
+b" align=3D"center" valign=3D"top" bgcolor=3D"#030712" style=3D"padding:0px=
+ 0px 0px 0px;border-style:solid;border-width: 0px 0px 0px 0px;border-color:=
+ #FFFFFF;border-bottom-left-radius:10px;border-bottom-right-radius:10px;"><=
+table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" align=3D"center"><tr><td height=3D"10" style=3D"line-height:1px;fo=
+nt-size:1px;height:10px;"> &nbsp; </td></tr><tr><td class=3D"w" align=3D"ce=
+nter" valign=3D"top" style=3D"padding:15px 15px 15px 15px;"><table role=3D"=
+none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td align=3D"center" valign=3D"top"><p style=3D"font-family=
+:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> Update your <a href=
+=3D'https://elinkb0c.aiautomationsociety.ai/ss/c/u001.jK05ZaKEMVPaw15AMw4_u=
+fm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPKh771oUvkJQL_1u_nb19WnwLng34Rq1F1Wmp=
+yfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejl2y5mMQQZDZ8PJnrhviDIWsUG5lVkByBSNFTyYfHu07Z=
+_W5gGzl84dYseQr2WCjE7ANyskJRvkfZUkX8TCu9bf8YswlzJS1naCXn4gcPWEYL9-11rNt7I46=
+H1S5cByfh7aK5yL8i0qFlop2z92tA4ho8qdiTRNTApoVwwKV7u-jJELquQ0EissOSHRzyaJErAC=
+HV9_1audhmR77VQ9ckvr078zWzxw6M936oFscbCTztQEy2gUAjh1VrQaZtBfyp4t5J9rIIr7g66=
+TAOSoRoqmnGj7ivn8arsCrgvTbvwmz_9OWiB9cZI0QxKkKomTmq-zzP6TMqM4cDs35fZh8ofMY1=
+XnVOgUTr12rksbDqUBDkIWmZlTvB7z6cjbWPERqmWWKlWjJaXxkddZTK0Uq7qTVjLWccbQe8XYd=
+cnzx_Gr_sbjV_jEar7SHpE8rY_45F3PgvOg127x6VNhbQv9gOgSVSVMQWghYSD2U1xBGzbzzkBQ=
+QWIIFf5xOvWHu1nzVbFmuFo0jid5kqRe4OgzRLlXPCWC_7FgdEjEYzHbJe-jG9qAjDFh8k7zabn=
+sphVI1XJbmq0TzWPYIm9wOLVLBbSvtbxghIVT8TkCfzhg0OZfmLW38utuPsvLMgJBehEM52ud67=
+7bu0-QGgjta17qcpoBg/4qc/wmSxQi_gRMS7-z9agxXZeQ/h3/h001.wAL7VoZq33o3kG3T1Sv5=
+O9cg5hfeOuU-fdSXguaCLgo' style=3D'text-decoration:underline;text-decoration=
+-color:#FFFFFF!important;color:#FFFFFF!important;'>email preferences</a> or=
+ unsubscribe <a class=3D"link" href=3D"https://elinkb0c.aiautomationsociety=
+.ai/ss/c/u001.jK05ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPK=
+h771oUvkJQL_1u_nb19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejlXx8wOTGE=
+5FGqQNnJYmbIWYlRgvWMv0XiAKtk5ACozheLkS2kTnUbxKmdg0Ts6t8a1mixuCF1pme-Fyis9VE=
+YaS_v3zS0eN3GAEUByqOITSz0nAWaAR0h9ax2eOf9D42yisXU61yE_GNdVWcPX1iiWhC8ZGyhuY=
+rWhOevn4Gv7_DAjYRfIswqRL_ucTVh_iCqhfBN6I10vlLF7kic_VSdlliFxqmct6XyPi6s9y6LM=
+ZH7kzSY-3pW4kPGVqnAPp6J1kilTuSOeyDwMQGkqIpsBiyBCY96S06Ric9DfOHSQ_Kluk9ZnPl1=
+Q-wVkG6exNeCEmsGZP3K7VoCDLjgdgEtfFmf2l0AhIbQnZkudwiqF40vFRuiGlCyY47nLdDiOoD=
+PSlfh0dEnHq-tUN4sjp1R_XWvya61aECqEa-cGPIWQziPa0P6Zcb3aT1qVWZkq2tBc4YIpDQx9W=
+aOvgbCGLOaC7aJAri_4DIipLo0WWaHOfJlJF17Mto2npmyDf0VqW9BJdZmxzKlZfveag5wos3o3=
+vKVOuC75iWAlaycfG0kQZUvZaaBtIp1mN8blUeLB8d9JmIPCmjWD5CROUdxxd9LURLK_Kji_cP-=
+hRojXf2QMHxpP2tpDXmnE2LeFyQGMDlmyJCRBUY_wWSOLmSWNxHE9dUcERGXIoVzsVcZozXEZ4w=
+jMN8WyNyRiZch9pminc1tptZ96oEQN3J983mwZpBCL4WYLAhEnZqDSucrViBy1ErqXLJ-LOgZlv=
+L1c9vP7SXrMGKz_teD8hA6RY7K0a-H94GL2J-SBnyw7H7Vw0Op8Yrg2BG7tCKYTJFSy8upnajO7=
+JeRSPbXqTFvPV8dMKp3bCbF5i_e_fbfsRHEXs_XFZsoHfhgWsPwEIZxgzu0PAxomT6g1oPf8ZG9=
+soEirt7hG4oWJZ7buv4xjFXaBttuMimOUqDh64vguY9PwSAEV_ZV7aseZk9yshjJo_jp8YpLlQ/=
+4qc/wmSxQi_gRMS7-z9agxXZeQ/h4/h001.aCg5erAQUrZOUV6c5-3-AZUqOwGDUHH_smUd5aYt=
+aMM" style=3D"text-decoration:underline;text-decoration-color:#FFFFFF!impor=
+tant;color:#FFFFFF!important;"> here</a></p><p class=3D"copyright" style=3D=
+"font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> &copy; =
+2026 AI Automation Society </p><p style=3D"font-family:'Verdana',Geneva,san=
+s-serif;color:#FFFFFF!important;"> 228 Park Ave S, #29976, New York, New Yo=
+rk 10003, United States </p></td></tr><tr style=3D"display: table-row !impo=
+rtant;"><td align=3D"center" valign=3D"top" style=3D"padding-top:20px;" sty=
+le=3D"display:table-cell !important;"><table role=3D"none" border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" align=3D"center" style=3D"display:table !i=
+mportant;"><tr style=3D"display:table-row !important;"><td class=3D"u" alig=
+n=3D"center" valign=3D"middle" height=3D"32" style=3D"height:32px;display:t=
+able-cell !important; max-height: 32px !important;margin:0px !important; ba=
+ckground-color: #ffffff !important;"><a style=3D"line-height:32px !importan=
+t;text-decoration:none;display:block !important;" href=3D"https://elinkb0c.=
+aiautomationsociety.ai/ss/c/u001.VkheyC2iT8s9YixUfVE0FB77aKylHJ4DWweOpvRIEC=
+gKcvxTN99jZNlJyfdcUtlubbwKCZ-EO84nvktE9RVAxbGyu2AJaclyn-cSjxT2IhsIfUx1MD6dc=
+CMmmkF98g_OJXh_DNZE98EsTelzQ-vd9RgrjiiijPAf2OuATtse4SnjkHejpdLuF49qjOBuUaGT=
+SQD-z4r_W4_YEV4lCnafadYFvRCvQHHk9I9ypWfT1DHMKrfe4KBiOEzxRkwxghab/4qc/wmSxQi=
+_gRMS7-z9agxXZeQ/h5/h001.tfYPCVsXIpKyGG_Kn9GCw2Dxdpw3zb1bHmv3PV70gnw"><img =
+src=3D"https://media.beehiiv.com/output-onlinepngtools.png" width=3D"16" al=
+t=3D"beehiiv logo" style=3D"display:inline-block !important;max-width:16px =
+!important; vertical-align:-3px !important;width: 16px !important;" border=
+=3D"0"/><span style=3D"padding-left:11px !important;display: inline-block !=
+important;">Powered by beehiiv</span></a></td></tr></table></td></tr><tr><t=
+d align=3D"left" valign=3D"top" height=3D"2" style=3D"height:2px;"><a href=
+=3D'https://elinkb0c.aiautomationsociety.ai/ss/c/u001.l7vKFDNKCZxgwvWTJY80n=
+Zr2TcO7fzPJUXICCgBVZEhlAMRiJydIersrPGt5B5u_S6G7PaHzd63YANXLh19_bokiHaDgWfuy=
+df9KjmP7Mw0/4qc/wmSxQi_gRMS7-z9agxXZeQ/h6/h001.7U6zmV1W8vIMskldubLiffp5tcBe=
+JabB3MjxOWSTE2c' style=3D"color: #030712 !important; cursor: default; font-=
+size: 1px; text-decoration: none;"> Terms of Service </a></td></tr><tr><td =
+align=3D"left" valign=3D"top" height=3D"2" style=3D"height:2px;"><a href=3D=
+'https://email.beehiivstatus.com/aa89d0765fbfa3480b487cc2813ee122b6630b53/h=
+click' clicktracking=3D"off" style=3D"color: #030712 !important; cursor: de=
+fault; font-size: 1px; text-decoration: none;"></a></td></tr></table></td><=
+/tr></table></td></tr></td></tr></table></td></tr></table></td></tr></table=
+></td></tr></table></div></body></html>
+--04ed708973dfb301fde2ca2e7e544f39a2fd6a18e8fae0e8ecfa7883df12--

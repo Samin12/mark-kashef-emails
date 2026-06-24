@@ -1,0 +1,363 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:8047:b0:2fa:ddfd:c5cd with SMTP id e7csp2761773geh;
+        Tue, 3 Mar 2026 17:00:47 -0800 (PST)
+X-Received: by 2002:a05:6214:1d0d:b0:899:f4bd:66e9 with SMTP id 6a1803df08f44-89a19d2f2c3mr2426276d6.63.1772586046805;
+        Tue, 03 Mar 2026 17:00:46 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1772586046; cv=none;
+        d=google.com; s=arc-20240605;
+        b=SF2n3GN10p0GgOQ3aF6015A1IcdcZ9BWKSMUzpye3HsV2nc+wiBNd4PSSnuNBoVwzY
+         j5WRWZVRLQO9sqq26zmqDUrT8D4dmIRdUiXMB/4dXo4Kezd9uX0r6I3R1D2tzpbeckJW
+         LI73Lj1VZHhfZmmCke0HK2CApQ5NsZcq60BoT3W3b84q8oBQT0dYOCAGpWxgA7soB+6y
+         IOsHfRWD5ga9H//Y6AcQtLc/Pu3sjAk7P54F0dSBKBco2RF2Kx1O1IRuTGYtUjLLxPAk
+         FA2L4nU6kX4LgMeowRs2aM0Q5/GEBqudz7r9Dvd4UMyQKHUMN2Bv1UsqnrTmOV0HXTLl
+         MJJw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=oXsF868DtIXDMy9AxzEcai4o53EgMK1cQaispYf4oN8=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=OD4I7JP0hjowgRBvDzUutq2r08v2WRj5PbOeWmgclqA3klnL0XCrR4RCSdYhij3H0e
+         gdFo4PvrwA20X3LBWY2D+bwdfHzAtA48CnjNvVgp5AwVCiMj6o03Qmt8ArAB4sMTmk80
+         SWg7Q/B/0UwArfVT0oDV/Dh9YyW4Dq3zIeNcQcNNJ/8P+GbWIaK27gh525C+8JTx4M9t
+         UIitvgPsv1OUq8bUXU1GySdvBMbujU3XB6D4Ay1zsQ1mNoCZsX1E4HIzcWhrqqmESmuT
+         FShw5mWAwhoNGeH24ljRhdSLGmbDEpMz48iUh5QXa6CfZ0WaKt3vsUz5BC6sF1Qsmd+a
+         wYwg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=cRGf+hRv;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com>
+Received: from o46.ck.n.convertkit.com (o46.ck.n.convertkit.com. [149.72.61.159])
+        by mx.google.com with ESMTPS id 6a1803df08f44-899f87eacf4si80037276d6.165.2026.03.03.17.00.46
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 03 Mar 2026 17:00:46 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) client-ip=149.72.61.159;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@liamottley.com header.s=cka header.b=cRGf+hRv;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com designates 149.72.61.159 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@ckespa.liamottley.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=liamottley.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=liamottley.com;
+	h=content-type:date:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=cka; bh=oXsF868DtIXDMy9AxzEcai4o53EgMK1cQaispYf4oN8=;
+	b=cRGf+hRv7gUAdYG7KdzaZMRw99OBLVdJ91svQJhY4HLIQD28AqzInMJ7PhCq/D/H4MD9
+	Kh/tYFdYdUb33c9c87rDxGa4GEMgM8ccsxkHAsedijZhgFg560dclARSJCVoKNbvQVW8Gf
+	0ADVxRrPJIGrOOwMxgAP0AELFGnbZuMss=
+Received: by recvd-fcf647b9c-v69kw with SMTP id recvd-fcf647b9c-v69kw-1-69A7843D-126
+	2026-03-04 01:00:45.439747179 +0000 UTC m=+6576718.193985439
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-46 (SG) with HTTP
+	id cSSLEA96T5O5j6DazFccFg
+	Wed, 04 Mar 2026 01:00:45.361 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=4f4a6393cc3c78f0089823b35b5dc2f5bd00f240aafb27131bed6660ab45
+Date: Wed, 04 Mar 2026 01:00:46 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <75urkv7rznu8h6lv2l3fzhwr8vr4pinh5ro7n@kit-mail3.com>
+Subject: =?UTF-8?B?SeKAmW0=?= hosting another live AIOS workshop tomorrow
+Feedback-ID: 20912628:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+75urkv7rznu8h6lv2l3fzhwr8vr4pinh5ro7n@convertkit-mail.com>,
+ =?us-ascii?Q?=3Chttps=3A=2F=2F70f9e634=2Eunsubscribe=2Ekit-mail3=2Ecom=2F75urkv7rznu8h6lv2l?=
+ =?us-ascii?Q?3fzhwr8vr4pinh5ro7n=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@kit.com>
+X-Report-Spam: <abuse@kit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCU2by6mQlkE0?=
+ =?us-ascii?Q?9Z94YAYsRef7ON2Q=2Fd6+5FpSKUoPBZeSYQZFJMX?=
+ =?us-ascii?Q?8C1lgzaotJopeXWqoNOBNYeboSilzi0xOzNZ5X0?=
+ =?us-ascii?Q?doawc3TBDoCp88CiTLeH3lTgG1qATHWpvAhUI=2Fc?=
+ =?us-ascii?Q?EYMM2GoSwyUMdXQ=2F0EqQrgg2u0li9Vly+anQzby?= =?us-ascii?Q?KUcn?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZOwbxWFl6R52o6VlfYbj4X76nOwm1xM2R?=
+ =?us-ascii?Q?jMn9jzxJyvOvP7rTxhtOPclzzx0cau=2FCTULkHTt?=
+ =?us-ascii?Q?tJHyPJ=2Fp+5Cj=2F7G=2FYJZmE6Y01C6whF=2FjEW7kKFj?=
+ =?us-ascii?Q?Q6b=2F3tuu1OgTicbWrUvJhd6vyX2U547jo8Y2E5m?=
+ =?us-ascii?Q?v0KcxF3wNCDEEDn1J6uljSbZOAy8khT9t4RTbvM?=
+ =?us-ascii?Q?E09b1QYuIo8DIrBJ8J61DqmcDVF4IeDDQQUE8pE?=
+ =?us-ascii?Q?Y+B7tjIdYAd+hkgXsnD6EihZGtKzd4daZeUrnqz?=
+ =?us-ascii?Q?oRHBFKgfkw4Mab7ZeRA+xB9kJDJ77b5ducjwfwt?=
+ =?us-ascii?Q?DK3kFqLBEWaltpuul5W7hi0LBwe6M7jE90WsQ=3D=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--4f4a6393cc3c78f0089823b35b5dc2f5bd00f240aafb27131bed6660ab45
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=8B
+
+Hey Samin,
+
+Tomorrow I=E2=80=99m hosting another live AIOS workshop.
+
+Last week I ran a session breaking down how founders are building
+AI Operating Systems inside their businesses =E2=80=94 and the response
+was huge.
+
+Since then, I=E2=80=99ve been running daily AIOS workshops inside the
+Accelerator with real business owners. Real companies. Building
+their AI Operating Systems live, step-by-step.
+
+And honestly, what=E2=80=99s happened after the webinar has been even
+more interesting than the webinar itself.
+
+Watching dozens of founders actually implement this has
+completely refined how I teach it.
+
+The methodology is sharper.
+The mental models are clearer.
+And the implementation framework that=E2=80=99s emerged from watching
+non-technical founders go from zero to a working AIOS in days
+didn=E2=80=99t exist a week ago.
+
+So I=E2=80=99m running another one.
+
+Wednesday, March 4 =C2=B7 12 pm ET =C2=B7 5 pm GMT =C2=B7 9 am PT
+
+This isn=E2=80=99t a replay. It=E2=80=99s a new live session where I=E2=80=
+=99ll be
+covering:
+
+=E2=80=A2 The refined AIOS implementation framework - built from a week
+of real workshops, not just my own system
+=E2=80=A2 Real member builds - what actual business owners have set up in
+their first week
+=E2=80=A2 A clearer step-by-step path - the exact sequence that=E2=80=99s w=
+orking
+(with the friction points removed)
+=E2=80=A2 The plug-and-play module system - 12 modules I=E2=80=99ve release=
+d
+since the last workshop that let you install pieces of my system
+like apps
+
+If you missed the previous workshop, this will bring you fully up
+to speed.
+
+And if you=E2=80=99re curious what an AI Operating System actually looks
+like inside a real business, you=E2=80=99ll see it live.
+
+=E2=80=8BRegister for Wednesday=E2=80=99s workshop =E2=86=92 (
+https://70f9e634.click.kit-mail3.com/75urkv7rznu8h6lv2l3fzhwr8vr4pinh5ro7n/=
+n2hohvhvm04dpqt6/aHR0cHM6Ly9haW9zLmxpYW1vdHRsZXkuY29tLw=3D=3D
+)=E2=80=8B
+
+See you there.
+
+Liam =F0=9F=92=AA=F0=9F=8F=BC
+
+P.S. Join the Telegram channel if you haven=E2=80=99t - I=E2=80=99m droppin=
+g
+frameworks, workshop clips, and member results daily:
+=E2=80=8Bhttps://t.me/aiosgroundzero (
+https://70f9e634.click.kit-mail3.com/75urkv7rznu8h6lv2l3fzhwr8vr4pinh5ro7n/=
+48hvhehmv83oe8sx/aHR0cHM6Ly90Lm1lL2Fpb3Nncm91bmR6ZXJv
+)=E2=80=8B
+
+=E2=80=8B
+
+=E2=80=8BUnsubscribe (
+https://70f9e634.unsubscribe.kit-mail3.com/75urkv7rznu8h6lv2l3fzhwr8vr4pinh=
+5ro7n
+) | Update your profile (
+https://preferences.kit-mail3.com/75urkv7rznu8h6lv2l3fzhwr8vr4pinh5ro7n
+) | 1 Albert Street, Auckland, CBD 1010
+--4f4a6393cc3c78f0089823b35b5dc2f5bd00f240aafb27131bed6660ab45
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#1d1d1d;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:197px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/g5wZF=
+jmZf1J6VPKn9RdBri" width=3D"197" height=3D"auto" style=3D"border:0 none;dis=
+play:block;height:auto;line-height:100%;outline:none;-webkit-text-decoratio=
+n:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px 4px;wi=
+dth:197px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table></td></=
+tr></tbody></table></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#1d1d1d;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">Hey Samin,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">Tomorrow I=E2=80=99m hosting another <strong>live AIOS workshop</=
+strong>.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">Last week I ran a session breaking down how founders are building=
+ <strong>AI Operating Systems inside their businesses</strong> =E2=80=94 an=
+d the response was huge.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">Since then, I=E2=80=99ve been running <strong>daily AIOS workshop=
+s inside the Accelerator</strong> with real business owners. Real companies=
+. Building their AI Operating Systems live, step-by-step.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">And honestly, what=E2=80=99s happened <strong>after the webinar h=
+as been even more interesting than the webinar itself.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">Watching dozens of founders actually implement this has <strong>c=
+ompletely refined how I teach it</strong>.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">The methodology is sharper.<br>The mental models are clearer.<br>=
+And the implementation framework that=E2=80=99s emerged from watching <stro=
+ng>non-technical founders go from zero to a working AIOS in days</strong> d=
+idn=E2=80=99t exist a week ago.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">So I=E2=80=99m running another one.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5"><strong>Wednesday, March 4 =C2=B7 12 pm ET =C2=B7 5 pm GMT =C2=B7=
+ 9 am PT </strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">This isn=E2=80=99t a replay. It=E2=80=99s a <strong>new live sess=
+ion</strong> where I=E2=80=99ll be covering:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">=E2=80=A2 The <strong>refined AIOS implementation framework</stro=
+ng> - built from a week of real workshops, not just my own system<br>=E2=80=
+=A2 <strong>Real member builds</strong> - what actual business owners have =
+set up in their first week<br>=E2=80=A2 A <strong>clearer step-by-step path=
+</strong> - the exact sequence that=E2=80=99s working (with the friction po=
+ints removed)<br>=E2=80=A2 The <strong>plug-and-play module system</strong>=
+ - 12 modules I=E2=80=99ve released since the last workshop that let you in=
+stall pieces of my system like apps</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">If you missed the previous workshop, this will bring you fully up=
+ to speed.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">And if you=E2=80=99re curious what <strong>an AI Operating System=
+ actually looks like inside a real business</strong>, you=E2=80=99ll see it=
+ live.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">=E2=80=8B<a href=3D"https://70f9e634.click.kit-mail3.com/75urkv7r=
+znu8h6lv2l3fzhwr8vr4pinh5ro7n/n2hohvhvm04dpqt6/aHR0cHM6Ly9haW9zLmxpYW1vdHRs=
+ZXkuY29tLw=3D=3D" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noref=
+errer" style=3D"color:#C9A84C" url-id=3D"1837029735"><strong>Register for W=
+ednesday=E2=80=99s workshop =E2=86=92</strong></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">See you there.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">Liam =F0=9F=92=AA=F0=9F=8F=BC</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">P.S. Join the Telegram channel if you haven=E2=80=99t - I=E2=80=
+=99m dropping frameworks, workshop clips, and member results daily:<br>=E2=
+=80=8B<a href=3D"https://70f9e634.click.kit-mail3.com/75urkv7rznu8h6lv2l3fz=
+hwr8vr4pinh5ro7n/48hvhehmv83oe8sx/aHR0cHM6Ly90Lm1lL2Fpb3Nncm91bmR6ZXJv" tar=
+get=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"color=
+:#C9A84C" url-id=3D"1837029736">https://t.me/aiosgroundzero</a>=E2=80=8B</p=
+>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;line-he=
+ight:1.5">=E2=80=8B</p>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#1D1D1D"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#F0EDE6;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://70f9e634.unsubscribe.kit-mail3.com/75urkv7rznu8h6lv2l3fzhwr8vr4=
+pinh5ro7n" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" =
+style=3D"color:#1D1D1D;color:#C9A84C;font-size:14px">Unsubscribe</a> | <a h=
+ref=3D"https://preferences.kit-mail3.com/75urkv7rznu8h6lv2l3fzhwr8vr4pinh5r=
+o7n" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=
+=3D"color:#1D1D1D;color:#C9A84C;font-size:14px">Update your profile</a>  | =
+1 Albert Street, Auckland, CBD 1010</p></td></tr></tbody></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://70f9e634.open.kit-mail3.com/75urkv7rznu8h6lv2l3fzhwr8vr=
+4pinh5ro7n" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-=
+height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;=
+max-width:100%">
+</body>
+</html>
+
+--4f4a6393cc3c78f0089823b35b5dc2f5bd00f240aafb27131bed6660ab45--

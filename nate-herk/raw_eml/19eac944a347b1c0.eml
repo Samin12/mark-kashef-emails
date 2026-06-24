@@ -1,0 +1,636 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:15:20b0:300:f046:23cc with SMTP id b21-n2csp1924020geo;
+        Tue, 9 Jun 2026 06:31:01 -0700 (PDT)
+X-Received: by 2002:a05:6102:2906:b0:6ef:db57:ed3d with SMTP id ada2fe7eead31-6ff1180a154mr9444630137.23.1781011860493;
+        Tue, 09 Jun 2026 06:31:00 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1781011860; cv=none;
+        d=google.com; s=arc-20240605;
+        b=cIbd9CK58sQxW820IE5BncU5hhJ+vPh42U8An/8/4WvsWO4P0T21FPfiLiscJ9drWL
+         sjUT2uGevdfKVLOVOvl/rm9QWM64ztF3JHWyiEGtuFIYpTMYy1XodSb1RTuvpdj6osiO
+         TKCarunx0GoJwfhUUeOgV+kRtERnkVZzN9ixde6AcDI5QWODin51gs5AkACuiL94qiP4
+         T9wOpO/rTQjzDrRAV1u/m8Jkf+GmUr/aKhTQkWwodZU5TU+CRjUhiRsHSco7JU7x9a9B
+         B3dCRZ7Mq/bkWHjsGyD8QS3Lvrx93QNt8+FqhmLi1x5kTILdMaO95lGSxsBn2l+h2gX1
+         6vfQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=YbR5AqhzUCyC0gOkmjDJvRNg49INDYLdeJSFMKItwHs=;
+        fh=1F8r4tw3GoseHSMh9UU9b8baTSFfwknri2TjNdMQ1go=;
+        b=l2GyGXqvrFNRj4usagBu4iJccBi+2+JUmfGewDW+POX3VoUMrouX2lUQcy5s2Aki0x
+         eFKgZSHLJ5BdSgtiMZYXUjxbRdpq1JPoL6pSsxfInOrBrZ5pQqDydojdUjjKcovhiiOu
+         cdN++PtD4SrYHMDjIUEWoWtbHKnB7aN3UVLSskFqNBwn3MAAUmqIGJLSarSZq8hm5SSc
+         zi+cyI+yM2/2+piFymSbdYSOkitNch6hcHa3YqpsUo6Hf3VGmYXWEv6+nCsjY4lo6Ptp
+         7IS6/IbA0xFyUkYcmOcPJ0IOv7zpaKnpR1PVZlXc+zuORMygPsYeC264pV/dLIust0d0
+         QFwg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b=AAyWXe6a;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.190.201 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=aiautomationsociety.ai
+Return-Path: <bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai>
+Received: from o9.ptr9577.mail.beehiiv.com (o9.ptr9577.mail.beehiiv.com. [149.72.190.201])
+        by mx.google.com with ESMTPS id af79cd13be357-9158a5ac38csi2324329085a.370.2026.06.09.06.31.00
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 09 Jun 2026 06:31:00 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.190.201 as permitted sender) client-ip=149.72.190.201;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b=AAyWXe6a;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.190.201 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=aiautomationsociety.ai
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=aiautomationsociety.ai;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=203; t=1781011859;
+	bh=YbR5AqhzUCyC0gOkmjDJvRNg49INDYLdeJSFMKItwHs=;
+	b=AAyWXe6aZ5m1NUVyNHndENmYpaLsXq/18ARvb+tGV5vtY/RYumiKp3OkMTP2Q+gqnU4D
+	yU7BRfEsabMKjE5/aMzRKtL7syMu+bzmTxEDmoBLM22GSwsQBFm3H24h0oC6dZmu19tlUk
+	UmOfVtmx/8T9Av5Bna/ROfiDiOaZu72WbLgNCIs1aVjpnbbymdQgX1l89hovTYZ8Py+9Gn
+	jxSAVOC5AG7S4dN/RrRmb0AT1Stjt9AsmwXkN69UITFGGQQpBTtm63ggAPbggNlCr3TNBF
+	patSesDJpxtH69iwqUQTNlBAbUL9wkKmfWbRNGsa+ac/zeB4m9b+mI8N9ExClxfg==
+Received: by recvd-5b899c689-t6l7x with SMTP id recvd-5b899c689-t6l7x-1-6A281582-1A3
+	2026-06-09 13:30:42.654062005 +0000 UTC m=+3599510.242779074
+Received: from NTgzNTE1MjA (unknown)
+	by geopod-ismtpd-91 (SG) with HTTP
+	id 5IMM1SRHQVqo-iDM7BH-9Q
+	Tue, 09 Jun 2026 13:30:42.613 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=176bbb3fe5c0feaa6da2dbaf3a403b389cbbebc38ae8490d30486825b36e
+Date: Tue, 09 Jun 2026 13:30:59 +0000 (UTC)
+From: Nate Herk <nate@aiautomationsociety.ai>
+Mime-Version: 1.0
+Message-ID: <5IMM1SRHQVqo-iDM7BH-9Q@geopod-ismtpd-91>
+Subject: AGI is Here. Anthropic Just Proved It.
+Reply-To: Nate Herk <nate@aiautomationsociety.ai>
+Feedback-ID: 
+ =?us-ascii?Q?7e8fb628-2135-484d-bd99-6a02187e258b=3Anewsletter=3A27395fb3-4555-?=
+ =?us-ascii?Q?45c9-bbe9-536407bef680=3Aa6be79ad12e198b?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A27395fb3-4555-45c9-bbe9-536407bef680+ebd98d65-4d16-420?=
+ =?us-ascii?Q?3-8af5-5de2cca7918e+7e8fb628-2135-484d-?=
+ =?us-ascii?Q?bd99-6a02187e258b=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2Funsubscribe=2FeyJ0eXA?=
+ =?us-ascii?Q?iOiJKV1QiLCJhbGciOiJIUzI1NiJ9=2EeyJzdWJzY?=
+ =?us-ascii?Q?3JpYmVyX2lkIjoiZWJkOThkNjUtNGQxNi00MjAz?=
+ =?us-ascii?Q?LThhZjUtNWRlMmNjYTc5MThlIiwicG9zdF9pZCI?=
+ =?us-ascii?Q?6IjdlOGZiNjI4LTIxMzUtNDg0ZC1iZDk5LTZhMD?=
+ =?us-ascii?Q?IxODdlMjU4YiIsImxhc3RfcmVzb3VyY2VfZ3VpZ?=
+ =?us-ascii?Q?CI6IlBvc3Q6N2U4ZmI2MjgtMjEzNS00ODRkLWJk?=
+ =?us-ascii?Q?OTktNmEwMjE4N2UyNThiIn0=2EODbS7Xkj0N=5FZVxH?=
+ =?us-ascii?Q?u-5err5WgLLjljWmIT1Z4SaaUEus=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 27395fb3-4555-45c9-bbe9-536407bef680
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2F=22=2C=22?=
+ =?us-ascii?Q?campaign=5Fid=22=3A=227e8fb628-2135-484d-bd99-6?=
+ =?us-ascii?Q?a02187e258b=22=2C=22category=22=3A=22newsletter=22=2C=22e?=
+ =?us-ascii?Q?mail=5Fgenerated=5Fat=22=3A1781011842=2C=22user=5Fid=22?=
+ =?us-ascii?Q?=3A=2227395fb3-4555-45c9-bbe9-536407bef680=22?=
+ =?us-ascii?Q?}?=
+x-beehiiv-type: newsletter
+x-list-id: 27395fb3-4555-45c9-bbe9-536407bef680
+x-list-owner: <mailto:nate@aiautomationsociety.ai>
+x-newsletter: https://newsletter.aiautomationsociety.ai/p/new-post-6e69
+x-newsletter-id: https://newsletter.aiautomationsociety.ai/
+x-newsletter-signup: https://newsletter.aiautomationsociety.ai/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E18jU5NDkSEilFADDS4AUl8gbdAFl5dTngsMeBLwEAMUbfZ1dWlVRBzoZy?=
+ =?us-ascii?Q?BQAe8khTnj2TkusalWJajERZHD=2FtAH88c7PfIrU?=
+ =?us-ascii?Q?Lor3FTd9Yzi53XiX6+dZSlMQv+4pZTw=2Fq9xyxmi?=
+ =?us-ascii?Q?n+dvVqK344tetqBlpJ7J=2FsniYrd3yNofl+s8mbA?=
+ =?us-ascii?Q?DcVbzQTEOjKs8MORW+Tsb12p4wwTMwr2e5Jmhrf?=
+ =?us-ascii?Q?LJ3TDbZDROLlXbmVP2pfcwOFrjUVjo0oy2QpnYV?= =?us-ascii?Q?=2Fgao?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc0chAhb+Ogo0tE2amMLhy8yYmE3ibelyF?=
+ =?us-ascii?Q?M6cy3p9MfOnDaAKVD8VYOVlLxKdZFDbTnQ8tPWm?=
+ =?us-ascii?Q?lTcfM8HjyQDlr+8QZh891pFXffWkVXCT8aY2+97?=
+ =?us-ascii?Q?iWYZAtgdntPi6U5OdZAFJvtUfImEnd0PrDhpXwu?=
+ =?us-ascii?Q?XfdoTX7rqGw175v1b0YnrVVXJLU2OWzZbiX983u?=
+ =?us-ascii?Q?iR+DcWOJw9GHWaiotvwAFWdtcRSU9XHVVZNmIOk?=
+ =?us-ascii?Q?COow5tsVNLxghVVdWrV+K99mHHYz8nAEOvuraii?=
+ =?us-ascii?Q?PV2G8BUi3SxXIz9znwCzxNGD8dPF1zPwnrdhjgv?=
+ =?us-ascii?Q?v0rknxjLHUVf1o6wH8q+RxFd0giUmYsUVV0aGfr?=
+ =?us-ascii?Q?lR3RFsUUY61TFki4fG8cM1kaa9qeEhilp5gdg1v?=
+ =?us-ascii?Q?qf1sJxAhTRrDV1jd5KEcJQg=3D=3D?=
+To: "samin@aianswer.us" <samin@aianswer.us>
+X-Entity-ID: u001.A4iBUOcaZEPUdrDzga8L9A==
+
+--176bbb3fe5c0feaa6da2dbaf3a403b389cbbebc38ae8490d30486825b36e
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://newsletter.aiautomationsociety.ai/p/new-post-6e69
+
+--176bbb3fe5c0feaa6da2dbaf3a403b389cbbebc38ae8490d30486825b36e
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=iso-8859-1
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>AGI is Here. Anthropic Just Proved It.</title><!--[if mso]><xml><o:Office=
+DocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:Offi=
+ceDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#030712; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#EAEBEC; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h2 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h3 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h4 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h5 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h6 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:1.75;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:1.5;padding-bottom:4px;pa=
+dding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:1.25;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:1.125;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:1;padding-bottom:4px;padd=
+ing-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:0.875;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:16px;line-height:1.5;padding-bottom:12px;padding-top:12px;mso-m=
+argin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0C4A6E !important;text-decoration:underline;text-decoration-color:#0C4A6E;f=
+ont-style:italic; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-size=
+:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-siz=
+e:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.8;font-siz=
+e:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#0C4A6E !important; }
+  .h2 p a { color:#0C4A6E !important; }
+  .h3 p a { color:#0C4A6E !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #030712; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #0C4A6E;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#0C4A6E;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:1.5;font-weight:400;color:#000000;font-style:italic;padding:0px; }
+  .v { border-radius:8px;border:solid 0px #030712;background-color:#030712;=
+font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style-ty=
+pe:disc !important;font-size:16px; }
+  ul ul { list-style-type:circle !important; }
+  ul ul ul { list-style-type:square !important; }
+  ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul { list-style-type:square !important; }
+  ul ul ul ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul ul ul ul { list-style-type:square !important; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .poll-choices > li { margin: 4px 0px 0px 0px !important; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  li > p, li p { font-family:'Helvetica',Arial,sans-serif;font-size:16px;fo=
+nt-weight:normal;line-height:24px;padding:0px; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"en" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> A 76%=
+ AGI benchmark, a first AI client win, and both AI giants just filed for IP=
+Os. &#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204; </div><table role=3D=
+"none" width=3D"100%" border=3D"0" cellspacing=3D"0" align=3D"center" cellp=
+adding=3D"0" class=3D"gg"><tr><td align=3D"center" valign=3D"top"><table ro=
+le=3D"none" width=3D"670" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" =
+class=3D"aa" style=3D"width:670px;table-layout:fixed;"><tr><td class=3D"bod=
+yWrapper" align=3D"center" valign=3D"top" style=3D"padding:10px 5px 10px 5p=
+x;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top" styl=
+e=3D"border-width:0px 0px 0px 0px;border-style: solid; border-color: #FFFFF=
+F;border-radius:10px 10px 0px 0px;background-color:#FFFFFF;" class=3D"c"><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center"><tr id=3D"header"><td style=3D"padding:15px 15px 0=
+px 15px;"><div style=3D"padding-top:0px;padding-right:0px;padding-bottom:20=
+px;padding-left:0px;"><table role=3D"none" width=3D"100%" border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td class=3D"f" align=
+=3D"right" valign=3D"top"><p> June 09, 2026 </p></td></tr><tr><td class=3D"=
+dd" align=3D"center" valign=3D"top" style=3D"padding:15px 0;"><table role=
+=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" a=
+lign=3D"center"><tr><td align=3D"center" valign=3D"top"><h1 style=3D"text-a=
+lign:left;font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font=
+-weight:Bold;font-size:32px;color:#2A2A2A;padding:2px 0;line-height:38px;">=
+ AGI is Here. Anthropic Just Proved It. </h1><p style=3D"text-align:left;fo=
+nt-family:'Helvetica',Arial,sans-serif;font-weight:normal;font-size:20px;co=
+lor:#3E3E3E;padding:5px 0;line-height:24px;"> A 76% AGI benchmark, a first =
+AI client win, and both AI giants just filed for IPOs. </p></td></tr></tabl=
+e></td></tr><tr><td style=3D"line-height:0;"><div data-open-tracking=3D"tru=
+e"> <img src=3D"https://elinkb0c.aiautomationsociety.ai/ss/o/u001.jtfl9GLPj=
+trGHr0IMmdRtw/4rc/9ZvqJ6LvQdm1dWjUvTMQUQ/ho.gif" alt=3D"" width=3D"1" heigh=
+t=3D"1" border=3D"0" style=3D"height:1px !important;width:1px !important;bo=
+rder-width:0 !important;margin-top:0 !important;margin-bottom:0 !important;=
+margin-right:0 !important;margin-left:0 !important;padding-top:0 !important=
+;padding-bottom:0 !important;padding-right:0 !important;padding-left:0 !imp=
+ortant;"/> </div></td></tr></table></div></td></tr><tr id=3D"content-blocks=
+"><td class=3D"email-card-body" align=3D"center" valign=3D"top" style=3D"pa=
+dding-bottom:15px;"><table role=3D"none" width=3D"100%" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td style=3D"padding:4px=
+ 15px"><table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" style=3D"max-width: 600px; margin: 0 auto; font-family: Arial, sans-seri=
+f; color: #1a1a1a;"><tbody><tr><td style=3D"padding: 24px 0;"><h2 style=3D"=
+margin: 0 0 12px 0; font-size: 18px; color: #1a1a1a;">In This Issue</h2><ul=
+ style=3D"margin: 0; padding: 0 0 0 20px; font-size: 15px; line-height: 1.6=
+; color: #333333;"><li style=3D"margin-bottom: 6px;">Anthropic published da=
+ta showing Claude succeeds at open-ended tasks 76% of the time. The case fo=
+r practical AGI is already closed.</li><li style=3D"margin-bottom: 6px;">Fe=
+rnando G=F3mez charged 3,200 euros plus 299 per month to automate WhatsApp =
+lead qualification for a real estate agency in M=E1laga.</li><li style=3D"m=
+argin-bottom: 6px;">Nigam Goyal landed his first AI client by selling owner=
+ship, not a subscription. The playbook is simple and it works.</li></ul></t=
+d></tr><tr><td style=3D"padding: 0;"><hr style=3D"border: none; border-top:=
+ 1px solid #eeeeee; margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;=
+"><p style=3D"margin: 0 0 4px 0; font-size: 13px; font-weight: bold; color:=
+ #888888; text-transform: uppercase; letter-spacing: 1px;">New Video:</p><h=
+2 style=3D"margin: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">AGI is Her=
+e. Anthropic Just Proved It.</h2><a href=3D"https://elinkb0c.aiautomationso=
+ciety.ai/ss/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMQSSI3FMApmKRK2=
+1TQzt14cScUA7jSb_Zgd1UW827jIJHYBrOQ92BDEp3MqegRlAiJyQdYfBWrY-LTn1dd1cvJ7bz9=
+Th3N2AHX5XLGkzE0fbmoCtS6vC5MntGUDQZbDbQmQleTzbVYkoO9fPnPR19LQo8kc2UlnNHTDDw=
+SD69u5kLC1X5JKLT6RzLCoicamkao8eUa0-VIUqyFCUVNFK69Xzy6-ndJiuJybI-x52b2lCf24L=
+g--mmXporf_fm3zMZQ/4rc/9ZvqJ6LvQdm1dWjUvTMQUQ/h0/h001.mDWRcMZQVjxDYJhaW8NZ0=
+h3zJYfFNLdio5aPFaRnMic" style=3D"display: block; margin: 0 0 16px 0;"><img =
+src=3D"https://img.youtube.com/vi/NDeyhGnNECc/maxresdefault.jpg" alt=3D"AGI=
+ is Here. Anthropic Just Proved It." style=3D"width: 100%; max-width: 600px=
+; height: auto; border-radius: 6px; display: block;"></a><p style=3D"margin=
+: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;">Anthropic=
+ just dropped a report called "When AI Builds Itself," and it's the stronge=
+st argument I've seen that AGI is already here. By the definition that actu=
+ally matters. Not the sci-fi definition. The practical one: can you hand a =
+model an open-ended problem with no clear answer and have it go figure it o=
+ut on its own? Six months ago, Claude's open-ended task success rate was 26=
+%. It's now 76%. The average task has gone from 4 minutes to 12 hours. Engi=
+neers working alongside it are 8x more productive. And more than 80% of the=
+ code Anthropic ships today is written by Claude.</p><p style=3D"margin: 0 =
+0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;"><strong>The m=
+istake most people make:</strong> Still using AI for one-off tasks. Ask a q=
+uestion, get an answer, move on. That was fine in 2023. The people pulling =
+ahead right now are handing off entire workflows and only stepping in to ap=
+ply judgment.</p><p style=3D"margin: 0 0 24px 0; font-size: 15px; line-heig=
+ht: 1.6; color: #333333;"><strong>How this helps you:</strong> The scarce s=
+kill right now isn't prompting or coding. It's knowing what to delegate, wh=
+at output to trust, and when to push back. That skill compounds. The sooner=
+ you build it, the wider your lead gets.</p><table cellpadding=3D"0" cellsp=
+acing=3D"0" border=3D"0"><tbody><tr><td style=3D"background-color: #007bff;=
+ border-radius: 6px;"><a href=3D"https://elinkb0c.aiautomationsociety.ai/ss=
+/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMQSSI3FMApmKRK21TQzt14cScU=
+A7jSb_Zgd1UW827jIJHYBrOQ92BDEp3MqegRlAiJyQdYfBWrY-LTn1dd1cvJ7bz9Th3N2AHX5XL=
+GkzE0fbmoCtS6vC5MntGUDQZbDbQmQleTzbVYkoO9fPnPR19LQo8kc2UlnNHTDDwSD69u5kJtPg=
+g2azEdaluMZmrUpzWsIxaoLNM4fwxvgAMBsqXUJ_mvR2iMDx-smiR3PqivmszcUWs02cDw6Fjhq=
+A_WSIho/4rc/9ZvqJ6LvQdm1dWjUvTMQUQ/h1/h001.2xB2NBI4rQ8qXFTc5AJHY95AaF4u-kkX=
+u2a3Qy_O7iw" style=3D"display: inline-block; padding: 12px 24px; font-famil=
+y: Arial, sans-serif; font-size: 15px; font-weight: bold; color: #ffffff; t=
+ext-decoration: none;">Watch and Discuss</a></td></tr></tbody></table></td>=
+</tr><tr><td style=3D"padding: 0;"><hr style=3D"border: none; border-top: 1=
+px solid #eeeeee; margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;">=
+<p style=3D"margin: 0 0 4px 0; font-size: 13px; font-weight: bold; color: #=
+888888; text-transform: uppercase; letter-spacing: 1px;">Winning Is All We =
+Do</p><h2 style=3D"margin: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">Ho=
+w Nigam landed his first AI client by selling ownership, not a subscription=
+</h2><img src=3D"https://beehiiv-images-production.s3.amazonaws.com/uploads=
+/asset/file/d1f980cf-749c-4ee7-9e5d-88900cd5028d/Screenshot_at_Jun_08_15-59=
+-17.png?t=3D1780948833" alt=3D"Nigam Goyal win screenshot" style=3D"width: =
+100%; max-width: 600px; height: auto; border-radius: 6px; display: block; m=
+argin: 0 0 16px 0;"><p style=3D"margin: 0 0 16px 0; font-size: 15px; line-h=
+eight: 1.6; color: #333333;"><strong>What happened:</strong> Nigam Goyal ju=
+st closed his first real AI client: a 20-person retail brand-tech company d=
+rowning in repetitive manual ops work. Instead of pitching a tool they'd de=
+pend on him to maintain, he sold them something they'd fully own. He built =
+it on their infrastructure, with their API key. MCP server (Docker) + Claud=
+e Desktop on top, knowledge base living in their own git repo. Before sendi=
+ng the proposal, he built a working demo of one workflow. He shipped 2 comp=
+lete production pilots end-to-end, then documented framework scaffolds for =
+7 more use cases, ready to activate later. Land, then expand.</p><p style=
+=3D"margin: 0 0 24px 0; font-size: 15px; line-height: 1.6; color: #333333;"=
+><strong>The opportunity for you:</strong> The insight that closed the deal=
+: sell ownership, not dependency. Bootstrapped buyers trust you more when y=
+ou hand them the keys. The follow-on work comes anyway, on their terms. Cha=
+rge a small paid discovery phase first to lock scope before you build. And =
+before you pitch: build a 2-3 hour sandbox demo. Nigam says it wins the sam=
+e deal as a 15-hour pitch.</p><p style=3D"margin: 0 0 24px 0; font-size: 13=
+px; line-height: 1.5; color: #555555; font-style: italic;">Stories like thi=
+s happen every week inside AIS+. AIS Live (July 11-12) is where you see exa=
+ctly how: practitioners walking through real projects on stage, from first =
+outreach to signed invoice.</p><table cellpadding=3D"0" cellspacing=3D"0" b=
+order=3D"0"><tbody><tr><td style=3D"background-color: #007bff; border-radiu=
+s: 6px;"><a href=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/u001.sUMBh=
+gQeRd9Qnhv4nbgBFzMOQQ8QVEsqhqtd_5TB8UqoIVBkFTlwvaNjG362JZROTs2XwVPcZKHgcmGs=
+Ng59wFFZgEY0I-cRCJzyptZ61QYEQuQjoP6nlQFCfjnN00bt_KqIgp6x4kqBemPlD_54cSedXyG=
+W4Kf2sDYUAoUHpg82ThyEg0ho-clJAluXOzGNNXlTz93WfrKWyX9tYHmsUdCCfRKVq1AfgWHNrY=
+KWtj14fkD3OKg3jqhbPT__D4OQeyqFcdImXVcH3Dj_UJqWjLOR6Jv7gpb9Dj6oUPCT7n0/4rc/9=
+ZvqJ6LvQdm1dWjUvTMQUQ/h2/h001.wrCg7Ys0bGosljEto78v-6703nvdnhf8Myb917H2q30" =
+style=3D"display: inline-block; padding: 12px 24px; font-family: Arial, san=
+s-serif; font-size: 15px; font-weight: bold; color: #ffffff; text-decoratio=
+n: none;">Get Your Ticket</a></td></tr></tbody></table></td></tr><tr><td st=
+yle=3D"padding: 0;"><hr style=3D"border: none; border-top: 1px solid #eeeee=
+e; margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"><p style=3D"mar=
+gin: 0 0 4px 0; font-size: 13px; font-weight: bold; color: #888888; text-tr=
+ansform: uppercase; letter-spacing: 1px;">In the News</p><h2 style=3D"margi=
+n: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">The two AI labs powering y=
+our stack just filed for IPOs</h2><p style=3D"margin: 0 0 16px 0; font-size=
+: 15px; line-height: 1.6; color: #333333;"><strong>The news:</strong> Both =
+Anthropic and OpenAI have filed S-1 documents with the SEC. Anthropic filed=
+ on June 1 at a reported ~$965 billion valuation. The two companies whose m=
+odels power most AI automation work today are both heading toward public ma=
+rkets.</p><p style=3D"margin: 0 0 24px 0; font-size: 15px; line-height: 1.6=
+; color: #333333;"><strong>How it affects automation:</strong> Public compa=
+nies face shareholder pressure to grow revenue. For builders, that means AP=
+I pricing, rate limits, enterprise tiers, and feature prioritization can al=
+l shift after an IPO. This isn't a reason to panic. It is a reason to know =
+exactly what you depend on. Document your stack now, while switching costs =
+are low, and have at least a mental fallback for each service you rely on.<=
+/p></td></tr></tbody></table></td></tr></table></td></tr></table></td></tr>=
+<tr><td align=3D"center" valign=3D"top"><table role=3D"none" width=3D"100%"=
+ border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td>=
+<tr><td class=3D"b" align=3D"center" valign=3D"top" bgcolor=3D"#030712" sty=
+le=3D"padding:0px 0px 0px 0px;border-style:solid;border-width: 0px 0px 0px =
+0px;border-color: #FFFFFF;border-bottom-left-radius:10px;border-bottom-righ=
+t-radius:10px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0" align=3D"center"><tr><td height=3D"10" style=3D"l=
+ine-height:1px;font-size:1px;height:10px;"> &nbsp; </td></tr><tr><td class=
+=3D"w" align=3D"center" valign=3D"top" style=3D"padding:15px 15px 15px 15px=
+;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellp=
+adding=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top"><p st=
+yle=3D"font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> U=
+pdate your <a href=3D'https://elinkb0c.aiautomationsociety.ai/ss/c/u001.jK0=
+5ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPKh771oUvkJQL_1u_nb=
+19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejl2y5mMQQZDZ8PJnrhviDIWsUG5=
+lVkByBSNFTyYfHu07ZSPHOgwUsAMYZ46qFmhEM7gQeVcL5WCpigcs8k0-pxsfolH5D4qMYFCPl0=
+lZlj_qdz131BCiAm1wTyEFzK1xVFavRQxFtPDniH6K4DNeg5sjmMCnjuml0gQY64okVqqx_7z9Z=
+OLSOW4z1mFTOApUCqpu2NWu7cvepkT8WmLeq1G_ocdV4lTcSS49dESOngITrVkj9IyZGd2zjzqE=
+z1NyJvqOVMRwqQSN3mFzy9SU5pJ9XHJQ1FKEmEySdNXXXV6ELIcAXEQHaNdbpQzL9qb1I8nqa7Z=
+o0Z3AkJR6XYC3KksWLU81F40XwJOK4ZhifP2oGAcX9ZiJDu6cr6lkfIRWYCBEJq40A16OmiFIbl=
+GL0gNhNxPcvnOdmFD6eVObeLBPGwTySFTNbma9QtC8atr2_nxiCCpurpwHcAD6g7GP21hhw5cPY=
+z7Oi6OAyGeoe8_RfafjgRT7pe0zvEma6AzoiD3n4h1sH8D7h4UCEUYp6bx4I3pYl4uuc_XLUlKW=
+4BTZoeTiWF7wkjvo_aLfzbS815ehwchu0zc2ItJoG8Ai3b30uvSL5tAEYTSHeD31rHix9lZELbj=
+-Fa53nmg9BKZdrRO2Ev_0DN06hC0JBmGZM87A/4rc/9ZvqJ6LvQdm1dWjUvTMQUQ/h3/h001.-d=
+x22jTNBkt_mSZnf1r04k_ef5hpATwgexKLAnoUI8U' style=3D'text-decoration:underli=
+ne;text-decoration-color:#FFFFFF!important;color:#FFFFFF!important;'>email =
+preferences</a> or unsubscribe <a class=3D"link" href=3D"https://elinkb0c.a=
+iautomationsociety.ai/ss/c/u001.jK05ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5=
+TtkLactbCb-Nyk9XPKh771oUvkJQL_1u_nb19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqi=
+Ax3ibjnejlXx8wOTGE5FGqQNnJYmbIWTuixpxf2FdCKhpsM2V13g3jnaJTN46VnH1qkylcA0fBa=
+hbsWXRKWfF0LU0PyEIq0DjfVtHm4pTKfwfsziedVE69Le9XY0ZLSVRI0X4DQZ0EABgSyKBTWxyg=
+HbpG72cHThmtEHRg0DgawazBsw887-RMfLtPQAY3jebDED55_UApQkMNPB9c4yVbU2rWQ13CyxT=
+x6vMG9IvyFQ8QbHvyvMw2TQ7W9gQGpPpLgi26W1VDYTnD_52KTL4Wnf7ZLEfOjwQB-fa9Juvs1B=
+s0TtTfhjGaV4zX_WxUwHSobDK2ijUiHNfr4acPKOr7QWlAVLfYWX23aO7EI9rWyurYvK4Gd2RHd=
+RRViLQzSkEk1aoWeXwnutSaZsXKkzNeEDrgwXWc3nw1gjyZnSk43JRuMGeLCNJX_F6jBaxGPoBm=
+v6gpaM5KInvZTFG7f5Tj_O4aXAbHdZLg1WZ9yxlAIu6-gXbMMv9XQmfbITEveuToR2OAaPITXlp=
+lRrRWQUJVlE1YrVld9UB0yWxnThJ--DPw5yWeqHMZ46NQ92uIYe0UMFT7r-HcbURRQ7Yl8wklGR=
+f2rDmSlNjmuzbKP9yKyBolcLfXzcuJU-EYMWBjS27mNIUtzpwf04leqiRyyFJXPkDyGVSXL9TJ9=
+RHKUA9WbsIy6w-jwseQ7PP0xA3jt73erdUDrS1LV1iyiQamoT7ajIDR9yn1-FIGBrduNy_KdrqC=
+FbmA9vfDDXwBaHQhGVykYX6aQLoHt7beYjNDE6Clb48H41m6D-stxS0oiQ3g7dbZnAUkcYCXKUI=
+wF6RTozcHHNVXUSErxX4PdBC4EIQ8nm32x8CN660tLVTtwaDgblVP3IFPrGy9eR56pQW1-iLGxS=
+xAQ1u1ZUHMZmCkQ1mOVeROCJyTHEnG2xiHe0jBg_1GXkf1ntHeKWiBXpyo_07TW_zLBh_p/4rc/=
+9ZvqJ6LvQdm1dWjUvTMQUQ/h4/h001.UQJ0KHtVorKOoORg0dgtX6PAjs4728OO8vYPXOvUVrM"=
+ style=3D"text-decoration:underline;text-decoration-color:#FFFFFF!important=
+;color:#FFFFFF!important;"> here</a></p><p class=3D"copyright" style=3D"fon=
+t-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> &copy; 2026=
+ AI Automation Society </p><p style=3D"font-family:'Verdana',Geneva,sans-se=
+rif;color:#FFFFFF!important;"> 228 Park Ave S, #29976, New York, New York 1=
+0003, United States </p></td></tr><tr style=3D"display: table-row !importan=
+t;"><td align=3D"center" valign=3D"top" style=3D"padding-top:20px;" style=
+=3D"display:table-cell !important;"><table role=3D"none" border=3D"0" cells=
+pacing=3D"0" cellpadding=3D"0" align=3D"center" style=3D"display:table !imp=
+ortant;"><tr style=3D"display:table-row !important;"><td class=3D"u" align=
+=3D"center" valign=3D"middle" height=3D"32" style=3D"height:32px;display:ta=
+ble-cell !important; max-height: 32px !important;margin:0px !important; bac=
+kground-color: #ffffff !important;"><a style=3D"line-height:32px !important=
+;text-decoration:none;display:block !important;" href=3D"https://elinkb0c.a=
+iautomationsociety.ai/ss/c/u001.VkheyC2iT8s9YixUfVE0FB77aKylHJ4DWweOpvRIECg=
+EKjdRR9TqpNRXQRSWiFaeGdDkh84JxCLGjiVJGpWt7n27_S6QuDpLjE2wdnQE8Gl5FxjFI6DfDL=
+VQJP5rKb4ikp4k5MsAZfEXoKoW2mm3R5wKukTSV5-FDE0rNFYowptH-NHc6iz6_xDjTheQbzSYK=
+2dknFGLQrOasRYT4MRNgOR_5FvtH1j69v8L0wqR0YPxJyz6tNKW30xf53PLpSp6/4rc/9ZvqJ6L=
+vQdm1dWjUvTMQUQ/h5/h001.B9FgMFYIPwYV9eMd8FSYSnHWLLeQtiDGwVzT_PUnXcA"><img s=
+rc=3D"https://media.beehiiv.com/output-onlinepngtools.png" width=3D"16" alt=
+=3D"beehiiv logo" style=3D"display:inline-block !important;max-width:16px !=
+important; vertical-align:-3px !important;width: 16px !important;" border=
+=3D"0"/><span style=3D"padding-left:11px !important;display: inline-block !=
+important;">Powered by beehiiv</span></a></td></tr></table></td></tr><tr><t=
+d align=3D"left" valign=3D"top" height=3D"2" style=3D"height:2px;line-heigh=
+t:1px;font-size:1px;mso-line-height-rule:exactly;"><a href=3D'https://elink=
+b0c.aiautomationsociety.ai/ss/c/u001.l7vKFDNKCZxgwvWTJY80nZr2TcO7fzPJUXICCg=
+BVZEhlAMRiJydIersrPGt5B5u_S6G7PaHzd63YANXLh19_bokiHaDgWfuydf9KjmP7Mw0/4rc/9=
+ZvqJ6LvQdm1dWjUvTMQUQ/h6/h001.siOM5QhladyVLLXQT2qOTlyCpZ27jQthxU1PKo66BbY' =
+style=3D"color: #030712 !important; cursor: default; font-size: 1px; text-d=
+ecoration: none;">Terms of Service</a></td></tr><tr><td align=3D"left" vali=
+gn=3D"top" height=3D"2" style=3D"height:2px;"><a href=3D'https://email.beeh=
+iivstatus.com/a67c3abee017d1b8dd5db9c0d94b7081896de1ca/hclick' clicktrackin=
+g=3D"off" style=3D"color: #030712 !important; cursor: default; font-size: 1=
+px; text-decoration: none;"></a></td></tr></table></td></tr></table></td></=
+tr></td></tr></table></td></tr></table></td></tr></table></td></tr></table>=
+</div></body></html>
+--176bbb3fe5c0feaa6da2dbaf3a403b389cbbebc38ae8490d30486825b36e--

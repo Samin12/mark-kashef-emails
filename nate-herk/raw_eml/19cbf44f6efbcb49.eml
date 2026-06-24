@@ -1,0 +1,655 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:b001:b0:2fa:ddfd:c5cd with SMTP id f1csp34288ged;
+        Thu, 5 Mar 2026 10:31:34 -0800 (PST)
+X-Received: by 2002:a05:620a:4549:b0:8c3:7f27:a65d with SMTP id af79cd13be357-8cd5aefc173mr784564885a.28.1772735493770;
+        Thu, 05 Mar 2026 10:31:33 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1772735493; cv=none;
+        d=google.com; s=arc-20240605;
+        b=lYFFSDycXU7Eir8uQhnN1vG+PcFQPaQlLuRJ8Q3BqX6guXD3jxDCRr38AuBV16AZao
+         l0TvmPno2afYsrPJ2SvfEOvucjj9FtttXgQOcPhqomFkFlwy8t1hV/bEkTs/S4l0Cp4z
+         jZ4DRW2WAoMWgP42rh7Hk8AQwDiGhOZ2bCg2It3uzYWY88p2OKkJppyao6O2cmxvdo/K
+         FCqO3fZmTa3n05eVUPIvFclXF4S706GECy75vb1PPZLORgAAtlJqSQuicLOmnhiY6psI
+         RgieZlYq/HWY8ly66W3i7rXcc11Ux0oQAJ/O7l3evsiG3B2XkihWNMEljpfbHtHe3/FA
+         H7Ng==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=JGnSUzwX0hrZ9a1AyrNL5XZgxjQK0SYaUz5rwibMYuU=;
+        fh=1F8r4tw3GoseHSMh9UU9b8baTSFfwknri2TjNdMQ1go=;
+        b=IvCHPhrl4yxJ1C7eb6D2lvg/izTng9Vg3mU5aYKZzN8CpFLPNENlUEnaqyLp8sydZE
+         XyajGIkYBe1MkRomuYgfK0iof9bH+EHqYK6j1x0y9nasJp7DDpN6W391lq38Wjk4PcfL
+         cLZ1c8D6AGFT6aky8pILMgxnaN70vireITgoOB3nuZOCPE/52lxwbK8EGeabjjEfU79i
+         0/LllMjANGi/1gDCsGcXKUbOPAWLX0Fuq8rOgb//2D4XuudB4aE47loE4DywfGUPA2QQ
+         YthUU15kwgBR16lJc4lNDYic6BLbS8rkXVyWtaIDnn0O/hddH6zmTl51oPRWERA2na7v
+         DSwA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mail.beehiiv.com header.s=s1 header.b=mGyCvLFh;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.119.125 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=beehiiv.com
+Return-Path: <bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com>
+Received: from o158.ptr6773.mail.beehiiv.com (o158.ptr6773.mail.beehiiv.com. [159.183.119.125])
+        by mx.google.com with ESMTPS id af79cd13be357-8cbbf635bd0si2323841485a.14.2026.03.05.10.31.33
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 05 Mar 2026 10:31:33 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.119.125 as permitted sender) client-ip=159.183.119.125;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mail.beehiiv.com header.s=s1 header.b=mGyCvLFh;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com designates 159.183.119.125 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em2003.mail.beehiiv.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=beehiiv.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mail.beehiiv.com;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=s1; bh=JGnSUzwX0hrZ9a1AyrNL5XZgxjQK0SYaUz5rwibMYuU=;
+	b=mGyCvLFhOuZGHmDAB5onVijf2cIRHDl1NRxzUDzlIgnnxHJolDdLMiqDqRSS7NibzOr/
+	xHZSyLsUkvXTBGAlezd8Bw0l519oh2x8Mw/nFBbJoTgsJ8gn4tgfrT6OyAnsh8GRr5oASq
+	VFYaa0F+A4jbVJ+G0Y5uagaG+7Hzyt5BJI5GtdxShsNim0i5w0u2rjTAGH0wM2F1z3InAD
+	q5B4khQSGHf7SLzZfV4IuT3ZEqtUaeS3+xQ0skvn4v1xnMqqlZx6UkSvSmxsQoocok6BbV
+	z+N2+ww3ckq2dBzWjYlaiRNt0dbVJ3ZcSHWflpwge09v+uxLhEemo4sFTIeAGmTA==
+Received: by recvd-7ccfcf587b-fftmm with SMTP id recvd-7ccfcf587b-fftmm-1-69A9CBFE-1C
+	2026-03-05 18:31:26.330671169 +0000 UTC m=+6725846.179394300
+Received: from NTgzNTE1MjA (unknown)
+	by geopod-ismtpd-17 (SG) with HTTP
+	id ZEw90szNQb67nkJ-TqOdxQ
+	Thu, 05 Mar 2026 18:31:26.283 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=4096fd612158891b926d517e62afde22a41eff13925e5584568c53cc8065
+Date: Thu, 05 Mar 2026 18:31:33 +0000 (UTC)
+From: Nate Herk <uppitai@mail.beehiiv.com>
+Mime-Version: 1.0
+Message-ID: <ZEw90szNQb67nkJ-TqOdxQ@geopod-ismtpd-17>
+Subject: Build $10k Websites in Minutes With Claude Code
+Reply-To: Nate Herk <nate@aiautomationsociety.ai>
+Feedback-ID: 
+ =?us-ascii?Q?f87ecb0c-91f7-4863-a236-2888693f6f14=3Anewsletter=3A27395fb3-4555-?=
+ =?us-ascii?Q?45c9-bbe9-536407bef680=3Aa6be79ad12e198b?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A27395fb3-4555-45c9-bbe9-536407bef680+ebd98d65-4d16-420?=
+ =?us-ascii?Q?3-8af5-5de2cca7918e+f87ecb0c-91f7-4863-?=
+ =?us-ascii?Q?a236-2888693f6f14=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2Funsubscribe=2FeyJ0eXA?=
+ =?us-ascii?Q?iOiJKV1QiLCJhbGciOiJIUzI1NiJ9=2EeyJzdWJzY?=
+ =?us-ascii?Q?3JpYmVyX2lkIjoiZWJkOThkNjUtNGQxNi00MjAz?=
+ =?us-ascii?Q?LThhZjUtNWRlMmNjYTc5MThlIiwicG9zdF9pZCI?=
+ =?us-ascii?Q?6ImY4N2VjYjBjLTkxZjctNDg2My1hMjM2LTI4OD?=
+ =?us-ascii?Q?g2OTNmNmYxNCIsImxhc3RfcmVzb3VyY2VfZ3VpZ?=
+ =?us-ascii?Q?CI6IlBvc3Q6Zjg3ZWNiMGMtOTFmNy00ODYzLWEy?=
+ =?us-ascii?Q?MzYtMjg4ODY5M2Y2ZjE0In0=2E0Qw08GYxOLrb-gd?=
+ =?us-ascii?Q?MXyQocZYPBiJWejjc3bnuPw2i=5Fuw=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 27395fb3-4555-45c9-bbe9-536407bef680
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2F=22=2C=22?=
+ =?us-ascii?Q?campaign=5Fid=22=3A=22f87ecb0c-91f7-4863-a236-2?=
+ =?us-ascii?Q?888693f6f14=22=2C=22category=22=3A=22newsletter=22=2C=22e?=
+ =?us-ascii?Q?mail=5Fgenerated=5Fat=22=3A1772735486=2C=22user=5Fid=22?=
+ =?us-ascii?Q?=3A=2227395fb3-4555-45c9-bbe9-536407bef680=22?=
+ =?us-ascii?Q?}?=
+x-beehiiv-type: newsletter
+x-list-id: 27395fb3-4555-45c9-bbe9-536407bef680
+x-list-owner: <mailto:nate@aiautomationsociety.ai>
+x-newsletter: 
+ =?us-ascii?Q?https=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2Fp=2Fbuild-10k-websites?=
+ =?us-ascii?Q?-in-minutes-with-claude-code?=
+x-newsletter-id: https://newsletter.aiautomationsociety.ai/
+x-newsletter-signup: https://newsletter.aiautomationsociety.ai/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E18jU5NDkSEilFADDS4AUly40yPiS7nEyntyt4TC9vkBLVRDz9c2MgeGB+?=
+ =?us-ascii?Q?=2FneVrthweuQr2d2MJYhWdnOfoseZxx8s6rJVxCb?=
+ =?us-ascii?Q?79NqVcMUSUFyLGhWH3mArCa4E9Dx9ydpZh8tlHG?=
+ =?us-ascii?Q?nHjcB1mwOxrHYN64WRBnK=2FDrHV1kcMobkgRfoCD?=
+ =?us-ascii?Q?OKF9BMz9cvrLh1vOM6hHimPDoGRfmdI6X1WGkbv?=
+ =?us-ascii?Q?de5LtJhb1z9x2cvnnPNrkcK9xWWXzw1Qm=2FlAQFa?= =?us-ascii?Q?XrGz?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc0BsL9eHs0XhjqZk9ZL6SfyuN2bMQcRXM?=
+ =?us-ascii?Q?banKI4S24mYsrKMbWGHfci4d4R6NRsP63QdcXhX?=
+ =?us-ascii?Q?FKGpxSiXNCICX0IwWCesRS48B=2F+sgB3vzUTEG=2FQ?=
+ =?us-ascii?Q?DSuRmORLly0j0HqTu69WAqbQ19E+mNDwcBt4=2FKE?=
+ =?us-ascii?Q?fdzXtHaiABU2CkUns9WOkGazgQPecwqr5AamM4k?=
+ =?us-ascii?Q?7Qc0T7WdT8JmaVFdkR4N7Rj9=2F1sz0pq1hScmAF3?=
+ =?us-ascii?Q?NZb+nNYmG9lOtcgWwmyRE9KvZMXXMSY8o6m+0DW?=
+ =?us-ascii?Q?Q8tU5KsQc1Vaa=2Fx5oixZXQGUUwwcHmmgM=3D?=
+To: "samin@aianswer.us" <samin@aianswer.us>
+X-Entity-ID: u001.A4iBUOcaZEPUdrDzga8L9A==
+
+--4096fd612158891b926d517e62afde22a41eff13925e5584568c53cc8065
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://newsletter.aiautomationsociety.ai/p/build-10k-websites-in-minutes-w=
+ith-claude-code
+
+--4096fd612158891b926d517e62afde22a41eff13925e5584568c53cc8065
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>Build $10k Websites in Minutes With Claude Code</title><!--[if mso]><xml>=
+<o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch=
+></o:OfficeDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#030712; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#EAEBEC; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h2 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h3 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h4 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h5 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h6 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:42px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:36px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:30px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:27px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:24px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:21px;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:16px;line-height:24px;padding-bottom:12px;padding-top:12px;mso-=
+margin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0C4A6E !important;text-decoration:underline;text-decoration-color:#0C4A6E;f=
+ont-style:italic; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-siz=
+e:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:23px;font-si=
+ze:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:43px;font-si=
+ze:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#0C4A6E !important; }
+  .h2 p a { color:#0C4A6E !important; }
+  .h3 p a { color:#0C4A6E !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #030712; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #F1F1F1;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:18px;font-weight:400;color:#000000;font-style:italic;padding:4px 0px 0px;=
+ }
+  .v { border-radius:8px;border:solid 0px #030712;background-color:#030712;=
+font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style-ty=
+pe:disc !important;font-size:16px; }
+  ul ul { list-style-type:circle !important; }
+  ul ul ul { list-style-type:square !important; }
+  ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul { list-style-type:square !important; }
+  ul ul ul ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul ul ul ul { list-style-type:square !important; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"en" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> Plus:=
+ See how Michael landed a massive contract using Claude Code, plus the full=
+ workflow to build $10k websites in minutes using Nano Banana 2. &#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204; </div><table role=3D"none" width=
+=3D"100%" border=3D"0" cellspacing=3D"0" align=3D"center" cellpadding=3D"0"=
+ class=3D"gg"><tr><td align=3D"center" valign=3D"top"><table role=3D"none" =
+width=3D"670" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"aa"=
+ style=3D"width:670px;table-layout:fixed;"><tr><td class=3D"bodyWrapper" al=
+ign=3D"center" valign=3D"top" style=3D"padding:10px 5px 10px 5px;"><table r=
+ole=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0=
+" align=3D"center"><tr><td align=3D"center" valign=3D"top" style=3D"border-=
+width:0px 0px 0px 0px;border-style: solid; border-color: #FFFFFF;border-rad=
+ius:10px 10px 0px 0px;background-color:#FFFFFF;" class=3D"c"><table role=3D=
+"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center"><tr id=3D"header"><td style=3D"padding:15px 15px 0px 15px;"><d=
+iv style=3D"padding-top:0px;padding-right:0px;padding-bottom:20px;padding-l=
+eft:0px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" align=3D"center"><tr><td class=3D"f" align=3D"right" va=
+lign=3D"top"><p> March 05, 2026 </p></td></tr><tr><td class=3D"dd" align=3D=
+"center" valign=3D"top" style=3D"padding:15px 0;"><table role=3D"none" widt=
+h=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center=
+"><tr><td align=3D"center" valign=3D"top"><h1 style=3D"text-align:left;font=
+-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-weight:Bold;f=
+ont-size:32px;color:#2A2A2A;padding:2px 0;line-height:38px;"> Build $10k We=
+bsites in Minutes With Claude Code </h1><p style=3D"text-align:left;font-fa=
+mily:'Helvetica',Arial,sans-serif;font-weight:normal;font-size:20px;color:#=
+3E3E3E;padding:5px 0;line-height:24px;"> Plus: See how Michael landed a mas=
+sive contract using Claude Code, plus the full workflow to build $10k websi=
+tes in minutes using Nano Banana 2. </p></td></tr></table></td></tr><tr><td=
+ style=3D"line-height:0;"><div data-open-tracking=3D"true"> <img src=3D"htt=
+ps://link.mail.beehiiv.com/ss/o/u001.jtfl9GLPjtrGHr0IMmdRtw/4oo/bkdWvMl7RCi=
+YTe82iS-YTA/ho.gif" alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D=
+"height:1px !important;width:1px !important;border-width:0 !important;margi=
+n-top:0 !important;margin-bottom:0 !important;margin-right:0 !important;mar=
+gin-left:0 !important;padding-top:0 !important;padding-bottom:0 !important;=
+padding-right:0 !important;padding-left:0 !important;"/> </div></td></tr></=
+table></div></td></tr><tr id=3D"content-blocks"><td class=3D"email-card-bod=
+y" align=3D"center" valign=3D"top" style=3D"padding-bottom:15px;"><table ro=
+le=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ align=3D"center"><tr><td style=3D"padding:4px 15px"><table width=3D"100%" =
+cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"max-width:600px;m=
+argin:0 auto;font-family:Arial,sans-serif;color:#1a1a1a;"><tbody><tr><td st=
+yle=3D"padding:24px 0;"><h2 style=3D"margin:0 0 12px 0;font-size:18px;color=
+:#1a1a1a;">In This Issue</h2><ul style=3D"margin:0;padding:0 0 0 20px;font-=
+size:15px;line-height:1.6;color:#333333;"><li style=3D"margin-bottom:6px;">=
+Build $10k websites in minutes using Nano Banana 2 + Claude Code =E2=80=94 =
+the full workflow, step by step.</li><li style=3D"margin-bottom:6px;">A mem=
+ber landed a $16.8K contract (12k + $200/mo for 2 years) in 10 hours using =
+Claude Code.</li><li style=3D"margin-bottom:6px;">Google launches Gemini 3.=
+1 Flash-Lite: 2.5x faster responses at a fraction of the cost.</li></ul></t=
+d></tr><tr><td style=3D"padding:0;"><hr style=3D"border:none;border-top:1px=
+ solid #eeeeee;margin:0;"></td></tr><tr><td style=3D"padding:24px 0;"><p st=
+yle=3D"margin:0 0 4px 0;font-size:13px;font-weight:bold;color:#888888;text-=
+transform:uppercase;letter-spacing:1px;">New Video:</p><h2 style=3D"margin:=
+0 0 16px 0;font-size:22px;color:#1a1a1a;">Build $10k Websites in Minutes Wi=
+th Claude Code</h2><a href=3D"https://link.mail.beehiiv.com/ss/c/u001.Vkhey=
+C2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMQXXmr9ibwvI3S8Hg6H-pftsXE5rky0EMMKThOX=
+Llb6CsnpdWk35smm3zpjddchc_IhGqWbKQGijbdumCd2P-opN3IxMIUAbN48lUw3E9jMa2GxnXD=
+wbzbbtC2RdwGfz9Sl44763uJhckzv1dhbm66vLHRrWb42QSHCUSOi3XJp3iH9SKHgRU8ywW7oas=
+e5vbCaKdNxMrhj7CcCruyxViekbHhkf-RCsf3o2zN9VywwkkFwtVhgitgtIbJAw3hGeXdWecX7l=
+lz8iJXMsEygXHcJ/4oo/bkdWvMl7RCiYTe82iS-YTA/h0/h001.6nmmR6hTWw-3ZnTjXTpuAU1-=
+ZWb2P6buS3Rgzk14e1g" style=3D"display:block;margin:0 0 16px 0;"><img src=3D=
+"https://img.youtube.com/vi/q0TgUtj6vIs/maxresdefault.jpg" alt=3D"Build $10=
+k Websites in Minutes With Claude Code" style=3D"width:100%;max-width:600px=
+;height:auto;border-radius:6px;display:block;"></a><p style=3D"margin:0 0 1=
+6px 0;font-size:15px;line-height:1.6;color:#333333;">You can now build thre=
+e fully animated, professional-grade websites in minutes using Google's Nan=
+o Banana 2 image model and Claude Code. No prior experience needed. The vid=
+eo walks through the entire workflow step by step, including a free custom =
+skill that does the heavy lifting for you.</p><p style=3D"margin:0 0 16px 0=
+;font-size:15px;line-height:1.6;color:#333333;"><strong>The mistake most pe=
+ople make:</strong> Waiting until they know everything before offering web =
+design services. You don't need to be an expert. You need a working process=
+ =E2=80=94 and this is one of the fastest ones out there.</p><p style=3D"ma=
+rgin:0 0 24px 0;font-size:15px;line-height:1.6;color:#333333;"><strong>How =
+this helps you:</strong> You'll be able to pitch and deliver stunning anima=
+ted websites to clients this week. Nano Banana 2 handles the visuals, Claud=
+e Code handles the build =E2=80=94 you collect the payment.</p><table cellp=
+adding=3D"0" cellspacing=3D"0" border=3D"0"><tbody><tr><td style=3D"backgro=
+und-color:#007bff;border-radius:6px;"><a href=3D"https://link.mail.beehiiv.=
+com/ss/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMQXXmr9ibwvI3S8Hg6H-=
+pftsXE5rky0EMMKThOXLlb6CsnpdWk35smm3zpjddchc_IhGqWbKQGijbdumCd2P-opN3IxMIUA=
+bN48lUw3E9jMa2GxnXDwbzbbtC2RdwGfz9Sl44763uJhckzv1dhbm66vLHRrWb42QSHCUSOi3XJ=
+p3iH9SKHgRU8ywW7oase5vbA7hzQxix0371j6LIVB73Fx4FUe4U_CpPIe3Hyh78Us2edzcd8mW4=
+moiheGi__Bmy1XQH1lXmB1WdELLAZbDRYt/4oo/bkdWvMl7RCiYTe82iS-YTA/h1/h001.lO0cj=
+f5FIq3Y7l1Co0sZNt11tb0_2nJexgQW7pD31cY" style=3D"display:inline-block;paddi=
+ng:12px 24px;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;c=
+olor:#ffffff;text-decoration:none;">Watch and Discuss</a></td></tr></tbody>=
+</table></td></tr><tr><td style=3D"padding:0;"><hr style=3D"border:none;bor=
+der-top:1px solid #eeeeee;margin:0;"></td></tr><tr><td style=3D"padding:24p=
+x 0;"><p style=3D"margin:0 0 4px 0;font-size:13px;font-weight:bold;color:#8=
+88888;text-transform:uppercase;letter-spacing:1px;">Winning Is All We Do</p=
+><h2 style=3D"margin:0 0 16px 0;font-size:22px;color:#1a1a1a;">$16.8K Contr=
+act in 10 Hours Using Claude Code</h2><img src=3D"https://beehiiv-images-pr=
+oduction.s3.amazonaws.com/uploads/asset/file/0c5915d3-41c7-40ce-93ec-5518fc=
+f42f3a/Screenshot_at_Mar_04_14-59-40.png?t=3D1772684460" alt=3D"Member win =
+screenshot" style=3D"width:100%;max-width:600px;height:auto;border-radius:6=
+px;display:block;margin:0 0 16px 0;"><p style=3D"margin:0 0 16px 0;font-siz=
+e:15px;line-height:1.6;color:#333333;"><strong>What happened:</strong> Mich=
+ael Elliott, a community member, landed a $16,800 contract (12k upfront + $=
+200/mo for 2 years) for a medical scribing app. He built the entire thing =
+=E2=80=94 Python backend, TypeScript/Tailwind frontend, full AWS infrastruc=
+ture =E2=80=94 in just 10 hours using Claude Code. Production-ready on day =
+one.</p><p style=3D"margin:0 0 24px 0;font-size:15px;line-height:1.6;color:=
+#333333;"><strong>The opportunity for you:</strong> Healthcare is full of r=
+epetitive, documentation-heavy workflows. A medical scribing app that captu=
+res and structures notes automatically is exactly the kind of niche, high-v=
+alue tool that practices will pay serious money for. You don't need months =
+=E2=80=94 you need Claude Code and a clear problem to solve.</p><p style=3D=
+"margin:0 0 24px 0;font-size:13px;line-height:1.5;color:#555555;font-style:=
+italic;">This is one of many success stories from AI Automation Society Plu=
+s. If you're not a member, you're missing out.</p><table cellpadding=3D"0" =
+cellspacing=3D"0" border=3D"0"><tbody><tr><td style=3D"background-color:#00=
+7bff;border-radius:6px;"><a href=3D"https://link.mail.beehiiv.com/ss/c/u001=
+.sUMBhgQeRd9Qnhv4nbgBFzMOQQ8QVEsqhqtd_5TB8UqmpZv-n0v97IvP73VQj3nS0vJkAiw4-x=
+W9XasYLpq76t-NylJoDnO8KnziSeij3ZXIPAKpKHh0SvzKSmTSWkOG86up6fBwdKpjfJvUrTyz_=
+8flw4j0kMsAA1fL5dv0R3KBzjFwC0OMMGYr_L6vxcPIP4meJ76OYFhcvbjoRf0fxuSWCzG1mOzw=
+2eCRgAkqHQbHQPMXroBssaCVO5JF1zxlV7-2HYb5phdaM9pLA6VLHrDk2FQ2dliW6wScI2wkvhf=
+9XiwYCUGw7YZ1TzMuhvBe/4oo/bkdWvMl7RCiYTe82iS-YTA/h2/h001.PvZqV1I3cr6-asWxd6=
+srMHujgMqUgyfQ_vVV67uwlo0" style=3D"display:inline-block;padding:12px 24px;=
+font-family:Arial,sans-serif;font-size:15px;font-weight:bold;color:#ffffff;=
+text-decoration:none;">Join the Fun</a></td></tr></tbody></table></td></tr>=
+<tr><td style=3D"padding:0;"><hr style=3D"border:none;border-top:1px solid =
+#eeeeee;margin:0;"></td></tr><tr><td style=3D"padding:24px 0;"><p style=3D"=
+margin:0 0 4px 0;font-size:13px;font-weight:bold;color:#888888;text-transfo=
+rm:uppercase;letter-spacing:1px;">In the News</p><h2 style=3D"margin:0 0 16=
+px 0;font-size:22px;color:#1a1a1a;">Google Launches Gemini 3.1 Flash-Lite: =
+The New Speed King</h2><p style=3D"margin:0 0 16px 0;font-size:15px;line-he=
+ight:1.6;color:#333333;"><strong>The news:</strong> Google has just release=
+d <a href=3D"https://link.mail.beehiiv.com/ss/c/u001.cby7YfjU9iXr4UAXB8i1qs=
+ZnqMJB1_CyMv_duUHRnHFkjYk-ZX6buoejS7RjmaVTn0akY2qcyM1cxaHMLgwL2medhBioYz1G-=
+pNSMPLhDALyehVsfULsmNth5Uw_l4Vop8ikCVjU5TvwxkSrrmi4JDQiC2FBmWsf9dFPhzP0bVfz=
+mQiOogs19H0CVMd3yhZhIF23aIzuGcO1LhETH5ojYv4Lk8zaKq8gpzXrKMd_EeY2PklLh8zB34J=
+jFORyI2PkTofGIXQHT6GAh_WXuKRt675KjBccwWwNtF-ZvpSHPCTJGICHU1cSwN3Z32S8dcXL4f=
+TQCWCffXh7AuHFdWzcECnrqyjNOLhRTG4CwcqP9YESnm-pD4kUD2GBd5SnxpZk/4oo/bkdWvMl7=
+RCiYTe82iS-YTA/h3/h001.zhhgU8R156arceYdpw2JaU0CtJNm_ndNnObQoRIImk0" style=
+=3D"color:#007bff;text-decoration:none;">Gemini 3.1 Flash-Lite</a>, optimiz=
+ed for extreme cost-efficiency and low latency. Priced at just $0.25 per 1M=
+ input tokens, it=E2=80=99s 2.5x faster at "Time to First Token" than Gemin=
+i 2.5 Flash and features a massive 1-million-token context window. It also =
+introduces a "Thinking Levels" slider in AI Studio, allowing you to choose =
+between lightning-fast responses or deeper reasoning for complex tasks.</p>=
+<p style=3D"margin:0 0 24px 0;font-size:15px;line-height:1.6;color:#333333;=
+"><strong>How it affects automation:</strong> This model is a "workhorse" f=
+or high-volume automation. If you=E2=80=99re building agents for content mo=
+deration, translation, or real-time UI generation, Flash-Lite drastically l=
+owers your overhead while keeping responses near-instant. It proves that yo=
+u no longer have to sacrifice reasoning quality for speed in production-sca=
+le workflows.</p></td></tr><tr><td style=3D"padding:0;"><hr style=3D"border=
+:none;border-top:1px solid #eeeeee;margin:0;"></td></tr><tr><td style=3D"pa=
+dding:24px 0;"><table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bo=
+rder=3D"0"><tbody><tr><td style=3D"padding:32px 24px;background-color:#f8f9=
+fa;border-radius:8px;"><h2 style=3D"margin:0 0 8px 0;font-family:Arial,sans=
+-serif;font-size:20px;color:#1a1a1a;">Get your first month of AI Automation=
+ Society Plus for $29 (69% off)</h2><p style=3D"margin:0 0 8px 0;font-famil=
+y:Arial,sans-serif;font-size:15px;color:#555555;line-height:1.5;"><strong>W=
+ho it's for:</strong> You've been learning AI automation on your own throug=
+h YouTube videos and free tutorials, but you're missing the connections and=
+ structure that actually turn skills into income.</p><p style=3D"margin:0 0=
+ 20px 0;font-family:Arial,sans-serif;font-size:15px;color:#555555;line-heig=
+ht:1.5;"><strong>How it helps:</strong> You'll get access to 3,000+ members=
+ sharing client referrals and job opportunities, step-by-step courses, unli=
+mited tech support, and $3M+ in exclusive perks. Skills get you noticed, bu=
+t connections get you paid.</p><table cellpadding=3D"0" cellspacing=3D"0" b=
+order=3D"0"><tbody><tr><td style=3D"background-color:#007bff;border-radius:=
+6px;"><a href=3D"https://link.mail.beehiiv.com/ss/c/u001.sUMBhgQeRd9Qnhv4nb=
+gBFzMOQQ8QVEsqhqtd_5TB8UqmpZv-n0v97IvP73VQj3nS0vJkAiw4-xW9XasYLpq76t-NylJoD=
+nO8KnziSeij3ZXIPAKpKHh0SvzKSmTSWkOG86up6fBwdKpjfJvUrTyz_8flw4j0kMsAA1fL5dv0=
+R3KBzjFwC0OMMGYr_L6vxcPIP4meJ76OYFhcvbjoRf0fxuSWCzG1mOzw2eCRgAkqHQbHQPMXroB=
+ssaCVO5JF1zxl3lDBr5xHuUAmvaUliuea89jNwxge4ZDx_j9gDXEA7yth-woiQ35RT2F_izdSo3=
+NJ/4oo/bkdWvMl7RCiYTe82iS-YTA/h4/h001.vnvS19eD7UHmxLCp8VPp1DsqOn_mLsxtQ2Evv=
+0vQSCc" style=3D"display:inline-block;padding:14px 28px;font-family:Arial,s=
+ans-serif;font-size:16px;font-weight:bold;color:#ffffff;text-decoration:non=
+e;">See What's Inside</a></td></tr></tbody></table></td></tr></tbody></tabl=
+e></td></tr></tbody></table></td></tr></table></td></tr></table></td></tr><=
+tr><td align=3D"center" valign=3D"top"><table role=3D"none" width=3D"100%" =
+border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td><=
+tr><td class=3D"b" align=3D"center" valign=3D"top" bgcolor=3D"#030712" styl=
+e=3D"padding:0px 0px 0px 0px;border-style:solid;border-width: 0px 0px 0px 0=
+px;border-color: #FFFFFF;border-bottom-left-radius:10px;border-bottom-right=
+-radius:10px;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center"><tr><td height=3D"10" style=3D"li=
+ne-height:1px;font-size:1px;height:10px;"> &nbsp; </td></tr><tr><td class=
+=3D"w" align=3D"center" valign=3D"top" style=3D"padding:15px 15px 15px 15px=
+;"><table role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellp=
+adding=3D"0" align=3D"center"><tr><td align=3D"center" valign=3D"top"><p st=
+yle=3D"font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> U=
+pdate your <a href=3D'https://link.mail.beehiiv.com/ss/c/u001.jK05ZaKEMVPaw=
+15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPKh771oUvkJQL_1u_nb19WnwLng34=
+Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejl2y5mMQQZDZ8PJnrhviDIWsUG5lVkByBSNFT=
+yYfHu07ZWBZGCzNAs9DUyJf0RjLLKe7FVrNm3xVwkkZJMicTXErOWCSI83xY_Z6NJ4HF47nymux=
+VGluwnVo4hWjgTrm3JoFJbxgBnbySWIJuib3VyIJE1K5gTsXcrKWh8YlIOx3t4EbZb-6928JXqc=
+-5rpC2sve67ykH7fO8YQJu70ehD4Padaudc1nvU9_lpf32rNkanIx7ebxzlW5Rd70eukG2kzSgL=
+yKK4ZtBGFZzh7O__ShC_m0p9L9b8nTh6-femWGCWRCQMTRQyZuUkAM4bsHgWFIDsbgKyOr3Lxe4=
+WyHbfmSIcYF4hphvl8m-Rq2YSVH00DTvNMTfbwrwQgyCMhrimqhCKuZtOOxx_9xmNfPe_DFJLMW=
+IQWsRbf7yvJ5MRXNUtO063AMwZ86T19V9hSnq3j02BX_gqKhZuDkyqyW0fqZ7DqCUw6eAfWj5Dl=
+_fM2C4cw7LCIiM7c7Qy-CLitMb6GQYKxIwchJY3615ZyroYZcYQREwmRjq0hmDO7ZQBy76SdSMp=
+XR3YZWdeVr7fxBWZuYoFC_OJzW5duB0fX3DGmbX-U0r5HJi8_m4LOThXEc7QSV0el7-l41FI6yw=
+CW6PT9gosd3s7akezO_t8wc0aHw/4oo/bkdWvMl7RCiYTe82iS-YTA/h5/h001.mYqlSACyZDGL=
+TeoOex4fQM1ZDLmpQ-ZPgR25nYBPtuM' style=3D'text-decoration:underline;text-de=
+coration-color:#FFFFFF!important;color:#FFFFFF!important;'>email preference=
+s</a> or unsubscribe <a class=3D"link" href=3D"https://link.mail.beehiiv.co=
+m/ss/c/u001.jK05ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPKh7=
+71oUvkJQL_1u_nb19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejlXx8wOTGE5F=
+GqQNnJYmbIWV6fXMjIsW78CPNZ_Jg-T00buBF5NylnFXova0F-pFneX7uakr9Pitrr57izA3jHf=
+AS2usJiS-b_rfwjh78IV_n1WDpgJwr9y2oRlssStBoIFK_oC6OrlOJ7M7-qqQOlLtgXUp6kOQKT=
+taJKGt06fB3CuTQDaEt-xh66h6iE7zw2CvpVddDmU1-Y5YJxZeaHnwDa2dOVg4_sKlvhDBj9nXR=
+r6iKOvB5cYsrvSjqlzxZk5vUX0CaZwjPVzkBOaXSUmmTR1aBhBoyvnUQLmZ9OovQAKQQGc4AaUK=
+LZy-ImkRJaacF6phaIYE2vrEdu0aO8g4CIQ8zQYgMaGOECGpm5l9wBox7zLWXC0ut-KiiWpsyAA=
+2kJHcWSWalwyQLUusjyzmLqpAsxnxNGb689CD3qP48cxRFaa5EwMxadfzZ7VE76F3AhXdjHDGin=
+oHKniqx6JBi1yYQfsBR4xDc6AnGlgY83TMdMnknoxa2Y2p6CDlokWJNmCbmiq2I1FFvXi9bjkkU=
+KKx6gsZqF3E4bjzYob1MW4QmycxRlffff3vqZjr1EoPcmBSLsYIZy6M-7JsBpWB9TduUexmnOYq=
+cEgpoVUFkuwoFlVFeGByU6Sh1zdxYEzQ6vBGQvJSLuLnZTQ3tpdYZMDOW4U7txquAkHq8cnomP4=
+kfb03nBEBkTnhEcRaCGIVl_g_2uHyDovkTzpWR5BAKcHTwhAFnm2exemffzZHnmvq6Iut7l-C04=
+Q41-DacliO9MlS5GFTClNrsJlTEu9VlC8mtON_IzvAhao2Awzw52STHpKLqrHYja0AgpyTiqwI0=
+UVbLmByb2qdcZ0OdXAG2GX56fdy3GUEK4bol-EHBJgbjiUTLitH-62WBNrCBrAMS-9a6rcyR4Eh=
+bYFjU64VfraJnSzZjmLrbB2XcIZpFqDujJ7yuCdC4O4gLQ8lDIC6auY8FfofEAq3sgzVuC3Q/4o=
+o/bkdWvMl7RCiYTe82iS-YTA/h6/h001.oxnH6RSDxyVeBxQ5zClBzTO6Z0G3HSRQ0SiuYZruvs=
+o" style=3D"text-decoration:underline;text-decoration-color:#FFFFFF!importa=
+nt;color:#FFFFFF!important;"> here</a></p><p class=3D"copyright" style=3D"f=
+ont-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> &copy; 20=
+26 AI Automation Society </p><p style=3D"font-family:'Verdana',Geneva,sans-=
+serif;color:#FFFFFF!important;"> 228 Park Ave S, #29976, New York, New York=
+ 10003, United States </p></td></tr><tr style=3D"display: table-row !import=
+ant;"><td align=3D"center" valign=3D"top" style=3D"padding-top:20px;" style=
+=3D"display:table-cell !important;"><table role=3D"none" border=3D"0" cells=
+pacing=3D"0" cellpadding=3D"0" align=3D"center" style=3D"display:table !imp=
+ortant;"><tr style=3D"display:table-row !important;"><td class=3D"u" align=
+=3D"center" valign=3D"middle" height=3D"32" style=3D"height:32px;display:ta=
+ble-cell !important; max-height: 32px !important;margin:0px !important; bac=
+kground-color: #ffffff !important;"><a style=3D"line-height:32px !important=
+;text-decoration:none;display:block !important;" href=3D"https://link.mail.=
+beehiiv.com/ss/c/u001.VkheyC2iT8s9YixUfVE0FB77aKylHJ4DWweOpvRIEChrQpXfyGdVH=
+EoLUpxeYgJBop78usEU8--j9hTLeeb6rsOvOWFv7RW1nbsKr3_JZS4ebgoSAk50VAwUzJE8P2Ve=
+NCVxljDXgpUvdNA_6nLR811ge7PwToglp13bW8LGcRqUaE6rdeLReRki5nMYKs9u4XyOmwbrvEe=
+Spp-iT6cMOi_h4stJj5f-UClDa3a8kDJOIrevIvAQE4kC_sXgRIIV/4oo/bkdWvMl7RCiYTe82i=
+S-YTA/h7/h001.nhfUkNrkc_vFlYhoDN6RfIxD5YyQc_2vcGcGJY2VMak"><img src=3D"http=
+s://media.beehiiv.com/output-onlinepngtools.png" width=3D"16" alt=3D"beehii=
+v logo" style=3D"display:inline-block !important;max-width:16px !important;=
+ vertical-align:-3px !important;width: 16px !important;" border=3D"0"/><spa=
+n style=3D"padding-left:11px !important;display: inline-block !important;">=
+Powered by beehiiv</span></a></td></tr></table></td></tr><tr><td align=3D"l=
+eft" valign=3D"top" height=3D"2" style=3D"height:2px;"><a href=3D'https://l=
+ink.mail.beehiiv.com/ss/c/u001.l7vKFDNKCZxgwvWTJY80nZr2TcO7fzPJUXICCgBVZEhl=
+AMRiJydIersrPGt5B5u_S6G7PaHzd63YANXLh19_bokiHaDgWfuydf9KjmP7Mw0/4oo/bkdWvMl=
+7RCiYTe82iS-YTA/h8/h001.gS6Z154Xt--jfoLlrDnI0IgIupeX1Dzw2GwSWC6nixc' style=
+=3D"color: #030712 !important; cursor: default; font-size: 1px; text-decora=
+tion: none;"> Terms of Service </a></td></tr><tr><td align=3D"left" valign=
+=3D"top" height=3D"2" style=3D"height:2px;"><a href=3D'https://email.beehii=
+vstatus.com/ec211f1748a4b07abc1ac793712c2e4e9b2e270a/hclick' clicktracking=
+=3D"off" style=3D"color: #030712 !important; cursor: default; font-size: 1p=
+x; text-decoration: none;"></a></td></tr></table></td></tr></table></td></t=
+r></td></tr></table></td></tr></table></td></tr></table></td></tr></table><=
+/div></body></html>
+--4096fd612158891b926d517e62afde22a41eff13925e5584568c53cc8065--

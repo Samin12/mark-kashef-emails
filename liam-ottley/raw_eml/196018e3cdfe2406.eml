@@ -1,0 +1,1212 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:3597:b0:25f:6916:f4a5 with SMTP id ay23csp4726829geb;
+        Fri, 4 Apr 2025 09:07:01 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IGvRpfC4ok0zt20IVyU6epknoUl7Oy3p5xm2VZgCIe5L/RtnuMhNhY5dmSjGy6ztsURHAX5
+X-Received: by 2002:a05:690c:3513:b0:6f9:b189:3cbf with SMTP id 00721157ae682-703e1935f82mr68489207b3.11.1743782821368;
+        Fri, 04 Apr 2025 09:07:01 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1743782821; cv=none;
+        d=google.com; s=arc-20240605;
+        b=W40v389ai/0YzCimKNI2bFCk+Zj+RHTMooceEaLH2/9xOSzTNNUr8QkWswYpoI9iih
+         K+ejKDKuu0mIhFSIlSFz7WZaIckPrGAqQ/njzpp3ae8KPvqK8x3W+ysfUFOstqQT7gTb
+         KXoBSYuryfh90fyVF95k/A01mfLCy/FQokcqP4sR4DOnUVxVV3hLT72053lH2/ALm1Kt
+         cvQtbZ4goheN19QdSVAR0NxuIHXOpGW5L46/4/OW/ldHqqCQTjnXQgLmXq3mCSdHOIux
+         5WonuhqN9sGT4IC6479Px13aCHgm2lnD2I/nlK/xA5iYYjugU/pTVsEaj7U+gIec9kl3
+         BV7Q==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:precedence:list-unsubscribe-post:list-unsubscribe:feedback-id
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=C1EuVkDqxU5R5AhnaVMs483vwEA6h/hGKF/dpxpM8cY=;
+        fh=W2JkUrMWNVmJ+m0qgnbEEZ0EIF5m5Y5zzYy2qShzcII=;
+        b=UVsasRT0Vt6K0LEjZt9rI17CLoLLQhljc1J98w81s/ST0OKWvyPp9roMBLUODoVwus
+         RMISYB9iTRv9un+yq3JdiJwAGrYAZXnwVxM49nuIDIVYvlOHljhp8yI08cfaGZqrBN+m
+         V+w3ceBjmPr1Q89MrPU6rBlFPROxIi05p4h49Nt6f96b0vmsrZ9RUu+upO1HVOjyk9Ny
+         nL+nkRylcCv97t5EUuRHWZefEi95T+W3QDo7dM18+DKKSFCm2t1zarheX+BKjJsc/JyW
+         emaNHe7qUNyN33/Un7Jp1wf2/s0yWXKJh0nbQwj4EdEl6YGvGNY0NuIvN5rS7QDrtZFB
+         UV1w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=hlK88O5g;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 192.254.115.187 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+Return-Path: <bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com>
+Received: from o42.ck.n.convertkit.com (o42.ck.n.convertkit.com. [192.254.115.187])
+        by mx.google.com with ESMTPS id 00721157ae682-703d1f6453dsi59590017b3.213.2025.04.04.09.07.00
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 04 Apr 2025 09:07:01 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 192.254.115.187 as permitted sender) client-ip=192.254.115.187;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@n.convertkit.com header.s=s1 header.b=hlK88O5g;
+       spf=pass (google.com: domain of bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com designates 192.254.115.187 as permitted sender) smtp.mailfrom="bounces+48819455-23e2-samin=aianswer.us@mail.n.convertkit.com"
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=n.convertkit.com;
+	h=content-type:from:mime-version:subject:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:from:subject:to;
+	s=s1; bh=C1EuVkDqxU5R5AhnaVMs483vwEA6h/hGKF/dpxpM8cY=;
+	b=hlK88O5gRA+tJv0D+B5nClKo7mqtIsGp8zuQimQL4bwK4OXOtkQZKt7dXeN5IHFziw+C
+	UL0yXX+tl5TkgqyZDzcbMscmyfNMWS1ZNWeSTOLAlhvzn/v9KhrwpcHkeVrTch8n/LDKHU
+	hhOuaxPJT5guaYu9OxH0yF63dcd3tCefpSR8oYNcVTmF9el42ZbvBPCNpMvQGwg79toUN2
+	uBvHxWSc9JiYu0QaXoBZ1sG+2LRjbfFzkG0rrc2Tqv6u6pY+3hYzBhiW1YcqlrL/Boli5l
+	9wpmdWMr9bORNyh2IPofCXx4zd2GVS7Qlo/FO3ZBIoGzFHTsZZxtjs4BN0ITKa6A==
+Received: by recvd-6789d5b8-vdjs5 with SMTP id recvd-6789d5b8-vdjs5-1-67F003A3-19
+	2025-04-04 16:06:59.113077525 +0000 UTC m=+12163330.358795626
+Received: from NDg4MTk0NTU (unknown)
+	by geopod-ismtpd-3 (SG) with HTTP
+	id TNKBGvueSWOTlDlzQgayeg
+	Fri, 04 Apr 2025 16:06:59.016 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=f84dbe0b3042519f3ae5dc45cb7c7309ea2757fb1bee046d42265896ceae
+Date: Fri, 04 Apr 2025 16:06:59 +0000 (UTC)
+From: Liam Ottley <admin@liamottley.com>
+Mime-Version: 1.0
+Message-ID: <zluv9zgvokcnhk7vl4riphwrkkn00i6@convertkit-mail2.com>
+Subject: it's never done
+Feedback-ID: 17167132:2088243:broadcast:CK
+List-Unsubscribe: 
+ <mailto:unsub+zluv9zgvokcnhk7vl4riphwrkkn00i6@convertkit-mail.com>,
+ <https://unsubscribe.kit.com/zluv9zgvokcnhk7vl4riphwrkkn00i6>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+X-Report-Abuse: <abuse@convertkit.com>
+X-Report-Spam: <abuse@convertkit.com>
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EiXOETLupYwZoE35oR+YdwbLR7MWl06TRd6lQ5IN=2FPNc0M=2FqJ1zuAi00Qc?=
+ =?us-ascii?Q?uK0kmNgj9r+JH1ViSq8=2FyNPrulqCamoRmixo00H?=
+ =?us-ascii?Q?eiimmCCSLlTcdJLnkuXnOlYTpnyqBRrM0jN6n63?=
+ =?us-ascii?Q?7AI1DL5vwqhdPbwHzwnBD8GOV3g5THruLefA5da?=
+ =?us-ascii?Q?UPco23OmgZYXPRW3kUSkH03+pMBag8QCWyseSxF?=
+ =?us-ascii?Q?5FpI0rYQAV7vaes1KlfmOY=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprBTLquV1ImzFIrgT?=
+ =?us-ascii?Q?SaJ3+RZ9MQrlRg0uuCqcSb=2Fq4rEYng1TbTMkMro?=
+ =?us-ascii?Q?z=2FDeW1Y+KgVXrnTSPLOZJ+c++tbHc47lgpyak=2Fy?=
+ =?us-ascii?Q?m0Vjc92TqfZaCPnbKiy39VfpbohhTA1LtywSFM0?=
+ =?us-ascii?Q?CHkZnB2iKNKsKrrsYBggavYIZibwIcF8n2mlS7D?=
+ =?us-ascii?Q?cdvo3ixR+CXWLJk3mNmgo2ei7fYhDWGwObzaUgh?=
+ =?us-ascii?Q?+gktZSqODu5e52lEsCmjuU=2FgOwZHJwtN8o6+DO+?=
+ =?us-ascii?Q?3+lNtsFRvGZTemDi5gCOFJSnZsyziJBc0=2F87+tJ?=
+ =?us-ascii?Q?Nmcv79qLA02Uqxlk3OUkPVTgoJ4TpyGik=3D?=
+To: Samin <samin@aianswer.us>
+X-Entity-ID: u001.NYOH6RB460ZngKldVWQjGQ==
+
+--f84dbe0b3042519f3ae5dc45cb7c7309ea2757fb1bee046d42265896ceae
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+Hey there - Liam here.
+
+Sometimes, your biggest business bottlenecks reveal themselves in
+surprisingly personal moments.
+
+"Liam, the Uber's here!"
+
+I ignored my girlfriend's call from upstairs.
+
+I was too busy filming a YouTube video we desperately needed.
+Yes, we needed it. My YouTube channel drives our businesses
+forward. For a second, I thought about just ignoring the video,
+only to remind myself:
+
+No videos, no leads, no sales.
+
+No sales, no revenue, no company.
+
+No... I couldn't leave without finishing the video.
+
+"Liam??! Come, we're gonna miss our flight!"
+
+It was a stupid situation, and deep down, I knew it was my fault.
+
+My girlfriend and I have a long-distance relationship. She comes
+to visit me in New Zealand a month at a time. So when she was
+here last time, I wanted to pack it out for her.
+
+"We'll go and do something fun every weekend", I promised, and
+her brown eyes lit up full of excitement.
+
+And so we did. We went to the countryside, went on weekend
+adventures, and flew out to Fiji.
+
+This week, we were headed to Queenstown.
+
+But Queenstown was the last thing I was thinking about at that
+moment.
+
+Drenched in sweat (summer in NZ + filming near a window, a lethal
+combo), I finalized the video, grabbed my weekend bag, and rushed
+into the Uber. My girlfriend was already in it.
+
+In moments like these, I experience a type of stress I've only
+ever felt as a founder.
+
+It's the stress of feeling like you broke a promise to someone
+you love, yet feeling powerless in the face of it. The video had
+to go out, after all.
+
+"Liam, the flight's in 47 minutes, we're going to miss it"
+
+I technically heard what she said. And yes, we would miss our
+flight.
+
+--------------------------------------------------------------
+But when your brain is stressed, it doesn't listen. It blames.
+--------------------------------------------------------------
+
+At that point, I should've shut my mouth, but... like you
+guessed, I didn't.
+
+"Well, if I wasn=E2=80=99t always doing these trips with you, I wouldn't
+have to rush from cramming so much in."
+
+Ouch. Thinking back on it still makes me feel like a d*ck.
+
+I'd implied that missing our flight was her fault. Although I had
+proposed the trip to begin with.
+
+Well done, Liam.
+
+Sitting in that Uber backseat, stressed, and just having started
+an argument with a person I love, it suddenly hit me:
+
+I am the bottleneck.
+
+Trying to do all the content by myself is unsustainable for me,
+and it's overflowing into other areas of my life.
+
+We ended up missing our flight.
+
+"I'm sorry," I told her as we watched our plane depart without
+us. "This isn't your fault. It's mine."
+
+She squeezed my hand and we booked the next flight to Queenstown,
+which was leaving in two hours.
+
+But there's something deeper at play here. Let me shift gears for
+a moment.
+
+-----------------------------------------------------------------
+I would've never started my AI companies if I wasn't a hopeless
+history nut.
+-----------------------------------------------------------------
+
+Right now, I'm reading a book called "1491: New Revelations of
+the Americas Before Columbus". It covers everything from 10,000
+years ago up till Columbus arrived. I=E2=80=99ll show you my fav page
+from it at the end of this email. But anyway=E2=80=A6
+
+=E2=80=8B
+My obsession with history began many years ago.
+
+I see Marc Andreessen (aka the "father of the web") as a big role
+model and hero of mine. I think he's the GOAT. He's so well-read
+and smart =E2=80=93 it=E2=80=99s like he knows everything =E2=80=93 which i=
+s essential
+for him as a tech investor.
+
+I want to be as knowledgeable as him someday, and I see knowledge
+of history as the bedrock of existence as a human:
+
+* How the universe and our planet came to be.
+* The history of life itself, from single-celled to multicellular
+organisms.
+* The history of our species, and all the genetic baggage we
+carry from our distant ancestors.
+* How the first civilizations formed and fell.
+* How the modern world was forged from the shattered fragments of
+the dark ages.
+
+Knowing what happened throughout history gives you the context
+you need as an entrepreneur to recognize trends and patterns. You
+start to understand the immutability of human nature as the same
+things happen over and over again in the stories of ancient (and
+modern) societies.
+
+Civlizations rise and fall. Trends come and go.
+
+Learning history lets you find these timeless patterns.
+
+In early 2023, I saw one of the patterns play out in real time.
+
+---------------------------------------------------------
+I talked about AI Automation Agencies before it was cool.
+---------------------------------------------------------
+
+Recently, people like Mark Cuban, Simon Squibb, Dan Martell,
+Kevin O=E2=80=99Leary, Tai Lopez, Charlie Morgan and even Andrew Tate
+have all started to popularize the AI Automation Agency business
+model (proof (
+https://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/3ohphkh3=
+op600ksr/aHR0cHM6Ly95b3V0dS5iZS9yVmpwT1BXdW1GND9mZWF0dXJlPXNoYXJlZA=3D=3D
+)). That's cool, and it just reaffirms how big of an opportunity
+this is. But they're a bit late to the party.
+
+In early 2023, when I first started talking about AI Automation
+Agencies (
+https://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/48hvhehm=
+5xzvvotx/aHR0cDovL2FhYWFjY2VsZXJhdG9yLmNvbQ=3D=3D
+), people literally laughed in my face:
+
+=E2=80=9CNo one will pay for no-code stuff=E2=80=9D
+
+"No one will pay for that service."
+
+"This guy is delusional."
+
+I was the first to see the AI Automation Agency opportunity. I
+coined the AI Automation Agency term. And I was also the first
+one to talk about building AI Automation Agencies on YouTube.
+
+But history had shown me this exact pattern before:
+
+* The dotcom boom of 1995-2000
+* The crypto explosion of 2017
+* The app development gold rush of 2008-2015
+* The social media marketing wave of 2014-2019
+
+Each created a narrow window where early movers built empires
+while everyone else stood on the sidelines debating whether it
+was "real."
+
+I wasn't guessing. I wasn't hoping. I was observing a pattern
+that's repeated throughout human history.
+
+So I ignored the skeptics and built anyway.
+
+I went all-in on YouTube, creating content about AI automation at
+a time when virtually no one else was covering it.
+
+(
+https://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/wnh2hghq=
+509n79f7/aHR0cHM6Ly9saW5rdHcuaW4vdEVtdHBv
+)
+(I know, I look like a cheap gangster rapper with that tank top
+haha)
+
+Fast forward to today, we've grown a $5M+ business on top of this
+very YouTube channel. In the past 6 months alone, we've grown by
+over 200%.
+
+The vision I was ridiculed for is now mainstream. Those same
+influencers who dismissed the idea are creating content about AI
+Automation Agencies (
+https://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/48hvhehm=
+5xzvvotx/aHR0cDovL2FhYWFjY2VsZXJhdG9yLmNvbQ=3D=3D
+), calling it "the best business model of 2025."
+
+Literally billionaires talking about the opportunity I found.
+
+Suddenly, it=E2=80=99s =E2=80=9Cso obvious.=E2=80=9D
+
+But with that success came the exact problem I was facing in that
+airport - becoming the bottleneck in my own business.
+
+----------------------------------------------------
+As our audience grew, so did the demand for content.
+----------------------------------------------------
+
+More videos. More training. More insights.
+
+What began as excitement, "People are actually listening to me!",
+eventually became a burden. The pressure to consistently deliver
+high-quality content while simultaneously running multiple
+businesses was crushing.
+
+Every Monday morning, the team would look to me:
+
+"Liam, where are the videos for this week?"
+
+"Liam, we need content for the newsletter."
+
+"Liam, how=E2=80=99s the content coming along?=E2=80=9D
+
+I'd become the critical chokepoint in my own business. Everything
+depended on my ability to sit in front of a camera and talk about
+AI.
+
+No content from me meant no leads. No leads meant no sales. No
+sales meant no business.
+
+But there's a brutal truth about content creation that nobody
+talks about:
+
+It's never done.
+
+There's always another video to make, another email to write,
+another post to create. The content beast is never satisfied.
+
+-----------------------------------------------------------------
+Sitting in that airport lounge, I realized something that would
+transform my approach to business:
+-----------------------------------------------------------------
+
+Every major content creator who scales doesn't do it all
+themselves.
+
+MrBeast has a team of 100+ people. Gary Vee has content factories
+on multiple continents. Even the "solo" creators have writers,
+editors, and producers.
+
+I had fallen into the classic entrepreneur's trap:
+
+Believing I was the only one who could do certain tasks. This
+wasn't ego =E2=80=93 it was fear disguised as perfectionism.
+
+I feared that if I wasn't personally creating every piece of
+content, the quality would suffer. The audience would notice. The
+leads would dry up.
+
+-----------------------------------------------------------------
+But in trying to maintain control over everything, I'd created a
+business that controlled me.
+-----------------------------------------------------------------
+
+After that missed flight to Queenstown (which, by the way, we did
+eventually visit and had an amazing time), I made a decision that
+would change everything:
+
+I would stop being the bottleneck.
+
+This meant:
+
+* Building a content team with dedicated scriptwriters
+* Exploring AI-assisted content creation
+* Creating systems that could scale without my constant
+involvement
+* Focusing my time on the highest-leverage activities
+
+That's where I'm at right now.
+
+That day in the Uber, rushing to the airport, I thought the most
+important thing was finishing that video. I was wrong.
+
+The most important thing was building a business that didn't
+depend on me filming videos at the last minute.
+
+Sometimes, your biggest business bottlenecks reveal themselves in
+surprisingly personal moments. But they're always followed by
+your biggest opportunities.
+
+Keep going,
+
+Liam
+
+PS. If you want to build an AI Automation Agency like I did
+(except it's actually cool now), click here (
+https://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/reh8hohm=
+2694d2s2/aHR0cHM6Ly93d3cuYWFhYWNjZWxlcmF0b3IuY29tLw=3D=3D
+)=E2=80=8B
+
+PPS. I=E2=80=99m gonna send you an email like this every week from now
+
+PPPS. Here=E2=80=99s my favorite page from the book if you=E2=80=99re inter=
+ested:
+
+=E2=80=8B
+
+=E2=80=8BUnsubscribe (
+https://unsubscribe.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6
+) | Update your profile (
+https://preferences.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6
+) | 1 Albert Street, Auckland, CBD 1010
+--f84dbe0b3042519f3ae5dc45cb7c7309ea2757fb1bee046d42265896ceae
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>.ck-link { text-decoration: underline; }</style>
+<style>@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen { .email * { word-break: break-word; } }
+@media screen and (max-width: 384px) { .mail-message-content { width: 414px=
+ !important; } }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }
+@media only screen and (max-width:600px) { .ck-mobile-font-size { font-size=
+:50px !important; }  }</style>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+</head>
+<body style=3D"margin:0;padding:0;-webkit-font-smoothing:antialiased;-ms-te=
+xt-size-adjust:100%;-webkit-text-size-adjust:100%">
+<div id=3D"preview-text">
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            the moment I realized I'm the bottleneck to my business
+          </span>
+
+          <span style=3D"display: none; max-height: 0; overflow: hidden;">
+            =E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=
+=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=
+=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD=C2=AD
+          </span>
+        </div>
+<div style=3D"background-color:#ffffff"><table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"email" style=3D"border-collapse:sepa=
+rate;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#ffffff;wid=
+th:100%" bgcolor=3D"#ffffff"><tbody><tr>
+<td style=3D"vertical-align:top"><div class=3D"email-container thin" style=
+=3D"margin:0 auto;padding:30px 0;padding-left:20px;padding-right:20px;max-w=
+idth:600px;padding-top:30px;padding-left:20px;padding-bottom:30px;padding-r=
+ight:20px;margin:0 auto;max-width:600px">
+<!--[if mso]><center><![endif]--><!--[if mso]><table cellpadding=3D"20" wid=
+th=3D"650"><tr><td><![endif]--><div class=3D"email-header"><table cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspa=
+ce:0pt;mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=
+=3D"vertical-align:top"><table width=3D"100%" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;text-align:center;table-layout:fixed;float:none" class=
+=3D"email-image"><tbody><tr><td align=3D"center" style=3D"vertical-align:to=
+p"><figure style=3D"margin:1em 0;margin-top:12px;margin-bottom:12px;margin-=
+left:0;margin-right:0;max-width:170px;width:100%"><div style=3D"display:blo=
+ck"><img src=3D"https://embed.filekitcdn.com/e/vTtJ9VHSMiBLLfpvaQVmnN/53n7r=
+rQj2e8Hej3GLrKQzp" width=3D"170" height=3D"auto" style=3D"border:0 none;dis=
+play:block;height:auto;line-height:100%;outline:none;-webkit-text-decoratio=
+n:none;text-decoration:none;max-width:100%;border-radius:4px 4px 4px 4px;wi=
+dth:170px;height:auto;object-fit:contain"></div></figure></td></tr></tbody>=
+</table></td></tr></tbody></table></div>
+<div class=3D"email-body" style=3D"margin-bottom:20px;overflow:hidden;backg=
+round-color:#ffffff;border-radius:0px"><div class=3D"email-content" style=
+=3D"padding:20px"><table cellpadding=3D"0" cellspacing=3D"0" style=3D"borde=
+r-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;width:100%;ma=
+rgin:0 auto"><tbody><tr><td style=3D"vertical-align:top">
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Hey there - Liam here.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#febbdd;border-radius:3px">Sometimes, your biggest business bottlenec=
+ks reveal themselves in surprisingly personal moments.</span></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"Liam, the Uber's here!"</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I ignored my girlfriend's call from upstairs.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I was too busy filming a YouTube video we desperately needed. Yes=
+, we needed it. My YouTube channel drives our businesses forward. For a sec=
+ond, I thought about just ignoring the video, only to remind myself:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">No videos, no leads, no sales.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">No sales, no revenue, no company.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">No... I couldn't leave without finishing the video.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"Liam??! Come, we're gonna miss our flight!"</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>It was a stupid situation, and deep down, I knew it was m=
+y fault.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">My girlfriend and I have a long-distance relationship. She comes =
+to visit me in New Zealand a month at a time. So when she was here last tim=
+e, I wanted to pack it out for her.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"We'll go and do something fun every weekend", I promised, and he=
+r brown eyes lit up full of excitement.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">And so we did. We went to the countryside, went on weekend advent=
+ures, and flew out to Fiji.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">This week, we were headed to Queenstown.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But Queenstown was the last thing I was thinking about at that mo=
+ment.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Drenched in sweat (summer in NZ + filming near a window, a lethal=
+ combo), I finalized the video, grabbed my weekend bag, and rushed into the=
+ Uber. My girlfriend was already in it.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">In moments like these, I experience a type of stress I've only ev=
+er felt as a founder.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">It's the stress of feeling like you broke a promise to someone yo=
+u love, yet feeling powerless in the face of it. The video <strong>had</str=
+ong> to go out, after all.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"Liam, the flight's in 47 minutes, we're going to miss it"</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I technically heard what she said. And yes, we would miss our fli=
+ght.</p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#ffffff;line-height:1.5"><span style=3D"color:#0a0303"><strong>=
+But when your brain is stressed, it doesn't listen. It blames.</strong></sp=
+an></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">At that point, I should've shut my mouth, but... like you guessed=
+, I didn't.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"Well, if I wasn=E2=80=99t always doing these trips with you, I w=
+ouldn't have to rush from cramming so much in."</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Ouch. Thinking back on it still makes me feel like a d*ck.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I'd implied that missing our flight was <em>her </em>fault. Altho=
+ugh I had proposed the trip to begin with.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Well done, Liam.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Sitting in that Uber backseat, stressed, and just having started =
+an argument with a person I love, it suddenly hit me:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>I am the bottleneck.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>Trying to do all the content by myself is unsustainable f=
+or me, and it's overflowing into other areas of my life.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">We ended up missing our flight.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"I'm sorry," I told her as we watched our plane depart without us=
+. "This isn't your fault. It's mine."</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">She squeezed my hand and we booked the next flight to Queenstown,=
+ which was leaving in two hours.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But there's something deeper at play here. Let me shift gears for=
+ a moment.</p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#ffffff;line-height:1.5"><span style=3D"color:#1e0202"><strong>=
+I would've never started my AI companies if I wasn't a hopeless history nut=
+.</strong></span></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Right now, I'm reading a book called<em> "1491: New Revelations o=
+f the Americas Before Columbus".</em> It covers everything from 10,000 year=
+s ago up till Columbus arrived. I=E2=80=99ll show you my fav page from it a=
+t the end of this email. But anyway=E2=80=A6</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:400px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXeh7GLPlpbUwbviELhG1VrQiLK9pT9ztf7-=
+l3DwTeJoJD5V3TTpc4U1WM1VZ3ea00oFTj9Zemx0HCnzOFvuMHgmS1d6jgq9-Pw3GvwOR0tDu04=
+rhJO5IcKk0o-HjRogAYQZ4LagXQ?key=3DRHniL551iOwp1q6XBaBbpnHn" alt=3D"" width=
+=3D"400" height=3D"auto" style=3D"border:0 none;display:block;height:auto;l=
+ine-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:n=
+one;max-width:100%;border-radius:4px 4px 4px 4px;border:solid 1px #FC309F;w=
+idth:400px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">My obsession with history began many years ago.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I see Marc Andreessen (aka the "father of the web") as a big role=
+ model and hero of mine. I think he's the GOAT. He's so well-read and smart=
+ =E2=80=93 it=E2=80=99s like he knows everything =E2=80=93 which is essenti=
+al for him as a tech investor.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I want to be as knowledgeable as him someday, and I see knowledge=
+ of history as the bedrock of existence as a human:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>How the universe and our planet came to be.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The history of life itself, from single-celled to multicellular org=
+anisms.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The history of our species, and all the genetic baggage we carry fr=
+om our distant ancestors.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>How the first civilizations formed and fell.</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>How the modern world was forged from the shattered fragments of the=
+ dark ages.</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Knowing what happened throughout history gives you the context yo=
+u need as an entrepreneur to recognize trends and patterns. You start to un=
+derstand the immutability of human nature as the same things happen over an=
+d over again in the stories of ancient (and modern) societies.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Civlizations rise and fall. Trends come and go.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Learning history lets you find these timeless patterns.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">In early 2023, I saw one of the patterns play out in real time.</=
+p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#ffffff;line-height:1.5"><span style=3D"color:#000000"><strong>=
+I talked about AI Automation Agencies before it was cool.</strong></span></=
+h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Recently, people like Mark Cuban, Simon Squibb, Dan Martell, Kevi=
+n O=E2=80=99Leary, Tai Lopez, Charlie Morgan and even Andrew Tate have all =
+started to popularize the AI Automation Agency business model (<a href=3D"h=
+ttps://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/3ohphkh3o=
+p600ksr/aHR0cHM6Ly95b3V0dS5iZS9yVmpwT1BXdW1GND9mZWF0dXJlPXNoYXJlZA=3D=3D" t=
+arget=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D"col=
+or:#642e93" url-id=3D"1734533349"><strong>proof</strong></a>). That's cool,=
+ and it just reaffirms how big of an opportunity this is. But they're a bit=
+ late to the party.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">In early 2023, when I first started talking about <a href=3D"http=
+s://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/48hvhehm5xzv=
+votx/aHR0cDovL2FhYWFjY2VsZXJhdG9yLmNvbQ=3D=3D" target=3D"_blank" class=3D"c=
+k-link" rel=3D"noopener noreferrer" style=3D"color:#642e93" url-id=3D"17345=
+33351"><strong>AI Automation Agencies</strong></a>, people literally laughe=
+d in my face:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">=E2=80=9CNo one will pay for no-code stuff=E2=80=9D</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"No one will pay for that service."</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"This guy is delusional."</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#febbdd;border-radius:3px">I was the first to see the AI Automation A=
+gency opportunity. I coined the AI Automation Agency term. And I was also t=
+he first one to talk about building AI Automation Agencies on YouTube.</spa=
+n></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But history had shown me this exact pattern before:</p>
+<ul class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The dotcom boom of 1995-2000</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The crypto explosion of 2017</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The app development gold rush of 2008-2015</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>The social media marketing wave of 2014-2019</span></li>
+</ul>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Each created a narrow window where early movers built empires whi=
+le everyone else stood on the sidelines debating whether it was "real."</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I wasn't guessing. I wasn't hoping. I was <strong>observing a pat=
+tern</strong> that's repeated throughout human history.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">So I ignored the skeptics and built anyway.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I went all-in on YouTube, creating content about AI automation at=
+ a time when virtually no one else was covering it.</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:662px;width:100%"><a style=3D"color:#642e93;display:block" href=3D"=
+https://click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/wnh2hghq=
+509n79f7/aHR0cHM6Ly9saW5rdHcuaW4vdEVtdHBv" target=3D"_blank" rel=3D"noopene=
+r noreferrer" class=3D"kit-image-link" url-id=3D"1734533352"><img src=3D"ht=
+tps://lh7-rt.googleusercontent.com/docsz/AD_4nXdeeTfrIrWcaPIjBQuDvqnvS-rG7q=
+XKHd9rNGPgXCjNj6uLfILk27su6tNpBGu4NdZPh5xLPh6DdU0Ou91SZy--dfQiKWoFvN979wP-V=
+RaJT35MXSiXPgzJyNOZfC2Ceyl7c85Eig?key=3DRHniL551iOwp1q6XBaBbpnHn" alt=3D"" =
+width=3D"662" height=3D"auto" style=3D"display:block;height:auto;line-heigh=
+t:100%;outline:none;-webkit-text-decoration:none;text-decoration:none;max-w=
+idth:100%;border:0 none;border-radius:4px 4px 4px 4px;border:solid 1px #FC3=
+09F;width:662px;height:auto;object-fit:contain"></a></figure></td></tr></tb=
+ody></table>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">(I know, I look like a cheap gangster rapper with that tank top h=
+aha)</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Fast forward to today, we've grown a<strong> $5M+</strong> busine=
+ss on top of this very YouTube channel. In the past 6 months alone, we've g=
+rown by over <strong>200%</strong>.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">The vision I was ridiculed for is now mainstream. Those same infl=
+uencers who dismissed the idea are creating content about <a href=3D"https:=
+//click.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/48hvhehm5xzvvo=
+tx/aHR0cDovL2FhYWFjY2VsZXJhdG9yLmNvbQ=3D=3D" target=3D"_blank" class=3D"ck-=
+link" rel=3D"noopener noreferrer" style=3D"color:#642e93" url-id=3D"1734533=
+351"><strong>AI Automation Agencies</strong></a>, calling it "the best busi=
+ness model of 2025."</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#febbdd;border-radius:3px">Literally billionaires talking about the o=
+pportunity I found.</span></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Suddenly, it=E2=80=99s =E2=80=9Cso obvious.=E2=80=9D</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"color:#000000">But with that success came the exac=
+t problem I was facing in that airport - becoming the bottleneck in my own =
+business.</span></p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#ffffff;line-height:1.5"><span style=3D"color:#000000"><strong>=
+As our audience grew, so did the demand for content.</strong></span></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#febbdd;border-radius:3px">More videos. More training. More insights.=
+</span></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">What began as excitement, "People are actually listening to me!",=
+ eventually became a burden. The pressure to consistently deliver high-qual=
+ity content while simultaneously running multiple businesses was crushing.<=
+/p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Every Monday morning, the team would look to me:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"Liam, where are the videos for this week?"</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"Liam, we need content for the newsletter."</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">"Liam, how=E2=80=99s the content coming along?=E2=80=9D</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>I'd become the critical chokepoint in my own business. Ev=
+erything depended on my ability to sit in front of a camera and talk about =
+AI.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">No content from me meant no leads. No leads meant no sales. No sa=
+les meant no business.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">But there's a brutal truth about content creation that nobody tal=
+ks about:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>It's never done.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">There's always another video to make, another email to write, ano=
+ther post to create. The content beast is never satisfied.</p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#ffffff;line-height:1.5"><span style=3D"color:#000000"><strong>=
+Sitting in that airport lounge, I realized something that would transform m=
+y approach to business:</strong></span></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#febbdd;border-radius:3px">Every major content creator who scales doe=
+sn't do it all themselves.</span></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">MrBeast has a team of 100+ people. Gary Vee has content factories=
+ on multiple continents. Even the "solo" creators have writers, editors, an=
+d producers.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I had fallen into the classic entrepreneur's trap:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Believing I was the <strong>only one</strong> who could do certai=
+n tasks. This wasn't ego =E2=80=93 it was fear disguised as perfectionism.<=
+/p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I feared that if I wasn't personally creating every piece of cont=
+ent, the quality would suffer. The audience would notice. The leads would d=
+ry up.</p>
+<h2 class=3D"" style=3D"font-weight:bold;font-style:normal;font-size:1em;ma=
+rgin:0;font-size:1.5em;margin:1em 0;font-family:-apple-system,BlinkMacSyste=
+mFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-=
+serif;color:#ffffff;line-height:1.5"><span style=3D"color:#190707"><strong>=
+But in trying to maintain control over everything, I'd created a business t=
+hat controlled me.</strong></span></h2>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><span style=3D"padding-top:0.1em;padding-bottom:0.1em;background-=
+color:#febbdd;border-radius:3px">After that missed flight to Queenstown (wh=
+ich, by the way, we did eventually visit and had an amazing time), I made a=
+ decision that would change everything</span>:</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">I would stop being the bottleneck.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">This meant:</p>
+<ol class=3D"unordered_list" style=3D"margin:1em 0;margin-left:1em;padding:=
+0;font-size:18px;line-height:1.5em;font-family:-apple-system,BlinkMacSystem=
+Font,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu,Cantarell,'Helvetica Neue',sans-s=
+erif;color:#000000;font-size:16px;line-height:1.5;list-style-position:outsi=
+de !important">
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Building a content team with dedicated scriptwriters</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Exploring AI-assisted content creation</span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Creating systems that could scale without my constant involvement</=
+span></li>
+<li class=3D"list_item" style=3D"padding:0 0 0 1em;margin:0;margin-left:1em=
+"><span>Focusing my time on the highest-leverage activities</span></li>
+</ol>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">That's where I'm at right now.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>That day in the Uber, rushing to the airport, I thought t=
+he most important thing was finishing that video. I was wrong.</strong></p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">The most important thing was building a business that didn't depe=
+nd on me filming videos at the last minute.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Sometimes, your biggest business bottlenecks reveal themselves in=
+ surprisingly personal moments. But they're always followed by your biggest=
+ opportunities.</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Keep going,</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5">Liam</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>PS.</strong> If you want to build an AI Automation Agency=
+ like I did (except it's actually cool now), click <a href=3D"https://click=
+.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i6/reh8hohm2694d2s2/aHR0=
+cHM6Ly93d3cuYWFhYWNjZWxlcmF0b3IuY29tLw=3D=3D" target=3D"_blank" class=3D"ck=
+-link" rel=3D"noopener noreferrer" style=3D"color:#642e93" url-id=3D"173453=
+3353"><strong>here</strong></a>=E2=80=8B</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>PPS. </strong>I=E2=80=99m gonna send you an email like th=
+is every week from now</p>
+<p class=3D"" style=3D"margin:1em 0;font-size:18px;line-height:1.5em;font-f=
+amily:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,Ubuntu=
+,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;line-he=
+ight:1.5"><strong>PPPS. </strong>Here=E2=80=99s my favorite page from the b=
+ook if you=E2=80=99re interested:</p>
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"border-collapse:separate;mso-table-lspace:0pt;mso-table-rspace:0pt;tex=
+t-align:center;table-layout:fixed;float:none" class=3D"email-image"><tbody>=
+<tr><td align=3D"center" style=3D"vertical-align:top"><figure style=3D"marg=
+in:1em 0;margin-top:12px;margin-bottom:12px;margin-left:0;margin-right:0;ma=
+x-width:600px;width:100%"><div style=3D"display:block"><img src=3D"https://=
+lh7-rt.googleusercontent.com/docsz/AD_4nXdk5VvJPFwA7EmqS0LFJWadsRYnBQPZxFPL=
+pK2HNPHnzUAXrAZWlClm15PyJv8BsqL36VgYME38mKOvLAZZpt0v1PyB9_TFw8GZTD3H3Nny4ez=
+ggrw0QT0HLN0ni_Ajhj9smzaa?key=3DRHniL551iOwp1q6XBaBbpnHn" alt=3D"" width=3D=
+"600" height=3D"auto" style=3D"border:0 none;display:block;height:auto;line=
+-height:100%;outline:none;-webkit-text-decoration:none;text-decoration:none=
+;max-width:100%;border-radius:4px 4px 4px 4px;border:solid 1px #FC309F;widt=
+h:600px;height:auto;object-fit:contain"></div>
+<figcaption style=3D"margin-top:0.4em;font-size:0.8em;text-align:center;dis=
+play:none">=E2=80=8B</figcaption></figure></td></tr></tbody></table>
+</td></tr></tbody></table></div></div>
+<div class=3D"email-footer" style=3D"color:#000000"><table cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border-collapse:separate;mso-table-lspace:0pt;=
+mso-table-rspace:0pt;width:100%;margin:0 auto"><tbody><tr><td style=3D"vert=
+ical-align:top"><p style=3D"margin:1em 0;font-size:18px;line-height:1.5em;f=
+ont-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen-Sans,U=
+buntu,Cantarell,'Helvetica Neue',sans-serif;color:#000000;font-size:16px;li=
+ne-height:1.5;font-size:14px;text-align:center" class=3D"">=E2=80=8B<a href=
+=3D"https://unsubscribe.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00i=
+6" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer" style=3D=
+"color:#642e93;color:#000000;color:#0000EE;font-size:14px">Unsubscribe</a> =
+| <a href=3D"https://preferences.convertkit-mail2.com/zluv9zgvokcnhk7vl4rip=
+hwrkkn00i6" target=3D"_blank" class=3D"ck-link" rel=3D"noopener noreferrer"=
+ style=3D"color:#642e93;color:#000000;color:#0000EE;font-size:14px">Update =
+your profile</a>  | 1 Albert Street, Auckland, CBD 1010</p></td></tr></tbod=
+y></table></div>
+<!--[if mso]></td></tr></table><![endif]--><!--[if mso]></center><![endif]-=
+->
+</div></td>
+<td style=3D"vertical-align:top"></td>
+</tr></tbody></table></div>
+<!-- -->
+<img src=3D"https://open.convertkit-mail2.com/zluv9zgvokcnhk7vl4riphwrkkn00=
+i6" alt=3D"" style=3D"border:0 none;display:block;height:auto;line-height:1=
+00%;outline:none;-webkit-text-decoration:none;text-decoration:none;max-widt=
+h:100%">
+</body>
+</html>
+
+--f84dbe0b3042519f3ae5dc45cb7c7309ea2757fb1bee046d42265896ceae--

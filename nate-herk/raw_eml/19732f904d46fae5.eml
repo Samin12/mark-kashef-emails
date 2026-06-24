@@ -1,0 +1,209 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:2036:b0:26a:7634:37a8 with SMTP id x22csp3089971gea;
+        Mon, 2 Jun 2025 16:27:50 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IEHOVrXJCoBg7uZur1N9MFUy4W5eqVfCAg68dC9A2koYYz5QM0VCN9vHOY4fXIuIZvH5t/F
+X-Received: by 2002:a05:620a:a202:b0:7d0:9be0:2e35 with SMTP id af79cd13be357-7d0a1f913b8mr2147255185a.10.1748906869846;
+        Mon, 02 Jun 2025 16:27:49 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1748906869; cv=none;
+        d=google.com; s=arc-20240605;
+        b=h8oFP5uS48Ti0hQotPOtKcl+DLGACOm69ZQ00hWuZ9l6sdvFxRXmb7ANACPW1AuFxs
+         r27CrSIkuhoaMyV/awijOzErMf2a71GVo7GxjRql2UMYBUzS5ccsoHQofhAnmS3H/lIm
+         0g1w79+LuB5a+5rEpovkc8BRl+gCm3xRaKTlYPtoYw6WgyPHMcgRMVi6LnsrBTnnPZuz
+         vNTDmwIp4uaaw1cdU92t14Ci5bNuScUJ0nG3MjTItkrVk+dBDnKVY5u73NiB0oXxH4Ej
+         vBKCj/78LlzIJXTn98aY+uTy+BP9bB/Eerj4uEHiNTcy85KugPWDdYx//Y7ML9eRiPpH
+         BMQg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:reply-to:to:from:subject:mime-version:date:sender
+         :dkim-signature;
+        bh=/+r2r3JbG22wOGyP734AAUk0vHDRM//G2lYmYNyeUAc=;
+        fh=8CaXxphAXK9mc2ZtT0sDJyShszDCdzjuJnVUV7pcN9M=;
+        b=NSAcT3ZF2YwcNZpBSALGS3xq8cqjJB+2sPUUnp0vI6rHp8LWUIH7FArWtAj4nkHz8b
+         Dz6C8/I7Y0Nja/sz3DzNHS7HQfs08tjQN7DfUV8wPn6VCufyrOTLIPKayqDOqmFL+z17
+         MPypA6VDxofABxNN5DpuT9JOHfhHKuiab+i/OubTRbpiOX/Qv5FDicIusyqZTfBcs1LB
+         BPZev/GyrNnTHwLup+g6ZPAyVn8npkVMPsOOgBUhGx6j2+SbIA5JkllxxNIucROdAYgO
+         tt5fr7+2aqvnOMuNVU5GDXpOUUAQhpn8x8ck5hhORMKdw0Tu+ZcSL9ELl1Xn2qPJuNrx
+         YYRQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mail.aiautomationsociety.ai header.s=mailo header.b=nyHSxDtB;
+       spf=pass (google.com: domain of bounce+8f2458.7af20b-samin=aianswer.us@mail.aiautomationsociety.ai designates 159.135.225.166 as permitted sender) smtp.mailfrom="bounce+8f2458.7af20b-samin=aianswer.us@mail.aiautomationsociety.ai"
+Return-Path: <bounce+8f2458.7af20b-samin=aianswer.us@mail.aiautomationsociety.ai>
+Received: from m225-166.mailgun.net (m225-166.mailgun.net. [159.135.225.166])
+        by mx.google.com with UTF8SMTPS id af79cd13be357-7d09a1f923esi1117502685a.367.2025.06.02.16.27.49
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 02 Jun 2025 16:27:49 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+8f2458.7af20b-samin=aianswer.us@mail.aiautomationsociety.ai designates 159.135.225.166 as permitted sender) client-ip=159.135.225.166;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mail.aiautomationsociety.ai header.s=mailo header.b=nyHSxDtB;
+       spf=pass (google.com: domain of bounce+8f2458.7af20b-samin=aianswer.us@mail.aiautomationsociety.ai designates 159.135.225.166 as permitted sender) smtp.mailfrom="bounce+8f2458.7af20b-samin=aianswer.us@mail.aiautomationsociety.ai"
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mail.aiautomationsociety.ai; q=dns/txt; s=mailo; t=1748906869; x=1748914069;
+ h=Message-Id: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: Sender: Sender;
+ bh=/+r2r3JbG22wOGyP734AAUk0vHDRM//G2lYmYNyeUAc=;
+ b=nyHSxDtBxmjwm4JSQV424s2HCZV69UMwODKws+eZeYjTdyAVr62r1w3wAvj7IQ72swKWH6VYUKxyxew7LX9Txv1xwU6dOxjUefWt1XDaXOHn/pdvbtjXlUfGsTKWi93HoV5oaktwJGX9DtHc6dzO+8dlR46j5AI988tNQglK/AY=
+X-Mailgun-Sid: WyJiODQxYiIsInNhbWluQGFpYW5zd2VyLnVzIiwiN2FmMjBiIl0=
+Received: by b0665a0ddf31 with HTTP id 683e33756bd1b14685f3792e; Mon, 02 Jun 2025
+ 23:27:49 GMT
+X-Mailgun-Sending-Ip-Pool-Name: High volume bucket #4
+X-Mailgun-Sending-Ip-Pool: 667ce25b99fb784e65509cb7
+X-Mailgun-Sending-Ip: 159.135.225.166
+Sender: nate=aiautomationsociety.ai@mail.aiautomationsociety.ai
+Date: Mon, 02 Jun 2025 23:27:49 +0000
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="a60398c5f3ba46381f3e67d0dc262526131eab905a7c6e4c652c10894e99"
+Subject: Your build has been received
+From: Nate Herk <nate@aiautomationsociety.ai>
+To: samin@aianswer.us
+X-Mailgun-Tag: loc_AM97WfF2K5U8X9FFjp3Q
+X-Mailgun-Tag: com_4kqWsfkFbyxNMK7V2tCE
+Reply-To: nate@aiautomationsociety.ai
+X-Mailgun-Variables: {"c_id": "4kqWsfkFbyxNMK7V2tCE", "email_type": "raw", "environment":
+ "production", "loc_id": "AM97WfF2K5U8X9FFjp3Q", "method": "api",
+ "notification_source": "direct", "notification_type": "notification",
+ "provider": "leadconnector", "source": "notification"}
+Message-Id: <20250602232749.14df4abc0874252e@mail.aiautomationsociety.ai>
+
+--a60398c5f3ba46381f3e67d0dc262526131eab905a7c6e4c652c10894e99
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+YOU HAVE SUCCESSFULLY FILLED THE FORM. PLEASE REVIEW THE FORM DETAILS BELOW=
+=2E
+
+
+First Name Samin Last Name Yasar Phone +13477612839 Email samin@aianswer.us=
+ YouTube Channel (optional)
+https://email.mail.aiautomationsociety.ai/c/eJxskcGOmzAQhp8GH5FjDDYHH6KqXKJ=
+Uqqo27QkN9lhxAzZrm7C8_YpoDxsp13-k7_9mRvfOKH57uyR764bt_cf5JP6w_O07MUqAZXQgqA=
+6Cy5Y2smkJTuDGPm8zqggrQX93MfgJfVZzDGbR2QVPrqrWVjDZSN3CIIVFbQ9SMNtIbKrGWiBOM=
+cpq2lDGKiZ4Wx64sRwGTaXgrGZYcLp3leBgyWGCHZyCdpi3EhwZ1TXnORXVsWBdwbp1XcstLHkZ=
+sNRh2kNOf8Hk_D9IEHsyhseux3MrLrZjp_q3_Nt23f-5-kkmzNdgFMyO-JCddfpR16ewRI3KuIg=
+6P48eJ_iakDmGuzMY1YhgdPAedQ6RRJV2i4JTcODTirFcEvkkPwGy2h1fCmalw9S__NNdsY8AAA=
+D__7KumvA Screen recording of you walking through the automation:
+https://email.mail.aiautomationsociety.ai/c/eJxskT1v3DAMQH-NNRoSTVv2oCEo6iV=
+IgQ5tuh30QePU2KIr6c69f1_coUMCZCWBx4dHf4rB4Nuf17K8ze7299vLs_4J9ctXEYy2C0gnyC=
+iN4ySHcZgEbTaup3rbyWR7CErXmDltlKrZM4eLr5GTOBs19qiUdoTT4pCGDhUq1FL3GmCZQEQDE=
+no5SIAONE6twrCgdV6OGqEHalDeb7U22kvlzd7BhX2kemttFKs517qXpntqYG5gPo6jXZm31vPW=
+wFzONlMDc6fd4J2WGmFANcDoxoBBLVM3hh4diJUfCZ5eJv26zPDc_xh_TfP8e---i43qmYOxexS=
+Ja1yif1icCl-yJxNiJl8_rh5l3k_EnvkaA2Wzkg2eUyJfOYtsit1ialDaaFM5KLeXIv6TPwCquT=
+t-KliN5-306fuuBv4FAAD__0cingI Please describe your automation (just a few s=
+entences) nate told me to
+post more so i made this. An end-to-end content creation system that automa=
+tically generates personalized content for Instagram,
+YouTube, LinkedIn, X, and newsletters by combining personal context with re=
+al-time internet research and inspiration from relevant
+creators in any space. What value does your automation provide? Saves 15-20=
+ hours per week that would normally be spent
+researching content ideas, writing posts, and managing publication schedule=
+s across 5 platforms. Generated an additional $8,500
+from closing a lead who saw a ai generated newsletter. Increased engagement=
+ attracted 3 new high ticket leads. The system
+essentially turned content creation from a time-consuming bottleneck into a=
+n automated revenue driver - something that wouldn't
+have been possible to maintain manually at this scale and consistency. Subm=
+ission Date Jun 2nd 2025, 4:27 pm URL
+https://email.mail.aiautomationsociety.ai/c/eJx0kUFvszAMhn8NOaJgAoFDDtWnj0v=
+VSTts3Q2ZxKxZIWFJaNd_P7XaYZW6q209fuxX99Yocfzcx_HYDZevp91WvkL6958ZJXEEPjBShR=
+RNy-umbhnNaKc-XRZSAc-M3MkG72ZySS3Bm1Un6x07KFNz2RRUciwHIcHUQkJFGnQ9FBWMnFkFH=
+Cpec4ASpGjzQphR4KB5IwVUQJng1105WlyTn_EKjl5bSpccLZvUIaUlZuUmgy6DbsF3in8MZ9CN=
+hGkNZNjkbydvdq3cjx1sq5fmre26j6V8ZjOlgzcKF8ucT3a0-gbqo1-DJmVsIJ3uW7dP_K6wJfi=
+TNRTURGi0d4508oEFFXG2LhMcLbp4ppCvkf2Q7wBJXR0fCial_dw_jOuk4DsAAP__svKdog
+--a60398c5f3ba46381f3e67d0dc262526131eab905a7c6e4c652c10894e99
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+
+      <h3>You have successfully filled the form. Please review the form det=
+ails below.</h3>
+      <br>
+      <table style=3D"border: 1px solid lightgray; width: 100%; border-coll=
+apse: collapse; background: #fff; font-family: Arial, sans-serif;">
+        <tbody>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">First Name</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">Samin </td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">Last Name</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">Yasar</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">Phone</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">+13477612839</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">Email</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">samin@aianswer.us</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">YouTube Channel (opt=
+ional)</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">https://www.youtube.com/@SaminYasar_</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">Screen recording of =
+you walking through the automation:</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">https://www.loom.com/share/37b6cb70742641628b8=
+d4d1f938d54b2</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">Please describe your=
+ automation (just a few sentences)</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">nate told me to post more so i made this. An e=
+nd-to-end content creation system that automatically generates personalized=
+ content for Instagram, YouTube, LinkedIn, X, and newsletters by combining =
+personal context with real-time internet research and inspiration from rele=
+vant creators in any space.</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">What value does your=
+ automation provide?</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">Saves 15-20 hours per week that would normally=
+ be spent researching content ideas, writing posts, and managing publicatio=
+n schedules across 5 platforms. Generated an additional $8,500 from closing=
+ a lead who saw a ai generated newsletter. Increased engagement attracted 3=
+ new high ticket leads. The system essentially turned content creation from=
+ a time-consuming bottleneck into an automated revenue driver - something t=
+hat wouldn&#x27;t have been possible to maintain manually at this scale and=
+ consistency.</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">Submission Date</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">Jun 2nd 2025, 4:27 pm</td>
+            </tr>
+            <tr>
+              <td style=3D"color: #666; width: 33.3%; border: 1px solid lig=
+htgray; padding: 8px 12px; background-color: #f7f7f7;">URL</td>
+              <td style=3D"color: black; width: 66.6%; border: 1px solid li=
+ghtgray; padding: 8px 12px;">https://pages.aiautomationsociety.ai/featured<=
+/td>
+            </tr>
+        </tbody>
+      </table>
+    <img width=3D"1" height=3D"1" alt=3D"" src=3D"https://email.mail.aiauto=
+mationsociety.ai/o/eJxskD2P2zAMhn9NNBoyI38NHIqiXoIU6NCmm0FLFMJLLPlkObn8-0OC=
+Gy5AVhJ8-LyvHcShOb0fFn_qx9vH7_2u-Qf55y_lsCEPelSMZWPaTtdt3SmeSM5Dvs2Mia6Kw0V=
+SDBOHjHOKbrVZYlBHBF9yRXXZkXHA3oxbaIFGYF-XHkqrBEFDpWsNsIXGdEVpnDc0Wt02Birgjd=
+H3XwUJrTlOdAcv0QrnW0GizvGh_mPfNQffw6762_7v-v5t3v5RE-djdEizqBCzeLGP62GJa7KMT=
+hLb_Lx6JPo-UXOKF3Gc8MzkbAyBbY5JJVxokrAxmoTCcuVUrIv6Ij8BMt4dXwpmtHEaXtZ-QfgM=
+AAD__5Hpil0">
+--a60398c5f3ba46381f3e67d0dc262526131eab905a7c6e4c652c10894e99--

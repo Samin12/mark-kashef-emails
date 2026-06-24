@@ -1,0 +1,644 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:66bc:700c:20b0:327:fa7d:8073 with SMTP id qk12-n2csp794948gec;
+        Fri, 19 Jun 2026 15:05:23 -0700 (PDT)
+X-Received: by 2002:a05:620a:172a:b0:915:b9f6:718e with SMTP id af79cd13be357-92092648bd0mr934601685a.51.1781906723128;
+        Fri, 19 Jun 2026 15:05:23 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1781906723; cv=none;
+        d=google.com; s=arc-20260327;
+        b=X2kL2eUW6Sl9/18HOKQiod9iO1l+4wv1RuNK7pFKJjN8m6BCH+u6O3o/MI3DTqGQdG
+         hJ5cazGN74XjMpFcw1Eg+v938+ENzO0CINEIR9dBjpcT+qNRptXfbqxc02DtR6rxqr9A
+         +8QqULElPgqHVmE5W9OME2mSZ3QoRMsYG0JFkgGzluqkGswKf55rmgnItGf3BhMdhi9g
+         rmQB+J9+++5fQdjCIBIV6lmWNTK8eD3VmJZ80f4Y0lprUBDwkimmF+M6+CyKODiWeEGC
+         p6rDvXK5fD8weyFyWR3umiiRw4wGQ3FwmbB4en9smcW9pDb59SZoUragNq85dvSjI6yj
+         DFzg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:sid:list-unsubscribe-post:list-unsubscribe:feedback-id:reply-to
+         :subject:message-id:mime-version:from:date:dkim-signature;
+        bh=XUFEAeIGLqcKMciB5mRsCOSBbYWAGIQg80O86J9Y9So=;
+        fh=1F8r4tw3GoseHSMh9UU9b8baTSFfwknri2TjNdMQ1go=;
+        b=SIo/hac8FNFmUfRd2QxaUy/a50f7vxBQY1UJLOvlMgHdjROhvFA8pPwkBm0XLcbxo+
+         pvOEi4OTlffHQcfUXt/OmQWf8bsb+NlnpP+susc9wOBrrZfpY3qNaYZiHXXo0wcIHY+f
+         kwmpsPVPdYLkLjDG48wY5+zmYBchnN7u1k9E59/0grKMUjv/cVdIfy8+FUtaOgkRWNNy
+         7Z1c6FEf6pTTUJWdVaRTvQrTpwQuqA6DRyYniea2z8fwHkdLuxbC2oDQxz9A7XJscOlO
+         xqxyf7+aXAA5cefhZU2na6OxrMtjpMikZzm/J7r9z4CumEwhO2YzO398xxKR3HHsMPE2
+         b/7w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b=48Mri5hP;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.186.207 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=aiautomationsociety.ai
+Return-Path: <bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai>
+Received: from o32.ptr6346.mail.beehiiv.com (o32.ptr6346.mail.beehiiv.com. [149.72.186.207])
+        by mx.google.com with ESMTPS id af79cd13be357-921dc4138b2si110789685a.428.2026.06.19.15.05.22
+        for <samin@aianswer.us>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 19 Jun 2026 15:05:23 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.186.207 as permitted sender) client-ip=149.72.186.207;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@aiautomationsociety.ai header.s=203 header.b=48Mri5hP;
+       spf=pass (google.com: domain of bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai designates 149.72.186.207 as permitted sender) smtp.mailfrom="bounces+58351520-22a2-samin=aianswer.us@em9761.aiautomationsociety.ai";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=aiautomationsociety.ai
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=aiautomationsociety.ai;
+	h=content-type:date:from:mime-version:subject:reply-to:list-unsubscribe:
+	list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=203; t=1781906722;
+	bh=XUFEAeIGLqcKMciB5mRsCOSBbYWAGIQg80O86J9Y9So=;
+	b=48Mri5hPHKLqrGxs/psyQGFc0OotNcU0U3kd4gUFJjnpM01yHsi8fIgEZO4cMIFuLr1t
+	vbUBfvH+OT2iXanFoujI5k3Ww592FREDrLuhnPMLFVsYA49evkVDtXnjm4FiZDruZQvmtf
+	w7azCRC6OIlAKo7mLoNPxw8+YV3KhF7mNxp048uV+XepKJ+hFX6T6Pg+ZIlOETr1O1h+2H
+	kiA8BlyETkRTZZVU94jeGRJHCnH70HFNphnzSg7CyddzextIMbhrDrCM5A1bd6WQHrSlX3
+	Ox7OvN8Ath7S0qAEX5ZJ4i5a37q14UCgNdbQ1DfVoOEuQmY/Qjzrc18heEoT17fw==
+Received: by recvd-5c9bfd466c-zz68v with SMTP id recvd-5c9bfd466c-zz68v-1-6A35BD19-AA
+	2026-06-19 22:05:13.726511631 +0000 UTC m=+249644.181929051
+Received: from NTgzNTE1MjA (unknown)
+	by geopod-ismtpd-33 (SG) with HTTP
+	id KJfmdXqlSu66hopORE6W9A
+	Fri, 19 Jun 2026 22:05:13.694 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=94de0eed94bbe4e01fd8954183606c5924edbf586363df643da35dcff9d4
+Date: Fri, 19 Jun 2026 22:05:22 +0000 (UTC)
+From: Nate Herk <nate@aiautomationsociety.ai>
+Mime-Version: 1.0
+Message-ID: <KJfmdXqlSu66hopORE6W9A@geopod-ismtpd-33>
+Subject: Every Level of a Claude Second Brain Explained
+Reply-To: Nate Herk <nate@aiautomationsociety.ai>
+Feedback-ID: 
+ =?us-ascii?Q?631e9551-69af-440a-bcfd-a5fbaa269e81=3Anewsletter=3A27395fb3-4555-?=
+ =?us-ascii?Q?45c9-bbe9-536407bef680=3Aa6be79ad12e198b?=
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3A27395fb3-4555-45c9-bbe9-536407bef680+ebd98d65-4d16-420?=
+ =?us-ascii?Q?3-8af5-5de2cca7918e+631e9551-69af-440a-?=
+ =?us-ascii?Q?bcfd-a5fbaa269e81=40unsub=2Ebeehiiv=2Ecom=3E=2C?=
+ =?us-ascii?Q?_=3Chttps=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2Funsubscribe=2FeyJ0eXA?=
+ =?us-ascii?Q?iOiJKV1QiLCJhbGciOiJIUzI1NiJ9=2EeyJzdWJzY?=
+ =?us-ascii?Q?3JpYmVyX2lkIjoiZWJkOThkNjUtNGQxNi00MjAz?=
+ =?us-ascii?Q?LThhZjUtNWRlMmNjYTc5MThlIiwicG9zdF9pZCI?=
+ =?us-ascii?Q?6IjYzMWU5NTUxLTY5YWYtNDQwYS1iY2ZkLWE1Zm?=
+ =?us-ascii?Q?JhYTI2OWU4MSIsImxhc3RfcmVzb3VyY2VfZ3VpZ?=
+ =?us-ascii?Q?CI6IlBvc3Q6NjMxZTk1NTEtNjlhZi00NDBhLWJj?=
+ =?us-ascii?Q?ZmQtYTVmYmFhMjY5ZTgxIn0=2EmUQorSvVdfalOPO?=
+ =?us-ascii?Q?RqdUdUKQHk2pWboMnQwgetAyxRVg=3E?=
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+sId: 27395fb3-4555-45c9-bbe9-536407bef680
+x-beehiiv-ids: 
+ =?us-ascii?Q?{=22account=5Fname=22=3A=22https=3A=2F=2Fnewsletter=2Eaiautomationsociety=2Eai=2F=22=2C=22?=
+ =?us-ascii?Q?campaign=5Fid=22=3A=22631e9551-69af-440a-bcfd-a?=
+ =?us-ascii?Q?5fbaa269e81=22=2C=22category=22=3A=22newsletter=22=2C=22e?=
+ =?us-ascii?Q?mail=5Fgenerated=5Fat=22=3A1781906713=2C=22user=5Fid=22?=
+ =?us-ascii?Q?=3A=2227395fb3-4555-45c9-bbe9-536407bef680=22?=
+ =?us-ascii?Q?}?=
+x-beehiiv-type: newsletter
+x-list-id: 27395fb3-4555-45c9-bbe9-536407bef680
+x-list-owner: <mailto:nate@aiautomationsociety.ai>
+x-newsletter: https://newsletter.aiautomationsociety.ai/p/new-post-5816
+x-newsletter-id: https://newsletter.aiautomationsociety.ai/
+x-newsletter-signup: https://newsletter.aiautomationsociety.ai/subscribe
+X-SG-EID: 
+ =?us-ascii?Q?u001=2E18jU5NDkSEilFADDS4AUl8gbdAFl5dTngsMeBLwEAMUbfZ1dWlVRBzoZy?=
+ =?us-ascii?Q?BQAe8khTnj2TkusalWJajERZHD=2FtLQEenr9F=2FGj?=
+ =?us-ascii?Q?tI7uzpRoH3toNhDUjMHCiWVcgClUkhF1jgOQclf?=
+ =?us-ascii?Q?FWQLenXq1LBzJs6sz=2FIrPLV2+isW4BBd7JWUY0f?=
+ =?us-ascii?Q?ePH6TOeWI+CSuJ=2Fsw4+dRP9KAS6fxxltmfhaqXS?=
+ =?us-ascii?Q?VryWi8rs0WR8Lg4c5TAIsuJ908EL=2FZ8XqWaSHWt?= =?us-ascii?Q?fBSK?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprD1ZcmFObA4po1bG?=
+ =?us-ascii?Q?aUE6gyc0chAhb+Ogo0tE2amMLhy8yYmE3ibelyF?=
+ =?us-ascii?Q?M6cy3p9MfOnDaAKVD8VYOVlLxKdZFDbTnQ8tPWm?=
+ =?us-ascii?Q?lTcfM8HjyQDlr+7wbPir1RVBuWeO7wm66VwtDZW?=
+ =?us-ascii?Q?xw7xt5taWHGKZsKduuI2lSklAXLUQUCDQ58LLPd?=
+ =?us-ascii?Q?lYBQZKaBdEzBxfp+7DqCfSAqw5dKEiZF+zkDL8G?=
+ =?us-ascii?Q?rx2An6RZVawdyfXyOs3iFjWHFjHcMe3qi5BWEGs?=
+ =?us-ascii?Q?EEiJU=2FsEP7UC9K3mhYlRwz9vqc4Ta8ZiilsdyRL?=
+ =?us-ascii?Q?NhPH7QY7G6hS5T=2F=2FlLYjKSqfgFlDCOaP70WuZTN?=
+ =?us-ascii?Q?apNg+R0xhw9SzIAYfVFPfWWLVOSAi6hW4zmVNA+?=
+ =?us-ascii?Q?EkkYf2Efts2VhhJQDJ6JXuLB+=2FHisb2K5YXa4vG?=
+ =?us-ascii?Q?8o8QVUT2by=2FO1ZOKwjiqWRw=3D=3D?=
+To: "samin@aianswer.us" <samin@aianswer.us>
+X-Entity-ID: u001.A4iBUOcaZEPUdrDzga8L9A==
+
+--94de0eed94bbe4e01fd8954183606c5924edbf586363df643da35dcff9d4
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+=E2=80=94=E2=80=94=E2=80=94
+
+You are reading a plain text version of this post. For the best experience,=
+ copy and paste this link in your browser to view the post online:
+https://newsletter.aiautomationsociety.ai/p/new-post-5816
+
+--94de0eed94bbe4e01fd8954183606c5924edbf586363df643da35dcff9d4
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Mime-Version: 1.0
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xml=
+ns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com=
+:office:office" style=3D"font-size:16px;"><head></head><head><meta charset=
+=3D"utf-8"/><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3Dedge"/><!--<![endif]--><meta name=3D"viewport" content=3D"width=3D=
+device-width,initial-scale=3D1"/><meta name=3D"x-apple-disable-message-refo=
+rmatting"/><meta name=3D"format-detection" content=3D"telephone=3Dno,addres=
+s=3Dno,email=3Dno,date=3Dno,url=3Dno"/><meta name=3D"color-scheme" content=
+=3D"light"/><meta name=3D"supported-color-schemes" content=3D"light"/><titl=
+e>Every Level of a Claude Second Brain Explained</title><!--[if mso]><xml><=
+o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch>=
+</o:OfficeDocumentSettings></xml><![endif]--><style>
+  :root { color-scheme: light; supported-color-schemes: light; }
+  body { margin: 0; padding: 0; min-width: 100%!important; -ms-text-size-ad=
+just: 100% !important; -webkit-transform: scale(1) !important; -webkit-text=
+-size-adjust: 100% !important; -webkit-font-smoothing: antialiased !importa=
+nt; }
+  .body { word-wrap: normal; word-spacing:normal; }
+  table.mso { width: 100%; border-collapse: collapse; padding: 0; table-lay=
+out: fixed; }
+  img { border: 0; outline: none; }
+  table {  mso-table-lspace: 0px; mso-table-rspace: 0px; }
+  td, a, span {  mso-line-height-rule: exactly; }
+  #root [x-apple-data-detectors=3Dtrue],
+  a[x-apple-data-detectors=3Dtrue],
+  #MessageViewBody a { color: inherit !important; text-decoration: inherit =
+!important; font-size: inherit !important; font-family: inherit !important;=
+ font-weight: inherit !important; line-height: inherit !important; }
+  span.MsoHyperlink { color: inherit !important; mso-style-priority: 99 !im=
+portant; }
+  span.MsoHyperlinkFollowed { color: inherit !important; mso-style-priority=
+: 99 !important; }
+  .a { background-color:#FFFFFF; }
+  .b { background-color:#030712; }
+  .c  { background-color:#FFFFFF; }
+  .d { background-color:#EAEBEC; }
+  .d2 { background-color:#FFFFFF; }
+  .d3 { background-color:#FFFFFF; }
+  h1 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h2 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h3 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h4 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h5 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h6 a { text-decoration:underline;color:#0C4A6E !important;font-style:ital=
+ic; }
+  h1, h1 a, h2, h2 a, h3, h3 a, h4, h4 a, h5, h5 a, h6, h6 a, ul, li, ol, p=
+, p a { margin: 0;padding: 0; }
+  h1 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:28px;color:#2A2A2A;line-height:1.75;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h2 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:24px;color:#2A2A2A;line-height:1.5;padding-bottom:4px;pa=
+dding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h3 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:20px;color:#2A2A2A;line-height:1.25;padding-bottom:4px;p=
+adding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h4 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:18px;color:#2A2A2A;line-height:1.125;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h5 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:16px;color:#2A2A2A;line-height:1;padding-bottom:4px;padd=
+ing-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  h6 { font-family:'Trebuchet MS','Lucida Grande',Tahoma,sans-serif;font-we=
+ight:400;font-size:14px;color:#2A2A2A;line-height:0.875;padding-bottom:4px;=
+padding-top:16px;mso-margin-top-alt:16px;mso-margin-bottom-alt:4px }
+  p { font-family:'Helvetica',Arial,sans-serif;font-weight:400;color:#2D2D2=
+D;font-size:16px;line-height:1.5;padding-bottom:12px;padding-top:12px;mso-m=
+argin-top-alt:12px;mso-margin-bottom-alt:12px; }
+  p a, .e a, ul a, li a, .h a, .h2 a, .h3 a { word-break:break-word;color:#=
+0C4A6E !important;text-decoration:underline;text-decoration-color:#0C4A6E;f=
+ont-style:italic; }
+  p a span, .e a span, ul a span, li a span { color: inherit }
+  p .bold { font-weight:bold;color:#2D2D2D; }
+  p span[style*=3D"font-size"] { line-height: 1.6; }
+  .f p { font-size:12px;line-height:15px;color:#2D2D2D;padding:0; }
+  .f p a { color:#2D2D2D !important; }
+  .g p { font-family:'Helvetica',Arial,sans-serif;font-size:14px;line-heigh=
+t:20px;font-weight:normal;margin:0; }
+  .g p a  { text-decoration: underline; }
+  .i p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-size=
+:15px;color:#2D2D2D; }
+  .i p a { color:#2D2D2D !important; }
+  .i2 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.5;font-siz=
+e:15px;color:#2D2D2D; }
+  .i2 p a { color:#2D2D2D !important; }
+  .i3 p { font-family:'Helvetica',Arial,sans-serif;line-height:1.8;font-siz=
+e:24px;color:#2D2D2D; }
+  .i3 p a { color:#2D2D2D !important; }
+  .h p a { color:#0C4A6E !important; }
+  .h2 p a { color:#0C4A6E !important; }
+  .h3 p a { color:#0C4A6E !important; }
+  .f p a, .i p a, .i2 p a, .i3 p a, .h p a, .h2 p a, .h3 p a { text-decorat=
+ion:underline; }
+  .j { border-top:3px solid #030712; }
+  .k p { padding-left:15px;padding-bottom:0px;padding-top:6px;mso-margin-to=
+p-alt:6px;mso-margin-bottom-alt:0px;mso-margin-left-alt:15px; }
+  .o { background-color:#FFFFFF;border:1px solid #0C4A6E;border-radius:5px;=
+ }
+  .o p { font-family:'Helvetica',Arial,sans-serif;padding:0px;margin:0px; }
+  .l p,
+  .l p a, .l a { font-size:14px;line-height:20px;font-weight: bold;color:#2=
+D2D2D;padding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .m p,
+  .m p a { font-size:13px;line-height:18px;font-weight:400;color:#2D2D2D;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .n p,
+  .n p a { font-size:12px;line-height:17px;font-weight:400;color:#0C4A6E;pa=
+dding-bottom:6px;mso-margin-bottom-alt:6px;text-decoration:none; }
+  .p { background-color:#FFFFFF;max-width:520px;border:1px solid #E1E8ED;bo=
+rder:1px solid rgba(80, 80, 80, 0.3);border-radius:5px; }
+  .q { font-size:16px;font-family:Helvetica,Roboto,Calibri,sans-serif !impo=
+rtant;border:1px solid #e1e8ed;border:1px solid rgba(80, 80, 80, 0.3);borde=
+r-radius:10px;background-color:#FFFFFF; }
+  .q p { font-size:16px;font-family:system-ui,Helvetica,Roboto,Calibri,sans=
+-serif !important;color:#222222;padding:4px 0; }
+  .r { border:1px solid #E1E8ED !important;border-radius:5px; }
+  .s p { font-size: 14px; line-height: 17px; font-weight: 400; color: #6978=
+82; text-decoration: none; }
+  .t p { font-family:'Helvetica',Arial,sans-serif;font-size:12px;line-heigh=
+t:1.5;font-weight:400;color:#000000;font-style:italic;padding:0px; }
+  .v { border-radius:8px;border:solid 0px #030712;background-color:#030712;=
+font-family:'Verdana',Geneva,sans-serif;color:#FFFFFF; }
+  .v a { text-decoration:none;display:block;color:#FFFFFF; }
+  .w p { font-size:12px;line-height:15px;font-weight:400;color:#FFFFFF; }
+  .w p a { text-decoration: underline !important;color:#FFFFFF !important; =
+}
+  ul { font-family:'Helvetica',Arial,sans-serif;margin:0px 0px 0px 25px !im=
+portant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style-ty=
+pe:disc !important;font-size:16px; }
+  ul ul { list-style-type:circle !important; }
+  ul ul ul { list-style-type:square !important; }
+  ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul { list-style-type:square !important; }
+  ul ul ul ul ul ul ul { list-style-type:disc !important; }
+  ul ul ul ul ul ul ul ul { list-style-type:circle !important; }
+  ul ul ul ul ul ul ul ul ul { list-style-type:square !important; }
+  ul > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  .poll-choices > li { margin: 4px 0px 0px 0px !important; }
+  ol { font-family:'Helvetica',Arial,sans-serif;margin: 0px 0px 0px 25px !i=
+mportant;padding:0px !important;color:#2D2D2D;line-height:24px;list-style:d=
+ecimal;font-size:16px; }
+  ol > li { font-family:'Helvetica',Arial,sans-serif;margin:10px 0px 0px 0p=
+x !important;padding: 0px 0px 0px 0px !important; color: #2D2D2D; }
+  li > p, li p { font-family:'Helvetica',Arial,sans-serif;font-size:16px;fo=
+nt-weight:normal;line-height:24px;padding:0px; }
+  .e h3,
+  .e p,
+  .e span { padding-bottom:0px;padding-top:0px;mso-margin-top-alt:0px;mso-m=
+argin-bottom-alt:0px; }
+  .e span,
+  .e li { font-family:'Helvetica',Arial,sans-serif;font-size:16px;color:#2D=
+2D2D;line-height:24px; }
+  .rec { font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSys=
+temFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-ser=
+if, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color E=
+moji" !important; }
+  .rec__button:hover { background-color: #f9fafb !important; }
+  .copyright a {color: inherit !important; text-decoration: none !important=
+; font-size: inherit !important; font-family: inherit !important; font-weig=
+ht: inherit !important; line-height: inherit !important;}
+  .txt_social p { padding: 0; word-break: break-all; }
+  .table, .table-c, .table-h { border: 1px solid #C0C0C0; }
+  .table-c { padding:5px; background-color:#FFFFFF; }
+  .table-c p { color: #2D2D2D; font-family:'Helvetica',Arial,sans-serif !im=
+portant;overflow-wrap: break-word; }
+  .table-h { padding:5px; background-color:#F1F1F1; }
+  .table-h p { color: #2A2A2A; font-family:'Trebuchet MS','Lucida Grande',T=
+ahoma,sans-serif !important;overflow-wrap: break-word; }
+  @media only screen and (max-width:667px) {
+    .aa, .w100pc { width: 100% !important; }
+    .bb img { width: 100% !important; height: auto !important; max-width: n=
+one !important; }
+    .cc { padding: 0px 8px !important; }
+    .ee { padding-top:10px !important;padding-bottom:10px !important; }
+    .ff ul, .ff ol { margin: 0px 0px 0px 10px !important;padding: 0px !impo=
+rtant; }
+    .ff li { margin:10px 0px 0px 10px !important; }
+    .r {height:140px !important;}
+    .s p { font-size:13px !important;line-height:15px !important; }
+    .mob-hide {display:none !important;}
+    .mob-show {display: block !important; width: auto !important; overflow:=
+ visible !important; float: none !important; max-height: inherit !important=
+; line-height: inherit !important;}
+    .mob-stack {width:100% !important;display:block !important;}
+    .mob-w-full {width:100% !important;}
+    .mob-block {display:block !important;}
+    .embed-img {padding:0px 0px 12px 0px !important;}
+    .socialShare {padding-top:15px !important;}
+    .rec { padding-left:15px!important;padding-right:15px!important; }
+    .bodyWrapper { padding:10px 4px 10px 4px !important; }
+    .social-mobile {float:left !important;margin-top:10px !important;}
+  }
+  @media screen and (max-width: 480px) {
+    u + .a .gg { width: 100% !important; width: 100vw !important; }
+    .tok-heart { padding-top:75% !important; }
+    .tok-play { padding-top: 250px !important; }
+  }
+  @media screen and (max-width: 320px) {
+    .tok-heart { padding-top:65% !important; }
+  }
+  .u { border: 1px solid #CACACA !important; border-radius: 2px !important;=
+ background-color: #ffffff !important; padding: 0px 13px 0px 13px !importan=
+t; font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Se=
+goe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif !important;fon=
+t-size: 12px !important; color: #767676 !important; }
+  .u a { text-decoration: none; display: block !important; color: #767676 !=
+important; margin: 0px !important; }
+  .u span, .u img { color: #767676 !important;margin:0px !important; max-he=
+ight:32px !important;background-color:#ffffff !important; }
+</style><!--[if mso]><style type=3D"text/css">
+    h1, h2, h3, h4, h5, h6 {font-family: Arial, sans-serif !important;}
+    body, table, td, p, a, span {font-family: Arial, sans-serif !important;=
+}
+    sup { font-size: 100% !important;vertical-align: .5em !important;mso-te=
+xt-raise: -1.5% !important;line-height: 0 !important; }
+    ul { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ul li { margin-left: 0px !important; mso-special-format: decimal; }
+    ol { margin-left:0px !important; margin-right:10px !important; margin-t=
+op:20px !important; margin-bottom:20px !important; }
+    ol li { margin-left: 0px !important; mso-special-format: decimal; }
+    li.listItem { margin-left:15px !important; margin-top:0px !important; }
+    .paddingDesktop { padding: 10px 0 !important; }
+    .edm_outlooklist { margin-left: -20px !important; }
+    .embedImage { display:none !important; }
+</style><![endif]--><!-- __merge_tags_in_links__ --><style></style></head><=
+body class=3D"a" style=3D"margin:0px auto;padding:0px;word-wrap:normal;word=
+-spacing:normal;background-color:#FFFFFF;"><div role=3D"article" aria-roled=
+escription=3D"email" aria-label=3D"email_name" lang=3D"en" style=3D"font-si=
+ze:1rem"><div style=3D"display:none;max-height:0px;overflow:hidden;"> A Cla=
+ude second brain breakdown, a client pipeline automated, and Codex hits 5M =
+users with a free bonus through June 24. &#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&=
+#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#16=
+0;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&=
+#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#820=
+4;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#=
+8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160=
+;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#=
+160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204=
+;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8=
+204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;=
+&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#1=
+60;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;=
+&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#8204;&#160;&#82=
+04;&#160;&#8204; </div><table role=3D"none" width=3D"100%" border=3D"0" cel=
+lspacing=3D"0" align=3D"center" cellpadding=3D"0" class=3D"gg"><tr><td alig=
+n=3D"center" valign=3D"top"><table role=3D"none" width=3D"670" border=3D"0"=
+ cellspacing=3D"0" cellpadding=3D"0" class=3D"aa" style=3D"width:670px;tabl=
+e-layout:fixed;"><tr><td class=3D"bodyWrapper" align=3D"center" valign=3D"t=
+op" style=3D"padding:10px 5px 10px 5px;"><table role=3D"none" width=3D"100%=
+" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td=
+ align=3D"center" valign=3D"top" style=3D"border-width:0px 0px 0px 0px;bord=
+er-style: solid; border-color: #FFFFFF;border-radius:10px 10px 0px 0px;back=
+ground-color:#FFFFFF;" class=3D"c"><table role=3D"none" width=3D"100%" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr id=3D"hea=
+der"><td style=3D"padding:15px 15px 0px 15px;"><div style=3D"padding-top:0p=
+x;padding-right:0px;padding-bottom:20px;padding-left:0px;"><table role=3D"n=
+one" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center"><tr><td class=3D"f" align=3D"right" valign=3D"top"><p> June 19,=
+ 2026 </p></td></tr><tr><td class=3D"dd" align=3D"center" valign=3D"top" st=
+yle=3D"padding:15px 0;"><table role=3D"none" width=3D"100%" border=3D"0" ce=
+llspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=3D"center"=
+ valign=3D"top"><h1 style=3D"text-align:left;font-family:'Trebuchet MS','Lu=
+cida Grande',Tahoma,sans-serif;font-weight:Bold;font-size:32px;color:#2A2A2=
+A;padding:2px 0;line-height:38px;"> Every Level of a Claude Second Brain Ex=
+plained </h1><p style=3D"text-align:left;font-family:'Helvetica',Arial,sans=
+-serif;font-weight:normal;font-size:20px;color:#3E3E3E;padding:5px 0;line-h=
+eight:24px;"> A Claude second brain breakdown, a client pipeline automated,=
+ and Codex hits 5M users with a free bonus through June 24. </p></td></tr><=
+/table></td></tr><tr><td style=3D"line-height:0;"><div data-open-tracking=
+=3D"true"> <img src=3D"https://elinkb0c.aiautomationsociety.ai/ss/o/u001.jt=
+fl9GLPjtrGHr0IMmdRtw/4rm/W9baoG7GQjqRb7nRHzzHWg/ho.gif" alt=3D"" width=3D"1=
+" height=3D"1" border=3D"0" style=3D"height:1px !important;width:1px !impor=
+tant;border-width:0 !important;margin-top:0 !important;margin-bottom:0 !imp=
+ortant;margin-right:0 !important;margin-left:0 !important;padding-top:0 !im=
+portant;padding-bottom:0 !important;padding-right:0 !important;padding-left=
+:0 !important;"/> </div></td></tr></table></div></td></tr><tr id=3D"content=
+-blocks"><td class=3D"email-card-body" align=3D"center" valign=3D"top" styl=
+e=3D"padding-bottom:15px;"><table role=3D"none" width=3D"100%" border=3D"0"=
+ cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td style=3D"padd=
+ing:4px 15px"><table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bor=
+der=3D"0" style=3D"max-width: 600px; margin: 0 auto; font-family: Arial, sa=
+ns-serif; color: #1a1a1a;"><tbody><tr><td style=3D"padding: 24px 0;"><h2 st=
+yle=3D"margin: 0 0 12px 0; font-size: 18px; color: #1a1a1a;">In This Issue<=
+/h2><ul style=3D"margin: 0; padding: 0 0 0 20px; font-size: 15px; line-heig=
+ht: 1.6; color: #333333;"><li style=3D"margin-bottom: 6px;">Five levels of =
+building a Claude second brain, from basic file search to fully autonomous =
+recall.</li><li style=3D"margin-bottom: 6px;">Robert automated a client's o=
+utbound email pipeline and got their call center actually following up.</li=
+><li style=3D"margin-bottom: 6px;">OpenAI's Codex just crossed 5 million we=
+ekly users, and there's a free bonus available through June 24 if you use i=
+t.</li></ul></td></tr><tr><td style=3D"padding: 0;"><hr style=3D"border: no=
+ne; border-top: 1px solid #eeeeee; margin: 0;"></td></tr><tr><td style=3D"p=
+adding: 24px 0;"><p style=3D"margin: 0 0 4px 0; font-size: 13px; font-weigh=
+t: bold; color: #888888; text-transform: uppercase; letter-spacing: 1px;">N=
+ew Video:</p><h2 style=3D"margin: 0 0 16px 0; font-size: 22px; color: #1a1a=
+1a;">Every Level of a Claude Second Brain Explained</h2><a href=3D"https://=
+elinkb0c.aiautomationsociety.ai/ss/c/u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lV=
+LbDvGOnPMRbj1rwVrXHTck2hIU01ytm6ClnUpm2K0lB7mfU5yrnXJjbg8QOjFt3YAAKynvRly7A=
+Z5RR698TUVLB1zYkbta24co1HZnzOxjFXLUZv3ry3OJUJaQO2r6SdQ3rs1ZE-tuIy_yHTO_Bfo-=
+2VgtVkOcj2AoD3b_3MEPaz31dIy6HzPc_NXe6k-vE4IDjB0d-OGcjLL4MASMx2vqbk5JDz52cpq=
+avnEF7OLT0BiCFKjmxKk0A8cDqQ-BCgG9eRr69RPo/4rm/W9baoG7GQjqRb7nRHzzHWg/h0/h00=
+1.ucSZbc9ApWzeaFdGIbmalfGlEKZ3EarLhKYHTNVghxg" style=3D"display: block; mar=
+gin: 0 0 16px 0;"><img src=3D"https://img.youtube.com/vi/DTCyvo6cC54/maxres=
+default.jpg" alt=3D"Every Level of a Claude Second Brain Explained" style=
+=3D"width: 100%; max-width: 600px; height: auto; border-radius: 6px; displa=
+y: block;"></a><p style=3D"margin: 0 0 16px 0; font-size: 15px; line-height=
+: 1.6; color: #333333;">There are five distinct levels to building a Claude=
+ second brain, and most people are stuck at level one.</p><p style=3D"margi=
+n: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;">Level on=
+e is just finding a file by searching an exact word. Level five is a fully =
+autonomous system that knows your business, your client relationships, and =
+your IP better than you do. The difference between them isn't the tool. It'=
+s how the data is organized.</p><p style=3D"margin: 0 0 16px 0; font-size: =
+15px; line-height: 1.6; color: #333333;"><strong>The insight that changes h=
+ow you build:</strong> Start from the end. Before you organize a single fil=
+e, ask how you'll access this data later. The shape of the basketball deter=
+mines the size of the hoop. Jon shows his actual setup (a Herku project, ju=
+st markdown files and folders) and walks through what separates each level,=
+ including semantic search (finding by meaning, not exact match) and full r=
+elationship mapping.</p><p style=3D"margin: 0 0 24px 0; font-size: 15px; li=
+ne-height: 1.6; color: #333333;"><strong>How this helps you:</strong> Your =
+moat is your data. This video shows you how to actually organize it so your=
+ agents can use it, not just find it.</p><table cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0"><tbody><tr><td style=3D"background-color: #007bff; bo=
+rder-radius: 6px;"><a href=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/=
+u001.VkheyC2iT8s9YixUfVE0FN6mOGbCz03lVLbDvGOnPMRbj1rwVrXHTck2hIU01ytm6ClnUp=
+m2K0lB7mfU5yrnXJjbg8QOjFt3YAAKynvRly7AZ5RR698TUVLB1zYkbta24co1HZnzOxjFXLUZv=
+3ry3OJUJaQO2r6SdQ3rs1ZE-tuIy_yHTO_Bfo-2VgtVkOcj2AoD3b_3MEPaz31dIy6HzPc_NXe6=
+k-vE4IDjB0d-OGeeOo2QBr9_Zujgy33ZMhAJ26EFSpJ1GgSYK6UgmwphKgn5xFJBlGtnXyMu9ew=
+rr_M/4rm/W9baoG7GQjqRb7nRHzzHWg/h1/h001.vqy11HQBu9ZNST4-Bly6pDKmKfvmeHvL-Zy=
+Bw58b6bY" style=3D"display: inline-block; padding: 12px 24px; font-family: =
+Arial, sans-serif; font-size: 15px; font-weight: bold; color: #ffffff; text=
+-decoration: none;">Watch and Discuss</a></td></tr></tbody></table></td></t=
+r><tr><td style=3D"padding: 0;"><hr style=3D"border: none; border-top: 1px =
+solid #eeeeee; margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"><p =
+style=3D"margin: 0 0 4px 0; font-size: 13px; font-weight: bold; color: #888=
+888; text-transform: uppercase; letter-spacing: 1px;">Winning Is All We Do<=
+/p><h2 style=3D"margin: 0 0 16px 0; font-size: 22px; color: #1a1a1a;">Rober=
+t automated a client's outbound email pipeline from scratch</h2><img src=3D=
+"https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/5f7e=
+bc14-c69c-443e-8db5-3c409ffdf2c0/Screenshot_at_Jun_18_17-20-50.png?t=3D1781=
+817668" alt=3D"Student win screenshot" style=3D"width: 100%; max-width: 600=
+px; height: auto; border-radius: 6px; display: block; margin: 0 0 16px 0;">=
+<p style=3D"margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #=
+333333;"><strong>What happened:</strong> Robert's client had a call center =
+calling leads, but nothing was following up by email. Sales managers emaile=
+d Robert their daily lead lists as Excel files. He built an automation that=
+ handles the rest: when the file lands in his inbox, it extracts the email,=
+ address, and name data, normalizes it (no more "N123 MAIN STREET" showing =
+up as a deliverable address), and uploads every contact directly into Insta=
+ntly as a ready-to-run campaign. No manual cleanup. No copy-paste. Just res=
+ults.</p><p style=3D"margin: 0 0 16px 0; font-size: 15px; line-height: 1.6;=
+ color: #333333;"><strong>The opportunity for you:</strong> Businesses runn=
+ing call centers almost always have messy lead data and no email follow-up.=
+ An automation that converts a spreadsheet into a live campaign solves a pr=
+oblem they didn't know anyone could fix. Robert's words say it best: "Life =
+got easier."</p><p style=3D"margin: 0 0 24px 0; font-size: 13px; line-heigh=
+t: 1.5; color: #555555; font-style: italic;">This is one of many success st=
+ories from AI Automation Society Plus. If you're not a member, you're missi=
+ng out.</p><table cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tbody><=
+tr><td style=3D"background-color: #007bff; border-radius: 6px;"><a href=3D"=
+https://elinkb0c.aiautomationsociety.ai/ss/c/u001.sUMBhgQeRd9Qnhv4nbgBFzMOQ=
+Q8QVEsqhqtd_5TB8UqmpZv-n0v97IvP73VQj3nS0vJkAiw4-xW9XasYLpq76t-NylJoDnO8Knzi=
+Seij3ZXIPAKpKHh0SvzKSmTSWkOG86up6fBwdKpjfJvUrTyz_wAleTC4JE-qKsBTKbBV4suvZli=
+6biHo7OncF_3NLGUME_E_r8wV2PGolDvCHKSs7V2j2KdYb7e5gRlWV86KvVbCgV_BUtoPKpDLEL=
+KE0d2wdIoXSoR7kyqWxmIEle846Yk9vCXnRjhhvljQnMJRK8nyWAyp4sKB8YbG0enOrWKG/4rm/=
+W9baoG7GQjqRb7nRHzzHWg/h2/h001.12xEa2V2hT8PGSxA2r7jnCrQz8hCKoVHdh1jTMt-PLg"=
+ style=3D"display: inline-block; padding: 12px 24px; font-family: Arial, sa=
+ns-serif; font-size: 15px; font-weight: bold; color: #ffffff; text-decorati=
+on: none;">Join the Fun</a></td></tr></tbody></table></td></tr><tr><td styl=
+e=3D"padding: 0;"><hr style=3D"border: none; border-top: 1px solid #eeeeee;=
+ margin: 0;"></td></tr><tr><td style=3D"padding: 24px 0;"><p style=3D"margi=
+n: 0 0 4px 0; font-size: 13px; font-weight: bold; color: #888888; text-tran=
+sform: uppercase; letter-spacing: 1px;">In the News</p><h2 style=3D"margin:=
+ 0 0 16px 0; font-size: 22px; color: #1a1a1a;">Codex just hit 5 million wee=
+kly users. If you use it, there's a free bonus through June 24.</h2><p styl=
+e=3D"margin: 0 0 16px 0; font-size: 15px; line-height: 1.6; color: #333333;=
+"><strong>The news:</strong> OpenAI Codex has crossed 5 million weekly acti=
+ve users and launched two features alongside the milestone. One is permanen=
+t: banked rate limit resets. Instead of your weekly limit resetting on a fi=
+xed timer (whether you need it or not), you can now save resets and use the=
+m when you actually need them. The other runs through June 24. Plus and Pro=
+ users can invite up to three friends to try Codex. When a friend sends the=
+ir first Codex message, you both get a bonus reset.</p><p style=3D"margin: =
+0 0 0 0; font-size: 15px; line-height: 1.6; color: #333333;"><strong>How it=
+ affects you:</strong> If you've been hitting Codex rate limits at the wron=
+g moment mid-build, the banked reset system fixes that. You decide when to =
+use your reset, not the clock. And if you're not hitting limits yet, the re=
+ferral is easy headroom to bank before the window closes. The bigger signal=
+ here: Codex is now growing through referral mechanics at 5 million weekly =
+users. That's not hype. That's a tool people are actively building with and=
+ recommending. <a href=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/u001=
+.vIwap7F5BoKkFByTrDP9CaAdcRmbimcRKrenySEvwCOGzAL7MTRbp2P19av8ncI1VtPSY-daqr=
+Nz4JlOEqrllmil71-gSYtJuMslC6VwayE04FHOne3hQWyiaYkHF32z2rcp0nQwB-DhRZHDoAq8d=
+uXcO9Ctgjf7x7QWRCghvtcZxSpFLG4pc-abRrzwR1Hbs2foiQJYhXICPwV6cHeU173HVqLHSCRK=
+YVJFUIDVAe05i_Q_UH1jyJOcC0P0r1j5TnHO2YQpzAa9-DKXhB1LkkNxppoXdcoh5A1uR3vt4Mz=
+rUfKtFhcz-Avnp9JGFRuh/4rm/W9baoG7GQjqRb7nRHzzHWg/h3/h001.m4Q-uiaD2XU14yK29g=
+SWe2TzF04ZSpZ8pYft8eLT70c" style=3D"color: #007bff;">Read more here.</a></p=
+></td></tr><tr><td style=3D"padding: 0;"><hr style=3D"border: none; border-=
+top: 1px solid #eeeeee; margin: 0;"></td></tr></tbody></table></td></tr></t=
+able></td></tr></table></td></tr><tr><td align=3D"center" valign=3D"top"><t=
+able role=3D"none" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center"><tr><td><tr><td class=3D"b" align=3D"center" valig=
+n=3D"top" bgcolor=3D"#030712" style=3D"padding:0px 0px 0px 0px;border-style=
+:solid;border-width: 0px 0px 0px 0px;border-color: #FFFFFF;border-bottom-le=
+ft-radius:10px;border-bottom-right-radius:10px;"><table role=3D"none" width=
+=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"=
+><tr><td height=3D"10" style=3D"line-height:1px;font-size:1px;height:10px;"=
+> &nbsp; </td></tr><tr><td class=3D"w" align=3D"center" valign=3D"top" styl=
+e=3D"padding:15px 15px 15px 15px;"><table role=3D"none" width=3D"100%" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td align=
+=3D"center" valign=3D"top"><p style=3D"font-family:'Verdana',Geneva,sans-se=
+rif;color:#FFFFFF!important;"> Update your <a href=3D'https://elinkb0c.aiau=
+tomationsociety.ai/ss/c/u001.jK05ZaKEMVPaw15AMw4_ufm8LGCXDf20ll6Fer2kHO5Ttk=
+LactbCb-Nyk9XPKh771oUvkJQL_1u_nb19WnwLng34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3=
+ibjnejl2y5mMQQZDZ8PJnrhviDIWsUG5lVkByBSNFTyYfHu07ZkGGrlOgUBAEpJg0V_Nau_xkro=
+OChwmc3Xa2Gngo6iV_wpXsOMvOATeGUOUQord-KvbSRFECbN1egqbfZdS4jv2BwsIJPp-lEjv5h=
+R-2ccQAUptCaw8Vq55RS39O4c-iqZcUlYv2c6BYRlVVU-9HcSAMuK2TNW0B_LVfdNA1vq2TqN6Q=
+qA1TiimBj26Xtv5oxOfytxwI7D_7E2y-yPng5PgqRAc1YDSikPddo_CI6Km0luJ84tVdymkMOJK=
+qN7zvcqJ23BRtMDV8LkidMeYzMx7ut1Vc4Y5qExO9RXRg8URGLMpKPZI93vq5PdXckqBVHBChRO=
+taCNjrZuVW_g0r7k8fpDA5T5xxpXyQmdDoXP3_MD1Jh22ikCaf4MRwgr_DhtBAzd8xHtM67AgTS=
+teKlNJKq3kAwvHyALK1Um-ixU_eaEbhBNvza7adNGtnAr-jQf_hUDoUPAa0GPshNss5yUW6tadi=
+l_Bv2Lof_fXq4QVgKGAluU5YtiOlbJCaXRPPdvYG1xnPZST_7dqVKZ3-F2mNmBw8DcqOJt2JyhG=
+fBPvQ1udTQ-MNZw8yhPVF0-DrLw_aRXloIA3K90SHQzGce3DqP93FhXd4YuyxcoW5qD_g/4rm/W=
+9baoG7GQjqRb7nRHzzHWg/h4/h001.8FFD9Qehr1JVDMAvMkLAwZ_qOOsYMG1M6M_9w9GHqOM' =
+style=3D'text-decoration:underline;text-decoration-color:#FFFFFF!important;=
+color:#FFFFFF!important;'>email preferences</a> or unsubscribe <a class=3D"=
+link" href=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/u001.jK05ZaKEMVP=
+aw15AMw4_ufm8LGCXDf20ll6Fer2kHO5TtkLactbCb-Nyk9XPKh771oUvkJQL_1u_nb19WnwLng=
+34Rq1F1WmpyfdYMq3EwWDZZ1kJKTKqqiAx3ibjnejlXx8wOTGE5FGqQNnJYmbIWeGk1xuBKpNsu=
+Rk25MtDRgtzhFk2Fp8PbMluc2CCSWBRG5nk32d2MmRMnFxmYVk8d3Z-0DoJiDUBUUFpU64jKPt7=
+NLKmLjfCjaGTofcyoGcPm7gTRByTXQ38sNA-oGigy4boZFUiJRjNxLBxGI-JpUA_xp0gueF17AL=
+SIqB8gTNnXSjQxS6PHYHSxz4OblDYIPCICtELaXcU134ehQnzfxeJkqIADR17RNjXh3NRDnONNZ=
+mQSkVVztKF90Zpqb-K7MDT2X2FgeaXhCMrXpIPdaHWE4wCHnfEKT_iUd8ewlfhRoBK0LVByeHdZ=
+Ihf0x5Hm-e52e3Uo0gTvTNXvFf6tu-WhjR-BbpZM3vrn4LbukHJxwRCf5ju5AGdBWSFIDu2_jqv=
+6ROXGwxEVrEQ_BrU_exrp3eRKHwn568uV5PG8rybamupoJffihlpJwqt0rQuC2j6lWTszO_Pajo=
+-V9RXY68ZVJwme7q_hkgaZC3-bsJos_yfq_X7QObBfUIN2qb9_IfcTRvUEfwDtvEDhh1zYpOtCq=
+v5V2U0JENQJo4jSD_8zczaEJ_fZgXLx1PJd4WbYBJjaaQw_ba_IZOgAaPUHsqGL_KTUneB1S6Yr=
+_R32aljZ8aIcXk_QyOV3L_gxBvUSwGnm2WMfLApJQWm78tVQRNAp4m21gY74pBIydjq1Fkn3-an=
+1-Z2vmqEk4kDB2JpujXkzvL9iq9hG3b7my_RePsD3pWdSgW0KFqX8-oN9o9-gbxHG8dWip6drSZ=
+ApTO0lhuZ49zO9wmldo31HRE7rZdyH4mhgsn77kQIZIX0kQeTm-DeNdyNJLuSWFrPLuZkxxk9fY=
+ANxQHVVD_lMsOdaskFV7j1R5RkVK32SKCsj7GdwxHYIQPXcjg5tmfRa9Wlu9VsXiN-ED5Ggu95o=
+wP7kODKSoLrQuUOXBqJem0T1D1g/4rm/W9baoG7GQjqRb7nRHzzHWg/h5/h001.p27Ny424gd07=
+I_I_Z6-3LAKZZ8dlqqWSykIiq-zUi9w" style=3D"text-decoration:underline;text-de=
+coration-color:#FFFFFF!important;color:#FFFFFF!important;"> here</a></p><p =
+class=3D"copyright" style=3D"font-family:'Verdana',Geneva,sans-serif;color:=
+#FFFFFF!important;"> &copy; 2026 AI Automation Society </p><p style=3D"font=
+-family:'Verdana',Geneva,sans-serif;color:#FFFFFF!important;"> 228 Park Ave=
+ S, #29976, New York, New York 10003, United States </p></td></tr><tr style=
+=3D"display: table-row !important;"><td align=3D"center" valign=3D"top" sty=
+le=3D"padding-top:20px;" style=3D"display:table-cell !important;"><table ro=
+le=3D"none" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cente=
+r" style=3D"display:table !important;"><tr style=3D"display:table-row !impo=
+rtant;"><td class=3D"u" align=3D"center" valign=3D"middle" height=3D"32" st=
+yle=3D"height:32px;display:table-cell !important; max-height: 32px !importa=
+nt;margin:0px !important; background-color: #ffffff !important;"><a style=
+=3D"line-height:32px !important;text-decoration:none;display:block !importa=
+nt;" href=3D"https://elinkb0c.aiautomationsociety.ai/ss/c/u001.VkheyC2iT8s9=
+YixUfVE0FB77aKylHJ4DWweOpvRIECj2wBxNAtomKoNSvZbOJp2aM5NsAc7MrYFVxAp6iHhleO2=
+bKQLSa-Gg4_pbi-rpK9zEu7bvmGV97xwdVtSU1uLCSVyX9oqnmXRno4y--tK96SDZrWtPFwQzG1=
+5Pv5uCY-FmCCfZlGxEa_zn11Wz3Qs-E0PsHbGD0OzDXqfo6jayNWjapXb8i2rXCLLFZqggKIepS=
+LVYdryxn_og5WmL0FqH/4rm/W9baoG7GQjqRb7nRHzzHWg/h6/h001.Asjp62jCB4A9etkKV51_=
+tzOSyq0W2mzMATq8It2nhvs"><img src=3D"https://media.beehiiv.com/output-onlin=
+epngtools.png" width=3D"16" alt=3D"beehiiv logo" style=3D"display:inline-bl=
+ock !important;max-width:16px !important; vertical-align:-3px !important;wi=
+dth: 16px !important;" border=3D"0"/><span style=3D"padding-left:11px !impo=
+rtant;display: inline-block !important;">Powered by beehiiv</span></a></td>=
+</tr></table></td></tr><tr><td align=3D"left" valign=3D"top" height=3D"2" s=
+tyle=3D"height:2px;line-height:1px;font-size:1px;mso-line-height-rule:exact=
+ly;"><a href=3D'https://elinkb0c.aiautomationsociety.ai/ss/c/u001.l7vKFDNKC=
+ZxgwvWTJY80nZr2TcO7fzPJUXICCgBVZEhlAMRiJydIersrPGt5B5u_S6G7PaHzd63YANXLh19_=
+bokiHaDgWfuydf9KjmP7Mw0/4rm/W9baoG7GQjqRb7nRHzzHWg/h7/h001.-MBQORObWPoJlRDT=
+QgxdKQgTLo1ehvXMHYSLkLB7U6c' style=3D"color: #030712 !important; cursor: de=
+fault; font-size: 1px; text-decoration: none;">Terms of Service</a></td></t=
+r><tr><td align=3D"left" valign=3D"top" height=3D"2" style=3D"height:2px;">=
+<a href=3D'https://email.beehiivstatus.com/d7c2aaa3470c7075ec1b72992f181ef1=
+817cde17/hclick' clicktracking=3D"off" style=3D"color: #030712 !important; =
+cursor: default; font-size: 1px; text-decoration: none;"></a></td></tr></ta=
+ble></td></tr></table></td></tr></td></tr></table></td></tr></table></td></=
+tr></table></td></tr></table></div></body></html>
+--94de0eed94bbe4e01fd8954183606c5924edbf586363df643da35dcff9d4--

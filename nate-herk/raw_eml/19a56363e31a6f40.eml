@@ -1,0 +1,210 @@
+Delivered-To: samin@aianswer.us
+Received: by 2002:a05:7110:3347:b0:2ed:89a0:eadd with SMTP id p7csp188370ged;
+        Wed, 5 Nov 2025 14:49:47 -0800 (PST)
+X-Received: by 2002:a17:90b:2f8b:b0:32d:a0f7:fa19 with SMTP id 98e67ed59e1d1-341a6dc4179mr6962576a91.17.1762382986991;
+        Wed, 05 Nov 2025 14:49:46 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1762382986; cv=none;
+        d=google.com; s=arc-20240605;
+        b=EkCMEyB629wXx51rRGc4Us1pNdiNJIdf9EADhKSkbU80DAuR+xnn6QDkI34HbV83AA
+         hTQVvo8Zo/mBzL0gX7T4FIe5trxjJyscc99mIqNC+jz6ge5ry45wFLLmRpov/1xkHX2L
+         edCdYSsuQUczoLuFBecTFYtCEKEwviDf8XFkabinmafPXSEXY3n5wwA99mIOx5vJ6XhG
+         ImTKPMsCte8oPjg47DK110G2i1ijKPIT6VaBCENXqjyqZWFFbuNvlJn8UFRtrCt0oORH
+         8ciqZ61qKt9MrioQHSnYPN3oTW53r1yBQWJN2eyIMmHOhw/GV3BqWQnP0OlTY+B1WMC2
+         rmoA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=cc:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:dkim-signature;
+        bh=NBWIwtmH9fiZnqqsTCFbU7YKrivS2sv+1gYdJ45l688=;
+        fh=H8tIdiAX2EyYdkWm2hReXShoyBBhUJ8kqmDz5vLlaDk=;
+        b=EQCJRI/rWcYJ9DfnIg7tM01dUgNEVVMx9wf3c0y5ZfZErqMId+gxl03SEBqJfM62mw
+         KtBCZvRmmnSRj7RuT2Ly81J0jN0GCM/YQiniwGdeUoYr2gxfxdJXzoVq5yjekfpGVST8
+         seR4m/b+aDDZjoEGFLGY/4yC4CHDadSgvMXMfjAGoKrX1a6vIqFMuvUp0T86a6bZVMNH
+         MvGxCEfNOtEGW3FQeY4cNpZT065Q4Npuv/pQiBPoWfscTBPBoewvj4UoKPeNRxh2Vh68
+         Kh2J9qHDtRHEhqCEANdCOHyC9+VAefebRJVblMrrm2FnvQ/IrJVItvvXAxw/mbc+Hv8c
+         eDRA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@uppitai-com.20230601.gappssmtp.com header.s=20230601 header.b=lRRuagzO;
+       spf=pass (google.com: domain of nate@uppitai.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=nate@uppitai.com;
+       dara=neutral header.i=@aianswer.us
+Return-Path: <nate@uppitai.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 41be03b00d2f7-ba8fa0bd1ebsor318612a12.3.2025.11.05.14.49.46
+        for <samin@aianswer.us>
+        (Google Transport Security);
+        Wed, 05 Nov 2025 14:49:46 -0800 (PST)
+Received-SPF: pass (google.com: domain of nate@uppitai.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@uppitai-com.20230601.gappssmtp.com header.s=20230601 header.b=lRRuagzO;
+       spf=pass (google.com: domain of nate@uppitai.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=nate@uppitai.com;
+       dara=neutral header.i=@aianswer.us
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=uppitai-com.20230601.gappssmtp.com; s=20230601; t=1762382986; x=1762987786; darn=aianswer.us;
+        h=cc:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:from:to:cc:subject:date:message-id:reply-to;
+        bh=NBWIwtmH9fiZnqqsTCFbU7YKrivS2sv+1gYdJ45l688=;
+        b=lRRuagzOOqwwDw3DAGCEYiLrsZQROVfi+HWn0hV9xvGWvbPG6bc42Iz3wSIY37Cb0V
+         lwYnHsJGaR2MmuVUqmZ/3fE0jQLrfvuaFWJoA9u3sBDq9i7c7wvUVOgie7dL7XSjZx2G
+         /NTVh+CtS8jww//neTjn9yBp1s6iqQ6o+W29y6ewZas0RI+AwJS+YA8TD0mLTqea9Ts8
+         1PDThnbYbBRoM7rqQDIft/fUIziq/xadesW24hxeT3wRK8AW7PE3SAs7bVcTKUFHnTJB
+         0RiFZqpkae84Z/zwk4JMkUKNH7lIwaESVAegY83a35HdZRDDhIvR6yROKT8e98y/IJD7
+         WhLQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1762382986; x=1762987786;
+        h=cc:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to;
+        bh=NBWIwtmH9fiZnqqsTCFbU7YKrivS2sv+1gYdJ45l688=;
+        b=RkA1X58GyAA5wSlFYTqwj3RvGGY2Q65UJv0iUu3KsBFpTd/k9q0J+ZllwXl0ghhzWZ
+         FtpCmlQamdXrN4X88SEZNkEeA/DoyubRSZVCbtnVScHrS9Lam35x5xpnzs8ZdMP4YtTO
+         StPzppxYqtboean1Tc87QlxzxqEJSjIXOxygGVptPq/7EP/2O0EYpQQEqoDQH51NLk6L
+         CP8BgJUmXbecNFaj+Y62Ncp+YUp7NdR4xfoJMxcibtlMqdepo34QUEyClmLy9EVClh5C
+         cT+UcESLyvcSn3dyaX7XNLsVOyHk5jthVw2ZnamIWo0jfN9fYZNbOhP5uqXdfQcHtH2Q
+         b4/A==
+X-Gm-Message-State: AOJu0YzLocqtYrTi/MS87lVt6JLN1VOSCg1qGz9HE7azOJ1cH276T2/Q
+	SxST3+K4r+bRFcBBok3p2VqA3seEsNe/dK5aUOrw27F4gtgLR6fr0cIuS6oaZar0AeCqrPUvbYl
+	bBFz7jV8gnpa3KvA7bJrT85SHdI96WfDFiyYMFZELxxuC5Knjsu8+SQ==
+X-Gm-Gg: ASbGncuLPlxmUjlPl/9ZndI7siG7tLNrK81sbUqdLB/TKSCvApPPgNAu2jstZyAolSf
+	98il4IvkIiwqJAMj4aX1QnsNIHAvThTwuc+rQIatQKCHeDvmZI3bb2/Kgrmc0OHQTsdOBEWGXjJ
+	4b2ht0KgehDCLpPOBzMfJHQPAZalaU7RATwbsI9Jshc7CyDyaIpl0seSACys17K0jVPULWMpmkr
+	tNdFQRXaoiKr3fAouDT5fGtqHe6/nyJk9cmyxt9MVbG18+220fOx7eYGmtSNRF9/rSNSwjlaaPR
+	LAZ6/x0fc/V36AgZ6ZmmHRIaavx6p0DSDvntORu/uVQpSGcvvA==
+X-Google-Smtp-Source: AGHT+IFDKf+knapEBIYzYzBb8dUcXfGyyHqCERCJ1DfUNQn8wC4+75ruX4HsEd6aEfSwbAmRqp/2Irxde4x72HdMui0=
+X-Received: by 2002:a05:6a20:4305:b0:32b:83af:9b5 with SMTP id
+ adf61e73a8af0-34f85517f8amr6358305637.33.1762382985822; Wed, 05 Nov 2025
+ 14:49:45 -0800 (PST)
+MIME-Version: 1.0
+References: <CAHehrkUNeJs+eveLmRJOtpv-5TFcuvh1qVpBi=G1ePFTq6b8vw@mail.gmail.com>
+In-Reply-To: <CAHehrkUNeJs+eveLmRJOtpv-5TFcuvh1qVpBi=G1ePFTq6b8vw@mail.gmail.com>
+From: Nate Herk <nate@uppitai.com>
+Date: Wed, 5 Nov 2025 16:49:34 -0600
+X-Gm-Features: AWmQ_blKGA4TaOosFtvTyFfB-k2yaFt1QEr-8WqLZmBrL0gjrHBDblm2n7Wiqqs
+Message-ID: <CAOCRw+Sh6WwmB2uxO=zRi0o-ZiR6Ry6YwnXZyU2eypG8+FbLTw@mail.gmail.com>
+Subject: Re: Intro Mary <> Nate
+To: samin yasar <samin@aianswer.us>
+Cc: Mary Piciocchi <mary@piciocchi.com>
+Content-Type: multipart/alternative; boundary="000000000000d412410642e0c362"
+
+--000000000000d412410642e0c362
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hey Samin,
+
+Thanks for the connect.
+
+Mary, it's great to meet you!
+
+Would you be willing to hop on an intro call sometime later this week or
+next?
+
+Let me know if you've got any availability!
+
+Cheers,
+Nate
+
+*Nate Herkelman*
+*Founder & CEO | Uppit AI*
+*nate@uppitai.com <nate@uppitai.com>*
+
+
+
+On Wed, Nov 5, 2025 at 12:31=E2=80=AFPM samin yasar <samin@aianswer.us> wro=
+te:
+
+> Hey Guys,
+>
+> Connecting you together both you should have context!
+>
+> --
+> *Samin Yasar*
+> CEO [image: Logo]
+>
+> AI Answers LLC
+> 2 Park Ave S Fl 20
+> Manhattan, NY 10016 United States
+> m: +1(347) 761-2839
+> e: samin@aianswer.us
+>
+> aianswer.us    [image: LinkedIn icon]
+> <https://www.linkedin.com/in/saminyasar>   [image: Twitter icon]
+> <https://twitter.com/@SaminXD>      [image: Instagram icon]
+> <https://www.instagram.com/samin_yasar12>
+>
+>
+>
+
+--000000000000d412410642e0c362
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div>Hey Samin,<br><br>Thanks for the connect. <br><br>Mar=
+y, it&#39;s great to meet you!=C2=A0<br><br>Would you be willing to hop on =
+an intro call sometime later this week or next?<br><br>Let me know if you&#=
+39;ve got any availability!<br><br>Cheers,<br>Nate</div><div><br></div><div=
+><div dir=3D"ltr" class=3D"gmail_signature" data-smartmail=3D"gmail_signatu=
+re"><div dir=3D"ltr"><i>Nate Herkelman</i><div><i>Founder &amp; CEO | Uppit=
+ AI</i></div><div><i><font color=3D"#0000ff"><u><a href=3D"mailto:nate@uppi=
+tai.com" target=3D"_blank">nate@uppitai.com</a></u></font></i></div><div><i=
+><font color=3D"#0000ff"><u><img width=3D"96" height=3D"96" src=3D"https://=
+ci3.googleusercontent.com/mail-sig/AIorK4zhl0aHLcLi-Sf8Q89KgdhxnBC5aw-oymwg=
+sTPpSWck_Onbp--A5D7SRCKx_XrFR0mPhZataFzD5E5c"><br></u></font></i></div></di=
+v></div></div><br></div><br><div class=3D"gmail_quote"><div dir=3D"ltr" cla=
+ss=3D"gmail_attr">On Wed, Nov 5, 2025 at 12:31=E2=80=AFPM samin yasar &lt;<=
+a href=3D"mailto:samin@aianswer.us" target=3D"_blank">samin@aianswer.us</a>=
+&gt; wrote:<br></div><blockquote class=3D"gmail_quote" style=3D"margin:0px =
+0px 0px 0.8ex;border-left:1px solid rgb(204,204,204);padding-left:1ex"><div=
+ dir=3D"ltr"><div>Hey Guys,=C2=A0</div><div><br></div><div>Connecting you t=
+ogether both you should have context!=C2=A0</div><div><br></div><span class=
+=3D"gmail_signature_prefix">-- </span><br><div dir=3D"ltr" class=3D"gmail_s=
+ignature"><div dir=3D"ltr"><table cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"border-spacing:0px;border-collapse:collapse;color:rgb(68,68,68);width:4=
+00px;font-size:9pt;font-family:Arial,sans-serif;line-height:16px"><tbody><t=
+r><td style=3D"padding:0px 0px 6px;font-size:12pt;width:259px"><span style=
+=3D"font-size:10pt"><font color=3D"#018dbb"><b>Samin Yasar</b></font><br>CE=
+O</span></td><td style=3D"padding:0px 2px 6px 0px;width:141px;text-align:ri=
+ght"><img border=3D"0" alt=3D"Logo" height=3D"31" src=3D"https://i.ibb.co/n=
+LSPWH8/Screenshot-2024-03-28-at-4-16-13-PM.png" style=3D"border: 0px; verti=
+cal-align: middle; width: auto; height: 31px;"></td></tr><tr><td colspan=3D=
+"2" width=3D"400" style=3D"padding:0px;width:400px;border-top:1px solid rgb=
+(1,141,187)">=C2=A0</td></tr><tr><td colspan=3D"2" width=3D"400" style=3D"p=
+adding:0px;font-size:10pt;font-weight:bold;color:rgb(44,44,44);width:400px"=
+>AI Answers LLC</td></tr><tr><td colspan=3D"2" width=3D"400" style=3D"paddi=
+ng:0px;font-size:10pt;color:rgb(44,44,44);width:400px">2 Park Ave S Fl 20</=
+td></tr><tr><td colspan=3D"2" width=3D"400" style=3D"padding:0px;font-size:=
+10pt;color:rgb(44,44,44);width:400px">Manhattan, NY 10016 United States</td=
+></tr><tr><td colspan=3D"2" width=3D"400" style=3D"padding:0px;font-size:10=
+pt;color:rgb(44,44,44);width:400px">m: +1(347) 761-2839</td></tr><tr><td co=
+lspan=3D"2" width=3D"400" style=3D"padding:0px;font-size:10pt;color:rgb(44,=
+44,44);width:400px">e:=C2=A0<a href=3D"mailto:samin@aianswer.us" style=3D"c=
+olor:rgb(17,85,204)" target=3D"_blank">samin@aianswer.us</a></td></tr><tr><=
+td colspan=3D"2" width=3D"400" style=3D"padding:0px;width:400px">=C2=A0</td=
+></tr><tr><td width=3D"200" style=3D"padding:0px;font-size:10pt;font-weight=
+:bold;color:rgb(23,147,206);width:200px;height:16px"><span style=3D"display=
+:inline-block;height:16px;font-size:9pt"><a href=3D"http://aianswer.us/" st=
+yle=3D"color:rgb(51,122,183);background-color:transparent" target=3D"_blank=
+"><span style=3D"color:rgb(1,141,187)">aianswer.us</span></a></span></td><t=
+d width=3D"200" style=3D"padding:0px;width:200px;text-align:right"><span st=
+yle=3D"display:inline-block;height:16px">=C2=A0=C2=A0=C2=A0<a href=3D"https=
+://www.linkedin.com/in/saminyasar" style=3D"color:rgb(51,122,183);backgroun=
+d-color:transparent" target=3D"_blank"><img alt=3D"LinkedIn icon" border=3D=
+"0" width=3D"17" height=3D"16" src=3D"https://www.mail-signatures.com/signa=
+ture-generator/img/templates/easter-2022-1/ln.png" style=3D"border: 0px; ve=
+rtical-align: middle; height: 16px; width: 17px;"></a>=C2=A0=C2=A0=C2=A0<a =
+href=3D"https://twitter.com/@SaminXD" style=3D"color:rgb(51,122,183);backgr=
+ound-color:transparent" target=3D"_blank"><img alt=3D"Twitter icon" border=
+=3D"0" width=3D"17" height=3D"16" src=3D"https://www.mail-signatures.com/si=
+gnature-generator/img/templates/easter-2022-1/tt.png" style=3D"border: 0px;=
+ vertical-align: middle; height: 16px; width: 17px;"></a>=C2=A0=C2=A0=C2=A0=
+=C2=A0 =C2=A0<a href=3D"https://www.instagram.com/samin_yasar12" style=3D"c=
+olor:rgb(51,122,183);background-color:transparent" target=3D"_blank"><img a=
+lt=3D"Instagram icon" border=3D"0" width=3D"17" height=3D"16" src=3D"https:=
+//www.mail-signatures.com/signature-generator/img/templates/easter-2022-1/i=
+t.png" style=3D"border: 0px; vertical-align: middle; height: 16px; width: 1=
+7px;"></a></span></td></tr><tr><td colspan=3D"2" width=3D"400" style=3D"pad=
+ding:0px;width:400px">=C2=A0</td></tr><tr><td colspan=3D"2" width=3D"400" s=
+tyle=3D"padding:4px 0px 0px;width:400px"><br></td></tr></tbody></table></di=
+v></div></div>
+</blockquote></div>
+
+--000000000000d412410642e0c362--
